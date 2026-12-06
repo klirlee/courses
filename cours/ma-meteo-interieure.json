@@ -1589,7 +1589,7 @@
    "who": "Claude",
    "at": 1796588000004,
    "txt": "MÉDIA : déposer le MP3 de la voix 4 sous audio/meteo-interieure/lise-voix-4-la-nuit.mp3.",
-   "done": false
+   "done": true
   },
   {
    "id": "r05",
