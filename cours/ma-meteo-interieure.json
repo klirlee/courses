@@ -1559,7 +1559,7 @@
    "who": "Claude",
    "at": 1796588000001,
    "txt": "MÉDIA : déposer le MP3 de la voix 1 de Lise (ElevenLabs, flow « Ma météo intérieure · voix de Lise ») dans le dépôt GitHub sous audio/meteo-interieure/lise-voix-1-tu-es-le-ciel.mp3. Tant qu'il manque, le lecteur affiche le texte complet.",
-   "done": false
+   "done": true
   },
   {
    "id": "r02",
@@ -1569,7 +1569,7 @@
    "who": "Claude",
    "at": 1796588000002,
    "txt": "MÉDIA : déposer le MP3 de la voix 2 sous audio/meteo-interieure/lise-voix-2-nommer.mp3.",
-   "done": false
+   "done": true
   },
   {
    "id": "r03",
@@ -1579,7 +1579,7 @@
    "who": "Claude",
    "at": 1796588000003,
    "txt": "MÉDIA : déposer le MP3 de la voix 3 sous audio/meteo-interieure/lise-voix-3-souffle.mp3.",
-   "done": false
+   "done": true
   },
   {
    "id": "r04",
