@@ -1,0 +1,1775 @@
+{
+ "meta": {
+  "title": "Ma météo intérieure",
+  "author": "Pensa Studeo",
+  "description": "Une expérience poétique de vingt minutes pour reconnaître, nommer et apaiser ses émotions, au fil d'une journée.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Cloudy_sky_at_sunrise.jpg/1280px-Cloudy_sky_at_sunrise.jpg",
+  "imageAlt": "Ciel nuageux au lever du soleil, teintes roses et dorées"
+ },
+ "theme": {
+  "preset": "custom",
+  "name": "Ciel du soir",
+  "primary": "#2b2d5c",
+  "accent": "#b8733f",
+  "bg": "#f6f3f8",
+  "text": "#1e1d2b",
+  "fh": "Fraunces",
+  "fb": "Hanken Grotesk",
+  "nav": "sidebar",
+  "radius": 16,
+  "rounded": true,
+  "brand": [
+   "#2b2d5c",
+   "#8c7bb8",
+   "#d9a066",
+   "#d98f9a",
+   "#6b7688"
+  ],
+  "contentWidth": 760,
+  "bgTexture": "none",
+  "bgTextureColor": "",
+  "logo": "",
+  "logoAlt": ""
+ },
+ "settings": {
+  "lang": "fr",
+  "progressionMode": "free",
+  "scored": true,
+  "passScore": 60,
+  "showProgress": true,
+  "progressTop": true,
+  "globalProg": true,
+  "hideProgress": false,
+  "showTime": true,
+  "askName": false,
+  "allowNotes": true,
+  "notesExclude": [],
+  "allowHighlight": true,
+  "allowCapture": true,
+  "allowProgressFile": false,
+  "allowResume": true,
+  "readTools": true,
+  "dictation": true,
+  "reveal": "fade",
+  "revealSpeed": 700,
+  "showBadges": false,
+  "navViews": {
+   "toc": true,
+   "map": true,
+   "grid": false
+  },
+  "startView": "none",
+  "mapStyle": "constellation",
+  "mapPick": false,
+  "mapBetween": false,
+  "bgAmb": "",
+  "bgAmbVol": 0.3,
+  "askMusic": false,
+  "hideModule": false,
+  "themeFollow": true,
+  "intro": {
+   "on": true,
+   "style": "soleil",
+   "title": "Ma météo intérieure",
+   "sub": "Une journée, quatre ciels, vingt minutes",
+   "lines": [
+    "Chaque matin, le ciel change.",
+    "Toi aussi.",
+    "Viens regarder ce qui passe en toi."
+   ],
+   "num": "",
+   "numLabel": "",
+   "img": "",
+   "btn": "Entrer dans la journée",
+   "when": "first",
+   "where": "before",
+   "speed": 1.35,
+   "sound": "aube",
+   "dur": 20,
+   "sfx": "fx_sig1",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "style",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  }
+ },
+ "home": {
+  "enabled": false,
+  "blocks": []
+ },
+ "modules": [
+  {
+   "id": "m1",
+   "title": "L'aube",
+   "kind": "scenes",
+   "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Cloudy_sky_at_sunrise.jpg/1280px-Cloudy_sky_at_sunrise.jpg",
+   "lessons": [
+    {
+     "id": "m1l1",
+     "title": "L'aube",
+     "kind": "seq",
+     "progression": "free",
+     "blocks": [],
+     "screens": [
+      {
+       "kind": "cine",
+       "style": "nuit",
+       "title": "",
+       "text": "Il est six heures.\nLa ville dort encore.\nToi, tu ouvres les yeux avant le réveil.",
+       "speed": 1.35,
+       "dur": 12,
+       "sound": "aube",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s01",
+       "intro": "",
+       "kicker": "À l'aube",
+       "title": "Tu es le ciel",
+       "text": "",
+       "bg": {
+        "mode": "image",
+        "color": "",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Cloudy_sky_at_sunrise.jpg/1280px-Cloudy_sky_at_sunrise.jpg",
+        "veil": 50
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "fade",
+       "sound": "aube",
+       "sfx": "fx_sig1",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m1l1b01",
+        "type": "html",
+        "code": "<div id=\"mmv1\" role=\"region\" aria-label=\"Voix de Lise\"><style>#mmv1{color:#f6f3f8;background:linear-gradient(160deg,#2b2d5c,#1d1f40);border-radius:18px;padding:20px 18px;max-width:640px;margin:0 auto;box-sizing:border-box;font-family:inherit;text-align:left}\n#mmv1 *{box-sizing:border-box}\n#mmv1 .mmv1-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}\n#mmv1 .mmv1-tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9a066;font-weight:600}\n#mmv1 .mmv1-lang{display:flex;gap:6px}\n#mmv1 .mmv1-lang button{min-height:36px;min-width:44px;padding:4px 10px;font-size:14px;background:transparent;color:#f6f3f8;border:2px solid #c9c3dd}\n#mmv1 .mmv1-lang button[aria-pressed=true]{background:#f6f3f8;color:#1e1d2b;border-color:#f6f3f8}\n#mmv1 .mmv1-instr{font-size:15px;line-height:1.5;color:#d6d1e6;margin:10px 0 14px}\n#mmv1 .mmv1-line{min-height:5.4em;margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,25px);line-height:1.38;display:flex;align-items:center}\n#mmv1 .mmv1-line span{transition:opacity .5s ease}\n#mmv1 .mmv1-bar{height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin:14px 0}\n#mmv1 .mmv1-bar i{display:block;height:100%;width:0;background:#d9a066;transition:width .3s linear}\n#mmv1 .mmv1-ctl{display:flex;gap:10px;flex-wrap:wrap}\n#mmv1 button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #d9a066;cursor:pointer}\n#mmv1 .mmv1-play{background:#d9a066;color:#1e1d2b;font-weight:700}\n#mmv1 .mmv1-sec{background:transparent;color:#f6f3f8}\n#mmv1 button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}\n#mmv1 .mmv1-full{margin-top:14px;font-size:16px;line-height:1.65}\n#mmv1 .mmv1-full p{margin:0 0 .6em}\n#mmv1 .mmv1-msg{font-size:14px;color:#f2b8c0;margin:10px 0 0}\n#mmv1 [hidden]{display:none!important}\n@media (prefers-reduced-motion:reduce){#mmv1 .mmv1-line span,#mmv1 .mmv1-bar i{transition:none}}</style><div class=\"mmv1-top\"><span class=\"mmv1-tag\" data-i18n=\"tag\"></span><div class=\"mmv1-lang\" role=\"group\" aria-label=\"Langue, language\"><button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button></div></div><p class=\"mmv1-instr\" data-i18n=\"instr\"></p><p class=\"mmv1-line\"><span></span></p><div class=\"mmv1-bar\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i></i></div><div class=\"mmv1-ctl\"><button type=\"button\" class=\"mmv1-play\"></button><button type=\"button\" class=\"mmv1-sec mmv1-again\"></button><button type=\"button\" class=\"mmv1-sec mmv1-tog\" aria-expanded=\"false\"></button></div><p class=\"mmv1-msg\" role=\"status\" hidden></p><div class=\"mmv1-full\" hidden></div><audio preload=\"auto\" src=\"https://pensastudeo.github.io/courses/audio/meteo-interieure/lise-voix-1-tu-es-le-ciel.mp3\"></audio><script>(function(){\nvar R=document.getElementById('mmv1');if(!R)return;\nvar D={\"ui\": {\"fr\": {\"tag\": \"Voix de Lise\", \"instr\": \"Écoute la voix de Lise. Le texte s'affiche au fil de sa lecture. Tu peux mettre en pause, réécouter ou lire tout le texte.\", \"play\": \"Écouter\", \"pause\": \"Pause\", \"again\": \"Réécouter\", \"show\": \"Lire tout le texte\", \"hide\": \"Masquer le texte\", \"err\": \"Le son n'est pas encore disponible. Le texte complet reste lisible ci-dessous.\", \"bar\": \"Avancement de la voix\"}, \"en\": {\"tag\": \"Lise's voice\", \"instr\": \"Listen to Lise's voice. The text appears as she reads. You can pause, listen again or read the full text.\", \"play\": \"Listen\", \"pause\": \"Pause\", \"again\": \"Listen again\", \"show\": \"Read the full text\", \"hide\": \"Hide the text\", \"err\": \"The audio is not available yet. The full text is shown below.\", \"bar\": \"Voice progress\"}}, \"lines\": {\"fr\": [\"Avant d'ouvrir les yeux, écoute.\", \"Quelque chose bouge déjà en toi.\", \"Un reste de rêve, peut-être une petite inquiétude pour la journée.\", \"Tu n'as rien à en faire tout de suite.\", \"Regarde-le, simplement, comme on regarde le temps qu'il fait par la fenêtre.\", \"Aujourd'hui, il y aura sans doute un orage, et peut-être une éclaircie.\", \"Les nuages passent.\", \"Ils changent de forme, ils s'en vont.\", \"Et toi, pendant tout ce temps, tu restes là, large comme le ciel qui laisse passer la pluie.\"], \"en\": [\"Before you open your eyes, listen.\", \"Something is already moving inside you.\", \"A trace of a dream, maybe a small worry about the day.\", \"You don't have to do anything with it yet.\", \"Just look at it, the way you look at the weather through the window.\", \"Today there will probably be a storm, and maybe a bright spell.\", \"Clouds pass.\", \"They change shape, they drift away.\", \"And you, all the while, stay there, wide as the sky that lets the rain pass through.\"]}, \"auto\": true};\nvar L=((document.documentElement.lang||'fr').slice(0,2)==='en')?'en':'fr';\nvar A=R.querySelector('audio'),sp=R.querySelector('.mmv1-line span'),bar=R.querySelector('.mmv1-bar'),fill=bar.querySelector('i'),\nbp=R.querySelector('.mmv1-play'),ba=R.querySelector('.mmv1-again'),bt=R.querySelector('.mmv1-tog'),full=R.querySelector('.mmv1-full'),msg=R.querySelector('.mmv1-msg');\nvar cur=0,failed=false,tried=false;\nvar C=(function(){var ls=D.lines.fr,t=0,c=[];for(var i=0;i<ls.length;i++){t+=ls[i].length+14;c.push(t);}return c.map(function(x){return x/t;});})();\nfunction T(k){return D.ui[L][k];}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction render(){\nR.setAttribute('lang',L);\nvar n=R.querySelectorAll('[data-i18n]');for(var i=0;i<n.length;i++){n[i].textContent=T(n[i].getAttribute('data-i18n'));}\nbp.textContent=(A.paused||A.ended)?T('play'):T('pause');ba.textContent=T('again');\nbt.textContent=full.hidden?T('show'):T('hide');bar.setAttribute('aria-label',T('bar'));\nvar h='';for(var j=0;j<D.lines[L].length;j++){h+='<p>'+esc(D.lines[L][j])+'</p>';}full.innerHTML=h;\nsp.textContent=D.lines[L][cur];\nvar lb=R.querySelectorAll('.mmv1-lang button');for(var k=0;k<lb.length;k++){lb[k].setAttribute('aria-pressed',lb[k].getAttribute('data-l')===L?'true':'false');}\nif(failed){msg.textContent=T('err');}\n}\nfunction show(i){if(i===cur)return;cur=i;sp.style.opacity=0;setTimeout(function(){sp.textContent=D.lines[L][cur];sp.style.opacity=1;},220);}\nA.addEventListener('timeupdate',function(){if(!A.duration||!isFinite(A.duration))return;var p=A.currentTime/A.duration;fill.style.width=(p*100)+'%';bar.setAttribute('aria-valuenow',String(Math.round(p*100)));for(var i=0;i<C.length;i++){if(p<C[i]){show(i);break;}}});\nA.addEventListener('play',render);A.addEventListener('pause',render);\nA.addEventListener('ended',function(){fill.style.width='100%';bar.setAttribute('aria-valuenow','100');render();});\nA.addEventListener('error',function(){failed=true;msg.hidden=false;full.hidden=false;bt.setAttribute('aria-expanded','true');render();});\nfunction go(){if(failed)return;var q=A.play();if(q&&q.catch)q.catch(function(){render();});}\nbp.addEventListener('click',function(){if(A.paused||A.ended){go();}else{A.pause();}});\nba.addEventListener('click',function(){if(failed)return;A.currentTime=0;cur=0;sp.textContent=D.lines[L][0];go();});\nbt.addEventListener('click',function(){full.hidden=!full.hidden;bt.setAttribute('aria-expanded',String(!full.hidden));render();});\nvar lb=R.querySelectorAll('.mmv1-lang button');for(var k=0;k<lb.length;k++){lb[k].addEventListener('click',function(){L=this.getAttribute('data-l');render();});}\nR.addEventListener('keydown',function(e){if((e.key==='k'||e.key==='K')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();bp.click();}});\nrender();\nif(D.auto&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!tried){tried=true;go();io.disconnect();}},{threshold:0.5});io.observe(R);}\nvar w=setInterval(function(){if(!document.documentElement.contains(R)){A.pause();clearInterval(w);}},800);\ndocument.addEventListener('visibilitychange',function(){if(document.hidden)A.pause();});\n})();</script></div>"
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s02",
+       "intro": "Pas besoin de bien faire.\nJuste regarder.",
+       "introSpeed": 1.35,
+       "kicker": "Météo du matin",
+       "title": "Quel temps fait-il en toi ce matin ?",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "aube",
+       "btn": "Commencer la journée",
+       "wait": false,
+       "block": {
+        "id": "m1l1b02",
+        "type": "echelle",
+        "question": "Place le curseur là où tu te sens en ce moment, sans chercher la bonne réponse.",
+        "bas": "Ciel lourd",
+        "haut": "Ciel dégagé",
+        "max": 10,
+        "depart": 5,
+        "labelPos": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "La journée",
+   "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Storm_Clouds_Downtown_Calgary.jpg/1280px-Storm_Clouds_Downtown_Calgary.jpg",
+   "lessons": [
+    {
+     "id": "m2l1",
+     "title": "L'orage dans le métro",
+     "progression": "free",
+     "duration": 4,
+     "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Storm_Clouds_Downtown_Calgary.jpg/1280px-Storm_Clouds_Downtown_Calgary.jpg",
+     "transText": "8 h 12. La journée commence par un orage.",
+     "blocks": [
+      {
+       "id": "m2l1b01",
+       "type": "spacer",
+       "height": 340,
+       "fill": "image",
+       "color": "#2b2d5c",
+       "texture": "dots",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Storm_Clouds_Downtown_Calgary.jpg/1280px-Storm_Clouds_Downtown_Calgary.jpg",
+       "alt": "",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 45,
+       "veilColor": "#2b2d5c",
+       "veilH": 100,
+       "veilPos": "full",
+       "veilFade": true,
+       "text": "L'orage dans le métro",
+       "textSize": 40,
+       "textColor": "#ffffff",
+       "textAlign": "center",
+       "textPos": "center",
+       "textShadow": true,
+       "credit": "Photo : Malcolm, Wikimedia Commons"
+      },
+      {
+       "id": "m2l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 24,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 60,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b03",
+       "type": "text",
+       "html": "<p>8 h 12, ligne 13. Le métro freine d'un coup et un homme pressé bouscule Inès. Son café coule sur sa manche, tiède et collant. Avant même qu'elle pense quoi que ce soit, il se passe des choses : une chaleur monte dans sa nuque, sa mâchoire se serre, ses doigts se crispent sur la barre.</p><p>Inès ne sait pas encore ce qu'elle ressent. Son corps, lui, a déjà réagi. Bien souvent, la sensation arrive la première et le mot vient après, quand il vient.</p>"
+      },
+      {
+       "id": "m2l1b04",
+       "type": "reflect",
+       "prompt": "La dernière fois que tu t'es énervé ou énervée, où l'as-tu senti en premier dans ton corps ?",
+       "placeholder": "Par exemple : les épaules qui montent, le ventre qui se serre…"
+      },
+      {
+       "id": "m2l1b05",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Le corps parle avant les mots",
+       "body": "<p>Le neurologue Antonio Damasio a montré que nos émotions s'appuient sur des signaux du corps. Il les appelle des marqueurs somatiques : une gorge qui se noue, un cœur qui accélère, un ventre qui se serre. Ces signaux nous orientent souvent avant que la pensée ait le temps de suivre.</p><p>Chaque émotion a sa signature. La colère chauffe et tend le haut du corps. La peur coupe le souffle et noue le ventre. La tristesse pèse et serre la gorge. La joie allège la poitrine et donne envie de bouger.</p><p>Repérer ces signaux, c'est prendre une longueur d'avance sur ta météo intérieure.</p>",
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#ece7f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s1"
+       ]
+      },
+      {
+       "id": "m2l1b06",
+       "type": "hotspot",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Human_body_silhouette.svg/500px-Human_body_silhouette.svg.png",
+       "credit": "Illustration : Mikael Häggström et RexxS, Wikimedia Commons",
+       "alt": "Silhouette humaine de face, avec cinq zones numérotées où les émotions se font sentir : visage, gorge, poitrine, ventre et mains",
+       "pinLabel": "num",
+       "pinColor": "#b8733f",
+       "hidePins": false,
+       "ordered": false,
+       "srcRefs": [
+        "s2"
+       ],
+       "instr": "Clique sur chaque numéro, ou utilise Tab puis Entrée, pour voir quelle émotion se loge dans cette zone.",
+       "spots": [
+        {
+         "id": "m2l1b06i1",
+         "x": 50,
+         "y": 7,
+         "title": "Le visage et la mâchoire",
+         "body": "La colère serre la mâchoire et fait monter le rouge aux joues. Le dégoût plisse le nez et la bouche.",
+         "link": ""
+        },
+        {
+         "id": "m2l1b06i2",
+         "x": 50,
+         "y": 15,
+         "title": "La gorge",
+         "body": "La tristesse noue la gorge. C'est la boule qu'on sent quand on retient ses larmes.",
+         "link": ""
+        },
+        {
+         "id": "m2l1b06i3",
+         "x": 50,
+         "y": 25,
+         "title": "La poitrine",
+         "body": "La joie l'allège et la réchauffe. La peur l'oppresse et accélère le cœur.",
+         "link": ""
+        },
+        {
+         "id": "m2l1b06i4",
+         "x": 50,
+         "y": 40,
+         "title": "Le ventre",
+         "body": "La peur et l'inquiétude le serrent. On parle de nœud au ventre pour une bonne raison.",
+         "link": ""
+        },
+        {
+         "id": "m2l1b06i5",
+         "x": 20,
+         "y": 52,
+         "title": "Les bras et les mains",
+         "body": "La colère y envoie de l'énergie : poings serrés, envie de taper sur la table.",
+         "link": ""
+        }
+       ]
+      },
+      {
+       "id": "m2l1b07",
+       "type": "list",
+       "style": "bullet",
+       "altFor": "m2l1b06",
+       "items": [
+        "**Visage et mâchoire** : la colère serre la mâchoire et fait rougir, le dégoût plisse le nez et la bouche.",
+        "**Gorge** : la tristesse la noue, comme quand on retient ses larmes.",
+        "**Poitrine** : la joie l'allège, la peur l'oppresse et accélère le cœur.",
+        "**Ventre** : la peur et l'inquiétude le serrent.",
+        "**Bras et mains** : la colère y envoie de l'énergie, poings serrés."
+       ]
+      },
+      {
+       "id": "m2l1b08",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Plus de mots, plus de nuances",
+       "body": "<p>Le psychologue Robert Plutchik a rangé les émotions sur une roue : huit émotions de base, chacune déclinée en trois intensités. L'agacement, la colère et la rage sont de la même famille, mais elles ne demandent pas la même réponse.</p><p>Ouvre les branches une à une et cherche les mots que tu n'utilises presque jamais.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s3"
+       ]
+      },
+      {
+       "id": "m2l1b09",
+       "type": "mindmap",
+       "center": "Roue des émotions",
+       "accent": "",
+       "mmTools": "on",
+       "mmFold": "all",
+       "nodes": [
+        {
+         "id": "m2l1b09n1",
+         "label": "Joie",
+         "desc": "Elle allège le corps et donne envie de partager.",
+         "color": "#d9a066",
+         "children": [
+          {
+           "id": "m2l1b09n1a",
+           "label": "Sérénité"
+          },
+          {
+           "id": "m2l1b09n1b",
+           "label": "Joie"
+          },
+          {
+           "id": "m2l1b09n1c",
+           "label": "Extase"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n2",
+         "label": "Confiance",
+         "desc": "Elle détend et rapproche des autres.",
+         "color": "#8c7bb8",
+         "children": [
+          {
+           "id": "m2l1b09n2a",
+           "label": "Acceptation"
+          },
+          {
+           "id": "m2l1b09n2b",
+           "label": "Confiance"
+          },
+          {
+           "id": "m2l1b09n2c",
+           "label": "Admiration"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n3",
+         "label": "Peur",
+         "desc": "Elle prépare à fuir ou à se protéger.",
+         "color": "#6b7688",
+         "children": [
+          {
+           "id": "m2l1b09n3a",
+           "label": "Appréhension"
+          },
+          {
+           "id": "m2l1b09n3b",
+           "label": "Peur"
+          },
+          {
+           "id": "m2l1b09n3c",
+           "label": "Terreur"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n4",
+         "label": "Surprise",
+         "desc": "Elle arrête tout une seconde pour regarder.",
+         "color": "#d98f9a",
+         "children": [
+          {
+           "id": "m2l1b09n4a",
+           "label": "Distraction"
+          },
+          {
+           "id": "m2l1b09n4b",
+           "label": "Surprise"
+          },
+          {
+           "id": "m2l1b09n4c",
+           "label": "Stupéfaction"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n5",
+         "label": "Tristesse",
+         "desc": "Elle ralentit et signale une perte.",
+         "color": "#2b2d5c",
+         "children": [
+          {
+           "id": "m2l1b09n5a",
+           "label": "Mélancolie"
+          },
+          {
+           "id": "m2l1b09n5b",
+           "label": "Tristesse"
+          },
+          {
+           "id": "m2l1b09n5c",
+           "label": "Chagrin"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n6",
+         "label": "Dégoût",
+         "desc": "Il fait reculer devant ce qui semble toxique ou injuste.",
+         "color": "#6b7688",
+         "children": [
+          {
+           "id": "m2l1b09n6a",
+           "label": "Ennui"
+          },
+          {
+           "id": "m2l1b09n6b",
+           "label": "Dégoût"
+          },
+          {
+           "id": "m2l1b09n6c",
+           "label": "Aversion"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n7",
+         "label": "Colère",
+         "desc": "Elle donne de l'énergie pour défendre une limite.",
+         "color": "#b8733f",
+         "children": [
+          {
+           "id": "m2l1b09n7a",
+           "label": "Agacement"
+          },
+          {
+           "id": "m2l1b09n7b",
+           "label": "Colère"
+          },
+          {
+           "id": "m2l1b09n7c",
+           "label": "Rage"
+          }
+         ]
+        },
+        {
+         "id": "m2l1b09n8",
+         "label": "Anticipation",
+         "desc": "Elle tourne l'attention vers ce qui arrive.",
+         "color": "#8c7bb8",
+         "children": [
+          {
+           "id": "m2l1b09n8a",
+           "label": "Intérêt"
+          },
+          {
+           "id": "m2l1b09n8b",
+           "label": "Anticipation"
+          },
+          {
+           "id": "m2l1b09n8c",
+           "label": "Vigilance"
+          }
+         ]
+        }
+       ],
+       "srcRefs": [
+        "s3"
+       ]
+      },
+      {
+       "id": "m2l1b10",
+       "type": "match",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "question": "Relie chaque sensation à l'émotion qu'elle signale le plus souvent.",
+       "pairs": [
+        {
+         "id": "m2l1b10p1",
+         "left": "Mâchoire serrée, chaleur dans la nuque",
+         "right": "Colère"
+        },
+        {
+         "id": "m2l1b10p2",
+         "left": "Gorge nouée, envie de pleurer",
+         "right": "Tristesse"
+        },
+        {
+         "id": "m2l1b10p3",
+         "left": "Ventre serré, souffle court",
+         "right": "Peur"
+        },
+        {
+         "id": "m2l1b10p4",
+         "left": "Poitrine légère, envie de bouger",
+         "right": "Joie"
+        }
+       ],
+       "fbOk": "Exact. Tu sais lire les signaux de ton corps, et c'est le premier pas pour nommer ce qui se passe.",
+       "fbNo": "Pas tout à fait. Reviens sur la silhouette : chaque émotion a sa zone et sa façon de se manifester. Les signaux varient un peu d'une personne à l'autre, mais ces associations reviennent chez la plupart des gens.",
+       "points": 10
+      },
+      {
+       "id": "m2l1b11",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "Le corps signale, toi tu nommes. Mettre un mot précis sur ce qu'on ressent fait déjà baisser l'intensité. Les chercheurs appellent ça l'étiquetage affectif. Agacement et rage ne se vivent pas pareil, alors cherche le mot juste.",
+       "srcRefs": [
+        "s4"
+       ]
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "block",
+       "id": "m2l1s01",
+       "intro": "Neuf heures.\nInès sort du métro.\nL'orage gronde encore un peu.",
+       "introSpeed": 1.35,
+       "kicker": "Nommer",
+       "title": "Nommer, c'est déjà apaiser",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "fade",
+       "sound": "pensee",
+       "sfx": "fx_sig1",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l1b20",
+        "type": "html",
+        "code": "<div id=\"mmv2\" role=\"region\" aria-label=\"Voix de Lise\"><style>#mmv2{color:#f6f3f8;background:linear-gradient(160deg,#2b2d5c,#1d1f40);border-radius:18px;padding:20px 18px;max-width:640px;margin:0 auto;box-sizing:border-box;font-family:inherit;text-align:left}\n#mmv2 *{box-sizing:border-box}\n#mmv2 .mmv2-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}\n#mmv2 .mmv2-tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9a066;font-weight:600}\n#mmv2 .mmv2-lang{display:flex;gap:6px}\n#mmv2 .mmv2-lang button{min-height:36px;min-width:44px;padding:4px 10px;font-size:14px;background:transparent;color:#f6f3f8;border:2px solid #c9c3dd}\n#mmv2 .mmv2-lang button[aria-pressed=true]{background:#f6f3f8;color:#1e1d2b;border-color:#f6f3f8}\n#mmv2 .mmv2-instr{font-size:15px;line-height:1.5;color:#d6d1e6;margin:10px 0 14px}\n#mmv2 .mmv2-line{min-height:5.4em;margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,25px);line-height:1.38;display:flex;align-items:center}\n#mmv2 .mmv2-line span{transition:opacity .5s ease}\n#mmv2 .mmv2-bar{height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin:14px 0}\n#mmv2 .mmv2-bar i{display:block;height:100%;width:0;background:#d9a066;transition:width .3s linear}\n#mmv2 .mmv2-ctl{display:flex;gap:10px;flex-wrap:wrap}\n#mmv2 button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #d9a066;cursor:pointer}\n#mmv2 .mmv2-play{background:#d9a066;color:#1e1d2b;font-weight:700}\n#mmv2 .mmv2-sec{background:transparent;color:#f6f3f8}\n#mmv2 button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}\n#mmv2 .mmv2-full{margin-top:14px;font-size:16px;line-height:1.65}\n#mmv2 .mmv2-full p{margin:0 0 .6em}\n#mmv2 .mmv2-msg{font-size:14px;color:#f2b8c0;margin:10px 0 0}\n#mmv2 [hidden]{display:none!important}\n@media (prefers-reduced-motion:reduce){#mmv2 .mmv2-line span,#mmv2 .mmv2-bar i{transition:none}}</style><div class=\"mmv2-top\"><span class=\"mmv2-tag\" data-i18n=\"tag\"></span><div class=\"mmv2-lang\" role=\"group\" aria-label=\"Langue, language\"><button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button></div></div><p class=\"mmv2-instr\" data-i18n=\"instr\"></p><p class=\"mmv2-line\"><span></span></p><div class=\"mmv2-bar\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i></i></div><div class=\"mmv2-ctl\"><button type=\"button\" class=\"mmv2-play\"></button><button type=\"button\" class=\"mmv2-sec mmv2-again\"></button><button type=\"button\" class=\"mmv2-sec mmv2-tog\" aria-expanded=\"false\"></button></div><p class=\"mmv2-msg\" role=\"status\" hidden></p><div class=\"mmv2-full\" hidden></div><audio preload=\"auto\" src=\"https://pensastudeo.github.io/courses/audio/meteo-interieure/lise-voix-2-nommer.mp3\"></audio><script>(function(){\nvar R=document.getElementById('mmv2');if(!R)return;\nvar D={\"ui\": {\"fr\": {\"tag\": \"Voix de Lise\", \"instr\": \"Écoute la voix de Lise. Le texte s'affiche au fil de sa lecture. Tu peux mettre en pause, réécouter ou lire tout le texte.\", \"play\": \"Écouter\", \"pause\": \"Pause\", \"again\": \"Réécouter\", \"show\": \"Lire tout le texte\", \"hide\": \"Masquer le texte\", \"err\": \"Le son n'est pas encore disponible. Le texte complet reste lisible ci-dessous.\", \"bar\": \"Avancement de la voix\"}, \"en\": {\"tag\": \"Lise's voice\", \"instr\": \"Listen to Lise's voice. The text appears as she reads. You can pause, listen again or read the full text.\", \"play\": \"Listen\", \"pause\": \"Pause\", \"again\": \"Listen again\", \"show\": \"Read the full text\", \"hide\": \"Hide the text\", \"err\": \"The audio is not available yet. The full text is shown below.\", \"bar\": \"Voice progress\"}}, \"lines\": {\"fr\": [\"L'orage est presque passé.\", \"Il reste une chaleur dans la nuque, un souffle un peu court.\", \"Essaie de lui donner un nom.\", \"Un vrai nom, plus précis que « ça va pas ».\", \"Agacement ? Humiliation, peut-être ?\", \"Cherche le mot juste, comme on cherche la bonne clé dans un trousseau.\", \"Quand tu le trouves, quelque chose se pose.\", \"Le mot laisse l'émotion là où elle est.\", \"Il lui fait juste une place, et elle arrête de frapper à toutes les portes.\"], \"en\": [\"The storm has almost passed.\", \"There is still some heat in your neck, a slightly short breath.\", \"Try to give it a name.\", \"A real name, more precise than \\\"I'm not okay\\\".\", \"Irritation? Humiliation, maybe?\", \"Look for the right word, the way you look for the right key on a ring.\", \"When you find it, something settles.\", \"The word leaves the emotion where it is.\", \"It simply makes room for it, and it stops knocking on every door.\"]}, \"auto\": true};\nvar L=((document.documentElement.lang||'fr').slice(0,2)==='en')?'en':'fr';\nvar A=R.querySelector('audio'),sp=R.querySelector('.mmv2-line span'),bar=R.querySelector('.mmv2-bar'),fill=bar.querySelector('i'),\nbp=R.querySelector('.mmv2-play'),ba=R.querySelector('.mmv2-again'),bt=R.querySelector('.mmv2-tog'),full=R.querySelector('.mmv2-full'),msg=R.querySelector('.mmv2-msg');\nvar cur=0,failed=false,tried=false;\nvar C=(function(){var ls=D.lines.fr,t=0,c=[];for(var i=0;i<ls.length;i++){t+=ls[i].length+14;c.push(t);}return c.map(function(x){return x/t;});})();\nfunction T(k){return D.ui[L][k];}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction render(){\nR.setAttribute('lang',L);\nvar n=R.querySelectorAll('[data-i18n]');for(var i=0;i<n.length;i++){n[i].textContent=T(n[i].getAttribute('data-i18n'));}\nbp.textContent=(A.paused||A.ended)?T('play'):T('pause');ba.textContent=T('again');\nbt.textContent=full.hidden?T('show'):T('hide');bar.setAttribute('aria-label',T('bar'));\nvar h='';for(var j=0;j<D.lines[L].length;j++){h+='<p>'+esc(D.lines[L][j])+'</p>';}full.innerHTML=h;\nsp.textContent=D.lines[L][cur];\nvar lb=R.querySelectorAll('.mmv2-lang button');for(var k=0;k<lb.length;k++){lb[k].setAttribute('aria-pressed',lb[k].getAttribute('data-l')===L?'true':'false');}\nif(failed){msg.textContent=T('err');}\n}\nfunction show(i){if(i===cur)return;cur=i;sp.style.opacity=0;setTimeout(function(){sp.textContent=D.lines[L][cur];sp.style.opacity=1;},220);}\nA.addEventListener('timeupdate',function(){if(!A.duration||!isFinite(A.duration))return;var p=A.currentTime/A.duration;fill.style.width=(p*100)+'%';bar.setAttribute('aria-valuenow',String(Math.round(p*100)));for(var i=0;i<C.length;i++){if(p<C[i]){show(i);break;}}});\nA.addEventListener('play',render);A.addEventListener('pause',render);\nA.addEventListener('ended',function(){fill.style.width='100%';bar.setAttribute('aria-valuenow','100');render();});\nA.addEventListener('error',function(){failed=true;msg.hidden=false;full.hidden=false;bt.setAttribute('aria-expanded','true');render();});\nfunction go(){if(failed)return;var q=A.play();if(q&&q.catch)q.catch(function(){render();});}\nbp.addEventListener('click',function(){if(A.paused||A.ended){go();}else{A.pause();}});\nba.addEventListener('click',function(){if(failed)return;A.currentTime=0;cur=0;sp.textContent=D.lines[L][0];go();});\nbt.addEventListener('click',function(){full.hidden=!full.hidden;bt.setAttribute('aria-expanded',String(!full.hidden));render();});\nvar lb=R.querySelectorAll('.mmv2-lang button');for(var k=0;k<lb.length;k++){lb[k].addEventListener('click',function(){L=this.getAttribute('data-l');render();});}\nR.addEventListener('keydown',function(e){if((e.key==='k'||e.key==='K')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();bp.click();}});\nrender();\nif(D.auto&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!tried){tried=true;go();io.disconnect();}},{threshold:0.5});io.observe(R);}\nvar w=setInterval(function(){if(!document.documentElement.contains(R)){A.pause();clearInterval(w);}},800);\ndocument.addEventListener('visibilitychange',function(){if(document.hidden)A.pause();});\n})();</script></div>"
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m2l1s02",
+       "intro": "",
+       "kicker": "Tes mots",
+       "title": "Quels mots mettrais-tu sur ton dernier orage ?",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#2b2d5c",
+        "image": "",
+        "veil": 0,
+        "texture": "dots",
+        "textureColor": ""
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "pensee",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m2l1b21",
+        "type": "motscles",
+        "consigne": "Ajoute deux ou trois mots, les plus précis possible. Pioche dans les suggestions si elles te parlent.",
+        "placeholder": "Un mot, puis Entrée",
+        "max": 8,
+        "labelAdd": "",
+        "labelSugg": "",
+        "suggestions": [
+         {
+          "id": "m2l1b21i1",
+          "texte": "agacement"
+         },
+         {
+          "id": "m2l1b21i2",
+          "texte": "frustration"
+         },
+         {
+          "id": "m2l1b21i3",
+          "texte": "humiliation"
+         },
+         {
+          "id": "m2l1b21i4",
+          "texte": "inquiétude"
+         },
+         {
+          "id": "m2l1b21i5",
+          "texte": "déception"
+         },
+         {
+          "id": "m2l1b21i6",
+          "texte": "fatigue"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2l2",
+     "title": "Entre l'éclair et le tonnerre",
+     "progression": "free",
+     "duration": 4,
+     "cardImg": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lightning_In_Sky.jpg",
+     "blocks": [
+      {
+       "id": "m2l2b01",
+       "type": "spacer",
+       "height": 340,
+       "fill": "image",
+       "color": "#2b2d5c",
+       "texture": "dots",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/9/90/Lightning_In_Sky.jpg",
+       "alt": "",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 40,
+       "veilColor": "#2b2d5c",
+       "veilH": 100,
+       "veilPos": "full",
+       "veilFade": true,
+       "text": "Entre l'éclair et le tonnerre",
+       "textSize": 40,
+       "textColor": "#ffffff",
+       "textAlign": "center",
+       "textPos": "center",
+       "textShadow": true,
+       "credit": "Photo : Felix Mittermeier, CC0, Wikimedia Commons"
+      },
+      {
+       "id": "m2l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 24,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 60,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b03",
+       "type": "cas",
+       "titre": "La réunion où Inès se tait",
+       "intro": "10 h 30, réunion d'équipe. La veille, Inès a envoyé une idée pour réorganiser le planning. Son responsable la présente à l'écran, avec enthousiasme, sans dire d'où elle vient.",
+       "paliers": [
+        {
+         "id": "m2l2b03i1",
+         "titre": "Ce qui se passe",
+         "corps": "Les collègues approuvent. Quelqu'un lance « super idée, Marc ». Marc sourit et passe au point suivant. Personne ne regarde Inès."
+        },
+        {
+         "id": "m2l2b03i2",
+         "titre": "Ce qui se passe en elle",
+         "corps": "D'abord une émotion, un mélange de colère et de déception, avec la gorge qui se serre. Puis une pensée automatique arrive, très vite : « De toute façon, je ne compte pas. » Enfin un geste : elle se tait, ferme son ordinateur et attend la fin."
+        },
+        {
+         "id": "m2l2b03i3",
+         "titre": "Ce qu'on en tire",
+         "corps": "Trois choses différentes se sont enchaînées en quelques secondes. L'émotion était légitime. La pensée a tiré une conclusion très large d'un seul moment. Le geste a enfermé Inès dans le silence. Sur chacun de ces étages, elle aurait pu reprendre la main."
+        }
+       ],
+       "labelPrev": "",
+       "labelNext": ""
+      },
+      {
+       "id": "m2l2b04",
+       "type": "statement",
+       "text": "L'éclair ne se choisit pas. Le tonnerre, un peu.",
+       "variant": "d",
+       "color": "#b8733f",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#ece7f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l2b05",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Trois étages qui s'enchaînent",
+       "body": "<p>Le chercheur James Gross décrit la régulation émotionnelle comme une suite de moments où l'on peut agir. Pour faire simple, garde trois étages en tête.</p><ul><li>L'émotion surgit. Elle est rapide, physique, et on ne la choisit pas.</li><li>La pensée l'interprète. Souvent, c'est une pensée automatique, une phrase toute faite qui tombe sans qu'on l'ait demandée.</li><li>Le geste la prolonge : ce qu'on dit, ce qu'on fait, ce qu'on évite.</li></ul><p>On a peu de prise sur le premier étage, et bien plus sur les deux autres. Regarder la situation sous un autre angle, ce que Gross appelle la réévaluation, change souvent toute la suite.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s5"
+       ]
+      },
+      {
+       "id": "m2l2b06",
+       "type": "sortcat",
+       "prompt": "Range chaque carte : est-ce une émotion, une pensée ou un geste ?",
+       "shuffle": true,
+       "showFb": true,
+       "instr": "Glisse chaque carte dans sa colonne, ou sélectionne-la avec Tab et choisis sa colonne au clavier. Valide pour voir la correction.",
+       "cats": [
+        {
+         "id": "m2l2b06c1",
+         "name": "Émotion",
+         "color": "#8c7bb8"
+        },
+        {
+         "id": "m2l2b06c2",
+         "name": "Pensée",
+         "color": "#d9a066"
+        },
+        {
+         "id": "m2l2b06c3",
+         "name": "Geste",
+         "color": "#d98f9a"
+        }
+       ],
+       "items": [
+        {
+         "id": "m2l2b06i1",
+         "text": "De la honte",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i2",
+         "text": "Un fort agacement",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i3",
+         "text": "De l'inquiétude",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i4",
+         "text": "« Il ne m'écoute jamais »",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i5",
+         "text": "« Je vais encore rater »",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i6",
+         "text": "« Ce n'est pas juste »",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i7",
+         "text": "Claquer la porte",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i8",
+         "text": "Envoyer un message sec",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m2l2b06i9",
+         "text": "Se taire et sourire",
+         "cat": 2,
+         "img": ""
+        }
+       ]
+      },
+      {
+       "id": "m2l2b07",
+       "type": "avantapres",
+       "titreA": "Ce qu'Inès aurait pu lancer",
+       "titreB": "Ce qu'elle choisit de dire après la réunion",
+       "avant": "Merci, vraiment, pour MON idée.",
+       "apres": "Tout à l'heure, l'idée du planning a été présentée sans qu'on dise qu'elle venait de moi. J'ai été déçue. J'aimerais qu'on le précise dans le compte rendu.",
+       "quoi": "La première phrase prolonge la colère par l'ironie et risque d'envenimer la situation. La seconde décrit le fait, nomme l'émotion et transforme le besoin de reconnaissance en demande précise. Marc a une vraie chance de répondre.",
+       "titreQuoi": "",
+       "srcRefs": [
+        "s7"
+       ]
+      },
+      {
+       "id": "m2l2b08",
+       "type": "grille",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "title": "Ta semaine, en trois cases",
+       "text": "Repense à une situation de cette semaine qui t'a remué. Démêle-la en trois cases, une phrase suffit pour chacune.",
+       "model": "libre",
+       "shape": "grille",
+       "style": "cartes",
+       "cols": 3,
+       "cellBg": "theme",
+       "heads": false,
+       "axisX": "",
+       "axisY": "",
+       "axisArrow": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "center": "",
+       "cells": [
+        {
+         "id": "m2l2b08c1",
+         "label": "L'émotion",
+         "hint": "Quel mot précis ? Où dans ton corps ?",
+         "color": "#8c7bb8"
+        },
+        {
+         "id": "m2l2b08c2",
+         "label": "La pensée",
+         "hint": "Quelle phrase t'est venue tout de suite ?",
+         "color": "#d9a066"
+        },
+        {
+         "id": "m2l2b08c3",
+         "label": "Le geste",
+         "hint": "Qu'as-tu fait, dit ou évité ?",
+         "color": "#d98f9a"
+        }
+       ],
+       "minH": 120,
+       "placeholder": ""
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "fenetre",
+       "title": "",
+       "text": "Le soir tombe sur la ville.\nIl pleut doucement.",
+       "speed": 1.35,
+       "dur": 10,
+       "sound": "respiration",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m2l2s01",
+       "intro": "Installe-toi.\nPendant deux minutes, tu n'as rien d'autre à faire.",
+       "introSpeed": 1.35,
+       "kicker": "Respirer",
+       "title": "Souffle avec Lise",
+       "text": "",
+       "bg": {
+        "mode": "image",
+        "color": "",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Raindrops_on_a_window.jpg/1280px-Raindrops_on_a_window.jpg",
+        "veil": 55
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "fade",
+       "sound": "respiration",
+       "sfx": "fx_sig1",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l2b20",
+        "type": "html",
+        "code": "<div id=\"mmv3\" role=\"region\" aria-label=\"Voix de Lise\"><style>#mmv3{color:#f6f3f8;background:linear-gradient(160deg,#2b2d5c,#1d1f40);border-radius:18px;padding:20px 18px;max-width:640px;margin:0 auto;box-sizing:border-box;font-family:inherit;text-align:left}\n#mmv3 *{box-sizing:border-box}\n#mmv3 .mmv3-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}\n#mmv3 .mmv3-tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9a066;font-weight:600}\n#mmv3 .mmv3-lang{display:flex;gap:6px}\n#mmv3 .mmv3-lang button{min-height:36px;min-width:44px;padding:4px 10px;font-size:14px;background:transparent;color:#f6f3f8;border:2px solid #c9c3dd}\n#mmv3 .mmv3-lang button[aria-pressed=true]{background:#f6f3f8;color:#1e1d2b;border-color:#f6f3f8}\n#mmv3 .mmv3-instr{font-size:15px;line-height:1.5;color:#d6d1e6;margin:10px 0 14px}\n#mmv3 .mmv3-line{min-height:5.4em;margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,25px);line-height:1.38;display:flex;align-items:center}\n#mmv3 .mmv3-line span{transition:opacity .5s ease}\n#mmv3 .mmv3-bar{height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin:14px 0}\n#mmv3 .mmv3-bar i{display:block;height:100%;width:0;background:#d9a066;transition:width .3s linear}\n#mmv3 .mmv3-ctl{display:flex;gap:10px;flex-wrap:wrap}\n#mmv3 button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #d9a066;cursor:pointer}\n#mmv3 .mmv3-play{background:#d9a066;color:#1e1d2b;font-weight:700}\n#mmv3 .mmv3-sec{background:transparent;color:#f6f3f8}\n#mmv3 button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}\n#mmv3 .mmv3-full{margin-top:14px;font-size:16px;line-height:1.65}\n#mmv3 .mmv3-full p{margin:0 0 .6em}\n#mmv3 .mmv3-msg{font-size:14px;color:#f2b8c0;margin:10px 0 0}\n#mmv3 [hidden]{display:none!important}\n@media (prefers-reduced-motion:reduce){#mmv3 .mmv3-line span,#mmv3 .mmv3-bar i{transition:none}}</style><div class=\"mmv3-top\"><span class=\"mmv3-tag\" data-i18n=\"tag\"></span><div class=\"mmv3-lang\" role=\"group\" aria-label=\"Langue, language\"><button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button></div></div><p class=\"mmv3-instr\" data-i18n=\"instr\"></p><p class=\"mmv3-line\"><span></span></p><div class=\"mmv3-bar\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i></i></div><div class=\"mmv3-ctl\"><button type=\"button\" class=\"mmv3-play\"></button><button type=\"button\" class=\"mmv3-sec mmv3-again\"></button><button type=\"button\" class=\"mmv3-sec mmv3-tog\" aria-expanded=\"false\"></button></div><p class=\"mmv3-msg\" role=\"status\" hidden></p><div class=\"mmv3-full\" hidden></div><audio preload=\"auto\" src=\"https://pensastudeo.github.io/courses/audio/meteo-interieure/lise-voix-3-souffle.mp3\"></audio><script>(function(){\nvar R=document.getElementById('mmv3');if(!R)return;\nvar D={\"ui\": {\"fr\": {\"tag\": \"Voix de Lise\", \"instr\": \"Écoute la voix de Lise. Le texte s'affiche au fil de sa lecture. Tu peux mettre en pause, réécouter ou lire tout le texte.\", \"play\": \"Écouter\", \"pause\": \"Pause\", \"again\": \"Réécouter\", \"show\": \"Lire tout le texte\", \"hide\": \"Masquer le texte\", \"err\": \"Le son n'est pas encore disponible. Le texte complet reste lisible ci-dessous.\", \"bar\": \"Avancement de la voix\"}, \"en\": {\"tag\": \"Lise's voice\", \"instr\": \"Listen to Lise's voice. The text appears as she reads. You can pause, listen again or read the full text.\", \"play\": \"Listen\", \"pause\": \"Pause\", \"again\": \"Listen again\", \"show\": \"Read the full text\", \"hide\": \"Hide the text\", \"err\": \"The audio is not available yet. The full text is shown below.\", \"bar\": \"Voice progress\"}}, \"lines\": {\"fr\": [\"Le soir est tombé.\", \"Il pleut doucement sur la vitre.\", \"Pose tes pieds bien à plat.\", \"Laisse tes épaules descendre.\", \"Inspire par le nez, lentement… deux, trois, quatre.\", \"Et souffle par la bouche, encore plus lentement… deux, trois, quatre, cinq, six.\", \"Encore une fois.\", \"Inspire… et laisse partir.\", \"Ton expiration dure plus longtemps que ton inspiration, et c'est elle qui calme le corps.\", \"Écoute la pluie.\", \"Elle ne se presse pas.\", \"Continue à ton rythme.\", \"La cloche te dira quand revenir.\"], \"en\": [\"Evening has fallen.\", \"Rain is falling softly on the window.\", \"Place your feet flat on the floor.\", \"Let your shoulders drop.\", \"Breathe in through your nose, slowly… two, three, four.\", \"And breathe out through your mouth, even more slowly… two, three, four, five, six.\", \"Once more.\", \"Breathe in… and let go.\", \"Your out-breath lasts longer than your in-breath, and that is what calms the body.\", \"Listen to the rain.\", \"It is in no hurry.\", \"Carry on at your own pace.\", \"The bell will tell you when to come back.\"]}, \"auto\": true};\nvar L=((document.documentElement.lang||'fr').slice(0,2)==='en')?'en':'fr';\nvar A=R.querySelector('audio'),sp=R.querySelector('.mmv3-line span'),bar=R.querySelector('.mmv3-bar'),fill=bar.querySelector('i'),\nbp=R.querySelector('.mmv3-play'),ba=R.querySelector('.mmv3-again'),bt=R.querySelector('.mmv3-tog'),full=R.querySelector('.mmv3-full'),msg=R.querySelector('.mmv3-msg');\nvar cur=0,failed=false,tried=false;\nvar C=(function(){var ls=D.lines.fr,t=0,c=[];for(var i=0;i<ls.length;i++){t+=ls[i].length+14;c.push(t);}return c.map(function(x){return x/t;});})();\nfunction T(k){return D.ui[L][k];}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction render(){\nR.setAttribute('lang',L);\nvar n=R.querySelectorAll('[data-i18n]');for(var i=0;i<n.length;i++){n[i].textContent=T(n[i].getAttribute('data-i18n'));}\nbp.textContent=(A.paused||A.ended)?T('play'):T('pause');ba.textContent=T('again');\nbt.textContent=full.hidden?T('show'):T('hide');bar.setAttribute('aria-label',T('bar'));\nvar h='';for(var j=0;j<D.lines[L].length;j++){h+='<p>'+esc(D.lines[L][j])+'</p>';}full.innerHTML=h;\nsp.textContent=D.lines[L][cur];\nvar lb=R.querySelectorAll('.mmv3-lang button');for(var k=0;k<lb.length;k++){lb[k].setAttribute('aria-pressed',lb[k].getAttribute('data-l')===L?'true':'false');}\nif(failed){msg.textContent=T('err');}\n}\nfunction show(i){if(i===cur)return;cur=i;sp.style.opacity=0;setTimeout(function(){sp.textContent=D.lines[L][cur];sp.style.opacity=1;},220);}\nA.addEventListener('timeupdate',function(){if(!A.duration||!isFinite(A.duration))return;var p=A.currentTime/A.duration;fill.style.width=(p*100)+'%';bar.setAttribute('aria-valuenow',String(Math.round(p*100)));for(var i=0;i<C.length;i++){if(p<C[i]){show(i);break;}}});\nA.addEventListener('play',render);A.addEventListener('pause',render);\nA.addEventListener('ended',function(){fill.style.width='100%';bar.setAttribute('aria-valuenow','100');render();});\nA.addEventListener('error',function(){failed=true;msg.hidden=false;full.hidden=false;bt.setAttribute('aria-expanded','true');render();});\nfunction go(){if(failed)return;var q=A.play();if(q&&q.catch)q.catch(function(){render();});}\nbp.addEventListener('click',function(){if(A.paused||A.ended){go();}else{A.pause();}});\nba.addEventListener('click',function(){if(failed)return;A.currentTime=0;cur=0;sp.textContent=D.lines[L][0];go();});\nbt.addEventListener('click',function(){full.hidden=!full.hidden;bt.setAttribute('aria-expanded',String(!full.hidden));render();});\nvar lb=R.querySelectorAll('.mmv3-lang button');for(var k=0;k<lb.length;k++){lb[k].addEventListener('click',function(){L=this.getAttribute('data-l');render();});}\nR.addEventListener('keydown',function(e){if((e.key==='k'||e.key==='K')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();bp.click();}});\nrender();\nif(D.auto&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!tried){tried=true;go();io.disconnect();}},{threshold:0.5});io.observe(R);}\nvar w=setInterval(function(){if(!document.documentElement.contains(R)){A.pause();clearInterval(w);}},800);\ndocument.addEventListener('visibilitychange',function(){if(document.hidden)A.pause();});\n})();</script></div>"
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m2l2s02",
+       "intro": "Ferme les yeux si tu veux.\nLa cloche te dira quand revenir.",
+       "introSpeed": 1.35,
+       "kicker": "À toi",
+       "title": "Une minute de souffle lent",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "respiration",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l2b21",
+        "type": "minuteur",
+        "title": "Respiration lente",
+        "text": "Inspire sur quatre temps, expire sur six. Si ton esprit part ailleurs, reviens simplement au souffle.",
+        "duration": 60,
+        "style": "anneau",
+        "start": "button",
+        "controls": true,
+        "sound": "fx_bol",
+        "ring": "repeat",
+        "ringMax": 60,
+        "tick": false,
+        "msgEnd": "Tu peux rouvrir les yeux.",
+        "color": "auto",
+        "gate": false,
+        "labelStart": "",
+        "align": "center"
+       }
+      }
+     ]
+    },
+    {
+     "id": "m2l3",
+     "title": "Laisser passer la pluie",
+     "progression": "free",
+     "duration": 3,
+     "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Vibrant_raindrops_on_glass_with_a_blurred_urban_bokeh_light_background.jpg/1280px-Vibrant_raindrops_on_glass_with_a_blurred_urban_bokeh_light_background.jpg",
+     "blocks": [
+      {
+       "id": "m2l3b01",
+       "type": "spacer",
+       "height": 340,
+       "fill": "image",
+       "color": "#2b2d5c",
+       "texture": "dots",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Vibrant_raindrops_on_glass_with_a_blurred_urban_bokeh_light_background.jpg/1280px-Vibrant_raindrops_on_glass_with_a_blurred_urban_bokeh_light_background.jpg",
+       "alt": "",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 45,
+       "veilColor": "#6b7688",
+       "veilH": 100,
+       "veilPos": "full",
+       "veilFade": true,
+       "text": "Laisser passer la pluie",
+       "textSize": 40,
+       "textColor": "#ffffff",
+       "textAlign": "center",
+       "textPos": "center",
+       "textShadow": true,
+       "credit": "Photo : Bhullargraphic, CC BY-SA 4.0, Wikimedia Commons"
+      },
+      {
+       "id": "m2l3b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 24,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 60,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l3b03",
+       "type": "cols",
+       "mode": "image-right",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Smartphone_with_case_cover_on_table.jpg/960px-Smartphone_with_case_cover_on_table.jpg",
+       "credit": "Photo : Santeri Viinamäki, Wikimedia Commons",
+       "alt": "Un téléphone posé à plat sur une table en bois, écran éteint",
+       "left": "<p>19 h. Inès rentre chez elle quand son téléphone vibre. Un message de sa sœur, trois mots secs : « Comme d'habitude, hein. » Rien d'autre.</p><p>La tristesse arrive d'un coup, et juste derrière, l'envie de répondre tout de suite pour se défendre. Inès connaît la suite : des messages qui s'enchaînent, une soirée gâchée, et une rumination qui tourne encore à minuit.</p><p>Cette fois, elle pose le téléphone sur la table.</p>",
+       "right": "",
+       "imagePos": "right",
+       "ratio": "wide-text",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50
+      },
+      {
+       "id": "m2l3b04",
+       "type": "etapes",
+       "titre": "La pause en quatre temps",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#ece7f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s6"
+       ],
+       "etapes": [
+        {
+         "id": "m2l3b04i1",
+         "texte": "S'arrêter",
+         "detail": "Pose ce que tu as en main. Rien ne t'oblige à répondre dans la seconde."
+        },
+        {
+         "id": "m2l3b04i2",
+         "texte": "Respirer",
+         "detail": "Trois respirations lentes, avec une expiration plus longue que l'inspiration. C'est le frein naturel du système nerveux."
+        },
+        {
+         "id": "m2l3b04i3",
+         "texte": "Observer",
+         "detail": "Où est-ce que ça se passe dans ton corps ? Quel est le mot juste pour ce que tu ressens ?"
+        },
+        {
+         "id": "m2l3b04i4",
+         "texte": "Choisir",
+         "detail": "Maintenant seulement, décide de ce que tu fais : répondre, attendre demain, en parler de vive voix."
+        }
+       ]
+      },
+      {
+       "id": "m2l3b05",
+       "type": "text",
+       "html": "<p>Ces quatre temps prennent moins d'une minute. La tristesse d'Inès est encore là après, un peu moins bruyante, et Inès a retrouvé le choix de sa réponse. Elle écrira à sa sœur demain matin, à tête reposée.</p>"
+      },
+      {
+       "id": "m2l3b06",
+       "type": "vraifaux",
+       "srcRefs": [
+        "s5",
+        "s6"
+       ],
+       "affirmations": [
+        {
+         "id": "m2l3b06i1",
+         "texte": "Pour bien gérer une émotion, mieux vaut la retenir et ne rien montrer.",
+         "vrai": false,
+         "pourquoi": "Faux. La suppression émotionnelle, qui consiste à cacher ce qu'on ressent, laisse le corps tout aussi activé, parfois davantage. Elle fatigue et brouille la mémoire de l'échange (Gross). Accueillir l'émotion puis choisir comment l'exprimer donne de meilleurs résultats."
+        },
+        {
+         "id": "m2l3b06i2",
+         "texte": "Une émotion forte finit par redescendre si on ne l'alimente pas.",
+         "vrai": true,
+         "pourquoi": "Vrai. Une émotion monte puis redescend, comme une vague. Ce qui la prolonge, c'est surtout la rumination, ces pensées qu'on rejoue en boucle et qui la relancent."
+        },
+        {
+         "id": "m2l3b06i3",
+         "texte": "Respirer lentement agit sur le corps en quelques minutes.",
+         "vrai": true,
+         "pourquoi": "Vrai. Ralentir le souffle, avec une expiration plus longue, apaise le rythme cardiaque et la tension. Les études parlent d'environ six respirations par minute (Zaccaro et collègues, 2018)."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": ""
+      },
+      {
+       "id": "m2l3b07",
+       "type": "qcm",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "question": "18 h. Tu reçois un mail que tu trouves injuste. Tu sens la chaleur monter dans ta nuque. Que fais-tu en premier ?",
+       "options": [
+        {
+         "id": "m2l3b07o1",
+         "text": "Je m'arrête et je respire lentement avant de répondre",
+         "correct": true,
+         "fb": "Oui. Tu appliques la pause en quatre temps : le corps redescend, tu nommes ce que tu ressens, puis tu choisis ta réponse. Le mail peut attendre dix minutes."
+        },
+        {
+         "id": "m2l3b07o2",
+         "text": "Je réponds tout de suite pour ne pas garder ça sur le cœur",
+         "correct": false,
+         "fb": "C'est tentant, mais tu écrirais en pleine montée de colère. Le message risque de prolonger le conflit, et on regrette souvent ces mails-là le lendemain."
+        },
+        {
+         "id": "m2l3b07o3",
+         "text": "Je fais comme si de rien n'était et je passe à autre chose",
+         "correct": false,
+         "fb": "Ignorer l'émotion ressemble à de la maîtrise. En réalité, c'est de la suppression émotionnelle : l'émotion reste active dans le corps et revient souvent plus tard, plus forte."
+        },
+        {
+         "id": "m2l3b07o4",
+         "text": "Je relis le mail plusieurs fois pour être sûr de bien comprendre",
+         "correct": false,
+         "fb": "Relire en boucle nourrit la rumination, et chaque lecture relance la colère. Mieux vaut d'abord faire redescendre le corps, puis relire une seule fois, à froid."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas cette fois. Lis le retour de chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m2l3b08",
+       "type": "note",
+       "tone": "tip",
+       "title": "Si c'est trop lourd",
+       "bg": "",
+       "text": "Si une émotion reste très lourde pendant plusieurs semaines, ou t'empêche de dormir, de travailler ou de voir du monde, parles-en à ton médecin ou à un psychologue. Demander de l'aide fait partie des gestes de régulation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Le soir",
+   "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Paris_Night.jpg/1280px-Paris_Night.jpg",
+   "lessons": [
+    {
+     "id": "m3l1",
+     "title": "Ton ciel de demain",
+     "progression": "free",
+     "duration": 4,
+     "cardImg": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Paris_Night.jpg/1280px-Paris_Night.jpg",
+     "blocks": [
+      {
+       "id": "m3l1b01",
+       "type": "spacer",
+       "height": 340,
+       "fill": "image",
+       "color": "#2b2d5c",
+       "texture": "dots",
+       "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Paris_Night.jpg/1280px-Paris_Night.jpg",
+       "alt": "",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 35,
+       "veilColor": "#2b2d5c",
+       "veilH": 100,
+       "veilPos": "full",
+       "veilFade": true,
+       "text": "Ton ciel de demain",
+       "textSize": 40,
+       "textColor": "#ffffff",
+       "textAlign": "center",
+       "textPos": "center",
+       "textShadow": true,
+       "credit": "Photo : Benh Lieu Song, CC BY-SA 3.0, Wikimedia Commons"
+      },
+      {
+       "id": "m3l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 24,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 60,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b03",
+       "type": "text",
+       "html": "<p>La journée d'Inès touche à sa fin. Toi aussi, tu as traversé quelques orages cette semaine, peut-être pas dans le métro.</p><p>Choisis une seule situation qui revient souvent chez toi : le réveil qui sonne trop tôt, une réunion qui t'agace, un repas de famille tendu. Prévois un seul geste pour la prochaine fois. Les grands plans tiennent rarement, alors qu'un petit geste répété finit par changer le temps qu'il fait.</p>"
+      },
+      {
+       "id": "m3l1b04",
+       "type": "grille",
+       "title": "Mon plan pour la prochaine fois",
+       "text": "Écris ton plan en quatre étapes. Sois précis : un lieu, un moment, une phrase que tu pourrais vraiment dire.",
+       "model": "libre",
+       "shape": "fleches",
+       "style": "chevrons",
+       "cols": 2,
+       "cellBg": "theme",
+       "heads": false,
+       "axisX": "",
+       "axisY": "",
+       "axisArrow": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "center": "",
+       "cells": [
+        {
+         "id": "m3l1b04c1",
+         "label": "Ma situation",
+         "hint": "Quand, où, avec qui ?",
+         "color": "#2b2d5c"
+        },
+        {
+         "id": "m3l1b04c2",
+         "label": "Mon signal",
+         "hint": "Ce que mon corps me dit en premier",
+         "color": "#8c7bb8"
+        },
+        {
+         "id": "m3l1b04c3",
+         "label": "Mon geste",
+         "hint": "La pause, trois souffles, un mot juste…",
+         "color": "#d9a066"
+        },
+        {
+         "id": "m3l1b04c4",
+         "label": "Ma phrase",
+         "hint": "Ce que je me dis, ou ce que je dirai",
+         "color": "#d98f9a"
+        }
+       ],
+       "minH": 110,
+       "placeholder": ""
+      },
+      {
+       "id": "m3l1b05",
+       "type": "qcm",
+       "question": "Laquelle de ces phrases nomme vraiment une émotion ?",
+       "options": [
+        {
+         "id": "m3l1b05o1",
+         "text": "« Je me sens découragée »",
+         "correct": true,
+         "fb": "Exact. « Découragée » décrit un état intérieur précis, que personne ne peut contester. C'est un point de départ solide pour la suite."
+        },
+        {
+         "id": "m3l1b05o2",
+         "text": "« Je sens que tu ne m'écoutes pas »",
+         "correct": false,
+         "fb": "Le verbe sentir trompe. Cette phrase exprime une pensée sur l'autre, une interprétation de son comportement. L'émotion derrière pourrait être de la frustration ou de la tristesse."
+        },
+        {
+         "id": "m3l1b05o3",
+         "text": "« J'ai envie de partir »",
+         "correct": false,
+         "fb": "C'est une envie d'agir, donc un geste en préparation. Elle peut venir de la peur, de la colère ou de la fatigue, et c'est celle-là qu'il faut nommer."
+        },
+        {
+         "id": "m3l1b05o4",
+         "text": "« Je trouve ça injuste »",
+         "correct": false,
+         "fb": "C'est un jugement sur la situation. Il est peut-être fondé, mais il ne dit pas ce que tu ressens. Derrière, il y a souvent de la colère ou de la déception."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Lis le retour de chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m3l1b06",
+       "type": "html",
+       "code": "<div id=\"mmv4\" role=\"region\" aria-label=\"Voix de Lise\"><style>#mmv4{color:#f6f3f8;background:linear-gradient(160deg,#2b2d5c,#1d1f40);border-radius:18px;padding:20px 18px;max-width:640px;margin:0 auto;box-sizing:border-box;font-family:inherit;text-align:left}\n#mmv4 *{box-sizing:border-box}\n#mmv4 .mmv4-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}\n#mmv4 .mmv4-tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9a066;font-weight:600}\n#mmv4 .mmv4-lang{display:flex;gap:6px}\n#mmv4 .mmv4-lang button{min-height:36px;min-width:44px;padding:4px 10px;font-size:14px;background:transparent;color:#f6f3f8;border:2px solid #c9c3dd}\n#mmv4 .mmv4-lang button[aria-pressed=true]{background:#f6f3f8;color:#1e1d2b;border-color:#f6f3f8}\n#mmv4 .mmv4-instr{font-size:15px;line-height:1.5;color:#d6d1e6;margin:10px 0 14px}\n#mmv4 .mmv4-line{min-height:5.4em;margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,25px);line-height:1.38;display:flex;align-items:center}\n#mmv4 .mmv4-line span{transition:opacity .5s ease}\n#mmv4 .mmv4-bar{height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin:14px 0}\n#mmv4 .mmv4-bar i{display:block;height:100%;width:0;background:#d9a066;transition:width .3s linear}\n#mmv4 .mmv4-ctl{display:flex;gap:10px;flex-wrap:wrap}\n#mmv4 button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #d9a066;cursor:pointer}\n#mmv4 .mmv4-play{background:#d9a066;color:#1e1d2b;font-weight:700}\n#mmv4 .mmv4-sec{background:transparent;color:#f6f3f8}\n#mmv4 button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}\n#mmv4 .mmv4-full{margin-top:14px;font-size:16px;line-height:1.65}\n#mmv4 .mmv4-full p{margin:0 0 .6em}\n#mmv4 .mmv4-msg{font-size:14px;color:#f2b8c0;margin:10px 0 0}\n#mmv4 [hidden]{display:none!important}\n@media (prefers-reduced-motion:reduce){#mmv4 .mmv4-line span,#mmv4 .mmv4-bar i{transition:none}}</style><div class=\"mmv4-top\"><span class=\"mmv4-tag\" data-i18n=\"tag\"></span><div class=\"mmv4-lang\" role=\"group\" aria-label=\"Langue, language\"><button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button></div></div><p class=\"mmv4-instr\" data-i18n=\"instr\"></p><p class=\"mmv4-line\"><span></span></p><div class=\"mmv4-bar\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i></i></div><div class=\"mmv4-ctl\"><button type=\"button\" class=\"mmv4-play\"></button><button type=\"button\" class=\"mmv4-sec mmv4-again\"></button><button type=\"button\" class=\"mmv4-sec mmv4-tog\" aria-expanded=\"false\"></button></div><p class=\"mmv4-msg\" role=\"status\" hidden></p><div class=\"mmv4-full\" hidden></div><audio preload=\"auto\" src=\"https://pensastudeo.github.io/courses/audio/meteo-interieure/lise-voix-4-la-nuit.mp3\"></audio><script>(function(){\nvar R=document.getElementById('mmv4');if(!R)return;\nvar D={\"ui\": {\"fr\": {\"tag\": \"Voix de Lise\", \"instr\": \"Écoute la voix de Lise. Le texte s'affiche au fil de sa lecture. Tu peux mettre en pause, réécouter ou lire tout le texte.\", \"play\": \"Écouter\", \"pause\": \"Pause\", \"again\": \"Réécouter\", \"show\": \"Lire tout le texte\", \"hide\": \"Masquer le texte\", \"err\": \"Le son n'est pas encore disponible. Le texte complet reste lisible ci-dessous.\", \"bar\": \"Avancement de la voix\"}, \"en\": {\"tag\": \"Lise's voice\", \"instr\": \"Listen to Lise's voice. The text appears as she reads. You can pause, listen again or read the full text.\", \"play\": \"Listen\", \"pause\": \"Pause\", \"again\": \"Listen again\", \"show\": \"Read the full text\", \"hide\": \"Hide the text\", \"err\": \"The audio is not available yet. The full text is shown below.\", \"bar\": \"Voice progress\"}}, \"lines\": {\"fr\": [\"La journée se referme.\", \"Il y a eu l'orage du matin, le silence de la réunion, la pluie du soir.\", \"Tu les as traversés, et tu es encore là.\", \"Demain, le ciel changera encore, c'est sa nature.\", \"Garde avec toi un seul geste.\", \"Trois souffles lents ou un mot juste, celui que tu veux.\", \"Un petit geste suffit pour que la prochaine tempête te trouve un peu plus ample, un peu plus ciel.\", \"Bonne nuit.\"], \"en\": [\"The day is closing.\", \"There was the morning storm, the silence in the meeting, the evening rain.\", \"You went through them, and you are still here.\", \"Tomorrow the sky will change again, that is its nature.\", \"Keep one single gesture with you.\", \"Three slow breaths or the right word, whichever you like.\", \"One small gesture is enough for the next storm to find you a little wider, a little more sky.\", \"Good night.\"]}, \"auto\": false};\nvar L=((document.documentElement.lang||'fr').slice(0,2)==='en')?'en':'fr';\nvar A=R.querySelector('audio'),sp=R.querySelector('.mmv4-line span'),bar=R.querySelector('.mmv4-bar'),fill=bar.querySelector('i'),\nbp=R.querySelector('.mmv4-play'),ba=R.querySelector('.mmv4-again'),bt=R.querySelector('.mmv4-tog'),full=R.querySelector('.mmv4-full'),msg=R.querySelector('.mmv4-msg');\nvar cur=0,failed=false,tried=false;\nvar C=(function(){var ls=D.lines.fr,t=0,c=[];for(var i=0;i<ls.length;i++){t+=ls[i].length+14;c.push(t);}return c.map(function(x){return x/t;});})();\nfunction T(k){return D.ui[L][k];}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction render(){\nR.setAttribute('lang',L);\nvar n=R.querySelectorAll('[data-i18n]');for(var i=0;i<n.length;i++){n[i].textContent=T(n[i].getAttribute('data-i18n'));}\nbp.textContent=(A.paused||A.ended)?T('play'):T('pause');ba.textContent=T('again');\nbt.textContent=full.hidden?T('show'):T('hide');bar.setAttribute('aria-label',T('bar'));\nvar h='';for(var j=0;j<D.lines[L].length;j++){h+='<p>'+esc(D.lines[L][j])+'</p>';}full.innerHTML=h;\nsp.textContent=D.lines[L][cur];\nvar lb=R.querySelectorAll('.mmv4-lang button');for(var k=0;k<lb.length;k++){lb[k].setAttribute('aria-pressed',lb[k].getAttribute('data-l')===L?'true':'false');}\nif(failed){msg.textContent=T('err');}\n}\nfunction show(i){if(i===cur)return;cur=i;sp.style.opacity=0;setTimeout(function(){sp.textContent=D.lines[L][cur];sp.style.opacity=1;},220);}\nA.addEventListener('timeupdate',function(){if(!A.duration||!isFinite(A.duration))return;var p=A.currentTime/A.duration;fill.style.width=(p*100)+'%';bar.setAttribute('aria-valuenow',String(Math.round(p*100)));for(var i=0;i<C.length;i++){if(p<C[i]){show(i);break;}}});\nA.addEventListener('play',render);A.addEventListener('pause',render);\nA.addEventListener('ended',function(){fill.style.width='100%';bar.setAttribute('aria-valuenow','100');render();});\nA.addEventListener('error',function(){failed=true;msg.hidden=false;full.hidden=false;bt.setAttribute('aria-expanded','true');render();});\nfunction go(){if(failed)return;var q=A.play();if(q&&q.catch)q.catch(function(){render();});}\nbp.addEventListener('click',function(){if(A.paused||A.ended){go();}else{A.pause();}});\nba.addEventListener('click',function(){if(failed)return;A.currentTime=0;cur=0;sp.textContent=D.lines[L][0];go();});\nbt.addEventListener('click',function(){full.hidden=!full.hidden;bt.setAttribute('aria-expanded',String(!full.hidden));render();});\nvar lb=R.querySelectorAll('.mmv4-lang button');for(var k=0;k<lb.length;k++){lb[k].addEventListener('click',function(){L=this.getAttribute('data-l');render();});}\nR.addEventListener('keydown',function(e){if((e.key==='k'||e.key==='K')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();bp.click();}});\nrender();\nif(D.auto&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!tried){tried=true;go();io.disconnect();}},{threshold:0.5});io.observe(R);}\nvar w=setInterval(function(){if(!document.documentElement.contains(R)){A.pause();clearInterval(w);}},800);\ndocument.addEventListener('visibilitychange',function(){if(document.hidden)A.pause();});\n})();</script></div>",
+       "box": {
+        "bg": "color",
+        "bgColor": "#2b2d5c",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "20",
+        "pad": true,
+        "pageBg": "none",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l1b07",
+       "type": "notesbtn",
+       "label": "Emporter mes notes",
+       "align": "center",
+       "style": "solid",
+       "notes": [],
+       "format": "pdf"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "badges": [],
+ "characters": [],
+ "glossary": [
+  {
+   "id": "g01",
+   "term": "Émotion",
+   "def": "Réaction rapide du corps et de l'esprit à une situation, qui prépare à agir."
+  },
+  {
+   "id": "g02",
+   "term": "Sensation",
+   "def": "Ce que le corps perçoit et signale : chaleur, tension, poids, légèreté."
+  },
+  {
+   "id": "g03",
+   "term": "Météo intérieure",
+   "def": "Image du cours : l'ensemble des émotions qui passent en toi à un moment donné, comme le temps qu'il fait."
+  },
+  {
+   "id": "g04",
+   "term": "Marqueurs somatiques",
+   "def": "Signaux corporels liés à une émotion qui orientent nos décisions, selon Antonio Damasio."
+  },
+  {
+   "id": "g05",
+   "term": "Roue des émotions",
+   "def": "Modèle de Robert Plutchik qui range huit émotions de base et leurs intensités sur une roue."
+  },
+  {
+   "id": "g06",
+   "term": "Intensité",
+   "def": "Force d'une émotion, de la plus légère (agacement) à la plus forte (rage)."
+  },
+  {
+   "id": "g07",
+   "term": "Colère",
+   "def": "Émotion qui donne de l'énergie pour défendre une limite ou réparer une injustice."
+  },
+  {
+   "id": "g08",
+   "term": "Tristesse",
+   "def": "Émotion liée à une perte, qui ralentit et invite à se retirer un moment."
+  },
+  {
+   "id": "g09",
+   "term": "Peur",
+   "def": "Émotion qui prépare à fuir ou à se protéger face à une menace."
+  },
+  {
+   "id": "g10",
+   "term": "Joie",
+   "def": "Émotion agréable qui allège le corps et pousse à partager."
+  },
+  {
+   "id": "g11",
+   "term": "Dégoût",
+   "def": "Émotion qui fait reculer devant ce qui paraît toxique, sale ou moralement inacceptable."
+  },
+  {
+   "id": "g12",
+   "term": "Étiquetage affectif",
+   "def": "Fait de mettre un mot précis sur ce qu'on ressent, ce qui réduit l'intensité de l'émotion."
+  },
+  {
+   "id": "g13",
+   "term": "Régulation émotionnelle",
+   "def": "Ensemble des façons dont on influence ses émotions, leur durée et leur expression."
+  },
+  {
+   "id": "g14",
+   "term": "Pensée automatique",
+   "def": "Phrase intérieure qui surgit toute seule face à une situation, souvent rapide et peu nuancée."
+  },
+  {
+   "id": "g15",
+   "term": "Réévaluation",
+   "def": "Stratégie qui consiste à regarder une situation sous un autre angle pour en changer l'effet émotionnel."
+  },
+  {
+   "id": "g16",
+   "term": "Besoin",
+   "def": "Ce qui compte pour toi dans une situation et que l'émotion signale : reconnaissance, repos, sécurité…"
+  },
+  {
+   "id": "g17",
+   "term": "Rumination",
+   "def": "Fait de repasser en boucle une situation ou une pensée, ce qui prolonge l'émotion."
+  },
+  {
+   "id": "g18",
+   "term": "Pause en quatre temps",
+   "def": "Technique du cours : s'arrêter, respirer, observer, choisir, avant de réagir."
+  },
+  {
+   "id": "g19",
+   "term": "Système nerveux",
+   "def": "Réseau qui règle les réactions du corps. Une partie l'accélère, une autre le calme."
+  },
+  {
+   "id": "g20",
+   "term": "Expiration",
+   "def": "Phase du souffle où l'air sort. La faire durer plus longtemps aide le corps à se calmer."
+  },
+  {
+   "id": "g21",
+   "term": "Respiration lente",
+   "def": "Respiration ralentie, autour de six cycles par minute, qui apaise le rythme cardiaque."
+  },
+  {
+   "id": "g22",
+   "term": "Suppression émotionnelle",
+   "def": "Fait de cacher ou de retenir ce qu'on ressent, qui laisse le corps activé."
+  }
+ ],
+ "glossaryOn": true,
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Damasio, A. (1994). Descartes' Error: Emotion, Reason, and the Human Brain. Putnam. Trad. française : L'Erreur de Descartes, Odile Jacob, 1995.",
+   "url": ""
+  },
+  {
+   "id": "s2",
+   "label": "Nummenmaa, L., Glerean, E., Hari, R., Hietanen, J. K. (2014). Bodily maps of emotions. PNAS, 111(2), 646-651.",
+   "url": "https://doi.org/10.1073/pnas.1321664111"
+  },
+  {
+   "id": "s3",
+   "label": "Plutchik, R. (1980). Emotion: A Psychoevolutionary Synthesis. Harper & Row.",
+   "url": ""
+  },
+  {
+   "id": "s4",
+   "label": "Lieberman, M. D. et al. (2007). Putting feelings into words: affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421-428.",
+   "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+  },
+  {
+   "id": "s5",
+   "label": "Gross, J. J. (1998). The emerging field of emotion regulation: an integrative review. Review of General Psychology, 2(3), 271-299.",
+   "url": "https://doi.org/10.1037/1089-2680.2.3.271"
+  },
+  {
+   "id": "s6",
+   "label": "Zaccaro, A. et al. (2018). How breath-control can change your life: a systematic review on psycho-physiological correlates of slow breathing. Frontiers in Human Neuroscience, 12, 353.",
+   "url": "https://doi.org/10.3389/fnhum.2018.00353"
+  },
+  {
+   "id": "s7",
+   "label": "Rosenberg, M. B. (1999). Les mots sont des fenêtres (ou bien ce sont des murs). La Découverte.",
+   "url": ""
+  }
+ ],
+ "scenario": {
+  "on": false
+ },
+ "reviews": [
+  {
+   "id": "r01",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000001,
+   "txt": "MÉDIA : déposer le MP3 de la voix 1 de Lise (ElevenLabs, flow « Ma météo intérieure · voix de Lise ») dans le dépôt GitHub sous audio/meteo-interieure/lise-voix-1-tu-es-le-ciel.mp3. Tant qu'il manque, le lecteur affiche le texte complet.",
+   "done": false
+  },
+  {
+   "id": "r02",
+   "bid": "m2l1b20",
+   "lid": "m2l1",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000002,
+   "txt": "MÉDIA : déposer le MP3 de la voix 2 sous audio/meteo-interieure/lise-voix-2-nommer.mp3.",
+   "done": false
+  },
+  {
+   "id": "r03",
+   "bid": "m2l2b20",
+   "lid": "m2l2",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000003,
+   "txt": "MÉDIA : déposer le MP3 de la voix 3 sous audio/meteo-interieure/lise-voix-3-souffle.mp3.",
+   "done": false
+  },
+  {
+   "id": "r04",
+   "bid": "m3l1b06",
+   "lid": "m3l1",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000004,
+   "txt": "MÉDIA : déposer le MP3 de la voix 4 sous audio/meteo-interieure/lise-voix-4-la-nuit.mp3.",
+   "done": false
+  },
+  {
+   "id": "r05",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000005,
+   "txt": "APP : lecteur de voix sur mesure, le même dans les quatre passages. L'apprenant écoute Lise, suit le texte qui s'affiche phrase par phrase, peut mettre en pause (bouton ou touche K), réécouter et lire tout le texte. Dans les scènes, la voix démarre seule. En leçon 4, elle attend le clic.",
+   "done": false
+  },
+  {
+   "id": "r06",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000006,
+   "txt": "VÉRIFIER : image de fond de la scène « Tu es le ciel » et vignette du module, Wikimedia Commons « Cloudy sky at sunrise.jpg » (Natubico). Lien de miniature 1280 px calculé, à vérifier dans l'aperçu, et licence à confirmer sur la page du fichier.",
+   "done": false
+  },
+  {
+   "id": "r07",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796588000007,
+   "txt": "VÉRIFIER : bannière, Wikimedia Commons « Storm Clouds Downtown Calgary.jpg » (Malcolm, via Flickr). Vérifier l'affichage et la licence, ajuster le crédit.",
+   "done": false
+  },
+  {
+   "id": "r08",
+   "bid": "m2l1b06",
+   "lid": "m2l1",
+   "blk": "Image annotée",
+   "who": "Claude",
+   "at": 1796588000008,
+   "txt": "VÉRIFIER : silhouette Wikimedia Commons « Human body silhouette.svg » (Mikael Häggström, RexxS), miniature PNG 500 px. Les cinq points sont placés à des positions plausibles (visage 7 %, gorge 15 %, poitrine 25 %, ventre 40 %, main 52 %) : les glisser sur la silhouette dans l'éditeur si besoin.",
+   "done": false
+  },
+  {
+   "id": "r09",
+   "bid": "m2l2b01",
+   "lid": "m2l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796588000009,
+   "txt": "VÉRIFIER : bannière, Wikimedia Commons « Lightning In Sky.jpg » (Felix Mittermeier, CC0), fichier original 960 px. Si elle paraît trop petite en bannière, IMAGE de remplacement : éclair lointain dans un ciel violet au-dessus d'une ville, 1600x600, recherche « éclair ciel violet », « purple lightning city ».",
+   "done": false
+  },
+  {
+   "id": "r10",
+   "bid": "m2l2b20",
+   "lid": "m2l2",
+   "blk": "HTML",
+   "who": "Claude",
+   "at": 1796588000010,
+   "txt": "VÉRIFIER : fond de la scène « Souffle avec Lise », Wikimedia Commons « Raindrops on a window.jpg » (Andromeda2064). Vérifier l'affichage et la licence.",
+   "done": false
+  },
+  {
+   "id": "r11",
+   "bid": "m2l3b01",
+   "lid": "m2l3",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796588000011,
+   "txt": "VÉRIFIER : bannière, Wikimedia Commons « Vibrant raindrops on glass with a blurred urban bokeh light background.jpg » (Bhullargraphic, CC BY-SA 4.0). Vérifier l'affichage.",
+   "done": false
+  },
+  {
+   "id": "r12",
+   "bid": "m2l3b03",
+   "lid": "m2l3",
+   "blk": "Deux colonnes",
+   "who": "Claude",
+   "at": 1796588000012,
+   "txt": "VÉRIFIER : image Wikimedia Commons « Smartphone with case cover on table.jpg » (Santeri Viinamäki), miniature 960 px. Vérifier l'affichage et la licence.",
+   "done": false
+  },
+  {
+   "id": "r13",
+   "bid": "m3l1b01",
+   "lid": "m3l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796588000013,
+   "txt": "VÉRIFIER : bannière, Wikimedia Commons « Paris Night.jpg » (Benh Lieu Song, CC BY-SA 3.0), vue de Paris au crépuscule. Vérifier l'affichage.",
+   "done": false
+  },
+  {
+   "id": "r14",
+   "bid": "m2l1b05",
+   "lid": "m2l1",
+   "blk": "Titre + texte",
+   "who": "Claude",
+   "at": 1796588000014,
+   "txt": "SOURCE : Damasio (1994), marqueurs somatiques. Référence citée de mémoire, à vérifier.",
+   "done": false
+  },
+  {
+   "id": "r15",
+   "bid": "m2l1b06",
+   "lid": "m2l1",
+   "blk": "Image annotée",
+   "who": "Claude",
+   "at": 1796588000015,
+   "txt": "SOURCE : Nummenmaa et al. (2014), Bodily maps of emotions, PNAS. Les zones du corps sont simplifiées à partir de cette étude, à vérifier.",
+   "done": false
+  },
+  {
+   "id": "r16",
+   "bid": "m2l1b09",
+   "lid": "m2l1",
+   "blk": "Carte mentale",
+   "who": "Claude",
+   "at": 1796588000016,
+   "txt": "SOURCE : Plutchik (1980), roue des émotions et ses trois intensités par émotion. Noms français des intensités à valider.",
+   "done": false
+  },
+  {
+   "id": "r17",
+   "bid": "m2l1b11",
+   "lid": "m2l1",
+   "blk": "À retenir",
+   "who": "Claude",
+   "at": 1796588000017,
+   "txt": "SOURCE : Lieberman et al. (2007), étiquetage affectif. À vérifier.",
+   "done": false
+  },
+  {
+   "id": "r18",
+   "bid": "m2l2b05",
+   "lid": "m2l2",
+   "blk": "Titre + texte",
+   "who": "Claude",
+   "at": 1796588000018,
+   "txt": "SOURCE : Gross (1998), modèle de régulation émotionnelle, réduit ici à trois étages pour le grand public. Vérifier que la simplification te convient.",
+   "done": false
+  },
+  {
+   "id": "r19",
+   "bid": "m2l3b04",
+   "lid": "m2l3",
+   "blk": "Étapes",
+   "who": "Claude",
+   "at": 1796588000019,
+   "txt": "SOURCE : la pause en quatre temps s'inspire des pratiques de pleine conscience de type STOP, et la respiration lente de Zaccaro et al. (2018). À vérifier.",
+   "done": false
+  },
+  {
+   "id": "r20",
+   "bid": "m2l2b07",
+   "lid": "m2l2",
+   "blk": "Avant, après",
+   "who": "Claude",
+   "at": 1796588000020,
+   "txt": "SOURCE : formulation inspirée de la communication non violente (Rosenberg) : fait, émotion, besoin, demande. À vérifier.",
+   "done": false
+  },
+  {
+   "id": "r21",
+   "bid": "m2l1b10",
+   "lid": "m2l1",
+   "blk": "Association",
+   "who": "Claude",
+   "at": 1796588000021,
+   "txt": "DÉCISION : trois questions notées (L1, L3, L4), score de réussite fixé à 60 %, aucun blocage. À confirmer ou ajuster dans settings.passScore.",
+   "done": false
+  },
+  {
+   "id": "r22",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796588000022,
+   "txt": "DÉCISION : thème sur mesure « Ciel du soir » (bleu nuit, lavande, ambre, rose poudré, gris d'orage), polices Fraunces et Hanken Grotesk, signature sonore fx_sig1 à l'ouverture et sur chaque scène de voix. À valider.",
+   "done": false
+  }
+ ]
+}

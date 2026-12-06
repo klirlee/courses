@@ -36,6 +36,7 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/learning-space-design.html | Learning Space Design | 0.0.0.alearningsd.html |
 | cours/posture-travailleur-jeunesse.html | La posture du travailleur jeunesse | 0000posture.html |
 | cours/posture-travailleur-jeunesse-demo.html | La posture du travailleur jeunesse (démo) | 000demopensa.html |
+| cours/ma-meteo-interieure.json | Ma météo intérieure, expérience poétique sur la gestion des émotions (20 min), projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -58,6 +59,10 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/coherence-cardiaque.html | cours/posture-travailleur-jeunesse-demo.html | 000coherencecardique.html |
 | annexes/cafe-apprenant.html | tests/mon-cours-course.html | disposition.html |
 | annexes/dijon-mission-tram.html | onboarding/bienvenue-a-dijon.html | nouveau |
+| annexes/meteo-voix-1.html | cours/ma-meteo-interieure.json (lecteur de la voix 1 de Lise) | nouveau |
+| annexes/meteo-voix-2.html | cours/ma-meteo-interieure.json (lecteur de la voix 2 de Lise) | nouveau |
+| annexes/meteo-voix-3.html | cours/ma-meteo-interieure.json (lecteur de la voix 3 de Lise) | nouveau |
+| annexes/meteo-voix-4.html | cours/ma-meteo-interieure.json (lecteur de la voix 4 de Lise) | nouveau |
 | annexes/dijon-kir-bonne-dose.html | onboarding/bienvenue-a-dijon.html | nouveau |
 
 ## Audio

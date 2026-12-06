@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma météo intérieure, voix 3</title>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#14152e;padding:16px;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="mmv3" role="region" aria-label="Voix de Lise"><style>#mmv3{color:#f6f3f8;background:linear-gradient(160deg,#2b2d5c,#1d1f40);border-radius:18px;padding:20px 18px;max-width:640px;margin:0 auto;box-sizing:border-box;font-family:inherit;text-align:left}
+#mmv3 *{box-sizing:border-box}
+#mmv3 .mmv3-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+#mmv3 .mmv3-tag{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9a066;font-weight:600}
+#mmv3 .mmv3-lang{display:flex;gap:6px}
+#mmv3 .mmv3-lang button{min-height:36px;min-width:44px;padding:4px 10px;font-size:14px;background:transparent;color:#f6f3f8;border:2px solid #c9c3dd}
+#mmv3 .mmv3-lang button[aria-pressed=true]{background:#f6f3f8;color:#1e1d2b;border-color:#f6f3f8}
+#mmv3 .mmv3-instr{font-size:15px;line-height:1.5;color:#d6d1e6;margin:10px 0 14px}
+#mmv3 .mmv3-line{min-height:5.4em;margin:0;font-family:Fraunces,Georgia,serif;font-size:clamp(19px,5vw,25px);line-height:1.38;display:flex;align-items:center}
+#mmv3 .mmv3-line span{transition:opacity .5s ease}
+#mmv3 .mmv3-bar{height:6px;background:rgba(255,255,255,.2);border-radius:3px;overflow:hidden;margin:14px 0}
+#mmv3 .mmv3-bar i{display:block;height:100%;width:0;background:#d9a066;transition:width .3s linear}
+#mmv3 .mmv3-ctl{display:flex;gap:10px;flex-wrap:wrap}
+#mmv3 button{font:inherit;font-size:16px;min-height:44px;padding:8px 18px;border-radius:999px;border:2px solid #d9a066;cursor:pointer}
+#mmv3 .mmv3-play{background:#d9a066;color:#1e1d2b;font-weight:700}
+#mmv3 .mmv3-sec{background:transparent;color:#f6f3f8}
+#mmv3 button:focus-visible{outline:3px solid #ffffff;outline-offset:3px}
+#mmv3 .mmv3-full{margin-top:14px;font-size:16px;line-height:1.65}
+#mmv3 .mmv3-full p{margin:0 0 .6em}
+#mmv3 .mmv3-msg{font-size:14px;color:#f2b8c0;margin:10px 0 0}
+#mmv3 [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){#mmv3 .mmv3-line span,#mmv3 .mmv3-bar i{transition:none}}</style><div class="mmv3-top"><span class="mmv3-tag" data-i18n="tag"></span><div class="mmv3-lang" role="group" aria-label="Langue, language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div><p class="mmv3-instr" data-i18n="instr"></p><p class="mmv3-line"><span></span></p><div class="mmv3-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div><div class="mmv3-ctl"><button type="button" class="mmv3-play"></button><button type="button" class="mmv3-sec mmv3-again"></button><button type="button" class="mmv3-sec mmv3-tog" aria-expanded="false"></button></div><p class="mmv3-msg" role="status" hidden></p><div class="mmv3-full" hidden></div><audio preload="auto" src="https://pensastudeo.github.io/courses/audio/meteo-interieure/lise-voix-3-souffle.mp3"></audio><script>(function(){
+var R=document.getElementById('mmv3');if(!R)return;
+var D={"ui": {"fr": {"tag": "Voix de Lise", "instr": "Écoute la voix de Lise. Le texte s'affiche au fil de sa lecture. Tu peux mettre en pause, réécouter ou lire tout le texte.", "play": "Écouter", "pause": "Pause", "again": "Réécouter", "show": "Lire tout le texte", "hide": "Masquer le texte", "err": "Le son n'est pas encore disponible. Le texte complet reste lisible ci-dessous.", "bar": "Avancement de la voix"}, "en": {"tag": "Lise's voice", "instr": "Listen to Lise's voice. The text appears as she reads. You can pause, listen again or read the full text.", "play": "Listen", "pause": "Pause", "again": "Listen again", "show": "Read the full text", "hide": "Hide the text", "err": "The audio is not available yet. The full text is shown below.", "bar": "Voice progress"}}, "lines": {"fr": ["Le soir est tombé.", "Il pleut doucement sur la vitre.", "Pose tes pieds bien à plat.", "Laisse tes épaules descendre.", "Inspire par le nez, lentement… deux, trois, quatre.", "Et souffle par la bouche, encore plus lentement… deux, trois, quatre, cinq, six.", "Encore une fois.", "Inspire… et laisse partir.", "Ton expiration dure plus longtemps que ton inspiration, et c'est elle qui calme le corps.", "Écoute la pluie.", "Elle ne se presse pas.", "Continue à ton rythme.", "La cloche te dira quand revenir."], "en": ["Evening has fallen.", "Rain is falling softly on the window.", "Place your feet flat on the floor.", "Let your shoulders drop.", "Breathe in through your nose, slowly… two, three, four.", "And breathe out through your mouth, even more slowly… two, three, four, five, six.", "Once more.", "Breathe in… and let go.", "Your out-breath lasts longer than your in-breath, and that is what calms the body.", "Listen to the rain.", "It is in no hurry.", "Carry on at your own pace.", "The bell will tell you when to come back."]}, "auto": true};
+var L=((document.documentElement.lang||'fr').slice(0,2)==='en')?'en':'fr';
+var A=R.querySelector('audio'),sp=R.querySelector('.mmv3-line span'),bar=R.querySelector('.mmv3-bar'),fill=bar.querySelector('i'),
+bp=R.querySelector('.mmv3-play'),ba=R.querySelector('.mmv3-again'),bt=R.querySelector('.mmv3-tog'),full=R.querySelector('.mmv3-full'),msg=R.querySelector('.mmv3-msg');
+var cur=0,failed=false,tried=false;
+var C=(function(){var ls=D.lines.fr,t=0,c=[];for(var i=0;i<ls.length;i++){t+=ls[i].length+14;c.push(t);}return c.map(function(x){return x/t;});})();
+function T(k){return D.ui[L][k];}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function render(){
+R.setAttribute('lang',L);
+var n=R.querySelectorAll('[data-i18n]');for(var i=0;i<n.length;i++){n[i].textContent=T(n[i].getAttribute('data-i18n'));}
+bp.textContent=(A.paused||A.ended)?T('play'):T('pause');ba.textContent=T('again');
+bt.textContent=full.hidden?T('show'):T('hide');bar.setAttribute('aria-label',T('bar'));
+var h='';for(var j=0;j<D.lines[L].length;j++){h+='<p>'+esc(D.lines[L][j])+'</p>';}full.innerHTML=h;
+sp.textContent=D.lines[L][cur];
+var lb=R.querySelectorAll('.mmv3-lang button');for(var k=0;k<lb.length;k++){lb[k].setAttribute('aria-pressed',lb[k].getAttribute('data-l')===L?'true':'false');}
+if(failed){msg.textContent=T('err');}
+}
+function show(i){if(i===cur)return;cur=i;sp.style.opacity=0;setTimeout(function(){sp.textContent=D.lines[L][cur];sp.style.opacity=1;},220);}
+A.addEventListener('timeupdate',function(){if(!A.duration||!isFinite(A.duration))return;var p=A.currentTime/A.duration;fill.style.width=(p*100)+'%';bar.setAttribute('aria-valuenow',String(Math.round(p*100)));for(var i=0;i<C.length;i++){if(p<C[i]){show(i);break;}}});
+A.addEventListener('play',render);A.addEventListener('pause',render);
+A.addEventListener('ended',function(){fill.style.width='100%';bar.setAttribute('aria-valuenow','100');render();});
+A.addEventListener('error',function(){failed=true;msg.hidden=false;full.hidden=false;bt.setAttribute('aria-expanded','true');render();});
+function go(){if(failed)return;var q=A.play();if(q&&q.catch)q.catch(function(){render();});}
+bp.addEventListener('click',function(){if(A.paused||A.ended){go();}else{A.pause();}});
+ba.addEventListener('click',function(){if(failed)return;A.currentTime=0;cur=0;sp.textContent=D.lines[L][0];go();});
+bt.addEventListener('click',function(){full.hidden=!full.hidden;bt.setAttribute('aria-expanded',String(!full.hidden));render();});
+var lb=R.querySelectorAll('.mmv3-lang button');for(var k=0;k<lb.length;k++){lb[k].addEventListener('click',function(){L=this.getAttribute('data-l');render();});}
+R.addEventListener('keydown',function(e){if((e.key==='k'||e.key==='K')&&!e.ctrlKey&&!e.metaKey){e.preventDefault();bp.click();}});
+render();
+if(D.auto&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!tried){tried=true;go();io.disconnect();}},{threshold:0.5});io.observe(R);}
+var w=setInterval(function(){if(!document.documentElement.contains(R)){A.pause();clearInterval(w);}},800);
+document.addEventListener('visibilitychange',function(){if(document.hidden)A.pause();});
+})();</script></div>
+</body>
+</html>
