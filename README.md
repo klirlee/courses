@@ -36,6 +36,7 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/learning-space-design.html | Learning Space Design | 0.0.0.alearningsd.html |
 | cours/posture-travailleur-jeunesse.html | La posture du travailleur jeunesse | 0000posture.html |
 | cours/posture-travailleur-jeunesse-demo.html | La posture du travailleur jeunesse (démo) | 000demopensa.html |
+| cours/ma-meteo-interieure.html | Ma météo intérieure, expérience poétique sur la gestion des émotions (20 min) | nouveau |
 | cours/ma-meteo-interieure.json | Ma météo intérieure, expérience poétique sur la gestion des émotions (20 min), projet à importer dans l'outil | nouveau |
 
 ## Tests
