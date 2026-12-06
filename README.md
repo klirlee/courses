@@ -1,1 +1,57 @@
-# courses
+# Pensa Studeo, cours et outils
+
+Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en ligne sur https://pensastudeo.github.io/courses/
+
+## Outil
+
+| Fichier | Contenu | Ancien nom sur viact |
+|---|---|---|
+| outil/pensastudeo.html | Pensa Studeo, outil auteur e-learning | 000pensastudeo.html |
+
+## Onboarding
+
+| Fichier | Contenu | Ancien nom sur viact |
+|---|---|---|
+| onboarding/eiva-onboarding.html | Welcome to EIVA, volunteer onboarding | 0.aonboarding.html (et aaonboarding.html, identique) |
+| onboarding/eiva-onboarding-v2.html | Welcome to EIVA, volunteer onboarding (version 2) | 0.0.onboarding2.html |
+| onboarding/arad-onboarding.html | Line 1 Arad, onboarding for EIVA volunteers | 0.0.0aradonboarding.html |
+
+## Infopacks
+
+| Fichier | Contenu | Ancien nom sur viact |
+|---|---|---|
+| infopacks/voices-of-the-neighbourhood.html | Voices of the Neighbourhood, welcome booklet | 0infopack.html |
+| infopacks/voices-of-the-neighbourhood-v2.html | Voices of the Neighbourhood, welcome booklet (version 2) | 0000000infopack2.html |
+
+## Cours
+
+| Fichier | Contenu | Ancien nom sur viact |
+|---|---|---|
+| cours/authentic-habits.html | Authentic Habits Towards Myself | 0.0.0.0.0.authentic-habits.html |
+| cours/the-listening-body.html | The Listening Body | 0.0.0.0.thelisteningbody.html |
+| cours/thumb-out.html | Thumb Out, 7 days 7 strangers | 0.0.0.0.thumbout.html |
+| cours/training-design.html | Training Design, from a message to a session | 0.0.0.0.trainingdesign.html |
+| cours/learning-space-design.html | Learning Space Design | 0.0.0.alearningsd.html |
+| cours/posture-travailleur-jeunesse.html | La posture du travailleur jeunesse | 0000posture.html |
+| cours/posture-travailleur-jeunesse-demo.html | La posture du travailleur jeunesse (démo) | 000demopensa.html |
+
+## Tests
+
+| Fichier | Contenu | Ancien nom sur viact |
+|---|---|---|
+| tests/mon-cours-0000.html | Mon cours | 0000.html |
+| tests/mon-cours-course.html | Mon cours | course.html |
+| tests/question-test-video.html | Mon cours | questiontestvideo.html |
+| tests/transfert-test.html | Mon cours | 000transferttest.html |
+| tests/gps.html | Mon cours | 0.0.0.0.0.0gps.html |
+| tests/gps2.html | My course | 0.0.0.0.0.0.0.gps2.html |
+
+## Annexes
+
+Des pages affichées à l'intérieur de certains cours. Une copie reste aussi sur viact.
+
+| Fichier | Utilisée dans | Ancien nom sur viact |
+|---|---|---|
+| annexes/salle-204-minigame.html | cours/posture-travailleur-jeunesse-demo.html | 0000minigame.html |
+| annexes/coherence-cardiaque.html | cours/posture-travailleur-jeunesse-demo.html | 000coherencecardique.html |
+| annexes/cafe-apprenant.html | tests/mon-cours-course.html | disposition.html |
