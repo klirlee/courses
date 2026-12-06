@@ -59,3 +59,7 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/cafe-apprenant.html | tests/mon-cours-course.html | disposition.html |
 | annexes/dijon-mission-tram.html | onboarding/bienvenue-a-dijon.html | nouveau |
 | annexes/dijon-kir-bonne-dose.html | onboarding/bienvenue-a-dijon.html | nouveau |
+
+## Audio
+
+`audio/dijon/` : musiques du cours Bienvenue à Dijon, Tanner Helland, CC BY 4.0 (voir LISEZ-MOI.md dans ce dossier).

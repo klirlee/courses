@@ -83,9 +83,9 @@
    "when": "first",
    "where": "before",
    "speed": 1,
-   "sound": "elan",
+   "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-from-here.mp3",
    "dur": 0,
-   "sfx": "fx_sig2",
+   "sfx": "",
    "logo": {
     "on": false,
     "img": "",
@@ -130,7 +130,7 @@
   },
   "bgAmb": "",
   "bgAmbVol": 0.3,
-  "askMusic": false,
+  "askMusic": true,
   "hideModule": false,
   "themeFollow": true,
   "share": {
@@ -227,12 +227,23 @@
     "id": "homeb05",
     "type": "note",
     "title": "Bon à savoir",
-    "text": "Le parcours dure environ deux heures. Tu peux t'arrêter quand tu veux, ta progression est gardée dans ce navigateur. Monte le son pour les scènes, ou coupe-le avec le bouton en bas à gauche.",
+    "text": "Le parcours dure environ deux heures. Tu peux t'arrêter quand tu veux, ta progression est gardée dans ce navigateur. Chaque leçon a sa musique : monte le son, ou coupe-le avec le bouton en bas à droite.",
     "tone": "tip",
     "bg": ""
+   },
+   {
+    "id": "homeb06",
+    "type": "text",
+    "html": "<p><em>Musiques : Tanner Helland, « From Here », « Home », « Familiar Roads », « Remember », « Find You », « Nevermore », « Daybreak », « Faith », « Destiny », « Leaving Millie », « Hidden Tears », licence <a href=\"https://creativecommons.org/licenses/by/4.0/deed.fr\">CC BY 4.0</a>, <a href=\"https://tannerhelland.com/music\">tannerhelland.com/music</a>. Volume harmonisé et fondus ajoutés.</em></p>",
+    "srcRefs": [
+     "s37"
+    ]
    }
   ],
-  "btnLabel": "Commencer la visite"
+  "btnLabel": "Commencer la visite",
+  "bgSrc": "file",
+  "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-home.mp3",
+  "musicLoop": true
  },
  "modules": [
   {
@@ -255,8 +266,8 @@
        "text": "Lundi, 8 h 12.\nLe train ralentit, des toits jaunes et verts défilent.\nGare Dijon-Ville. Tout le monde descend.",
        "speed": 1.35,
        "dur": 0,
-       "sound": "aube",
-       "sfx": "fx_sig2",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+       "sfx": "",
        "noEnd": true
       },
       {
@@ -277,7 +288,7 @@
        "layout": "center",
        "card": false,
        "anim": "rise",
-       "sound": "aube",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
        "btn": "",
        "wait": true,
        "block": {
@@ -336,7 +347,7 @@
        "layout": "center",
        "card": false,
        "anim": "rise",
-       "sound": "joie",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
        "btn": "",
        "wait": false,
        "block": {
@@ -375,7 +386,7 @@
        "text": "Allez, on sort de la gare.\nPremière mission : savoir où tu es.",
        "speed": 1,
        "dur": 0,
-       "sound": "aube",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
        "sfx": ""
       }
      ],
@@ -751,7 +762,7 @@
        "text": "Tu sais où tu es.\nReste à savoir comment y aller.\nDeux lignes de tram, et c'est presque tout.",
        "speed": 1,
        "dur": 0,
-       "sound": "pensee",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-remember.mp3",
        "sfx": "",
        "noEnd": true
       },
@@ -773,7 +784,7 @@
        "layout": "center",
        "card": false,
        "anim": "rise",
-       "sound": "pensee",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-remember.mp3",
        "btn": "",
        "wait": false,
        "block": {
@@ -788,6 +799,9 @@
        }
       }
      ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_panoramique_de_Dijon_13.jpg?width=800",
      "transText": "Tes premiers repères"
     },
@@ -1048,6 +1062,9 @@
       }
      ],
      "duration": 13,
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-find-you-march-remix.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tramway_de_Dijon_-_Station_Gare_(T1).JPG?width=800",
      "transText": "Deux lignes, et tu vas partout"
     }
@@ -1426,7 +1443,7 @@
        "text": "Lève les yeux.\nLes toits de Dijon ont des couleurs.",
        "speed": 1,
        "dur": 0,
-       "sound": "emerveillement",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-from-here.mp3",
        "sfx": "",
        "noEnd": true
       },
@@ -1448,7 +1465,7 @@
        "layout": "wide",
        "card": false,
        "anim": "rise",
-       "sound": "emerveillement",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-from-here.mp3",
        "btn": "",
        "wait": false,
        "block": {
@@ -1478,6 +1495,9 @@
        }
       }
      ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-nevermore.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_rue_de_la_Chouette.jpg?width=800",
      "transText": "Main gauche, et un vœu"
     },
@@ -1839,6 +1859,9 @@
       }
      ],
      "duration": 15,
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-find-you.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_ducs_de_Bourgogne_Dijon.jpg?width=800",
      "transText": "Quatre ducs et une tour"
     }
@@ -2155,8 +2178,8 @@
        "layout": "center",
        "card": false,
        "anim": "rise",
-       "sound": "joie",
-       "sfx": "fx_sig2",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-faith-love-remix.mp3",
+       "sfx": "",
        "btn": "",
        "wait": false,
        "autoNext": 0,
@@ -2194,8 +2217,9 @@
        }
       }
      ],
-     "bgSrc": "amb",
-     "amb": "cafe",
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-daybreak.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Halles_interieur.JPG?width=800",
      "transText": "Samedi, 9 h, sous la halle"
     },
@@ -2453,6 +2477,9 @@
       }
      ],
      "duration": 12,
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-destiny.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Parvis_de_la_Cit%C3%A9_internationale_de_la_gastronomie_et_du_vin.jpg?width=800",
      "transText": "Du repas gastronomique aux Climats"
     }
@@ -2780,7 +2807,7 @@
        "layout": "center",
        "card": false,
        "anim": "fade",
-       "sound": "tendresse",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-hidden-tears.mp3",
        "sfx": "",
        "btn": "",
        "wait": true,
@@ -2792,6 +2819,9 @@
        }
       }
      ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-leaving-millie-live-piano.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_Place_de_la_Liberation,_Dijon_-_Mus%C3%A9e_des_Beaux-Arts_de_Dijon_(35084402754).jpg?width=800",
      "transText": "Ce qui débloque tout le reste"
     },
@@ -3012,6 +3042,9 @@
       }
      ],
      "duration": 11,
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-home.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Lac_Kir_03.jpg?width=800",
      "transText": "Une ville devient la tienne"
     }
@@ -3458,6 +3491,9 @@
       }
      ],
      "duration": 14,
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-faith-love-remix.mp3",
+     "musicLoop": true,
      "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Panorama_02.jpg?width=800",
      "transText": "Neuf questions, un certificat"
     }
@@ -4090,6 +4126,11 @@
    "id": "s36",
    "label": "SeLoger, Vivre à Dijon",
    "url": "https://edito.seloger.com/node/19449"
+  },
+  {
+   "id": "s37",
+   "label": "Tanner Helland, Free original music for games and film, licence CC BY 4.0",
+   "url": "https://github.com/tannerhelland/free-music"
   }
  ],
  "scenario": {
@@ -4243,46 +4284,66 @@
    "blk": "Vrai ou faux",
    "who": "Claude",
    "at": 1765043840000,
-   "txt": "MÉDIA : signature sonore du cours, fx_sig2 (chaleureuse), jouée à l'ouverture et sur deux moments forts. Pour un son propre à la marque, fournir un MP3 court.",
+   "txt": "MÉDIA : les musiques de synthèse de l'outil sont remplacées par douze morceaux de Tanner Helland (CC BY 4.0), hébergés dans courses/audio/dijon et appelés par lien https. Les bruitages courts (sfx, fin de minuteur, ouverture des surprises) ne peuvent pas être remplacés par un fichier dans Pensa Studeo v19 : les bruitages de signature ont été retirés, ceux du minuteur et des surprises restent ceux de l'outil.",
    "done": false
   },
   {
    "id": "r16",
-   "bid": "m2l2b09",
-   "lid": "m2l2",
-   "blk": "QCM",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
    "who": "Claude",
    "at": 1765043900000,
-   "txt": "VÉRIFIER : règle de validation et message « VOYAGE VALIDÉ / VOYAGE REFUSÉ » relevés sur divia.fr (version anglaise). Les tarifs n'ont volontairement pas été cités car les sources se contredisent (1,40 € ou 1,60 €). Ajouter le prix du voyage d'une heure si l'auteur le souhaite.",
+   "txt": "VÉRIFIER : écouter chaque musique dans l'aperçu. Les morceaux ont été choisis d'après leur instrumentation et leur tempo (fichiers MIDI de l'auteur), sans écoute. Remplacer dans Leçon › Musique de fond ce qui ne colle pas à l'ambiance.",
    "done": false
   },
   {
    "id": "r17",
-   "bid": "m4l2b08",
-   "lid": "m4l2",
-   "blk": "Surprise à ouvrir",
+   "bid": "m6l1b03",
+   "lid": "m6l1",
+   "blk": "Paragraphe",
    "who": "Claude",
    "at": 1765043960000,
-   "txt": "VÉRIFIER : la Foire gastronomique 2026 est passée (31 octobre au 11 novembre). Mettre à jour les dates de l'édition 2027 dès leur annonce.",
+   "txt": "DÉCISION : la leçon du quiz final a une musique douce (Faith, love remix). La couper (Leçon › Musique de fond › Aucune musique ici) si elle gêne la concentration.",
    "done": false
   },
   {
    "id": "r18",
-   "bid": "m5l2b04",
-   "lid": "m5l2",
-   "blk": "Ressources utiles",
+   "bid": "m2l2b09",
+   "lid": "m2l2",
+   "blk": "QCM",
    "who": "Claude",
    "at": 1765044020000,
-   "txt": "VÉRIFIER : liens des ressources (office de tourisme, Divia, AVF Dijon, Cité, ESN InsiDijon, service-public.fr), testés en décembre 2026 par recherche web, pas cliqués un par un.",
+   "txt": "VÉRIFIER : règle de validation et message « VOYAGE VALIDÉ / VOYAGE REFUSÉ » relevés sur divia.fr (version anglaise). Les tarifs n'ont volontairement pas été cités car les sources se contredisent (1,40 € ou 1,60 €). Ajouter le prix du voyage d'une heure si l'auteur le souhaite.",
    "done": false
   },
   {
    "id": "r19",
+   "bid": "m4l2b08",
+   "lid": "m4l2",
+   "blk": "Surprise à ouvrir",
+   "who": "Claude",
+   "at": 1765044080000,
+   "txt": "VÉRIFIER : la Foire gastronomique 2026 est passée (31 octobre au 11 novembre). Mettre à jour les dates de l'édition 2027 dès leur annonce.",
+   "done": false
+  },
+  {
+   "id": "r20",
+   "bid": "m5l2b04",
+   "lid": "m5l2",
+   "blk": "Ressources utiles",
+   "who": "Claude",
+   "at": 1765044140000,
+   "txt": "VÉRIFIER : liens des ressources (office de tourisme, Divia, AVF Dijon, Cité, ESN InsiDijon, service-public.fr), testés en décembre 2026 par recherche web, pas cliqués un par un.",
+   "done": false
+  },
+  {
+   "id": "r21",
    "bid": "m3l1b03",
    "lid": "m3l1",
    "blk": "Paragraphe",
    "who": "Claude",
-   "at": 1765044080000,
+   "at": 1765044200000,
    "txt": "SOURCE : longueur du Parcours de la Chouette donnée « environ trois kilomètres » (les sources varient de 3 à 3,7 km). Le guide officiel de l'office de tourisme fait foi.",
    "done": false
   }
