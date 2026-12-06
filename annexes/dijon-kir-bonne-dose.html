@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le kir à la bonne dose</title>
+<style>body{margin:0;padding:20px;background:#faf6ee;font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}.wrap{max-width:760px;margin:0 auto}</style>
+</head>
+<body>
+<main class="wrap">
+<div class="dkr" id="dkr-root" lang="fr">
+<style>
+.dkr{--dkr-p:#5b2a4e;--dkr-a:#8a5a00;--dkr-bg:#faf6ee;--dkr-tx:#1f1a17;--dkr-line:#d9cfbd;color:var(--dkr-tx);background:#fff;border:1px solid var(--dkr-line);border-radius:16px;padding:18px;box-sizing:border-box;font-family:inherit}
+.dkr *{box-sizing:border-box}
+.dkr-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.dkr-h{margin:0;font-size:1.2rem;color:var(--dkr-p)}
+.dkr-lang{display:flex;gap:4px}
+.dkr button{font:inherit;font-size:1rem;border-radius:10px;cursor:pointer}
+.dkr-lang button{border:1px solid var(--dkr-line);background:#fff;color:var(--dkr-tx);padding:4px 10px}
+.dkr-lang button[aria-pressed="true"]{background:var(--dkr-p);color:#fff;border-color:var(--dkr-p)}
+.dkr-instr{background:var(--dkr-bg);border-radius:10px;padding:10px 12px;font-size:.95rem}
+.dkr-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.dkr-tabs button{border:2px solid var(--dkr-p);background:#fff;color:var(--dkr-p);padding:8px 12px;min-height:44px}
+.dkr-tabs button[aria-pressed="true"]{background:var(--dkr-p);color:#fff}
+.dkr-main{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
+.dkr-glass{position:relative;width:110px;height:170px;margin:auto}
+.dkr-cup{position:absolute;left:10px;right:10px;top:0;height:120px;border:3px solid #6b5d55;border-top:0;border-radius:0 0 46px 46px;overflow:hidden;background:#fff}
+.dkr-liq{position:absolute;left:0;right:0;bottom:0;height:86%;transition:background .3s}
+.dkr-stem{position:absolute;left:52px;top:120px;width:6px;height:36px;background:#6b5d55}
+.dkr-foot{position:absolute;left:25px;top:154px;width:60px;height:6px;border-radius:6px;background:#6b5d55}
+.dkr-lbl{display:block;font-weight:600;margin-bottom:6px}
+.dkr input[type=range]{width:100%;accent-color:var(--dkr-p);min-height:44px}
+.dkr input:focus-visible,.dkr button:focus-visible{outline:3px solid var(--dkr-a);outline-offset:2px}
+.dkr-val{font-size:1.05rem;margin:4px 0}
+.dkr-go{background:var(--dkr-p);color:#fff;border:0;padding:10px 18px;min-height:44px;margin-top:6px}
+.dkr-fb{margin-top:12px;padding:10px 12px;border-radius:10px}
+.dkr-fb.ok{background:#e4f2ea;border:1px solid #2f6b4f}
+.dkr-fb.no{background:#fbf0dc;border:1px solid #8a5a00}
+.dkr-q{margin-top:16px;border-top:1px solid var(--dkr-line);padding-top:12px}
+.dkr-q p{margin:0 0 6px;font-weight:600}
+.dkr-opts{display:flex;flex-wrap:wrap;gap:6px}
+.dkr-opts button{border:2px solid var(--dkr-p);background:#fff;color:var(--dkr-p);padding:8px 12px;min-height:44px}
+.dkr-opts button[aria-pressed="true"]{background:var(--dkr-p);color:#fff}
+.dkr-note{font-size:.82rem;color:#5c4a40;margin-top:12px}
+@media (max-width:480px){.dkr-main{grid-template-columns:1fr}.dkr{padding:12px}}
+</style>
+<div class="dkr-top"><h3 class="dkr-h" id="dkr-title"></h3><div class="dkr-lang" role="group" aria-label="Langue / Language"><button type="button" data-dkr-l="fr" aria-pressed="true">FR</button><button type="button" data-dkr-l="en" aria-pressed="false">EN</button></div></div>
+<p class="dkr-instr" id="dkr-instr"></p>
+<div class="dkr-tabs" role="group" id="dkr-tabs"></div>
+<p id="dkr-goal" aria-live="polite"></p>
+<div class="dkr-main">
+<div class="dkr-glass" aria-hidden="true"><div class="dkr-cup"><div class="dkr-liq" id="dkr-liq"></div></div><div class="dkr-stem"></div><div class="dkr-foot"></div></div>
+<div><label class="dkr-lbl" for="dkr-r" id="dkr-rl"></label><input type="range" id="dkr-r" min="0" max="50" step="1" value="10"><p class="dkr-val" id="dkr-val"></p><button type="button" class="dkr-go" id="dkr-go"></button></div>
+</div>
+<div class="dkr-fb" id="dkr-fb" role="status" aria-live="polite" hidden></div>
+<div class="dkr-q" id="dkr-q"></div>
+<p class="dkr-note" id="dkr-note"></p>
+<script>
+(function(){
+var R=document.getElementById('dkr-root');if(!R||R.__dkr)return;R.__dkr=1;
+var G=[{v:20,tol:3},{v:33,tol:3},{v:14,tol:2}];
+var TX={fr:{title:'Le kir à la bonne dose',instr:"Choisis un défi, règle la part de crème de cassis avec le curseur (flèches du clavier possibles), puis sers le verre. Ensuite, réponds aux deux questions du comptoir.",tabs:['Au café aujourd\'hui','Recette du XIXe siècle','Dosage du Difford\'s Guide'],goals:['Défi : sers un kir comme dans beaucoup de cafés aujourd\'hui, un cinquième de crème de cassis pour quatre cinquièmes de vin blanc.','Défi : retrouve le blanc-cassis des recettes du XIXe siècle, un tiers de crème de cassis.','Défi : suis le guide de cocktails Difford\'s, une part de crème pour six parts de vin.'],rl:'Part de crème de cassis dans le verre',val:'{p} % de crème de cassis, soit environ {c} cl dans un verre de 12 cl',serve:'Servir le verre',ok:'Parfait, c\'est le bon dosage. ',lo:'Un peu trop pâle, ajoute de la crème. ',hi:'Trop sucré, retire un peu de crème. ',tip:['Les cafés ont allégé la recette parce que la crème de cassis est très sucrée.','Les recettes anciennes de blanc-cassis recommandaient un tiers de crème, un dosage que beaucoup trouvent aujourd\'hui écœurant.','Ce dosage plus sec laisse parler le vin blanc.'],q1:'Avec quel vin blanc de Bourgogne sert-on traditionnellement le kir ?',q1o:['Aligoté','Sauvignon','Muscat'],q1f:['Oui. Le kir classique associe crème de cassis et bourgogne aligoté.','Non. La tradition bourguignonne utilise l\'aligoté, un cépage blanc local.','Non. Le muscat est trop sucré ici, la tradition retient l\'aligoté.'],q2:'Et si on remplace le vin blanc par du champagne ?',q2o:['Kir royal','Kir cardinal','Kir breton'],q2f:['Oui, c\'est le kir royal.','Non. Le kir cardinal se fait avec du vin rouge.','Non. Le kir breton se fait avec du cidre.'],note:'L\'abus d\'alcool est dangereux pour la santé, à consommer avec modération. Version sans alcool : remplace le vin par un jus de raisin blanc. Le kir doit son nom au chanoine Félix Kir, maire de Dijon de 1945 à 1968.'},
+en:{title:'The perfect kir',instr:'Pick a challenge, set the share of crème de cassis with the slider (arrow keys work too), then serve the glass. Then answer the two bar questions.',tabs:['Café style today','19th-century recipe',"Difford's Guide ratio"],goals:['Challenge: serve a kir the way many cafés do today, one fifth crème de cassis to four fifths white wine.','Challenge: recreate the blanc-cassis of 19th-century recipes, one third crème de cassis.',"Challenge: follow Difford's cocktail guide, one part crème to six parts wine."],rl:'Share of crème de cassis in the glass',val:'{p} % crème de cassis, about {c} cl in a 12 cl glass',serve:'Serve the glass',ok:'Perfect, that is the right ratio. ',lo:'A bit too pale, add some crème. ',hi:'Too sweet, take some crème out. ',tip:['Cafés lightened the recipe because crème de cassis is very sweet.','Old blanc-cassis recipes called for one third crème, a ratio many people now find cloying.','This drier ratio lets the white wine come through.'],q1:'Which Burgundy white wine is traditionally used for kir?',q1o:['Aligoté','Sauvignon','Muscat'],q1f:['Yes. The classic kir pairs crème de cassis with Bourgogne aligoté.','No. Burgundian tradition uses aligoté, a local white grape.','No. Muscat is too sweet here, tradition calls for aligoté.'],q2:'What if you swap the white wine for champagne?',q2o:['Kir royal','Kir cardinal','Kir breton'],q2f:['Yes, that is a kir royal.','No. A kir cardinal uses red wine.','No. A kir breton uses cider.'],note:'Alcohol abuse is dangerous for your health, drink responsibly. Alcohol-free version: replace the wine with white grape juice. Kir is named after Canon Félix Kir, mayor of Dijon from 1945 to 1968.'}};
+var lang='fr',g=0,a1=null,a2=null,last=null;
+function t(k){return TX[lang][k];}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function mix(p){var A=[243,231,166],B=[74,14,46],k=Math.min(1,p/40);return 'rgb('+A.map(function(x,i){return Math.round(x+(B[i]-x)*k);}).join(',')+')';}
+function upd(){var p=+$('dkr-r').value;$('dkr-liq').style.background=mix(p);var c=(12*p/100).toFixed(1).replace('.',lang==='fr'?',':'.');var s=t('val').replace('{p}',p).replace('{c}',c);$('dkr-val').textContent=s;$('dkr-r').setAttribute('aria-valuetext',s);}
+function opts(id,arr,sel){return '<div class="dkr-opts" role="group">'+arr.map(function(o,i){return '<button type="button" data-dkr-'+id+'="'+i+'" aria-pressed="'+(sel===i)+'">'+esc(o)+'</button>';}).join('')+'</div>';}
+function render(){
+$('dkr-title').textContent=t('title');$('dkr-instr').textContent=t('instr');$('dkr-rl').textContent=t('rl');$('dkr-go').textContent=t('serve');$('dkr-note').textContent=t('note');
+$('dkr-tabs').setAttribute('aria-label',t('title'));
+$('dkr-tabs').innerHTML=t('tabs').map(function(x,i){return '<button type="button" data-dkr-g="'+i+'" aria-pressed="'+(g===i)+'">'+esc(x)+'</button>';}).join('');
+$('dkr-goal').textContent=t('goals')[g];upd();
+var q='<p id="dkr-q1">'+esc(t('q1'))+'</p>'+opts('a',t('q1o'),a1)+(a1!==null?'<div class="dkr-fb '+(a1===0?'ok':'no')+'" role="status">'+esc(t('q1f')[a1])+'</div>':'');
+q+='<p id="dkr-q2" style="margin-top:12px">'+esc(t('q2'))+'</p>'+opts('b',t('q2o'),a2)+(a2!==null?'<div class="dkr-fb '+(a2===0?'ok':'no')+'" role="status">'+esc(t('q2f')[a2])+'</div>':'');
+$('dkr-q').innerHTML=q;
+if(last!==null)serve(true);}
+function serve(silent){var p=+$('dkr-r').value,o=G[g],f=$('dkr-fb'),msg,ok=false;
+if(Math.abs(p-o.v)<=o.tol){msg=t('ok')+t('tip')[g];ok=true;}else if(p<o.v)msg=t('lo');else msg=t('hi');
+f.hidden=false;f.className='dkr-fb '+(ok?'ok':'no');f.textContent=msg;last=p;}
+R.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!R.contains(b))return;
+if(b.dataset.dkrL){lang=b.dataset.dkrL;R.setAttribute('lang',lang);R.querySelectorAll('[data-dkr-l]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.dkrL===lang);});render();return;}
+if(b.dataset.dkrG!==undefined){g=+b.dataset.dkrG;last=null;$('dkr-fb').hidden=true;render();R.querySelector('[data-dkr-g="'+g+'"]').focus();return;}
+if(b.id==='dkr-go'){serve();return;}
+if(b.dataset.dkrA!==undefined){a1=+b.dataset.dkrA;render();R.querySelector('[data-dkr-a="'+a1+'"]').focus();return;}
+if(b.dataset.dkrB!==undefined){a2=+b.dataset.dkrB;render();R.querySelector('[data-dkr-b="'+a2+'"]').focus();}
+});
+$('dkr-r').addEventListener('input',upd);
+render();
+})();
+</script>
+</div>
+</main>
+</body>
+</html>

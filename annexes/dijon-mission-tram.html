@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mission tram, Dijon</title>
+<style>body{margin:0;padding:20px;background:#faf6ee;font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}.wrap{max-width:760px;margin:0 auto}</style>
+</head>
+<body>
+<main class="wrap">
+<div class="dtr" id="dtr-root" lang="fr">
+<style>
+.dtr{--dtr-p:#5b2a4e;--dtr-a:#8a5a00;--dtr-t1:#5b2a4e;--dtr-t2:#2f6b4f;--dtr-bg:#faf6ee;--dtr-tx:#1f1a17;--dtr-line:#d9cfbd;font-family:inherit;color:var(--dtr-tx);background:#fff;border:1px solid var(--dtr-line);border-radius:16px;padding:18px;max-width:100%;box-sizing:border-box}
+.dtr *{box-sizing:border-box}
+.dtr-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.dtr-h{font-size:1.2rem;margin:0;color:var(--dtr-p)}
+.dtr-lang{display:flex;gap:4px}
+.dtr button,.dtr select{font:inherit;font-size:1rem;border-radius:10px;cursor:pointer}
+.dtr-lang button{border:1px solid var(--dtr-line);background:#fff;color:var(--dtr-tx);padding:4px 10px}
+.dtr-lang button[aria-pressed="true"]{background:var(--dtr-p);color:#fff;border-color:var(--dtr-p)}
+.dtr-instr{background:var(--dtr-bg);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:.95rem}
+.dtr-lines{display:grid;gap:10px;margin-bottom:14px}
+.dtr-ln{border-left:6px solid;padding:6px 10px;border-radius:8px;background:var(--dtr-bg)}
+.dtr-ln b{display:block;margin-bottom:4px}
+.dtr-stops{display:flex;flex-wrap:wrap;gap:4px;font-size:.8rem;list-style:none;margin:0;padding:0}
+.dtr-stops li{background:#fff;border:1px solid var(--dtr-line);border-radius:999px;padding:2px 8px}
+.dtr-stops li.dtr-hub{font-weight:700}
+.dtr-card{border:2px solid var(--dtr-p);border-radius:14px;padding:14px}
+.dtr-mnum{font-size:.85rem;color:#5c4a40;margin:0 0 4px}
+.dtr-mtx{font-size:1.05rem;margin:0 0 12px}
+.dtr-step{margin:10px 0}
+.dtr-step>p{margin:0 0 6px;font-weight:600}
+.dtr-opts{display:flex;flex-wrap:wrap;gap:6px}
+.dtr-opts button{border:2px solid var(--dtr-p);background:#fff;color:var(--dtr-p);padding:8px 14px;min-height:44px}
+.dtr-opts button[aria-pressed="true"]{background:var(--dtr-p);color:#fff}
+.dtr select{border:2px solid var(--dtr-p);padding:8px;min-height:44px;max-width:100%;background:#fff;color:var(--dtr-tx)}
+.dtr-go{background:var(--dtr-p);color:#fff;border:0;padding:10px 18px;min-height:44px;margin-top:10px}
+.dtr-go[disabled]{opacity:.45;cursor:not-allowed}
+.dtr button:focus-visible,.dtr select:focus-visible{outline:3px solid var(--dtr-a);outline-offset:2px}
+.dtr-fb{margin-top:12px;padding:10px 12px;border-radius:10px;min-height:1em}
+.dtr-fb.ok{background:#e4f2ea;border:1px solid #2f6b4f}
+.dtr-fb.no{background:#f8e5e0;border:1px solid #a33a22}
+.dtr-score{font-weight:700;margin-top:10px}
+.dtr-note{font-size:.8rem;color:#5c4a40;margin-top:10px}
+@media (max-width:420px){.dtr{padding:12px}.dtr-opts button{flex:1 1 100%}}
+</style>
+<div class="dtr-top"><h3 class="dtr-h" id="dtr-title"></h3>
+<div class="dtr-lang" role="group" aria-label="Langue / Language"><button type="button" data-dtr-l="fr" aria-pressed="true">FR</button><button type="button" data-dtr-l="en" aria-pressed="false">EN</button></div></div>
+<p class="dtr-instr" id="dtr-instr"></p>
+<div class="dtr-lines" id="dtr-lines"></div>
+<div class="dtr-card" id="dtr-card" aria-labelledby="dtr-mnum"></div>
+<p class="dtr-score" id="dtr-score" aria-live="polite"></p>
+<p class="dtr-note" id="dtr-note"></p>
+<script>
+(function(){
+var R=document.getElementById('dtr-root');if(!R||R.__dtr)return;R.__dtr=1;
+var T1=['Dijon Gare','Foch Gare','Darcy','Godrans Les Halles','République','Auditorium','Poincaré','Grésilles','Parc des Sports','CHU Hôpitaux','Erasme','Université','Mazen-Sully','Piscine Olympique','Cap Vert','Grand Marché','Quetigny Centre'];
+var T2=['Dijon Valmy','Giroud','Pôle Santé','Zénith',"Toison d'Or",'Europe Simone Veil','Nation','Junot','Drapeau','République','Godrans Les Halles','Darcy','Foch Gare','Monge Cité de la gastronomie','1er Mai','Jaurès','Bourroches','Carraz','Valendons','Le Mail','Chenôve Centre'];
+var L={T1:T1,T2:T2},HUB=['Foch Gare','Darcy','Godrans Les Halles','République'];
+var M=[
+{f:'Dijon Gare',d:['Erasme','Université'],fr:'Tu sors du TGV avec ta valise. Ton rendez-vous est sur le campus universitaire.',en:'You step off the high-speed train with your suitcase. Your appointment is on the university campus.'},
+{f:'Foch Gare',d:['Monge Cité de la gastronomie'],fr:"Tu es à l'arrêt Foch Gare. Ce soir, atelier cuisine à la Cité de la gastronomie.",en:'You are at the Foch Gare stop. Tonight you have a cooking workshop at the Cité de la gastronomie.'},
+{f:'Godrans Les Halles',d:["Toison d'Or"],fr:'Tu sors des Halles, un sac de légumes à la main. Il te manque un chargeur : direction le centre commercial de la Toison d\'Or.',en:'You leave the covered market with a bag of vegetables. You need a phone charger: off to the Toison d\'Or shopping centre.'},
+{f:'Darcy',d:['CHU Hôpitaux'],fr:'Rendez-vous médical au CHU. Tu pars de la place Darcy.',en:'Medical appointment at the university hospital (CHU). You leave from place Darcy.'},
+{f:'République',d:['Chenôve Centre'],fr:'Un collègue t\'invite à dîner à Chenôve. Tu attends place de la République.',en:'A colleague invites you to dinner in Chenôve. You are waiting at place de la République.'},
+{f:'Foch Gare',d:['Zénith'],fr:'Concert ce soir au Zénith. Tu pars de Foch Gare.',en:'Concert tonight at the Zénith. You leave from Foch Gare.'}];
+var TX={
+fr:{title:'Mission tram',instr:"Pour chaque mission : choisis la ligne, puis la direction (le terminus affiché sur le tram), puis l'arrêt où tu descends. Valide. Tout se fait au clavier avec Tab, Entrée et les flèches dans la liste.",m:'Mission',of:'sur',line:'Quelle ligne prends-tu ?',dir:'Dans quelle direction ?',stop:'Où descends-tu ?',choose:'Choisis un arrêt',check:'Valider ma réponse',next:'Mission suivante',okA:'Bien joué. ',noLine:"Cet arrêt de départ ou d'arrivée n'est pas sur cette ligne. Regarde à nouveau les deux lignes ci-dessus.",noDir:'Bonne ligne, mais tu pars dans le mauvais sens. La direction, c\'est le terminus situé après ton arrêt de destination.',noStop:'Bonne ligne, bon sens, mais ce n\'est pas le bon arrêt pour cette mission.',ok:'Ligne {l}, direction {t}, descente à {s}.',score:'Missions réussies : {n} sur {t}',fin:'Dernière question, et elle compte : tu changes du T1 au T2 à République. Tu avais validé en montant dans le T1 il y a quinze minutes. Que fais-tu ?',q1:'Je valide à nouveau en montant dans le T2',q2:'Je ne valide pas, mon heure de trajet n\'est pas finie',q3:'Je rachète un ticket au distributeur',fq1:'Exact. Chez Divia, on valide à chaque montée, correspondance comprise. Le voyage d\'une heure inclut les correspondances, donc cette validation ne te coûte rien de plus.',fq2:'Raté. Même dans l\'heure, il faut valider à chaque montée. Un contrôle sans validation peut te coûter une amende.',fq3:'Inutile. Ton voyage d\'une heure inclut la correspondance. Il suffit de valider à nouveau ton titre en montant.',end:'Parcours terminé. Tu sais lire le tram dijonnais. Tu peux recommencer pour t\'entraîner.',again:'Recommencer',note:"Couleurs choisies pour l'application, pas celles du réseau. Arrêts relevés en décembre 2026, à vérifier sur divia.fr avant un vrai trajet.",lt1:'T1 : Dijon Gare et Quetigny Centre',lt2:'T2 : Dijon Valmy et Chenôve Centre',dirto:'vers '},
+en:{title:'Tram mission',instr:'For each mission, choose the line, then the direction (the terminus shown on the tram), then the stop where you get off. Submit. Everything works with the keyboard: Tab, Enter and the arrow keys in the list.',m:'Mission',of:'of',line:'Which line do you take?',dir:'Which direction?',stop:'Where do you get off?',choose:'Choose a stop',check:'Check my answer',next:'Next mission',okA:'Well done. ',noLine:'Your departure or arrival stop is not on this line. Look at the two lines above again.',noDir:'Right line, wrong way. The direction is the terminus beyond your destination stop.',noStop:'Right line, right way, but not the right stop for this mission.',ok:'Line {l}, towards {t}, get off at {s}.',score:'Missions completed: {n} of {t}',fin:'Last question, and it matters: you change from T1 to T2 at République. You tapped in when boarding T1 fifteen minutes ago. What do you do?',q1:'I tap in again when boarding T2',q2:'I do not tap in, my one-hour trip is not over',q3:'I buy a new ticket at the machine',fq1:'Correct. On the Divia network you tap in every time you board, transfers included. The one-hour trip includes transfers, so this costs you nothing extra.',fq2:'Not quite. Even within the hour you must tap in each time you board. An inspection without validation can mean a fine.',fq3:'No need. Your one-hour trip includes the transfer. Just tap your ticket again when boarding.',end:'All done. You can read the Dijon tram network. Play again to practise.',again:'Play again',note:'Colours chosen for this app, not the official network colours. Stops checked in December 2026, confirm on divia.fr before a real trip.',lt1:'T1: Dijon Gare and Quetigny Centre',lt2:'T2: Dijon Valmy and Chenôve Centre',dirto:'towards '}};
+var lang='fr',i=0,sc=0,st={},done=false,fin=false;
+function t(k){return TX[lang][k];}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+function lines(){var h='';[['T1',T1,'--dtr-t1','lt1'],['T2',T2,'--dtr-t2','lt2']].forEach(function(x){h+='<div class="dtr-ln" style="border-color:var('+x[2]+')"><b>'+esc(t(x[3]))+'</b><ul class="dtr-stops">'+x[1].map(function(s){return '<li'+(HUB.indexOf(s)>-1?' class="dtr-hub"':'')+'>'+esc(s)+'</li>';}).join('')+'</ul></div>';});$('dtr-lines').innerHTML=h;}
+function btns(name,vals,cur,lab){return '<div class="dtr-opts" role="group" aria-label="'+esc(lab)+'">'+vals.map(function(v){return '<button type="button" data-dtr-'+name+'="'+esc(v[0])+'" aria-pressed="'+(cur===v[0])+'">'+esc(v[1])+'</button>';}).join('')+'</div>';}
+function render(){
+$('dtr-title').textContent=t('title');$('dtr-instr').textContent=t('instr');$('dtr-note').textContent=t('note');lines();
+var c=$('dtr-card'),h='';
+if(done){h='<p class="dtr-mtx" tabindex="-1" id="dtr-mnum">'+esc(t('end'))+'</p><button type="button" class="dtr-go" data-dtr-again="1">'+esc(t('again'))+'</button>';c.innerHTML=h;score();return;}
+if(fin){h='<p class="dtr-mnum" id="dtr-mnum">'+esc(t('m'))+' 7 '+esc(t('of'))+' 7</p><p class="dtr-mtx">'+esc(t('fin'))+'</p>'+btns('q',[['q1',t('q1')],['q2',t('q2')],['q3',t('q3')]],st.q,t('fin'))+'<div class="dtr-fb'+(st.fbc?' '+st.fbc:'')+'" role="status">'+esc(fbt())+'</div>'+(st.q?'<button type="button" class="dtr-go" data-dtr-end="1">'+esc(t('next'))+'</button>':'');c.innerHTML=h;score();return;}
+var m=M[i];
+h+='<p class="dtr-mnum" id="dtr-mnum">'+esc(t('m'))+' '+(i+1)+' '+esc(t('of'))+' 7</p><p class="dtr-mtx">'+esc(m[lang])+'</p>';
+h+='<div class="dtr-step"><p>1. '+esc(t('line'))+'</p>'+btns('line',[['T1','T1'],['T2','T2']],st.line,t('line'))+'</div>';
+if(st.line){var s=L[st.line];h+='<div class="dtr-step"><p>2. '+esc(t('dir'))+'</p>'+btns('dir',[[s[0],t('dirto')+s[0]],[s[s.length-1],t('dirto')+s[s.length-1]]],st.dir,t('dir'))+'</div>';}
+if(st.dir){h+='<div class="dtr-step"><label for="dtr-sel"><p>3. '+esc(t('stop'))+'</p></label><select id="dtr-sel"><option value="">'+esc(t('choose'))+'</option>'+L[st.line].map(function(x){return '<option'+(st.stop===x?' selected':'')+'>'+esc(x)+'</option>';}).join('')+'</select></div>';}
+h+='<button type="button" class="dtr-go" data-dtr-check="1"'+(st.dir&&st.stop&&!st.ok?'':' disabled')+'>'+esc(t('check'))+'</button>';
+h+='<div class="dtr-fb'+(st.fbc?' '+st.fbc:'')+'" role="status" aria-live="polite">'+esc(fbt())+'</div>';
+if(st.ok)h+='<button type="button" class="dtr-go" data-dtr-next="1">'+esc(t('next'))+'</button>';
+c.innerHTML=h;score();}
+function score(){$('dtr-score').textContent=t('score').replace('{n}',sc).replace('{t}',7);}
+function fbt(){if(!st.fbk)return '';if(st.fbk==='ok')return t('okA')+t('ok').replace('{l}',st.line).replace('{t}',st.term).replace('{s}',st.stop);return t(st.fbk);}
+function check(){var m=M[i],s=L[st.line],a=s.indexOf(m.f),b=-1;m.d.forEach(function(d){if(b<0&&s.indexOf(d)>-1)b=s.indexOf(d);});
+if(a<0||b<0){st.fbk='noLine';st.fbc='no';return;}
+var term=b>a?s[s.length-1]:s[0];if(st.dir!==term){st.fbk='noDir';st.fbc='no';return;}
+if(m.d.indexOf(st.stop)<0){st.fbk='noStop';st.fbc='no';return;}
+st.ok=true;st.fbc='ok';st.fbk='ok';st.term=term;sc++;}
+function focusSel(sel){var e=R.querySelector(sel);if(e)e.focus();}
+R.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!R.contains(b))return;
+if(b.dataset.dtrL){lang=b.dataset.dtrL;R.setAttribute('lang',lang);R.querySelectorAll('[data-dtr-l]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.dtrL===lang);});render();return;}
+if(b.dataset.dtrLine!==undefined&&!st.ok){st={line:b.dataset.dtrLine};render();focusSel('[data-dtr-line="'+st.line+'"]');return;}
+if(b.dataset.dtrDir!==undefined&&!st.ok){st.dir=b.dataset.dtrDir;st.stop='';st.fbk='';st.fbc='';render();focusSel('#dtr-sel');return;}
+if(b.dataset.dtrCheck){check();render();focusSel(st.ok?'[data-dtr-next]':'.dtr-fb');return;}
+if(b.dataset.dtrNext){i++;st={};if(i>=M.length){fin=true;}render();focusSel('#dtr-mnum');return;}
+if(b.dataset.dtrQ!==undefined&&!st.q){st.q=b.dataset.dtrQ;if(st.q==='q1'){sc++;st.fbc='ok';}else st.fbc='no';st.fbk='f'+st.q;render();focusSel('[data-dtr-end]');return;}
+if(b.dataset.dtrEnd){done=true;render();focusSel('#dtr-mnum');return;}
+if(b.dataset.dtrAgain){i=0;sc=0;st={};done=false;fin=false;render();focusSel('[data-dtr-line]');}
+});
+R.addEventListener('change',function(e){if(e.target.id==='dtr-sel'){st.stop=e.target.value;st.fbk='';st.fbc='';render();focusSel('#dtr-sel');}});
+render();
+})();
+</script>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,4290 @@
+{
+ "meta": {
+  "title": "Bienvenue à Dijon",
+  "author": "Pensa Studeo",
+  "description": "Deux heures pour apprivoiser ta nouvelle ville : se repérer, prendre le tram, lire le centre historique, manger comme un Dijonnais et réussir ta première semaine.",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Place_de_la_Lib%C3%A9ration_-_2.jpg?width=1600",
+  "imageAlt": "La place de la Libération à Dijon en fin d'après-midi, le palais des ducs sur la gauche"
+ },
+ "theme": {
+  "preset": "custom",
+  "name": "Dijon, moutarde et cassis",
+  "primary": "#5b2a4e",
+  "accent": "#b07a12",
+  "bg": "#faf6ee",
+  "text": "#1f1a17",
+  "fh": "Fraunces",
+  "fb": "Hanken Grotesk",
+  "nav": "sidebar",
+  "radius": 16,
+  "rounded": true,
+  "brand": [
+   "#d9a521",
+   "#5b2a4e",
+   "#2f6b4f",
+   "#b4472f",
+   "#1f3a4d"
+  ],
+  "contentWidth": 780,
+  "bgTexture": "none",
+  "bgTextureColor": "",
+  "logo": "",
+  "logoAlt": ""
+ },
+ "settings": {
+  "lang": "fr",
+  "progressionMode": "free",
+  "scored": true,
+  "passScore": 70,
+  "showProgress": true,
+  "progressTop": true,
+  "globalProg": true,
+  "hideProgress": false,
+  "showTime": true,
+  "askName": true,
+  "allowNotes": true,
+  "notesExclude": [],
+  "allowHighlight": true,
+  "allowCapture": true,
+  "allowProgressFile": false,
+  "allowResume": true,
+  "readTools": true,
+  "dictation": true,
+  "reveal": "up",
+  "revealSpeed": 550,
+  "showBadges": true,
+  "charsHover": true,
+  "charsTab": true,
+  "navViews": {
+   "toc": true,
+   "map": true,
+   "grid": true
+  },
+  "startView": "map",
+  "mapStyle": "metro",
+  "mapPick": true,
+  "mapBetween": true,
+  "intro": {
+   "on": true,
+   "style": "aeroport",
+   "title": "Bienvenue à Dijon",
+   "sub": "Deux heures pour te sentir chez toi",
+   "lines": [
+    "Arrivée : Dijon-Ville",
+    "Voie 1 : la chouette",
+    "Voie 2 : les ducs",
+    "Voie 3 : la moutarde",
+    "Correspondance : ta nouvelle vie"
+   ],
+   "num": "",
+   "numLabel": "",
+   "img": "",
+   "btn": "Je descends du train",
+   "when": "first",
+   "where": "before",
+   "speed": 1,
+   "sound": "elan",
+   "dur": 0,
+   "sfx": "fx_sig2",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "style",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "lessonTrans": {
+   "on": true,
+   "style": "rideau",
+   "scope": "module",
+   "speed": 1,
+   "dur": 0,
+   "sound": "",
+   "sfx": "",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "principale",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "bgAmb": "",
+  "bgAmbVol": 0.3,
+  "askMusic": false,
+  "hideModule": false,
+  "themeFollow": true,
+  "share": {
+   "on": false,
+   "to": "",
+   "email": "",
+   "phone": "",
+   "subject": "",
+   "message": "",
+   "closing": "",
+   "channels": [
+    "native",
+    "email",
+    "whatsapp",
+    "sms",
+    "copy"
+   ],
+   "formats": [
+    "text",
+    "doc",
+    "pdf"
+   ]
+  },
+  "img": {
+   "on": true,
+   "maxW": 1600,
+   "quality": 80
+  },
+  "extAssets": true
+ },
+ "home": {
+  "enabled": true,
+  "blocks": [
+   {
+    "id": "homeb01",
+    "type": "spacer",
+    "height": 420,
+    "fill": "image",
+    "color": "#2a1024",
+    "texture": "dots",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Place_de_la_Lib%C3%A9ration_-_2.jpg?width=1600",
+    "alt": "La place de la Libération à Dijon en fin d'après-midi",
+    "imgSize": "cover",
+    "imgX": 50,
+    "imgY": 55,
+    "imgOpacity": 100,
+    "veil": 50,
+    "veilColor": "#2a1024",
+    "veilH": 75,
+    "veilPos": "bottom",
+    "veilFade": true,
+    "text": "Bienvenue à Dijon",
+    "textSize": 52,
+    "textColor": "#ffffff",
+    "textAlign": "left",
+    "textPos": "bottom",
+    "textShadow": true,
+    "credit": "Photo : contributeur Wikimedia, Wikimedia Commons"
+   },
+   {
+    "id": "homeb02",
+    "type": "divider",
+    "shape": "wave",
+    "amplitude": 22,
+    "frequency": 2,
+    "thickness": 0,
+    "colorTop": "",
+    "colorBottom": "",
+    "flip": false,
+    "shiftX": 0,
+    "height": 56,
+    "useNeighborImg": true,
+    "texture": "none",
+    "textureOpacity": 18
+   },
+   {
+    "id": "homeb03",
+    "type": "text",
+    "html": "<p>Tu viens de poser tes valises ici, ou tu t'apprêtes à le faire. Pendant deux heures, Margot, Dijonnaise depuis toujours, et Sami, arrivé il y a huit jours, t'emmènent dans les rues, les trams, les marchés et les démarches qui comptent.</p><p>Au programme : des repères pour ne plus te perdre, une mission tram, une chouette à caresser, des ducs à remettre dans l'ordre, une moutarde à démasquer, et ta liste pour la première semaine. Certains défis se jouent dans la rue avec ton téléphone, chacun a sa version à faire depuis ton canapé.</p>"
+   },
+   {
+    "id": "homeb04",
+    "type": "list",
+    "style": "card",
+    "items": [
+     "**Se repérer et circuler** : la carte de poche et la mission tram",
+     "**Le cœur historique** : la chouette, le palais, la tour",
+     "**À table !** : les Halles, la moutarde, le kir, la Cité de la gastronomie",
+     "**Faire de Dijon ta ville** : démarches, sorties, rencontres",
+     "**Le grand final** : neuf questions et ton certificat"
+    ]
+   },
+   {
+    "id": "homeb05",
+    "type": "note",
+    "title": "Bon à savoir",
+    "text": "Le parcours dure environ deux heures. Tu peux t'arrêter quand tu veux, ta progression est gardée dans ce navigateur. Monte le son pour les scènes, ou coupe-le avec le bouton en bas à gauche.",
+    "tone": "tip",
+    "bg": ""
+   }
+  ],
+  "btnLabel": "Commencer la visite"
+ },
+ "modules": [
+  {
+   "id": "m1",
+   "title": "Arrivée en gare",
+   "kind": "scenes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tramway_de_Dijon_DSC_0244.JPG?width=800",
+   "lessons": [
+    {
+     "id": "m1l1",
+     "title": "Arrivée en gare",
+     "kind": "seq",
+     "progression": "free",
+     "blocks": [],
+     "screens": [
+      {
+       "kind": "cine",
+       "style": "brume",
+       "title": "",
+       "text": "Lundi, 8 h 12.\nLe train ralentit, des toits jaunes et verts défilent.\nGare Dijon-Ville. Tout le monde descend.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "aube",
+       "sfx": "fx_sig2",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s01",
+       "intro": "Sur le quai, une valise et un plan froissé.\nTu ne connais encore personne ici.\nPourtant, tu as déjà des images en tête.",
+       "introSpeed": 1,
+       "kicker": "Avant de commencer",
+       "title": "Dijon, pour toi, c'est quoi ?",
+       "text": "Note trois à cinq mots. On les relira à la toute fin du parcours.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "aube",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m1l1b01",
+        "type": "motscles",
+        "consigne": "Quels mots te viennent quand tu penses à Dijon ?",
+        "placeholder": "Un mot, puis Entrée",
+        "max": 8,
+        "labelAdd": "",
+        "labelSugg": "",
+        "suggestions": [
+         {
+          "id": "m1l1b01i1",
+          "texte": "moutarde"
+         },
+         {
+          "id": "m1l1b01i2",
+          "texte": "chouette"
+         },
+         {
+          "id": "m1l1b01i3",
+          "texte": "ducs"
+         },
+         {
+          "id": "m1l1b01i4",
+          "texte": "vin"
+         },
+         {
+          "id": "m1l1b01i5",
+          "texte": "tram"
+         },
+         {
+          "id": "m1l1b01i6",
+          "texte": "pain d'épices"
+         }
+        ]
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s02",
+       "intro": "Margot t'attend devant la gare.\nElle est née rue Monge et adore démonter les clichés.",
+       "introSpeed": 1,
+       "kicker": "Échauffement",
+       "title": "Trois idées reçues à trancher",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#3d1a33",
+        "image": "",
+        "veil": 0,
+        "texture": "dots",
+        "textureColor": ""
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "joie",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m1l1b02",
+        "type": "vraifaux",
+        "labelVrai": "",
+        "labelFaux": "",
+        "msgOk": "",
+        "msgNo": "",
+        "affirmations": [
+         {
+          "id": "m1l1b02i1",
+          "texte": "La moutarde de Dijon est forcément faite avec des graines de Bourgogne.",
+          "vrai": false,
+          "pourquoi": "Faux. « Moutarde de Dijon » désigne une recette, pas une origine, et la plupart des graines viennent du Canada. Pour des graines bourguignonnes, cherche l'IGP Moutarde de Bourgogne, obtenue en 2009."
+         },
+         {
+          "id": "m1l1b02i2",
+          "texte": "Le kir porte le nom d'un ancien maire de Dijon.",
+          "vrai": true,
+          "pourquoi": "Vrai. Félix Kir, chanoine et résistant, a été maire de 1945 à sa mort en 1968. Il servait le blanc-cassis aux réceptions officielles, et la boisson a pris son nom."
+         },
+         {
+          "id": "m1l1b02i3",
+          "texte": "Le centre historique de Dijon est inscrit au patrimoine mondial de l'Unesco.",
+          "vrai": true,
+          "pourquoi": "Vrai, depuis le 4 juillet 2015, avec les Climats du vignoble de Bourgogne. Le centre de Dijon y représente le pouvoir qui a organisé le vignoble."
+         }
+        ]
+       }
+      },
+      {
+       "kind": "cine",
+       "style": "lanternes",
+       "title": "",
+       "text": "Allez, on sort de la gare.\nPremière mission : savoir où tu es.",
+       "speed": 1,
+       "dur": 0,
+       "sound": "aube",
+       "sfx": ""
+      }
+     ],
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Se repérer et circuler",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_de_la_lib%C3%A9ration.jpg?width=800",
+   "lessons": [
+    {
+     "id": "m2l1",
+     "title": "La ville en un coup d'œil",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_panoramique_de_Dijon_13.jpg?width=1600",
+       "alt": "Les toits du centre de Dijon vus du haut de la tour Philippe le Bon",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "La ville en un coup d'œil",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Christophe.Finot, Wikimedia Commons"
+      },
+      {
+       "id": "m2l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b03",
+       "type": "text",
+       "html": "<p>Sami a posé ses cartons à Dijon il y a huit jours. Le premier soir, il a cherché la place de la République pendant vingt minutes alors qu'il marchait juste à côté. Margot, qui a grandi rue Monge, a ri : « Ici, le centre tient dans une poche. La gare à l'ouest, le palais des ducs au milieu, les Halles juste au nord, et deux tramways qui se croisent place de la République. »</p><p>Dans cette leçon, tu poses tes premiers repères. À la fin, tu dois pouvoir montrer sur une carte six lieux qui comptent et dire comment passer de l'un à l'autre.</p>"
+      },
+      {
+       "id": "m2l1b04",
+       "type": "cles",
+       "chiffres": [
+        {
+         "id": "m2l1b04i1",
+         "valeur": "261 178",
+         "unite": "",
+         "legende": "habitants dans Dijon Métropole au recensement de référence 2023"
+        },
+        {
+         "id": "m2l1b04i2",
+         "valeur": "23",
+         "unite": "",
+         "legende": "communes réunies dans Dijon Métropole"
+        },
+        {
+         "id": "m2l1b04i3",
+         "valeur": "2",
+         "unite": "",
+         "legende": "lignes de tramway, en service depuis 2012"
+        },
+        {
+         "id": "m2l1b04i4",
+         "valeur": "101",
+         "unite": "ha",
+         "legende": "de centre historique inscrits au patrimoine mondial"
+        }
+       ],
+       "source": "Insee, populations de référence 2023. Banatic. Transbus. Unesco, bien n° 1425.",
+       "anim": true,
+       "srcRefs": [
+        "s1",
+        "s2",
+        "s5",
+        "s3"
+       ]
+      },
+      {
+       "id": "m2l1b05",
+       "type": "heading",
+       "text": "Huit repères pour commencer",
+       "level": 2,
+       "align": "left"
+      },
+      {
+       "id": "m2l1b06",
+       "type": "carte",
+       "titre": "Ton Dijon de poche",
+       "intro": "Clique sur un lieu pour lire ce qu'il t'apporte. La liste sous la carte reprend les mêmes informations.",
+       "fond": "osm",
+       "image": "",
+       "nord": "",
+       "sud": "",
+       "ouest": "",
+       "est": "",
+       "tuiles": "",
+       "attribution": "",
+       "hauteur": 460,
+       "zoom": 0,
+       "lieux": [
+        {
+         "id": "m2l1b06i1",
+         "nom": "Gare Dijon-Ville",
+         "cat": "transport",
+         "desc": "Trains pour Paris et la région, terminus du tram T1. Ton point zéro.",
+         "lat": "47.3233",
+         "lon": "5.0273"
+        },
+        {
+         "id": "m2l1b06i2",
+         "nom": "Place Darcy",
+         "cat": "transport",
+         "desc": "La porte Guillaume, le jardin Darcy et l'agence DiviaMobilités, au 16 place Darcy, pour ta carte de transport.",
+         "lat": "47.3224",
+         "lon": "5.0341"
+        },
+        {
+         "id": "m2l1b06i3",
+         "nom": "Les Halles",
+         "cat": "shop",
+         "desc": "Le marché couvert, rue Bannelier. Le samedi matin, tout Dijon y passe.",
+         "lat": "47.3237",
+         "lon": "5.0399"
+        },
+        {
+         "id": "m2l1b06i4",
+         "nom": "Hôtel de ville, place de la Libération",
+         "cat": "admin",
+         "desc": "Dans l'ancien palais des ducs. Passeport, carte d'identité, état civil.",
+         "lat": "47.3213",
+         "lon": "5.0413"
+        },
+        {
+         "id": "m2l1b06i5",
+         "nom": "La chouette, rue de la Chouette",
+         "cat": "culture",
+         "desc": "Sur le flanc de l'église Notre-Dame. Main gauche, et fais un vœu.",
+         "lat": "47.3228",
+         "lon": "5.0416"
+        },
+        {
+         "id": "m2l1b06i6",
+         "nom": "Place de la République",
+         "cat": "transport",
+         "desc": "Le carrefour des tramways T1 et T2.",
+         "lat": "47.3271",
+         "lon": "5.0447"
+        },
+        {
+         "id": "m2l1b06i7",
+         "nom": "Cité internationale de la gastronomie et du vin",
+         "cat": "culture",
+         "desc": "Expositions, caves, restaurants et cinéma. Tram T2, arrêt Monge Cité de la gastronomie.",
+         "lat": "47.3178",
+         "lon": "5.0314"
+        },
+        {
+         "id": "m2l1b06i8",
+         "nom": "Lac Kir",
+         "cat": "other",
+         "desc": "Le grand bol d'air à l'ouest de la ville, plages et baignade surveillée l'été.",
+         "lat": "47.3278",
+         "lon": "4.9989"
+        }
+       ],
+       "srcRefs": [
+        "s21",
+        "s19"
+       ]
+      },
+      {
+       "id": "m2l1b07",
+       "type": "minuteur",
+       "title": "90 secondes pour mémoriser",
+       "text": "Regarde la carte pendant 90 secondes. Ensuite, fais défiler jusqu'au tri sans remonter.",
+       "duration": 90,
+       "style": "neon",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_douce",
+       "ring": "once",
+       "ringMax": 60,
+       "tick": true,
+       "msgEnd": "Stop, on cache la carte et on trie.",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m2l1b08",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b09",
+       "type": "heading",
+       "text": "Près ou loin ?",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m2l1b10",
+       "type": "sortcat",
+       "prompt": "Classe chaque lieu : tu y vas à pied depuis le palais des ducs, ou tu prends plutôt le tram ou le vélo ?",
+       "shuffle": true,
+       "showFb": true,
+       "cats": [
+        {
+         "id": "m2l1b11i1",
+         "name": "Dans le centre, à pied",
+         "color": "#d9a521"
+        },
+        {
+         "id": "m2l1b11i2",
+         "name": "Plus loin, tram ou vélo",
+         "color": "#2f6b4f"
+        }
+       ],
+       "items": [
+        {
+         "id": "m2l1b11i3",
+         "text": "Les Halles",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i4",
+         "text": "La chouette",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i5",
+         "text": "Place Darcy",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i6",
+         "text": "Place de la Libération",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i7",
+         "text": "Lac Kir",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i8",
+         "text": "Campus universitaire",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i9",
+         "text": "Zénith",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l1b11i10",
+         "text": "Centre commercial de la Toison d'Or",
+         "cat": 1,
+         "img": ""
+        }
+       ]
+      },
+      {
+       "id": "m2l1b11",
+       "type": "reflect",
+       "prompt": "Où habites-tu, ou vas-tu habiter ? Situe ton adresse sur une carte et note le repère le plus proche parmi les huit, puis le temps qu'il te faudrait pour rejoindre les Halles.",
+       "placeholder": "Mon repère le plus proche, c'est…"
+      },
+      {
+       "id": "m2l1b12",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m2l1b13",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<p>La place de la Libération dessine une demi-lune face au palais des ducs et des États de Bourgogne. Elle a été aménagée à partir de la fin du XVIIe siècle pour mettre en scène le pouvoir royal. Elle s'est appelée place Royale, puis place d'Armes, avant de prendre son nom actuel en 1944, en souvenir de la libération de la ville.</p><p>Aujourd'hui, c'est le salon de Dijon : des terrasses, des jets d'eau où les enfants courent l'été, et l'hôtel de ville dans le palais. Si tu te perds, reviens ici, tout part de là.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Place_de_la_Lib%C3%A9ration_-_2.jpg?width=1600",
+       "alt": "La place de la Libération en fin d'après-midi, le palais des ducs sur la gauche, les façades en arc de cercle",
+       "imagePos": "right",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "",
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s26"
+       ]
+      },
+      {
+       "id": "m2l1b14",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "Trois repères suffisent pour ne jamais te perdre : la gare à l'ouest, le palais des ducs et la place de la Libération au centre, la place de la République au nord-est, là où les deux tramways se croisent."
+      }
+     ],
+     "duration": 12,
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "geometrie",
+       "title": "",
+       "text": "Tu sais où tu es.\nReste à savoir comment y aller.\nDeux lignes de tram, et c'est presque tout.",
+       "speed": 1,
+       "dur": 0,
+       "sound": "pensee",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m2l1s01",
+       "intro": "Mardi, 7 h 45, arrêt Foch Gare.\nUn tram arrive, puis un autre, dans l'autre sens.\nLes gens montent sans hésiter. Toi, tu lis le panneau trois fois.",
+       "introSpeed": 1,
+       "kicker": "Réflexion",
+       "title": "Et toi, à l'aise dans les transports d'une ville inconnue ?",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "pensee",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l1b40",
+        "type": "echelle",
+        "question": "Place le curseur là où tu te situes aujourd'hui.",
+        "bas": "Je panique",
+        "haut": "Je me débrouille partout",
+        "max": 10,
+        "depart": 5,
+        "labelPos": ""
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_panoramique_de_Dijon_13.jpg?width=800",
+     "transText": "Tes premiers repères"
+    },
+    {
+     "id": "m2l2",
+     "title": "Le tram, ton meilleur allié",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tramway_de_Dijon_DSC_0244.JPG?width=1600",
+       "alt": "Une rame du tramway de Dijon à l'arrêt devant la gare",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le tram, ton meilleur allié",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Pline, Wikimedia Commons"
+      },
+      {
+       "id": "m2l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b03",
+       "type": "text",
+       "html": "<p>Dijon a deux lignes de tram depuis 2012. Le T1 part de la gare Dijon-Ville et file vers l'est jusqu'à Quetigny Centre en passant par l'université et le CHU. Le T2 traverse la métropole du nord au sud, de Dijon Valmy à Chenôve Centre, en desservant le Zénith, la Toison d'Or et la Cité de la gastronomie.</p><p>Entre Foch Gare et République, les deux lignes partagent les mêmes arrêts : Darcy, Godrans Les Halles, République. C'est le tronc commun, le cœur du réseau. Les trams circulent de 5 h 30 environ jusqu'à 1 h du matin.</p>",
+       "srcRefs": [
+        "s5",
+        "s6"
+       ]
+      },
+      {
+       "id": "m2l2b04",
+       "type": "tabs",
+       "frame": true,
+       "items": [
+        {
+         "id": "m2l2b04i1",
+         "title": "T1, vers l'est",
+         "body": "17 arrêts entre Dijon Gare et Quetigny Centre. C'est la ligne des étudiants, avec les arrêts Erasme et Université, et celle du CHU.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tramway_de_Dijon_-_Station_Gare_(T1).JPG?width=1200",
+         "alt": "Une rame du T1 à la station Foch Gare"
+        },
+        {
+         "id": "m2l2b04i2",
+         "title": "T2, du nord au sud",
+         "body": "21 arrêts entre Dijon Valmy et Chenôve Centre. Au nord, le Zénith et la Toison d'Or. Au sud, l'arrêt Monge Cité de la gastronomie.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Auditorium_%26_Tramway_de_Dijon.JPG?width=1200",
+         "alt": "Une rame du tramway de Dijon passe devant l'Auditorium"
+        },
+        {
+         "id": "m2l2b04i3",
+         "title": "Bus et vélos",
+         "body": "Les lignes de bus Lianes passent toutes les 6 à 10 minutes aux heures de pointe en semaine. Pour pédaler, DiviaVélodi propose des vélos en libre-service, avec un abonnement annuel à 30 €.",
+         "img": "",
+         "alt": ""
+        }
+       ],
+       "srcRefs": [
+        "s6",
+        "s27",
+        "s28"
+       ]
+      },
+      {
+       "id": "m2l2b05",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b06",
+       "type": "heading",
+       "text": "Mission tram",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m2l2b07",
+       "type": "html",
+       "code": "<div class=\"dtr\" id=\"dtr-root\" lang=\"fr\">\n<style>\n.dtr{--dtr-p:#5b2a4e;--dtr-a:#8a5a00;--dtr-t1:#5b2a4e;--dtr-t2:#2f6b4f;--dtr-bg:#faf6ee;--dtr-tx:#1f1a17;--dtr-line:#d9cfbd;font-family:inherit;color:var(--dtr-tx);background:#fff;border:1px solid var(--dtr-line);border-radius:16px;padding:18px;max-width:100%;box-sizing:border-box}\n.dtr *{box-sizing:border-box}\n.dtr-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px}\n.dtr-h{font-size:1.2rem;margin:0;color:var(--dtr-p)}\n.dtr-lang{display:flex;gap:4px}\n.dtr button,.dtr select{font:inherit;font-size:1rem;border-radius:10px;cursor:pointer}\n.dtr-lang button{border:1px solid var(--dtr-line);background:#fff;color:var(--dtr-tx);padding:4px 10px}\n.dtr-lang button[aria-pressed=\"true\"]{background:var(--dtr-p);color:#fff;border-color:var(--dtr-p)}\n.dtr-instr{background:var(--dtr-bg);border-radius:10px;padding:10px 12px;margin:0 0 12px;font-size:.95rem}\n.dtr-lines{display:grid;gap:10px;margin-bottom:14px}\n.dtr-ln{border-left:6px solid;padding:6px 10px;border-radius:8px;background:var(--dtr-bg)}\n.dtr-ln b{display:block;margin-bottom:4px}\n.dtr-stops{display:flex;flex-wrap:wrap;gap:4px;font-size:.8rem;list-style:none;margin:0;padding:0}\n.dtr-stops li{background:#fff;border:1px solid var(--dtr-line);border-radius:999px;padding:2px 8px}\n.dtr-stops li.dtr-hub{font-weight:700}\n.dtr-card{border:2px solid var(--dtr-p);border-radius:14px;padding:14px}\n.dtr-mnum{font-size:.85rem;color:#5c4a40;margin:0 0 4px}\n.dtr-mtx{font-size:1.05rem;margin:0 0 12px}\n.dtr-step{margin:10px 0}\n.dtr-step>p{margin:0 0 6px;font-weight:600}\n.dtr-opts{display:flex;flex-wrap:wrap;gap:6px}\n.dtr-opts button{border:2px solid var(--dtr-p);background:#fff;color:var(--dtr-p);padding:8px 14px;min-height:44px}\n.dtr-opts button[aria-pressed=\"true\"]{background:var(--dtr-p);color:#fff}\n.dtr select{border:2px solid var(--dtr-p);padding:8px;min-height:44px;max-width:100%;background:#fff;color:var(--dtr-tx)}\n.dtr-go{background:var(--dtr-p);color:#fff;border:0;padding:10px 18px;min-height:44px;margin-top:10px}\n.dtr-go[disabled]{opacity:.45;cursor:not-allowed}\n.dtr button:focus-visible,.dtr select:focus-visible{outline:3px solid var(--dtr-a);outline-offset:2px}\n.dtr-fb{margin-top:12px;padding:10px 12px;border-radius:10px;min-height:1em}\n.dtr-fb.ok{background:#e4f2ea;border:1px solid #2f6b4f}\n.dtr-fb.no{background:#f8e5e0;border:1px solid #a33a22}\n.dtr-score{font-weight:700;margin-top:10px}\n.dtr-note{font-size:.8rem;color:#5c4a40;margin-top:10px}\n@media (max-width:420px){.dtr{padding:12px}.dtr-opts button{flex:1 1 100%}}\n</style>\n<div class=\"dtr-top\"><h3 class=\"dtr-h\" id=\"dtr-title\"></h3>\n<div class=\"dtr-lang\" role=\"group\" aria-label=\"Langue / Language\"><button type=\"button\" data-dtr-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-dtr-l=\"en\" aria-pressed=\"false\">EN</button></div></div>\n<p class=\"dtr-instr\" id=\"dtr-instr\"></p>\n<div class=\"dtr-lines\" id=\"dtr-lines\"></div>\n<div class=\"dtr-card\" id=\"dtr-card\" aria-labelledby=\"dtr-mnum\"></div>\n<p class=\"dtr-score\" id=\"dtr-score\" aria-live=\"polite\"></p>\n<p class=\"dtr-note\" id=\"dtr-note\"></p>\n<script>\n(function(){\nvar R=document.getElementById('dtr-root');if(!R||R.__dtr)return;R.__dtr=1;\nvar T1=['Dijon Gare','Foch Gare','Darcy','Godrans Les Halles','République','Auditorium','Poincaré','Grésilles','Parc des Sports','CHU Hôpitaux','Erasme','Université','Mazen-Sully','Piscine Olympique','Cap Vert','Grand Marché','Quetigny Centre'];\nvar T2=['Dijon Valmy','Giroud','Pôle Santé','Zénith',\"Toison d'Or\",'Europe Simone Veil','Nation','Junot','Drapeau','République','Godrans Les Halles','Darcy','Foch Gare','Monge Cité de la gastronomie','1er Mai','Jaurès','Bourroches','Carraz','Valendons','Le Mail','Chenôve Centre'];\nvar L={T1:T1,T2:T2},HUB=['Foch Gare','Darcy','Godrans Les Halles','République'];\nvar M=[\n{f:'Dijon Gare',d:['Erasme','Université'],fr:'Tu sors du TGV avec ta valise. Ton rendez-vous est sur le campus universitaire.',en:'You step off the high-speed train with your suitcase. Your appointment is on the university campus.'},\n{f:'Foch Gare',d:['Monge Cité de la gastronomie'],fr:\"Tu es à l'arrêt Foch Gare. Ce soir, atelier cuisine à la Cité de la gastronomie.\",en:'You are at the Foch Gare stop. Tonight you have a cooking workshop at the Cité de la gastronomie.'},\n{f:'Godrans Les Halles',d:[\"Toison d'Or\"],fr:'Tu sors des Halles, un sac de légumes à la main. Il te manque un chargeur : direction le centre commercial de la Toison d\\'Or.',en:'You leave the covered market with a bag of vegetables. You need a phone charger: off to the Toison d\\'Or shopping centre.'},\n{f:'Darcy',d:['CHU Hôpitaux'],fr:'Rendez-vous médical au CHU. Tu pars de la place Darcy.',en:'Medical appointment at the university hospital (CHU). You leave from place Darcy.'},\n{f:'République',d:['Chenôve Centre'],fr:'Un collègue t\\'invite à dîner à Chenôve. Tu attends place de la République.',en:'A colleague invites you to dinner in Chenôve. You are waiting at place de la République.'},\n{f:'Foch Gare',d:['Zénith'],fr:'Concert ce soir au Zénith. Tu pars de Foch Gare.',en:'Concert tonight at the Zénith. You leave from Foch Gare.'}];\nvar TX={\nfr:{title:'Mission tram',instr:\"Pour chaque mission : choisis la ligne, puis la direction (le terminus affiché sur le tram), puis l'arrêt où tu descends. Valide. Tout se fait au clavier avec Tab, Entrée et les flèches dans la liste.\",m:'Mission',of:'sur',line:'Quelle ligne prends-tu ?',dir:'Dans quelle direction ?',stop:'Où descends-tu ?',choose:'Choisis un arrêt',check:'Valider ma réponse',next:'Mission suivante',okA:'Bien joué. ',noLine:\"Cet arrêt de départ ou d'arrivée n'est pas sur cette ligne. Regarde à nouveau les deux lignes ci-dessus.\",noDir:'Bonne ligne, mais tu pars dans le mauvais sens. La direction, c\\'est le terminus situé après ton arrêt de destination.',noStop:'Bonne ligne, bon sens, mais ce n\\'est pas le bon arrêt pour cette mission.',ok:'Ligne {l}, direction {t}, descente à {s}.',score:'Missions réussies : {n} sur {t}',fin:'Dernière question, et elle compte : tu changes du T1 au T2 à République. Tu avais validé en montant dans le T1 il y a quinze minutes. Que fais-tu ?',q1:'Je valide à nouveau en montant dans le T2',q2:'Je ne valide pas, mon heure de trajet n\\'est pas finie',q3:'Je rachète un ticket au distributeur',fq1:'Exact. Chez Divia, on valide à chaque montée, correspondance comprise. Le voyage d\\'une heure inclut les correspondances, donc cette validation ne te coûte rien de plus.',fq2:'Raté. Même dans l\\'heure, il faut valider à chaque montée. Un contrôle sans validation peut te coûter une amende.',fq3:'Inutile. Ton voyage d\\'une heure inclut la correspondance. Il suffit de valider à nouveau ton titre en montant.',end:'Parcours terminé. Tu sais lire le tram dijonnais. Tu peux recommencer pour t\\'entraîner.',again:'Recommencer',note:\"Couleurs choisies pour l'application, pas celles du réseau. Arrêts relevés en décembre 2026, à vérifier sur divia.fr avant un vrai trajet.\",lt1:'T1 : Dijon Gare et Quetigny Centre',lt2:'T2 : Dijon Valmy et Chenôve Centre',dirto:'vers '},\nen:{title:'Tram mission',instr:'For each mission, choose the line, then the direction (the terminus shown on the tram), then the stop where you get off. Submit. Everything works with the keyboard: Tab, Enter and the arrow keys in the list.',m:'Mission',of:'of',line:'Which line do you take?',dir:'Which direction?',stop:'Where do you get off?',choose:'Choose a stop',check:'Check my answer',next:'Next mission',okA:'Well done. ',noLine:'Your departure or arrival stop is not on this line. Look at the two lines above again.',noDir:'Right line, wrong way. The direction is the terminus beyond your destination stop.',noStop:'Right line, right way, but not the right stop for this mission.',ok:'Line {l}, towards {t}, get off at {s}.',score:'Missions completed: {n} of {t}',fin:'Last question, and it matters: you change from T1 to T2 at République. You tapped in when boarding T1 fifteen minutes ago. What do you do?',q1:'I tap in again when boarding T2',q2:'I do not tap in, my one-hour trip is not over',q3:'I buy a new ticket at the machine',fq1:'Correct. On the Divia network you tap in every time you board, transfers included. The one-hour trip includes transfers, so this costs you nothing extra.',fq2:'Not quite. Even within the hour you must tap in each time you board. An inspection without validation can mean a fine.',fq3:'No need. Your one-hour trip includes the transfer. Just tap your ticket again when boarding.',end:'All done. You can read the Dijon tram network. Play again to practise.',again:'Play again',note:'Colours chosen for this app, not the official network colours. Stops checked in December 2026, confirm on divia.fr before a real trip.',lt1:'T1: Dijon Gare and Quetigny Centre',lt2:'T2: Dijon Valmy and Chenôve Centre',dirto:'towards '}};\nvar lang='fr',i=0,sc=0,st={},done=false,fin=false;\nfunction t(k){return TX[lang][k];}\nfunction $(id){return document.getElementById(id);}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction lines(){var h='';[['T1',T1,'--dtr-t1','lt1'],['T2',T2,'--dtr-t2','lt2']].forEach(function(x){h+='<div class=\"dtr-ln\" style=\"border-color:var('+x[2]+')\"><b>'+esc(t(x[3]))+'</b><ul class=\"dtr-stops\">'+x[1].map(function(s){return '<li'+(HUB.indexOf(s)>-1?' class=\"dtr-hub\"':'')+'>'+esc(s)+'</li>';}).join('')+'</ul></div>';});$('dtr-lines').innerHTML=h;}\nfunction btns(name,vals,cur,lab){return '<div class=\"dtr-opts\" role=\"group\" aria-label=\"'+esc(lab)+'\">'+vals.map(function(v){return '<button type=\"button\" data-dtr-'+name+'=\"'+esc(v[0])+'\" aria-pressed=\"'+(cur===v[0])+'\">'+esc(v[1])+'</button>';}).join('')+'</div>';}\nfunction render(){\n$('dtr-title').textContent=t('title');$('dtr-instr').textContent=t('instr');$('dtr-note').textContent=t('note');lines();\nvar c=$('dtr-card'),h='';\nif(done){h='<p class=\"dtr-mtx\" tabindex=\"-1\" id=\"dtr-mnum\">'+esc(t('end'))+'</p><button type=\"button\" class=\"dtr-go\" data-dtr-again=\"1\">'+esc(t('again'))+'</button>';c.innerHTML=h;score();return;}\nif(fin){h='<p class=\"dtr-mnum\" id=\"dtr-mnum\">'+esc(t('m'))+' 7 '+esc(t('of'))+' 7</p><p class=\"dtr-mtx\">'+esc(t('fin'))+'</p>'+btns('q',[['q1',t('q1')],['q2',t('q2')],['q3',t('q3')]],st.q,t('fin'))+'<div class=\"dtr-fb'+(st.fbc?' '+st.fbc:'')+'\" role=\"status\">'+esc(fbt())+'</div>'+(st.q?'<button type=\"button\" class=\"dtr-go\" data-dtr-end=\"1\">'+esc(t('next'))+'</button>':'');c.innerHTML=h;score();return;}\nvar m=M[i];\nh+='<p class=\"dtr-mnum\" id=\"dtr-mnum\">'+esc(t('m'))+' '+(i+1)+' '+esc(t('of'))+' 7</p><p class=\"dtr-mtx\">'+esc(m[lang])+'</p>';\nh+='<div class=\"dtr-step\"><p>1. '+esc(t('line'))+'</p>'+btns('line',[['T1','T1'],['T2','T2']],st.line,t('line'))+'</div>';\nif(st.line){var s=L[st.line];h+='<div class=\"dtr-step\"><p>2. '+esc(t('dir'))+'</p>'+btns('dir',[[s[0],t('dirto')+s[0]],[s[s.length-1],t('dirto')+s[s.length-1]]],st.dir,t('dir'))+'</div>';}\nif(st.dir){h+='<div class=\"dtr-step\"><label for=\"dtr-sel\"><p>3. '+esc(t('stop'))+'</p></label><select id=\"dtr-sel\"><option value=\"\">'+esc(t('choose'))+'</option>'+L[st.line].map(function(x){return '<option'+(st.stop===x?' selected':'')+'>'+esc(x)+'</option>';}).join('')+'</select></div>';}\nh+='<button type=\"button\" class=\"dtr-go\" data-dtr-check=\"1\"'+(st.dir&&st.stop&&!st.ok?'':' disabled')+'>'+esc(t('check'))+'</button>';\nh+='<div class=\"dtr-fb'+(st.fbc?' '+st.fbc:'')+'\" role=\"status\" aria-live=\"polite\">'+esc(fbt())+'</div>';\nif(st.ok)h+='<button type=\"button\" class=\"dtr-go\" data-dtr-next=\"1\">'+esc(t('next'))+'</button>';\nc.innerHTML=h;score();}\nfunction score(){$('dtr-score').textContent=t('score').replace('{n}',sc).replace('{t}',7);}\nfunction fbt(){if(!st.fbk)return '';if(st.fbk==='ok')return t('okA')+t('ok').replace('{l}',st.line).replace('{t}',st.term).replace('{s}',st.stop);return t(st.fbk);}\nfunction check(){var m=M[i],s=L[st.line],a=s.indexOf(m.f),b=-1;m.d.forEach(function(d){if(b<0&&s.indexOf(d)>-1)b=s.indexOf(d);});\nif(a<0||b<0){st.fbk='noLine';st.fbc='no';return;}\nvar term=b>a?s[s.length-1]:s[0];if(st.dir!==term){st.fbk='noDir';st.fbc='no';return;}\nif(m.d.indexOf(st.stop)<0){st.fbk='noStop';st.fbc='no';return;}\nst.ok=true;st.fbc='ok';st.fbk='ok';st.term=term;sc++;}\nfunction focusSel(sel){var e=R.querySelector(sel);if(e)e.focus();}\nR.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!R.contains(b))return;\nif(b.dataset.dtrL){lang=b.dataset.dtrL;R.setAttribute('lang',lang);R.querySelectorAll('[data-dtr-l]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.dtrL===lang);});render();return;}\nif(b.dataset.dtrLine!==undefined&&!st.ok){st={line:b.dataset.dtrLine};render();focusSel('[data-dtr-line=\"'+st.line+'\"]');return;}\nif(b.dataset.dtrDir!==undefined&&!st.ok){st.dir=b.dataset.dtrDir;st.stop='';st.fbk='';st.fbc='';render();focusSel('#dtr-sel');return;}\nif(b.dataset.dtrCheck){check();render();focusSel(st.ok?'[data-dtr-next]':'.dtr-fb');return;}\nif(b.dataset.dtrNext){i++;st={};if(i>=M.length){fin=true;}render();focusSel('#dtr-mnum');return;}\nif(b.dataset.dtrQ!==undefined&&!st.q){st.q=b.dataset.dtrQ;if(st.q==='q1'){sc++;st.fbc='ok';}else st.fbc='no';st.fbk='f'+st.q;render();focusSel('[data-dtr-end]');return;}\nif(b.dataset.dtrEnd){done=true;render();focusSel('#dtr-mnum');return;}\nif(b.dataset.dtrAgain){i=0;sc=0;st={};done=false;fin=false;render();focusSel('[data-dtr-line]');}\n});\nR.addEventListener('change',function(e){if(e.target.id==='dtr-sel'){st.stop=e.target.value;st.fbk='';st.fbc='';render();focusSel('#dtr-sel');}});\nrender();\n})();\n</script>\n</div>"
+      },
+      {
+       "id": "m2l2b08",
+       "type": "dodont",
+       "titreOui": "Dans le tram, je fais",
+       "titreNon": "J'évite",
+       "oui": [
+        {
+         "id": "m2l2b10i1",
+         "texte": "Je valide à chaque montée, même en correspondance."
+        },
+        {
+         "id": "m2l2b10i2",
+         "texte": "Sans titre, je présente ma carte bancaire sans contact au valideur et j'attends « VOYAGE VALIDÉ »."
+        },
+        {
+         "id": "m2l2b10i3",
+         "texte": "Je lis le terminus sur la rame : c'est lui qui indique la direction."
+        }
+       ],
+       "non": [
+        {
+         "id": "m2l2b10i4",
+         "texte": "Monter sans valider parce que j'ai validé vingt minutes plus tôt dans l'autre ligne."
+        },
+        {
+         "id": "m2l2b10i5",
+         "texte": "Insister avec une carte qui affiche « VOYAGE REFUSÉ ». Il faut prendre un autre titre."
+        }
+       ],
+       "srcRefs": [
+        "s4"
+       ]
+      },
+      {
+       "id": "m2l2b09",
+       "type": "qcm",
+       "question": "Tu montes dans le T1 à la gare avec ta carte bancaire sans contact. Quinze minutes plus tard, tu passes dans le T2 à République. Que fais-tu ?",
+       "options": [
+        {
+         "id": "m2l2b11i1",
+         "text": "Je présente à nouveau ma carte en montant dans le T2",
+         "correct": true,
+         "fb": "Exact. Divia demande de valider à chaque montée, correspondance comprise. Le voyage d'une heure inclut les correspondances."
+        },
+        {
+         "id": "m2l2b11i2",
+         "text": "Rien, j'ai payé il y a moins d'une heure",
+         "correct": false,
+         "fb": "Le voyage dure bien une heure, mais il faut tout de même valider à chaque montée. Sans validation, un contrôle peut te coûter une amende."
+        },
+        {
+         "id": "m2l2b11i3",
+         "text": "J'achète un nouveau ticket au distributeur",
+         "correct": false,
+         "fb": "Inutile. La correspondance est comprise dans le voyage d'une heure. Il suffit de valider en montant."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Relis la ligne « Dans le tram, je fais ».",
+       "points": 10,
+       "srcRefs": [
+        "s4"
+       ]
+      },
+      {
+       "id": "m2l2b10",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m2l2b11",
+       "type": "etapes",
+       "titre": "Ton premier trajet, pas à pas",
+       "etapes": [
+        {
+         "id": "m2l2b13i1",
+         "texte": "Repère ta ligne et ton terminus",
+         "detail": "Quetigny Centre ou Dijon Gare pour le T1, Dijon Valmy ou Chenôve Centre pour le T2."
+        },
+        {
+         "id": "m2l2b13i2",
+         "texte": "Prépare ton titre",
+         "detail": "Carte DiviaMobilités, ticket rechargeable ou carte bancaire sans contact."
+        },
+        {
+         "id": "m2l2b13i3",
+         "texte": "Valide en montant",
+         "detail": "À chaque montée. L'écran doit afficher « VOYAGE VALIDÉ »."
+        },
+        {
+         "id": "m2l2b13i4",
+         "texte": "Suis les arrêts sur l'écran de la rame",
+         "detail": "Le nom de l'arrêt suivant s'affiche et s'annonce."
+        },
+        {
+         "id": "m2l2b13i5",
+         "texte": "Descends et repère ta sortie",
+         "detail": ""
+        }
+       ]
+      },
+      {
+       "id": "m2l2b12",
+       "type": "note",
+       "title": "Le bon réflexe",
+       "text": "Les horaires théoriques de toutes les lignes Divia sont publiés en données ouvertes. Ton application d'itinéraire habituelle les connaît sans doute déjà.",
+       "tone": "tip",
+       "bg": "",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m2l2b13",
+       "type": "reflect",
+       "prompt": "Quel trajet feras-tu le plus souvent cette semaine ? Écris-le : arrêt de départ, ligne, direction, arrêt d'arrivée.",
+       "placeholder": "Par exemple : Darcy, T1, direction Quetigny Centre, descente à Erasme"
+      }
+     ],
+     "duration": 13,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tramway_de_Dijon_-_Station_Gare_(T1).JPG?width=800",
+     "transText": "Deux lignes, et tu vas partout"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Le cœur historique",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_La_chouette_-_PA00112267_-_001.jpg?width=800",
+   "lessons": [
+    {
+     "id": "m3l1",
+     "title": "Sur la piste de la chouette",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_rue_de_la_Chouette.jpg?width=1600",
+       "alt": "La rue de la Chouette, pavée, longée par l'église Notre-Dame",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Sur la piste de la chouette",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons"
+      },
+      {
+       "id": "m3l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b03",
+       "type": "text",
+       "html": "<p>« Ne cherche pas la chouette en l'air, regarde tes pieds », lance Margot. Dans les rues du centre, de petites plaques triangulaires en bronze ornées d'une chouette sont scellées dans le sol. Elles balisent le Parcours de la Chouette : 22 étapes, environ trois kilomètres, une heure de marche tranquille.</p><p>Le parcours passe par les hôtels particuliers de la rue des Forges, l'église Notre-Dame et son Jacquemart, la rue Verrerie et ses maisons à pans de bois, puis le palais des ducs. Depuis 2011, trois boucles supplémentaires ajoutent quinze étapes. Le guide du parcours se trouve à l'office de tourisme.</p>",
+       "srcRefs": [
+        "s7"
+       ]
+      },
+      {
+       "id": "m3l1b04",
+       "type": "zoomout",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_La_chouette_-_PA00112267_-_001.jpg?width=1400",
+       "alt": "Gros plan sur la petite sculpture de la chouette, usée et polie par les mains, dans la pierre de l'église Notre-Dame",
+       "height": 380,
+       "x": 50,
+       "y": 45,
+       "zoom": 4,
+       "hint": "Dézoome doucement. Que cache ce bout de pierre lisse ?",
+       "caption": "La chouette, sculptée dans un contrefort de l'église Notre-Dame, rue de la Chouette.",
+       "credit": "Photo : Thesupermat, Wikimedia Commons"
+      },
+      {
+       "id": "m3l1b05",
+       "type": "cols",
+       "mode": "image-left",
+       "right": "<p>La tradition veut qu'on la caresse de la main gauche, la main du cœur, en faisant un vœu. Des générations de Dijonnais l'ont fait, au point que la pierre en est devenue lisse comme du savon.</p><p>Elle est nichée dans un contrefort de l'église Notre-Dame, bâtie entre 1230 et 1250, et la rue qui la longe porte son nom. Sa réputation de porte-bonheur viendrait d'une histoire de fantômes du XVIIe siècle. Personne ne sait vraiment d'où vient l'habitude.</p>",
+       "left": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chouette_Dijon.JPG?width=1200",
+       "alt": "La chouette de Notre-Dame vue de près, pierre claire et usée",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 40,
+       "imgShape": "",
+       "imgAnim": "",
+       "credit": "Photo : Bouette, Wikimedia Commons",
+       "srcRefs": [
+        "s8"
+       ]
+      },
+      {
+       "id": "m3l1b06",
+       "type": "reveler",
+       "items": [
+        {
+         "id": "m3l1b06i1",
+         "avant": "C'est une chouette.",
+         "apres": "Pour un ornithologue, c'est un hibou : on devine encore une aigrette, protégée dans un renfoncement. Personne ne songe pour autant à rebaptiser la rue de la Chouette."
+        },
+        {
+         "id": "m3l1b06i2",
+         "avant": "On la caresse avec la main droite.",
+         "apres": "Avec la main gauche, celle du cœur. C'est la règle de base pour que le vœu marche."
+        },
+        {
+         "id": "m3l1b06i3",
+         "avant": "Notre-Dame est la cathédrale de Dijon.",
+         "apres": "La cathédrale, c'est Saint-Bénigne, reconnaissable à sa flèche de 93 mètres. Notre-Dame est une église paroissiale, célèbre pour sa chouette et son Jacquemart."
+        }
+       ],
+       "srcRefs": [
+        "s9",
+        "s8",
+        "s7"
+       ]
+      },
+      {
+       "id": "m3l1b07",
+       "type": "tabs",
+       "frame": true,
+       "items": [
+        {
+         "id": "m3l1b07i1",
+         "title": "Le Jacquemart",
+         "body": "L'horloge à automate posée en 1383 sur la façade de Notre-Dame. Les personnages frappent les heures depuis plus de six siècles.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Notre-Dame_-_Jacquemard.jpg?width=1000",
+         "alt": "L'horloge du Jacquemart et ses automates au sommet de l'église Notre-Dame"
+        },
+        {
+         "id": "m3l1b07i2",
+         "title": "La façade",
+         "body": "Des rangées de fausses gargouilles et de fines colonnettes. Viollet-le-Duc voyait dans cette église un chef-d'œuvre de raison.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Eglise_Notre-Dame_118.jpg?width=1200",
+         "alt": "La façade de l'église Notre-Dame et ses rangées de gargouilles sculptées"
+        },
+        {
+         "id": "m3l1b07i3",
+         "title": "La rue Verrerie",
+         "body": "À deux pas, des maisons à pans de bois, dont certaines datent du XVe siècle. Le quartier des antiquaires.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue_Verrerie_Dijon_010.JPG?width=1000",
+         "alt": "Maisons à pans de bois colorées dans la rue Verrerie"
+        }
+       ],
+       "srcRefs": [
+        "s30",
+        "s7"
+       ]
+      },
+      {
+       "id": "m3l1b08",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b09",
+       "type": "heading",
+       "text": "Le carnet secret de Margot",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m3l1b10",
+       "type": "password",
+       "mode": "lock",
+       "lockStyle": "laiton",
+       "wheels": [
+        {
+         "k": "chiffres",
+         "v": "2"
+        },
+        {
+         "k": "chiffres",
+         "v": "2"
+        },
+        {
+         "k": "lettres",
+         "v": "G"
+        }
+       ],
+       "autoOpen": false,
+       "prompt": "Margot a glissé son carnet de bonnes adresses dans un coffret. Pour l'ouvrir, il te faut deux indices cachés plus haut dans cette leçon : le nombre d'étapes du Parcours de la Chouette, puis la première lettre de la main qui caresse la chouette.",
+       "label": "Ouvrir le coffret",
+       "hint": "Deux chiffres, puis une lettre.",
+       "success": "Le cadenas s'ouvre.",
+       "error": "Combinaison incorrecte. Relis le début de la leçon.",
+       "align": "center",
+       "gate": true,
+       "onOk": "popup",
+       "okTitle": "Le carnet de Margot, page 1",
+       "okText": "« Viens rue de la Chouette tôt le matin, avant les groupes. Tu auras la chouette pour toi seul, et la lumière est belle sur la pierre. »",
+       "okImg": "",
+       "okAlt": "",
+       "okLabel": "Relire le carnet",
+       "pass": "2-2-G"
+      },
+      {
+       "id": "m3l1b11",
+       "type": "bingo",
+       "title": "Le défi de la chouette",
+       "text": "Valide quatre cases pour décrocher le bingo. Les cases avec un lieu marchent sur place avec ton téléphone, les autres se font de partout.",
+       "style": "carte",
+       "cols": 3,
+       "goal": "count",
+       "goalN": 4,
+       "celebrate": true,
+       "gate": false,
+       "winTitle": "Bingo, la chouette t'a adopté",
+       "winText": "Tu connais déjà mieux le centre que bien des visiteurs.",
+       "cells": [
+        {
+         "id": "m3l1b11c1",
+         "label": "Caresser la chouette",
+         "emoji": "🦉",
+         "color": "",
+         "check": "gps",
+         "lat": 47.3228,
+         "lng": 5.0416,
+         "radius": 60,
+         "place": "Rue de la Chouette, flanc nord de Notre-Dame",
+         "showMap": true,
+         "showDist": true,
+         "showDir": false,
+         "desc": "Main gauche, et un vœu."
+        },
+        {
+         "id": "m3l1b11c2",
+         "label": "Faire le vœu depuis chez moi",
+         "emoji": "💭",
+         "color": "",
+         "check": "tap",
+         "desc": "Pas encore sur place ? Ferme les yeux, lève la main gauche, et formule ton vœu."
+        },
+        {
+         "id": "m3l1b11c3",
+         "label": "Photographier une plaque du parcours",
+         "emoji": "📸",
+         "color": "",
+         "check": "photo",
+         "desc": "Une plaque triangulaire en bronze, scellée dans le trottoir."
+        },
+        {
+         "id": "m3l1b11c4",
+         "label": "Quiz express",
+         "emoji": "✋",
+         "color": "",
+         "check": "choice",
+         "q": "De quelle main caresse-t-on la chouette ?",
+         "opts": [
+          {
+           "t": "La gauche",
+           "ok": true
+          },
+          {
+           "t": "La droite",
+           "ok": false
+          }
+         ],
+         "fbNo": "Non, c'est la main du cœur."
+        },
+        {
+         "id": "m3l1b11c5",
+         "label": "Se poser place de la Libération",
+         "emoji": "⛲",
+         "color": "",
+         "check": "gps",
+         "lat": 47.3213,
+         "lng": 5.0413,
+         "radius": 80,
+         "place": "Place de la Libération",
+         "showMap": true,
+         "showDist": true,
+         "showDir": false
+        },
+        {
+         "id": "m3l1b11c6",
+         "label": "Combien de marches ?",
+         "emoji": "🗼",
+         "color": "",
+         "check": "answer",
+         "q": "Combien de marches pour monter en haut de la tour Philippe le Bon ?",
+         "answers": "316|trois cent seize",
+         "hint": "Plus de trois cents. La réponse est dans la leçon suivante.",
+         "fbNo": "Pas tout à fait. Jette un œil à la leçon sur le palais des ducs."
+        },
+        {
+         "id": "m3l1b11c7",
+         "label": "Passer sous la halle du marché",
+         "emoji": "🧺",
+         "color": "",
+         "check": "gps",
+         "lat": 47.3237,
+         "lng": 5.0399,
+         "radius": 80,
+         "place": "Les Halles, rue Bannelier",
+         "showMap": true,
+         "showDist": true,
+         "showDir": false
+        },
+        {
+         "id": "m3l1b11c8",
+         "label": "Écrire ton vœu",
+         "emoji": "✍️",
+         "color": "",
+         "check": "text",
+         "q": "Ton vœu, rien que pour toi et la chouette",
+         "minChars": 10
+        },
+        {
+         "id": "m3l1b11c9",
+         "label": "Repérer un toit coloré",
+         "emoji": "🎨",
+         "color": "",
+         "check": "tap",
+         "desc": "Jaune, vert, rouge, noir : les tuiles vernissées. Tu en verras juste après cette leçon."
+        }
+       ]
+      },
+      {
+       "id": "m3l1b12",
+       "type": "reflect",
+       "prompt": "Raconte la chouette en trois phrases, comme à un ami qui débarque ce week-end : où elle est, quel geste faire, et le détail qui l'étonnera.",
+       "placeholder": "La chouette, c'est…"
+      },
+      {
+       "id": "m3l1b13",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      }
+     ],
+     "duration": 15,
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "papier",
+       "title": "",
+       "text": "Lève les yeux.\nLes toits de Dijon ont des couleurs.",
+       "speed": 1,
+       "dur": 0,
+       "sound": "emerveillement",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m3l1s01",
+       "intro": "Tu sors de la rue Verrerie.\nUn rayon de soleil frappe un toit.\nIl brille comme une mosaïque.",
+       "introSpeed": 1,
+       "kicker": "Regarde",
+       "title": "Les tuiles vernissées",
+       "text": "Des tuiles émaillées de jaune, de vert, de rouge et de noir, posées en losanges et en chevrons. C'est la signature des grands toits bourguignons.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "wide",
+       "card": false,
+       "anim": "rise",
+       "sound": "emerveillement",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m3l1b40",
+        "type": "gallery",
+        "cols": 3,
+        "items": [
+         {
+          "id": "m3l1b40i1",
+          "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon-tuiles-verniss%C3%A9es.jpg?width=1000",
+          "alt": "Toit de tuiles vernissées à motifs géométriques jaunes, verts et rouges",
+          "caption": "Un toit du centre historique"
+         },
+         {
+          "id": "m3l1b40i2",
+          "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon-StBenigne-toit.jpg?width=1000",
+          "alt": "La toiture colorée de la cathédrale Saint-Bénigne",
+          "caption": "La cathédrale Saint-Bénigne"
+         },
+         {
+          "id": "m3l1b40i3",
+          "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Toits_Saint-Michel.JPG?width=1000",
+          "alt": "Les toits de l'église Saint-Michel avec, au loin, la flèche de Notre-Dame",
+          "caption": "Vers Saint-Michel et Notre-Dame"
+         }
+        ]
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_rue_de_la_Chouette.jpg?width=800",
+     "transText": "Main gauche, et un vœu"
+    },
+    {
+     "id": "m3l2",
+     "title": "Au palais des ducs",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_ducs_de_Bourgogne_Dijon.jpg?width=1600",
+       "alt": "Le palais des ducs et des États de Bourgogne vu depuis la place de la Libération",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Au palais des ducs",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : François de Dijon, Wikimedia Commons"
+      },
+      {
+       "id": "m3l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l2b03",
+       "type": "text",
+       "html": "<p>Au XIVe et au XVe siècle, les ducs de Bourgogne, de la famille des Valois, gouvernent un territoire qui va de Dijon jusqu'aux Flandres. Leur palais est ici. Aujourd'hui, il abrite l'hôtel de ville et le musée des Beaux-Arts, l'un des plus anciens de France.</p><p>Au-dessus des toits se dresse la tour Philippe le Bon, haute de 46 mètres, construite entre 1450 et 1460. On y monte par 316 marches, en visite commentée de 45 minutes, à réserver à l'office de tourisme, 11 rue des Forges. Pas d'ascenseur, donc pas d'accès en fauteuil.</p>",
+       "srcRefs": [
+        "s10",
+        "s31"
+       ]
+      },
+      {
+       "id": "m3l2b04",
+       "type": "timeline",
+       "align": "center",
+       "items": [
+        {
+         "id": "m3l2b04i1",
+         "date": "1363",
+         "title": "Philippe le Hardi devient duc",
+         "body": "Premier des quatre grands ducs Valois de Bourgogne.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i2",
+         "date": "1404",
+         "title": "Jean sans Peur lui succède",
+         "body": "Son tombeau rejoindra celui de son père au musée.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i3",
+         "date": "1419",
+         "title": "Philippe le Bon",
+         "body": "Il fait élever la tour qui porte son nom, entre 1450 et 1460.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i4",
+         "date": "1477",
+         "title": "Mort de Charles le Téméraire",
+         "body": "Le dernier duc meurt devant Nancy, la Bourgogne revient au roi de France.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i5",
+         "date": "Fin XVIIe",
+         "title": "Une place royale",
+         "body": "Le palais se transforme, la place en demi-cercle est dessinée en face.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i6",
+         "date": "1787",
+         "title": "Naissance du musée",
+         "body": "Les États de Bourgogne créent le musée des Beaux-Arts.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l2b04i7",
+         "date": "2019",
+         "title": "Le musée rouvre",
+         "body": "Après plus de dix ans de travaux, un parcours sur vingt siècles d'art.",
+         "img": "",
+         "alt": ""
+        }
+       ],
+       "srcRefs": [
+        "s32",
+        "s26"
+       ]
+      },
+      {
+       "id": "m3l2b05",
+       "type": "cles",
+       "chiffres": [
+        {
+         "id": "m3l2b05i1",
+         "valeur": "46",
+         "unite": "m",
+         "legende": "de hauteur pour la tour Philippe le Bon"
+        },
+        {
+         "id": "m3l2b05i2",
+         "valeur": "316",
+         "unite": "marches",
+         "legende": "à grimper, sans ascenseur"
+        },
+        {
+         "id": "m3l2b05i3",
+         "valeur": "18",
+         "unite": "pers.",
+         "legende": "au plus par montée commentée, sur réservation"
+        },
+        {
+         "id": "m3l2b05i4",
+         "valeur": "0",
+         "unite": "€",
+         "legende": "pour entrer au musée des Beaux-Arts"
+        }
+       ],
+       "source": "Accès libre, office de tourisme de Dijon, Le Bonbon Dijon (2025).",
+       "anim": true,
+       "srcRefs": [
+        "s10",
+        "s12"
+       ]
+      },
+      {
+       "id": "m3l2b06",
+       "type": "carousel",
+       "items": [
+        {
+         "id": "m3l2b06i1",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_de_la_lib%C3%A9ration.jpg?width=1400",
+         "alt": "La place de la Libération vue d'en haut, en demi-cercle, depuis la tour Philippe le Bon",
+         "caption": "La place de la Libération, vue du sommet de la tour"
+        },
+        {
+         "id": "m3l2b06i2",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vue_panoramique_de_Dijon_11.jpg?width=1400",
+         "alt": "La cathédrale Saint-Bénigne et sa haute flèche, vues depuis la tour",
+         "caption": "La flèche de Saint-Bénigne"
+        },
+        {
+         "id": "m3l2b06i3",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Toits_Saint-Michel.JPG?width=1400",
+         "alt": "Les toits de l'église Saint-Michel et, au fond, la flèche de Notre-Dame",
+         "caption": "Les toits vers Saint-Michel"
+        }
+       ],
+       "credit": "Photos : Toutaitanous et Christophe.Finot, Wikimedia Commons"
+      },
+      {
+       "id": "m3l2b07",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<p>Au musée, la salle des Gardes réunit les tombeaux de Philippe le Hardi et de Jean sans Peur. Sous les gisants, une procession de petites statues en albâtre, les pleurants, semble suivre le cortège funèbre. Chacun a son visage, sa capuche, son chagrin.</p><p>Ces tombeaux venaient de la chartreuse de Champmol. Ils ont été restaurés entre 1819 et 1826. Les pleurants ont même fait une tournée mondiale entre 2010 et 2013. L'entrée du musée est gratuite : tu peux y passer vingt minutes en sortant du marché.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Philippe_le_Hardi_Tombeau6.jpg?width=1400",
+       "alt": "Détail des pleurants en albâtre sous le tombeau de Philippe le Hardi, silhouettes encapuchonnées",
+       "imagePos": "right",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 340,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "",
+       "credit": "Photo : Welleschik, Wikimedia Commons",
+       "srcRefs": [
+        "s11",
+        "s33"
+       ]
+      },
+      {
+       "id": "m3l2b08",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l2b09",
+       "type": "heading",
+       "text": "Remets l'histoire dans l'ordre",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m3l2b10",
+       "type": "timelineorder",
+       "question": "Remets ces moments dans l'ordre, du plus ancien au plus récent.",
+       "dates": "after",
+       "startLabel": "Plus ancien",
+       "endLabel": "Plus récent",
+       "items": [
+        {
+         "id": "m3l2b10i1",
+         "date": "1363",
+         "title": "Philippe le Hardi devient duc de Bourgogne",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i2",
+         "date": "1450-1460",
+         "title": "Construction de la tour Philippe le Bon",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i3",
+         "date": "1477",
+         "title": "Mort de Charles le Téméraire",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i4",
+         "date": "1787",
+         "title": "Création du musée des Beaux-Arts",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i5",
+         "date": "2012",
+         "title": "Mise en service des deux lignes de tram",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i6",
+         "date": "2015",
+         "title": "Inscription des Climats et du centre de Dijon à l'Unesco",
+         "body": ""
+        },
+        {
+         "id": "m3l2b10i7",
+         "date": "2022",
+         "title": "Ouverture de la Cité de la gastronomie",
+         "body": ""
+        }
+       ],
+       "fbOk": "Bravo, tu tiens toute la frise.",
+       "fbNo": "Quelques cartes ont glissé. Compare avec les dates révélées.",
+       "points": 10
+      },
+      {
+       "id": "m3l2b11",
+       "type": "surprise",
+       "title": "Le coffre-fort des ducs",
+       "text": "Un dernier coffre. Son code ? Le nombre de marches de la tour.",
+       "visual": "coffrefort",
+       "method": "code",
+       "taps": 3,
+       "mode": "all",
+       "showOthers": false,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "m",
+       "gate": false,
+       "align": "center",
+       "items": [
+        {
+         "id": "m3l2b11i1",
+         "label": "",
+         "code": "316",
+         "hint": "Trois chiffres, tu les as lus plus haut.",
+         "rTitle": "La clé des ducs est à toi",
+         "rText": "Conseil de Margot : pour une première visite du musée, file à la salle des Gardes et aux tombeaux, puis remonte vers les salles Renaissance. Pour la tour, réserve tôt, les montées sont limitées à 18 personnes.",
+         "rImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Philippe_le_Hardi_Tombeau1.jpg?width=1000",
+         "rAlt": "Le tombeau de Philippe le Hardi, gisant entouré d'arcades et de pleurants",
+         "badge": "bd4"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b12",
+       "type": "question",
+       "question": "Un ami en visite a deux heures devant lui samedi matin. Que lui proposes-tu autour du palais des ducs, et dans quel ordre ?",
+       "placeholder": "D'abord…",
+       "labelReponse": "Voir la proposition de Margot",
+       "minimum": 0,
+       "titreReponse": "",
+       "reponse": "Margot commencerait par les Halles vers 9 h, quand le marché bat son plein. Puis la rue de la Chouette, pour le vœu, et la rue Verrerie juste à côté. Vers 10 h 30, le musée des Beaux-Arts, gratuit, avec la salle des tombeaux. Si la montée de la tour est réservée, c'est le final idéal : la ville entière à ses pieds."
+      },
+      {
+       "id": "m3l2b13",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m3l2b14",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "Le palais des ducs abrite l'hôtel de ville et le musée des Beaux-Arts, gratuit. La tour Philippe le Bon culmine à 46 mètres, 316 marches, sur réservation. Les grands ducs Valois, dans l'ordre : Philippe le Hardi, Jean sans Peur, Philippe le Bon, Charles le Téméraire."
+      }
+     ],
+     "duration": 15,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_ducs_de_Bourgogne_Dijon.jpg?width=800",
+     "transText": "Quatre ducs et une tour"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "À table !",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Halles_2.JPG?width=800",
+   "lessons": [
+    {
+     "id": "m4l1",
+     "title": "Les Halles et les spécialités",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Halles_2.JPG?width=1600",
+       "alt": "La façade et la charpente métallique des Halles de Dijon",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Les Halles et les spécialités",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Christophe.Finot, Wikimedia Commons"
+      },
+      {
+       "id": "m4l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l1b03",
+       "type": "text",
+       "html": "<p>Samedi, 9 h. Sami suit Margot sous la grande halle de fer et de verre, construite à partir de 1868. Ça sent le fromage affiné, le pain chaud, le café. « Ici, tu peux demander conseil, personne ne s'en lasse », glisse Margot.</p><p>Le marché central se tient le mardi, le jeudi, le vendredi et le samedi matin, dans les Halles et dans les rues autour. Commerçants, artisans et producteurs y vendent fromages, charcuteries, moutardes, pain d'épices et produits de saison.</p>",
+       "srcRefs": [
+        "s13",
+        "s34"
+       ]
+      },
+      {
+       "id": "m4l1b04",
+       "type": "grid",
+       "title": "Horaires des Halles",
+       "header": true,
+       "headerCol": true,
+       "striped": true,
+       "compact": true,
+       "align": "left",
+       "widths": [
+        1,
+        2
+       ],
+       "rows": [
+        [
+         "Jour",
+         "Ouverture"
+        ],
+        [
+         "Mardi",
+         "6 h 30 à 13 h 30"
+        ],
+        [
+         "Mercredi",
+         "7 h 30 à 12 h 30"
+        ],
+        [
+         "Jeudi",
+         "7 h 30 à 12 h 30"
+        ],
+        [
+         "Vendredi",
+         "6 h 30 à 13 h 30"
+        ],
+        [
+         "Samedi",
+         "6 h 30 à 16 h 30"
+        ],
+        [
+         "Dimanche et lundi",
+         "Fermé"
+        ]
+       ],
+       "srcRefs": [
+        "s13"
+       ]
+      },
+      {
+       "id": "m4l1b05",
+       "type": "heading",
+       "text": "Trois spécialités, trois histoires",
+       "level": 2,
+       "align": "left"
+      },
+      {
+       "id": "m4l1b06",
+       "type": "accordion",
+       "cols": 1,
+       "items": [
+        {
+         "id": "m4l1b06i1",
+         "title": "La moutarde",
+         "body": "En 1937, la justice a tranché : « moutarde de Dijon » désigne une recette, pas un lieu. On peut donc la fabriquer ailleurs, et la plupart des graines viennent du Canada. Depuis 2009, l'IGP Moutarde de Bourgogne garantit des graines récoltées en Bourgogne et du vin blanc de Bourgogne dans la recette. Lis bien l'étiquette."
+        },
+        {
+         "id": "m4l1b06i2",
+         "title": "Le cassis et le kir",
+         "body": "En 1841, Auguste-Denis Lagoute, cafetier à Dijon, met au point la crème de cassis. Le mélange avec du vin blanc s'appelait le blanc-cassis. Le chanoine Félix Kir, maire de 1945 à 1968, l'a servi à toutes les réceptions officielles, et la boisson a pris son nom. Elle se prépare traditionnellement avec de l'aligoté."
+        },
+        {
+         "id": "m4l1b06i3",
+         "title": "Le pain d'épices et la nonnette",
+         "body": "Dijon comptait quatorze fabriques de pain d'épices en 1940. Il en reste une, Mulot & Petitjean, fondée en 1796, dont la fabrique se visite boulevard de l'Ouest. Sa spécialité de poche : la nonnette, un petit pain d'épices rond fourré à la confiture d'orange."
+        }
+       ],
+       "srcRefs": [
+        "s14",
+        "s15",
+        "s16",
+        "s24"
+       ]
+      },
+      {
+       "id": "m4l1b07",
+       "type": "gallery",
+       "cols": 3,
+       "items": [
+        {
+         "id": "m4l1b07i1",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Moutarde_de_Dijon.JPG?width=1000",
+         "alt": "Vitrine d'une boutique de moutarde rue de la Liberté, pots et pichets en faïence",
+         "caption": "Une boutique de moutarde, rue de la Liberté"
+        },
+        {
+         "id": "m4l1b07i2",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Nonettes_de_Dijon.JPG?width=1000",
+         "alt": "Des nonnettes glacées, petits gâteaux ronds de pain d'épices",
+         "caption": "Des nonnettes"
+        },
+        {
+         "id": "m4l1b07i3",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Halles_interieur.JPG?width=1000",
+         "alt": "L'intérieur des Halles, étals et charpente métallique",
+         "caption": "Sous la halle"
+        }
+       ],
+       "credit": "Photos : Arnaud 25, Twibo2, Christophe.Finot, Wikimedia Commons"
+      },
+      {
+       "id": "m4l1b08",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l1b09",
+       "type": "heading",
+       "text": "Au comptoir",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m4l1b10",
+       "type": "sortcat",
+       "prompt": "Moutarde de Dijon ou moutarde de Bourgogne ? Range chaque carte du côté qui lui correspond.",
+       "shuffle": true,
+       "showFb": true,
+       "cats": [
+        {
+         "id": "m4l1b10i1",
+         "name": "Moutarde de Dijon, une recette",
+         "color": "#d9a521"
+        },
+        {
+         "id": "m4l1b10i2",
+         "name": "Moutarde de Bourgogne IGP, un terroir",
+         "color": "#2f6b4f"
+        }
+       ],
+       "items": [
+        {
+         "id": "m4l1b10i3",
+         "text": "Des graines venues surtout du Canada",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m4l1b10i4",
+         "text": "Des graines récoltées obligatoirement en Bourgogne",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m4l1b10i5",
+         "text": "Du vin blanc de Bourgogne dans la recette",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m4l1b10i6",
+         "text": "Peut être fabriquée loin de Dijon",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m4l1b10i7",
+         "text": "Signe officiel obtenu en 2009",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m4l1b10i8",
+         "text": "Définie comme une recette par la justice en 1937",
+         "cat": 0,
+         "img": ""
+        }
+       ],
+       "srcRefs": [
+        "s14"
+       ]
+      },
+      {
+       "id": "m4l1b11",
+       "type": "html",
+       "code": "<div class=\"dkr\" id=\"dkr-root\" lang=\"fr\">\n<style>\n.dkr{--dkr-p:#5b2a4e;--dkr-a:#8a5a00;--dkr-bg:#faf6ee;--dkr-tx:#1f1a17;--dkr-line:#d9cfbd;color:var(--dkr-tx);background:#fff;border:1px solid var(--dkr-line);border-radius:16px;padding:18px;box-sizing:border-box;font-family:inherit}\n.dkr *{box-sizing:border-box}\n.dkr-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}\n.dkr-h{margin:0;font-size:1.2rem;color:var(--dkr-p)}\n.dkr-lang{display:flex;gap:4px}\n.dkr button{font:inherit;font-size:1rem;border-radius:10px;cursor:pointer}\n.dkr-lang button{border:1px solid var(--dkr-line);background:#fff;color:var(--dkr-tx);padding:4px 10px}\n.dkr-lang button[aria-pressed=\"true\"]{background:var(--dkr-p);color:#fff;border-color:var(--dkr-p)}\n.dkr-instr{background:var(--dkr-bg);border-radius:10px;padding:10px 12px;font-size:.95rem}\n.dkr-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}\n.dkr-tabs button{border:2px solid var(--dkr-p);background:#fff;color:var(--dkr-p);padding:8px 12px;min-height:44px}\n.dkr-tabs button[aria-pressed=\"true\"]{background:var(--dkr-p);color:#fff}\n.dkr-main{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}\n.dkr-glass{position:relative;width:110px;height:170px;margin:auto}\n.dkr-cup{position:absolute;left:10px;right:10px;top:0;height:120px;border:3px solid #6b5d55;border-top:0;border-radius:0 0 46px 46px;overflow:hidden;background:#fff}\n.dkr-liq{position:absolute;left:0;right:0;bottom:0;height:86%;transition:background .3s}\n.dkr-stem{position:absolute;left:52px;top:120px;width:6px;height:36px;background:#6b5d55}\n.dkr-foot{position:absolute;left:25px;top:154px;width:60px;height:6px;border-radius:6px;background:#6b5d55}\n.dkr-lbl{display:block;font-weight:600;margin-bottom:6px}\n.dkr input[type=range]{width:100%;accent-color:var(--dkr-p);min-height:44px}\n.dkr input:focus-visible,.dkr button:focus-visible{outline:3px solid var(--dkr-a);outline-offset:2px}\n.dkr-val{font-size:1.05rem;margin:4px 0}\n.dkr-go{background:var(--dkr-p);color:#fff;border:0;padding:10px 18px;min-height:44px;margin-top:6px}\n.dkr-fb{margin-top:12px;padding:10px 12px;border-radius:10px}\n.dkr-fb.ok{background:#e4f2ea;border:1px solid #2f6b4f}\n.dkr-fb.no{background:#fbf0dc;border:1px solid #8a5a00}\n.dkr-q{margin-top:16px;border-top:1px solid var(--dkr-line);padding-top:12px}\n.dkr-q p{margin:0 0 6px;font-weight:600}\n.dkr-opts{display:flex;flex-wrap:wrap;gap:6px}\n.dkr-opts button{border:2px solid var(--dkr-p);background:#fff;color:var(--dkr-p);padding:8px 12px;min-height:44px}\n.dkr-opts button[aria-pressed=\"true\"]{background:var(--dkr-p);color:#fff}\n.dkr-note{font-size:.82rem;color:#5c4a40;margin-top:12px}\n@media (max-width:480px){.dkr-main{grid-template-columns:1fr}.dkr{padding:12px}}\n</style>\n<div class=\"dkr-top\"><h3 class=\"dkr-h\" id=\"dkr-title\"></h3><div class=\"dkr-lang\" role=\"group\" aria-label=\"Langue / Language\"><button type=\"button\" data-dkr-l=\"fr\" aria-pressed=\"true\">FR</button><button type=\"button\" data-dkr-l=\"en\" aria-pressed=\"false\">EN</button></div></div>\n<p class=\"dkr-instr\" id=\"dkr-instr\"></p>\n<div class=\"dkr-tabs\" role=\"group\" id=\"dkr-tabs\"></div>\n<p id=\"dkr-goal\" aria-live=\"polite\"></p>\n<div class=\"dkr-main\">\n<div class=\"dkr-glass\" aria-hidden=\"true\"><div class=\"dkr-cup\"><div class=\"dkr-liq\" id=\"dkr-liq\"></div></div><div class=\"dkr-stem\"></div><div class=\"dkr-foot\"></div></div>\n<div><label class=\"dkr-lbl\" for=\"dkr-r\" id=\"dkr-rl\"></label><input type=\"range\" id=\"dkr-r\" min=\"0\" max=\"50\" step=\"1\" value=\"10\"><p class=\"dkr-val\" id=\"dkr-val\"></p><button type=\"button\" class=\"dkr-go\" id=\"dkr-go\"></button></div>\n</div>\n<div class=\"dkr-fb\" id=\"dkr-fb\" role=\"status\" aria-live=\"polite\" hidden></div>\n<div class=\"dkr-q\" id=\"dkr-q\"></div>\n<p class=\"dkr-note\" id=\"dkr-note\"></p>\n<script>\n(function(){\nvar R=document.getElementById('dkr-root');if(!R||R.__dkr)return;R.__dkr=1;\nvar G=[{v:20,tol:3},{v:33,tol:3},{v:14,tol:2}];\nvar TX={fr:{title:'Le kir à la bonne dose',instr:\"Choisis un défi, règle la part de crème de cassis avec le curseur (flèches du clavier possibles), puis sers le verre. Ensuite, réponds aux deux questions du comptoir.\",tabs:['Au café aujourd\\'hui','Recette du XIXe siècle','Dosage du Difford\\'s Guide'],goals:['Défi : sers un kir comme dans beaucoup de cafés aujourd\\'hui, un cinquième de crème de cassis pour quatre cinquièmes de vin blanc.','Défi : retrouve le blanc-cassis des recettes du XIXe siècle, un tiers de crème de cassis.','Défi : suis le guide de cocktails Difford\\'s, une part de crème pour six parts de vin.'],rl:'Part de crème de cassis dans le verre',val:'{p} % de crème de cassis, soit environ {c} cl dans un verre de 12 cl',serve:'Servir le verre',ok:'Parfait, c\\'est le bon dosage. ',lo:'Un peu trop pâle, ajoute de la crème. ',hi:'Trop sucré, retire un peu de crème. ',tip:['Les cafés ont allégé la recette parce que la crème de cassis est très sucrée.','Les recettes anciennes de blanc-cassis recommandaient un tiers de crème, un dosage que beaucoup trouvent aujourd\\'hui écœurant.','Ce dosage plus sec laisse parler le vin blanc.'],q1:'Avec quel vin blanc de Bourgogne sert-on traditionnellement le kir ?',q1o:['Aligoté','Sauvignon','Muscat'],q1f:['Oui. Le kir classique associe crème de cassis et bourgogne aligoté.','Non. La tradition bourguignonne utilise l\\'aligoté, un cépage blanc local.','Non. Le muscat est trop sucré ici, la tradition retient l\\'aligoté.'],q2:'Et si on remplace le vin blanc par du champagne ?',q2o:['Kir royal','Kir cardinal','Kir breton'],q2f:['Oui, c\\'est le kir royal.','Non. Le kir cardinal se fait avec du vin rouge.','Non. Le kir breton se fait avec du cidre.'],note:'L\\'abus d\\'alcool est dangereux pour la santé, à consommer avec modération. Version sans alcool : remplace le vin par un jus de raisin blanc. Le kir doit son nom au chanoine Félix Kir, maire de Dijon de 1945 à 1968.'},\nen:{title:'The perfect kir',instr:'Pick a challenge, set the share of crème de cassis with the slider (arrow keys work too), then serve the glass. Then answer the two bar questions.',tabs:['Café style today','19th-century recipe',\"Difford's Guide ratio\"],goals:['Challenge: serve a kir the way many cafés do today, one fifth crème de cassis to four fifths white wine.','Challenge: recreate the blanc-cassis of 19th-century recipes, one third crème de cassis.',\"Challenge: follow Difford's cocktail guide, one part crème to six parts wine.\"],rl:'Share of crème de cassis in the glass',val:'{p} % crème de cassis, about {c} cl in a 12 cl glass',serve:'Serve the glass',ok:'Perfect, that is the right ratio. ',lo:'A bit too pale, add some crème. ',hi:'Too sweet, take some crème out. ',tip:['Cafés lightened the recipe because crème de cassis is very sweet.','Old blanc-cassis recipes called for one third crème, a ratio many people now find cloying.','This drier ratio lets the white wine come through.'],q1:'Which Burgundy white wine is traditionally used for kir?',q1o:['Aligoté','Sauvignon','Muscat'],q1f:['Yes. The classic kir pairs crème de cassis with Bourgogne aligoté.','No. Burgundian tradition uses aligoté, a local white grape.','No. Muscat is too sweet here, tradition calls for aligoté.'],q2:'What if you swap the white wine for champagne?',q2o:['Kir royal','Kir cardinal','Kir breton'],q2f:['Yes, that is a kir royal.','No. A kir cardinal uses red wine.','No. A kir breton uses cider.'],note:'Alcohol abuse is dangerous for your health, drink responsibly. Alcohol-free version: replace the wine with white grape juice. Kir is named after Canon Félix Kir, mayor of Dijon from 1945 to 1968.'}};\nvar lang='fr',g=0,a1=null,a2=null,last=null;\nfunction t(k){return TX[lang][k];}\nfunction $(id){return document.getElementById(id);}\nfunction esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}\nfunction mix(p){var A=[243,231,166],B=[74,14,46],k=Math.min(1,p/40);return 'rgb('+A.map(function(x,i){return Math.round(x+(B[i]-x)*k);}).join(',')+')';}\nfunction upd(){var p=+$('dkr-r').value;$('dkr-liq').style.background=mix(p);var c=(12*p/100).toFixed(1).replace('.',lang==='fr'?',':'.');var s=t('val').replace('{p}',p).replace('{c}',c);$('dkr-val').textContent=s;$('dkr-r').setAttribute('aria-valuetext',s);}\nfunction opts(id,arr,sel){return '<div class=\"dkr-opts\" role=\"group\">'+arr.map(function(o,i){return '<button type=\"button\" data-dkr-'+id+'=\"'+i+'\" aria-pressed=\"'+(sel===i)+'\">'+esc(o)+'</button>';}).join('')+'</div>';}\nfunction render(){\n$('dkr-title').textContent=t('title');$('dkr-instr').textContent=t('instr');$('dkr-rl').textContent=t('rl');$('dkr-go').textContent=t('serve');$('dkr-note').textContent=t('note');\n$('dkr-tabs').setAttribute('aria-label',t('title'));\n$('dkr-tabs').innerHTML=t('tabs').map(function(x,i){return '<button type=\"button\" data-dkr-g=\"'+i+'\" aria-pressed=\"'+(g===i)+'\">'+esc(x)+'</button>';}).join('');\n$('dkr-goal').textContent=t('goals')[g];upd();\nvar q='<p id=\"dkr-q1\">'+esc(t('q1'))+'</p>'+opts('a',t('q1o'),a1)+(a1!==null?'<div class=\"dkr-fb '+(a1===0?'ok':'no')+'\" role=\"status\">'+esc(t('q1f')[a1])+'</div>':'');\nq+='<p id=\"dkr-q2\" style=\"margin-top:12px\">'+esc(t('q2'))+'</p>'+opts('b',t('q2o'),a2)+(a2!==null?'<div class=\"dkr-fb '+(a2===0?'ok':'no')+'\" role=\"status\">'+esc(t('q2f')[a2])+'</div>':'');\n$('dkr-q').innerHTML=q;\nif(last!==null)serve(true);}\nfunction serve(silent){var p=+$('dkr-r').value,o=G[g],f=$('dkr-fb'),msg,ok=false;\nif(Math.abs(p-o.v)<=o.tol){msg=t('ok')+t('tip')[g];ok=true;}else if(p<o.v)msg=t('lo');else msg=t('hi');\nf.hidden=false;f.className='dkr-fb '+(ok?'ok':'no');f.textContent=msg;last=p;}\nR.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!R.contains(b))return;\nif(b.dataset.dkrL){lang=b.dataset.dkrL;R.setAttribute('lang',lang);R.querySelectorAll('[data-dkr-l]').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.dkrL===lang);});render();return;}\nif(b.dataset.dkrG!==undefined){g=+b.dataset.dkrG;last=null;$('dkr-fb').hidden=true;render();R.querySelector('[data-dkr-g=\"'+g+'\"]').focus();return;}\nif(b.id==='dkr-go'){serve();return;}\nif(b.dataset.dkrA!==undefined){a1=+b.dataset.dkrA;render();R.querySelector('[data-dkr-a=\"'+a1+'\"]').focus();return;}\nif(b.dataset.dkrB!==undefined){a2=+b.dataset.dkrB;render();R.querySelector('[data-dkr-b=\"'+a2+'\"]').focus();}\n});\n$('dkr-r').addEventListener('input',upd);\nrender();\n})();\n</script>\n</div>"
+      },
+      {
+       "id": "m4l1b12",
+       "type": "reflect",
+       "prompt": "Ton panier de samedi : trois produits que tu veux goûter, et la personne à qui tu vas les faire découvrir.",
+       "placeholder": "1. …"
+      },
+      {
+       "id": "m4l1b13",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      }
+     ],
+     "duration": 13,
+     "transAfter": [
+      {
+       "kind": "block",
+       "id": "m4l1s01",
+       "intro": "Sami rentre du marché, le sac plein.\nSur le pot de moutarde, une date. Sur la boîte de nonnettes, une autre.\nDijon se raconte aussi en chiffres.",
+       "introSpeed": 1,
+       "kicker": "En chiffres",
+       "title": "Dijon passe à table",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#5b2a4e",
+        "image": "",
+        "veil": 0,
+        "texture": "dots",
+        "textureColor": ""
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "joie",
+       "sfx": "fx_sig2",
+       "btn": "",
+       "wait": false,
+       "autoNext": 0,
+       "block": {
+        "id": "m4l1b40",
+        "type": "cles",
+        "anim": true,
+        "source": "Mulot & Petitjean, Revue Conflits, INAO, Banque des territoires.",
+        "chiffres": [
+         {
+          "id": "m4l1b40i1",
+          "valeur": "1796",
+          "unite": "",
+          "legende": "fondation de la maison de pain d'épices Mulot & Petitjean"
+         },
+         {
+          "id": "m4l1b40i2",
+          "valeur": "1841",
+          "unite": "",
+          "legende": "invention de la crème de cassis à Dijon"
+         },
+         {
+          "id": "m4l1b40i3",
+          "valeur": "2009",
+          "unite": "",
+          "legende": "IGP Moutarde de Bourgogne"
+         },
+         {
+          "id": "m4l1b40i4",
+          "valeur": "2022",
+          "unite": "",
+          "legende": "ouverture de la Cité de la gastronomie"
+         }
+        ]
+       }
+      }
+     ],
+     "bgSrc": "amb",
+     "amb": "cafe",
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Halles_interieur.JPG?width=800",
+     "transText": "Samedi, 9 h, sous la halle"
+    },
+    {
+     "id": "m4l2",
+     "title": "La Cité de la gastronomie et le vignoble",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Cit%C3%A9_internationale_de_la_gastronomie_et_du_vin_01.jpg?width=1600",
+       "alt": "Les bâtiments de la Cité internationale de la gastronomie et du vin",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "La Cité et le vignoble",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons"
+      },
+      {
+       "id": "m4l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l2b03",
+       "type": "text",
+       "html": "<p>La Cité internationale de la gastronomie et du vin a ouvert le 6 mai 2022 sur le site de l'ancien hôpital général, au bord de l'Ouche. Le chantier a coûté environ 250 millions d'euros et s'étend sur 6,5 hectares. On y trouve des expositions sur le repas gastronomique des Français, inscrit à l'Unesco en 2010, une école de cuisine Ferrandi, l'école des vins de Bourgogne, des restaurants, des caves et un cinéma.</p><p>L'Organisation internationale de la vigne et du vin y a installé son siège, venu de Paris. Pour y aller : tram T2, arrêt Monge Cité de la gastronomie.</p>",
+       "srcRefs": [
+        "s17",
+        "s18"
+       ]
+      },
+      {
+       "id": "m4l2b04",
+       "type": "statement",
+       "text": "En Bourgogne, un climat désigne une parcelle de vigne précise, avec son nom et son histoire. Le centre de Dijon raconte qui a fixé ces règles.",
+       "variant": "b",
+       "color": "#5b2a4e"
+      },
+      {
+       "id": "m4l2b05",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<p>Les Climats du vignoble de Bourgogne sont inscrits au patrimoine mondial depuis le 4 juillet 2015. Ce sont des parcelles délimitées sur les pentes de la Côte de Nuits et de la Côte de Beaune, du sud de Dijon jusqu'aux Maranges.</p><p>Le centre historique de Dijon fait partie du bien inscrit : il incarne le pouvoir politique qui a organisé ce système. Le premier village de la côte, Marsannay-la-Côte, est à quelques kilomètres au sud. Un dimanche à vélo, c'est faisable.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Marsannay_-_vignoble_de_Bourgogne_sous_la_neige_-_004.JPG?width=1400",
+       "alt": "Les vignes de Marsannay-la-Côte sous une fine couche de neige",
+       "imagePos": "right",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "",
+       "credit": "Photo : Thesupermat, Wikimedia Commons",
+       "srcRefs": [
+        "s3"
+       ]
+      },
+      {
+       "id": "m4l2b06",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l2b07",
+       "type": "heading",
+       "text": "Ton premier week-end",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m4l2b08",
+       "type": "surprise",
+       "title": "",
+       "text": "Trois enveloppes, trois idées de sortie. Tu n'en ouvres qu'une, puis tu pourras regarder les autres.",
+       "visual": "enveloppe",
+       "method": "clic",
+       "taps": 3,
+       "mode": "one",
+       "showOthers": true,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "m",
+       "gate": false,
+       "align": "center",
+       "items": [
+        {
+         "id": "m4l2b08i1",
+         "label": "Au grand air",
+         "code": "",
+         "hint": "",
+         "rTitle": "Le lac Kir",
+         "rText": "Un lac artificiel de 37 hectares, inauguré en 1964 à l'ouest de la ville et baptisé du nom du chanoine Kir. L'été, Dijon Plage installe la baignade surveillée sur 3 000 m² de plages. Le reste de l'année : tour du lac à pied ou à vélo.",
+         "rImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lac-kir-plage-dijon.jpg?width=1000",
+         "rAlt": "La plage du lac Kir l'été, baigneurs et parasols",
+         "badge": ""
+        },
+        {
+         "id": "m4l2b08i2",
+         "label": "À la Foire",
+         "code": "",
+         "hint": "",
+         "rTitle": "La Foire gastronomique",
+         "rText": "Depuis 1921, la Foire internationale et gastronomique s'installe chaque automne au parc des expositions. L'édition 2026 s'est tenue du 31 octobre au 11 novembre. Note-la dans ton agenda de l'an prochain.",
+         "rImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Foire_internationale_et_gastronomique_de_Dijon_2015_02.jpg?width=1000",
+         "rAlt": "Les allées de la Foire gastronomique de Dijon, stands et visiteurs",
+         "badge": ""
+        },
+        {
+         "id": "m4l2b08i3",
+         "label": "Tout en haut",
+         "code": "",
+         "hint": "",
+         "rTitle": "La montée de la tour",
+         "rText": "316 marches et 46 mètres plus haut, tout Dijon est à tes pieds. Réservation obligatoire à l'office de tourisme, 11 rue des Forges.",
+         "rImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Philippe_le_Bon_-_Dijon.jpg?width=1000",
+         "rAlt": "La tour Philippe le Bon vue depuis la rue des Forges",
+         "badge": ""
+        }
+       ],
+       "srcRefs": [
+        "s19",
+        "s20",
+        "s10"
+       ]
+      },
+      {
+       "id": "m4l2b09",
+       "type": "matrice",
+       "consigne": "Place chaque sortie selon ton envie et l'effort qu'elle te demande. Il n'y a pas de bonne réponse : c'est ta carte à toi.",
+       "axeX": "Effort",
+       "axeY": "Envie",
+       "quadrants": [
+        {
+         "id": "m4l2b09i1",
+         "nom": "Très envie, facile : cette semaine"
+        },
+        {
+         "id": "m4l2b09i2",
+         "nom": "Très envie, à organiser : ce mois-ci"
+        },
+        {
+         "id": "m4l2b09i3",
+         "nom": "Pas pressé, facile : un jour de pluie"
+        },
+        {
+         "id": "m4l2b09i4",
+         "nom": "Pas pressé, à organiser : plus tard"
+        }
+       ],
+       "elements": [
+        {
+         "id": "m4l2b09i5",
+         "texte": "Faire le Parcours de la Chouette en entier"
+        },
+        {
+         "id": "m4l2b09i6",
+         "texte": "Visiter le musée des Beaux-Arts"
+        },
+        {
+         "id": "m4l2b09i7",
+         "texte": "Monter dans la tour Philippe le Bon"
+        },
+        {
+         "id": "m4l2b09i8",
+         "texte": "Passer l'après-midi à la Cité de la gastronomie"
+        },
+        {
+         "id": "m4l2b09i9",
+         "texte": "Pédaler jusqu'aux vignes de Marsannay"
+        },
+        {
+         "id": "m4l2b09i10",
+         "texte": "Faire le tour du lac Kir"
+        },
+        {
+         "id": "m4l2b09i11",
+         "texte": "Visiter la fabrique de pain d'épices"
+        }
+       ],
+       "labelNone": ""
+      },
+      {
+       "id": "m4l2b10",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m4l2b11",
+       "type": "retenir",
+       "genre": "astuce",
+       "titre": "",
+       "corps": "Pour la Cité de la gastronomie, prends le T2 jusqu'à l'arrêt Monge Cité de la gastronomie. Pour le lac Kir, plusieurs lignes de bus y mènent depuis le centre. Pour la tour, pense à réserver."
+      }
+     ],
+     "duration": 12,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Parvis_de_la_Cit%C3%A9_internationale_de_la_gastronomie_et_du_vin.jpg?width=800",
+     "transText": "Du repas gastronomique aux Climats"
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "Faire de Dijon ta ville",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lac-kir-plage-dijon.jpg?width=800",
+   "lessons": [
+    {
+     "id": "m5l1",
+     "title": "Ta première semaine",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m5l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_Place_de_la_Liberation,_Dijon_-_Mus%C3%A9e_des_Beaux-Arts_de_Dijon_(35084402754).jpg?width=1600",
+       "alt": "La cour du palais des ducs et des États de Bourgogne, qui abrite l'hôtel de ville",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 40,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Ta première semaine",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Flickr, Wikimedia Commons"
+      },
+      {
+       "id": "m5l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l1b03",
+       "type": "text",
+       "html": "<p>Mercredi soir, Sami étale ses papiers sur la table. Bail, contrat, relevé de compte, un courrier encore adressé à Lille. « Par quoi je commence ? » Margot sort un stylo : « Par ce qui débloque tout le reste. Ton adresse. »</p><p>Cette leçon t'aide à bâtir ta liste. Certaines démarches se font en ligne en dix minutes, d'autres demandent un rendez-vous. Le bon ordre dépend de ta situation, alors commence par nous dire ce qui t'amène.</p>"
+      },
+      {
+       "id": "m5l1b04",
+       "type": "choice",
+       "question": "Qu'est-ce qui t'amène à Dijon ?",
+       "helper": "Ta réponse adapte les conseils qui suivent.",
+       "mode": "radio",
+       "required": false,
+       "options": [
+        {
+         "id": "m5l1b04o1",
+         "label": "Mes études"
+        },
+        {
+         "id": "m5l1b04o2",
+         "label": "Mon travail"
+        },
+        {
+         "id": "m5l1b04o3",
+         "label": "Ma famille ou un projet de vie"
+        }
+       ]
+      },
+      {
+       "id": "m5l1b05",
+       "type": "note",
+       "title": "Tu viens étudier",
+       "text": "L'université organise des journées d'accueil pour les étudiants internationaux, avec une réception offerte par la Ville. Le campus est sur la ligne T1, arrêts Erasme et Université. Pour le logement, le Crous recense des offres sur trouverunlogement.lescrous.fr.",
+       "tone": "info",
+       "bg": "",
+       "showIf": {
+        "src": "m5l1b04",
+        "ops": [
+         "m5l1b04o1"
+        ],
+        "match": "any",
+        "neg": false
+       },
+       "srcRefs": [
+        "s23",
+        "s35"
+       ]
+      },
+      {
+       "id": "m5l1b06",
+       "type": "note",
+       "title": "Tu viens travailler",
+       "text": "La zone de la Toison d'Or, sur le T2, concentre beaucoup d'activités. Pour une démarche administrative liée à l'emploi, aux impôts ou au permis de conduire, les espaces France Services t'accompagnent gratuitement.",
+       "tone": "info",
+       "bg": "",
+       "showIf": {
+        "src": "m5l1b04",
+        "ops": [
+         "m5l1b04o2"
+        ],
+        "match": "any",
+        "neg": false
+       },
+       "srcRefs": [
+        "s21",
+        "s36"
+       ]
+      },
+      {
+       "id": "m5l1b07",
+       "type": "note",
+       "title": "Tu arrives en famille",
+       "text": "Pour inscrire un enfant à l'école, adresse-toi à la mairie. Et pour rencontrer d'autres nouveaux habitants, l'association AVF Dijon organise des rencontres tout au long de l'année.",
+       "tone": "info",
+       "bg": "",
+       "showIf": {
+        "src": "m5l1b04",
+        "ops": [
+         "m5l1b04o3"
+        ],
+        "match": "any",
+        "neg": false
+       },
+       "srcRefs": [
+        "s22"
+       ]
+      },
+      {
+       "id": "m5l1b08",
+       "type": "etapes",
+       "titre": "Ta liste de la première semaine",
+       "etapes": [
+        {
+         "id": "m5l1b08i1",
+         "texte": "Déclarer ton changement d'adresse",
+         "detail": "En ligne, sur service-public.fr : une seule démarche prévient plusieurs organismes à la fois."
+        },
+        {
+         "id": "m5l1b08i2",
+         "texte": "T'inscrire sur les listes électorales",
+         "detail": "Dans ta nouvelle commune, en ligne ou en mairie."
+        },
+        {
+         "id": "m5l1b08i3",
+         "texte": "Prendre ta carte de transport",
+         "detail": "À l'agence DiviaMobilités, 16 place Darcy, ou dans un point de vente."
+        },
+        {
+         "id": "m5l1b08i4",
+         "texte": "Repérer les jours de collecte et les consignes de tri",
+         "detail": "Sur le site de Dijon Métropole consacré au tri."
+        },
+        {
+         "id": "m5l1b08i5",
+         "texte": "Choisir un médecin traitant",
+         "detail": "Et mettre à jour ton adresse auprès de ton assurance maladie."
+        },
+        {
+         "id": "m5l1b08i6",
+         "texte": "Prévoir l'hôtel de ville si besoin",
+         "detail": "Place de la Libération, pour un passeport, une carte d'identité ou un acte d'état civil, souvent sur rendez-vous."
+        }
+       ],
+       "srcRefs": [
+        "s21",
+        "s4"
+       ]
+      },
+      {
+       "id": "m5l1b09",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l1b10",
+       "type": "heading",
+       "text": "Ton plan d'installation",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m5l1b11",
+       "type": "priorite",
+       "consigne": "Classe ces démarches de la plus urgente à la moins urgente, pour TA situation. Il n'y a pas de classement unique.",
+       "elements": [
+        {
+         "id": "m5l1b11i1",
+         "texte": "Déclarer mon changement d'adresse"
+        },
+        {
+         "id": "m5l1b11i2",
+         "texte": "Prendre ma carte de transport"
+        },
+        {
+         "id": "m5l1b11i3",
+         "texte": "M'inscrire sur les listes électorales"
+        },
+        {
+         "id": "m5l1b11i4",
+         "texte": "Choisir un médecin traitant"
+        },
+        {
+         "id": "m5l1b11i5",
+         "texte": "Repérer les jours de collecte des déchets"
+        },
+        {
+         "id": "m5l1b11i6",
+         "texte": "Refaire une pièce d'identité"
+        }
+       ]
+      },
+      {
+       "id": "m5l1b12",
+       "type": "grille",
+       "title": "",
+       "text": "Répartis tes démarches et tes envies dans le temps. Une idée par ligne dans chaque étape.",
+       "model": "libre",
+       "shape": "fleches",
+       "style": "jalons",
+       "cols": 2,
+       "cellBg": "theme",
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "center": "",
+       "cells": [
+        {
+         "id": "m5l1b12c1",
+         "label": "Jour 1",
+         "hint": "L'urgent, ce qui débloque le reste",
+         "color": ""
+        },
+        {
+         "id": "m5l1b12c2",
+         "label": "Cette semaine",
+         "hint": "Les démarches en ligne, la carte de transport",
+         "color": ""
+        },
+        {
+         "id": "m5l1b12c3",
+         "label": "Ce mois-ci",
+         "hint": "Médecin, rencontres, premières sorties",
+         "color": ""
+        },
+        {
+         "id": "m5l1b12c4",
+         "label": "D'ici trois mois",
+         "hint": "Ce qui fera de Dijon ta ville",
+         "color": ""
+        }
+       ],
+       "minH": 110,
+       "placeholder": ""
+      },
+      {
+       "id": "m5l1b13",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      }
+     ],
+     "duration": 11,
+     "transAfter": [
+      {
+       "kind": "block",
+       "id": "m5l1s01",
+       "intro": "Samedi, 18 h.\nLes cartons sont vides, les étagères montées.\nL'appartement te paraît soudain très calme.",
+       "introSpeed": 1.35,
+       "kicker": "Réflexion",
+       "title": "Qui pourrais-tu rencontrer cette semaine ?",
+       "text": "Un voisin, un collègue, une association, un commerçant du marché. Écris un nom ou un lieu, et ce que tu pourrais lui dire.",
+       "bg": {
+        "mode": "image",
+        "color": "",
+        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Lac_Kir_-_coucher_de_soleil.jpg?width=1600",
+        "veil": 60
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "fade",
+       "sound": "tendresse",
+       "sfx": "",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m5l1b40",
+        "type": "reflect",
+        "prompt": "Cette semaine, je vais aller vers…",
+        "placeholder": "Par exemple : la voisine du troisième, en lui proposant…"
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Palais_des_Ducs_et_des_%C3%89tats_de_Bourgogne_-_Place_de_la_Liberation,_Dijon_-_Mus%C3%A9e_des_Beaux-Arts_de_Dijon_(35084402754).jpg?width=800",
+     "transText": "Ce qui débloque tout le reste"
+    },
+    {
+     "id": "m5l2",
+     "title": "Sortir, respirer, rencontrer",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m5l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Lac_Kir_-_coucher_de_soleil.jpg?width=1600",
+       "alt": "Coucher de soleil sur le lac Kir",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Sortir, respirer, rencontrer",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Christophe.Finot, Wikimedia Commons"
+      },
+      {
+       "id": "m5l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l2b03",
+       "type": "text",
+       "html": "<p>Une ville devient la tienne le jour où quelqu'un te salue par ton prénom à la boulangerie. Pour accélérer les choses, Dijon offre de quoi faire. L'association AVF Dijon accueille les nouveaux habitants depuis longtemps, avec des rencontres, des sorties et des bénévoles qui ont eux aussi connu un déménagement.</p><p>Les étudiants internationaux trouvent l'association ESN InsiDijon. L'été, le lac Kir et Dijon Plage deviennent la plage de toute la ville. Et le samedi matin, le marché reste le meilleur endroit pour croiser les mêmes visages chaque semaine.</p>",
+       "srcRefs": [
+        "s22",
+        "s23",
+        "s19"
+       ]
+      },
+      {
+       "id": "m5l2b04",
+       "type": "ressources",
+       "titre": "Tes adresses utiles",
+       "items": [
+        {
+         "id": "m5l2b04i1",
+         "nature": "contact",
+         "intitule": "Office de tourisme de Dijon Métropole",
+         "precision": "11 rue des Forges, guide du Parcours de la Chouette et réservation de la tour",
+         "url": "https://www.destinationdijon.com"
+        },
+        {
+         "id": "m5l2b04i2",
+         "nature": "lien",
+         "intitule": "DiviaMobilités, bus, tram et vélos",
+         "precision": "Agence au 16 place Darcy",
+         "url": "https://www.divia.fr"
+        },
+        {
+         "id": "m5l2b04i3",
+         "nature": "lien",
+         "intitule": "AVF Dijon, accueil des nouveaux habitants",
+         "precision": "Rencontres et sorties",
+         "url": "https://avf.asso.fr/dijon/"
+        },
+        {
+         "id": "m5l2b04i4",
+         "nature": "lien",
+         "intitule": "Cité internationale de la gastronomie et du vin",
+         "precision": "12 parvis de l'Unesco",
+         "url": "https://www.citedelagastronomie-dijon.fr/"
+        },
+        {
+         "id": "m5l2b04i5",
+         "nature": "lien",
+         "intitule": "ESN InsiDijon",
+         "precision": "Pour les étudiants internationaux",
+         "url": "https://dijon.esnfrance.org/"
+        },
+        {
+         "id": "m5l2b04i6",
+         "nature": "lien",
+         "intitule": "Service-public.fr",
+         "precision": "Changement d'adresse et démarches nationales",
+         "url": "https://www.service-public.fr"
+        }
+       ]
+      },
+      {
+       "id": "m5l2b05",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l2b06",
+       "type": "heading",
+       "text": "Dessine ton Dijon",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m5l2b07",
+       "type": "ardoise",
+       "title": "Ta carte mentale",
+       "text": "Dessine de mémoire ton quartier : ton logement, ton arrêt de tram ou de bus, une boulangerie, un endroit où tu as envie de retourner. Des flèches et des cercles suffisent, personne ne note le dessin.",
+       "bg": "quadrillage",
+       "img": "",
+       "imgAlt": "",
+       "ratio": "4:3",
+       "alt": true,
+       "altLabel": "Tu peux aussi décrire ton quartier par écrit : ce que tu vois en sortant de chez toi, et ce qu'il y a à moins de dix minutes.",
+       "notes": true
+      },
+      {
+       "id": "m5l2b08",
+       "type": "swipesort",
+       "prompt": "Glisse à droite ce que tu veux tester ce mois-ci, à gauche ce qui peut attendre. Les cartes gardées rejoignent tes notes.",
+       "leftLabel": "Plus tard",
+       "rightLabel": "Ce mois-ci",
+       "cards": [
+        {
+         "id": "m5l2b08i1",
+         "text": "Faire un vœu à la chouette"
+        },
+        {
+         "id": "m5l2b08i2",
+         "text": "Monter les 316 marches de la tour"
+        },
+        {
+         "id": "m5l2b08i3",
+         "text": "Me baigner au lac Kir cet été"
+        },
+        {
+         "id": "m5l2b08i4",
+         "text": "Passer une heure au musée des Beaux-Arts"
+        },
+        {
+         "id": "m5l2b08i5",
+         "text": "Goûter une nonnette"
+        },
+        {
+         "id": "m5l2b08i6",
+         "text": "Prendre le T2 jusqu'à la Cité de la gastronomie"
+        },
+        {
+         "id": "m5l2b08i7",
+         "text": "Aller à une rencontre AVF"
+        },
+        {
+         "id": "m5l2b08i8",
+         "text": "Faire tout le Parcours de la Chouette"
+        }
+       ]
+      },
+      {
+       "id": "m5l2b09",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m5l2b10",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "Pour te sentir chez toi plus vite : un rendez-vous fixe chaque semaine (le marché du samedi, par exemple), une association pour rencontrer du monde, et un coin de nature pour souffler. Le lac Kir est à quelques minutes du centre."
+      }
+     ],
+     "duration": 11,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Lac_Kir_03.jpg?width=800",
+     "transText": "Une ville devient la tienne"
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "Le grand final",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Panorama_02.jpg?width=800",
+   "lessons": [
+    {
+     "id": "m6l1",
+     "title": "Le quiz du Dijonnais d'adoption",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m6l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1024",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Panorama_02.jpg?width=1600",
+       "alt": "Panorama sur les toits de Dijon depuis la tour Philippe le Bon",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 48,
+       "veilColor": "#2a1024",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le quiz final",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : François de Dijon, Wikimedia Commons"
+      },
+      {
+       "id": "m6l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m6l1b03",
+       "type": "text",
+       "html": "<p>Dernière ligne droite, {prenom}. Neuf questions reprennent ce que tu as vécu pendant le parcours : te repérer, prendre le tram, raconter le centre historique, reconnaître les spécialités et préparer ta première semaine.</p><p>Avec 70 % de bonnes réponses sur l'ensemble du parcours, ton certificat de Dijonnais d'adoption se débloque en bas de page. Prends ton temps, les retours t'expliquent chaque réponse.</p>"
+      },
+      {
+       "id": "m6l1b04",
+       "type": "match",
+       "question": "Associe chaque lieu à ce qu'il t'apporte.",
+       "pairs": [
+        {
+         "id": "m6l1b04i1",
+         "left": "Gare Dijon-Ville",
+         "right": "Terminus du tram T1 et trains pour Paris"
+        },
+        {
+         "id": "m6l1b04i2",
+         "left": "Place de la République",
+         "right": "Croisement des deux lignes de tram"
+        },
+        {
+         "id": "m6l1b04i3",
+         "left": "Hôtel de ville, place de la Libération",
+         "right": "Passeport, carte d'identité, état civil"
+        },
+        {
+         "id": "m6l1b04i4",
+         "left": "16 place Darcy",
+         "right": "Agence DiviaMobilités pour ta carte de transport"
+        }
+       ],
+       "fbOk": "Tu as tes repères.",
+       "fbNo": "Certaines paires sont inversées. Revois la carte de la leçon « La ville en un coup d'œil ».",
+       "points": 10
+      },
+      {
+       "id": "m6l1b05",
+       "type": "qcm",
+       "question": "Tu pars de la gare pour le campus universitaire. Quel tram, et dans quelle direction ?",
+       "options": [
+        {
+         "id": "m6l1b05i1",
+         "text": "T1, direction Quetigny Centre",
+         "correct": true,
+         "fb": "Oui. Le T1 part de Dijon Gare vers l'est et dessert les arrêts Erasme et Université."
+        },
+        {
+         "id": "m6l1b05i2",
+         "text": "T2, direction Dijon Valmy",
+         "correct": false,
+         "fb": "Le T2 monte vers le nord, vers le Zénith et la Toison d'Or. Le campus est sur le T1."
+        },
+        {
+         "id": "m6l1b05i3",
+         "text": "T1, direction Dijon Gare",
+         "correct": false,
+         "fb": "Bonne ligne, mauvais sens. Depuis la gare, la direction est le terminus opposé, Quetigny Centre."
+        },
+        {
+         "id": "m6l1b05i4",
+         "text": "T2, direction Chenôve Centre",
+         "correct": false,
+         "fb": "Le T2 vers Chenôve part vers le sud, à l'opposé du campus."
+        }
+       ],
+       "fbOk": "Bien joué.",
+       "fbNo": "Repense à la mission tram.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b06",
+       "type": "qcm",
+       "question": "Le valideur affiche « VOYAGE REFUSÉ » quand tu présentes ta carte. Que fais-tu ?",
+       "options": [
+        {
+         "id": "m6l1b06i1",
+         "text": "J'utilise un autre titre de transport",
+         "correct": true,
+         "fb": "C'est la consigne de Divia : ce titre n'est pas valable, il faut en présenter un autre."
+        },
+        {
+         "id": "m6l1b06i2",
+         "text": "Je monte quand même, j'ai essayé",
+         "correct": false,
+         "fb": "Un essai refusé ne vaut pas validation. En cas de contrôle, tu voyages sans titre."
+        },
+        {
+         "id": "m6l1b06i3",
+         "text": "Je repasse la même carte jusqu'à ce que ça marche",
+         "correct": false,
+         "fb": "Si le message s'affiche, cette carte n'est pas acceptée pour ce voyage. Change de titre."
+        }
+       ],
+       "fbOk": "Exact.",
+       "fbNo": "Relis les consignes de validation.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b07",
+       "type": "multi",
+       "question": "Lesquelles de ces affirmations sur la chouette sont justes ? Plusieurs réponses possibles.",
+       "options": [
+        {
+         "id": "m6l1b07i1",
+         "text": "On la caresse de la main gauche en faisant un vœu",
+         "correct": true,
+         "fb": "Oui, la main du cœur."
+        },
+        {
+         "id": "m6l1b07i2",
+         "text": "Elle est sculptée sur l'église Notre-Dame",
+         "correct": true,
+         "fb": "Oui, dans un contrefort, rue de la Chouette."
+        },
+        {
+         "id": "m6l1b07i3",
+         "text": "Des plaques en bronze au sol guident un parcours qui porte son nom",
+         "correct": true,
+         "fb": "Oui, le Parcours de la Chouette compte 22 étapes."
+        },
+        {
+         "id": "m6l1b07i4",
+         "text": "Elle orne la façade de la cathédrale Saint-Bénigne",
+         "correct": false,
+         "fb": "Non, elle est sur Notre-Dame. Saint-Bénigne, c'est la cathédrale à la flèche de 93 mètres."
+        }
+       ],
+       "fbOk": "Tu peux raconter la chouette.",
+       "fbNo": "Revois la leçon « Sur la piste de la chouette ».",
+       "points": 10
+      },
+      {
+       "id": "m6l1b08",
+       "type": "timelineorder",
+       "question": "Remets les quatre grands ducs Valois dans l'ordre de leur règne.",
+       "dates": "after",
+       "startLabel": "Premier",
+       "endLabel": "Dernier",
+       "items": [
+        {
+         "id": "m6l1b08i1",
+         "date": "1363",
+         "title": "Philippe le Hardi",
+         "body": ""
+        },
+        {
+         "id": "m6l1b08i2",
+         "date": "1404",
+         "title": "Jean sans Peur",
+         "body": ""
+        },
+        {
+         "id": "m6l1b08i3",
+         "date": "1419",
+         "title": "Philippe le Bon",
+         "body": ""
+        },
+        {
+         "id": "m6l1b08i4",
+         "date": "1467",
+         "title": "Charles le Téméraire",
+         "body": ""
+        }
+       ],
+       "fbOk": "Les ducs n'ont plus de secret pour toi.",
+       "fbNo": "Une astuce : Philippe le Bon a donné son nom à la tour, il vient juste avant le Téméraire.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b09",
+       "type": "qcm",
+       "question": "Sur un pot, quelle mention te garantit des graines de moutarde cultivées en Bourgogne ?",
+       "options": [
+        {
+         "id": "m6l1b09i1",
+         "text": "Moutarde de Bourgogne IGP",
+         "correct": true,
+         "fb": "Oui. Depuis 2009, cette IGP impose des graines récoltées en Bourgogne et du vin blanc de Bourgogne."
+        },
+        {
+         "id": "m6l1b09i2",
+         "text": "Moutarde de Dijon",
+         "correct": false,
+         "fb": "Non. C'est une recette, fixée par la justice en 1937, pas une origine. Les graines viennent souvent du Canada."
+        },
+        {
+         "id": "m6l1b09i3",
+         "text": "Moutarde à l'ancienne",
+         "correct": false,
+         "fb": "Non. Cette mention décrit les graines laissées entières, pas leur provenance."
+        },
+        {
+         "id": "m6l1b09i4",
+         "text": "Moutarde extra-forte",
+         "correct": false,
+         "fb": "Non. Elle parle du piquant, rien de plus."
+        }
+       ],
+       "fbOk": "Tu sais lire une étiquette.",
+       "fbNo": "Repense au tri « Dijon ou Bourgogne ».",
+       "points": 10
+      },
+      {
+       "id": "m6l1b10",
+       "type": "blank",
+       "instruction": "Complète le texte avec les mots qui manquent.",
+       "text": "Le kir mélange de la [crème de cassis|creme de cassis|cassis] et du vin blanc, traditionnellement de l'[aligoté|aligote]. Il doit son nom au chanoine [Kir], maire de Dijon de 1945 à 1968.",
+       "fbOk": "Santé, avec modération.",
+       "fbNo": "Relis l'histoire du cassis et du kir.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b11",
+       "type": "qcm",
+       "question": "Tu as besoin d'un nouveau passeport. Où t'adresses-tu ?",
+       "options": [
+        {
+         "id": "m6l1b11i1",
+         "text": "À l'hôtel de ville, place de la Libération",
+         "correct": true,
+         "fb": "Oui. Passeport, carte d'identité et état civil se gèrent à l'hôtel de ville, souvent sur rendez-vous."
+        },
+        {
+         "id": "m6l1b11i2",
+         "text": "À l'agence DiviaMobilités",
+         "correct": false,
+         "fb": "Non, elle s'occupe des transports."
+        },
+        {
+         "id": "m6l1b11i3",
+         "text": "À l'office de tourisme",
+         "correct": false,
+         "fb": "Non, il t'aide pour les visites et la tour, pas pour les papiers."
+        },
+        {
+         "id": "m6l1b11i4",
+         "text": "À la Cité de la gastronomie",
+         "correct": false,
+         "fb": "Non, on y va pour goûter et apprendre, pas pour les papiers."
+        }
+       ],
+       "fbOk": "Exact.",
+       "fbNo": "Revois ta liste de la première semaine.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b12",
+       "type": "qcm",
+       "question": "Pour rejoindre la Cité de la gastronomie depuis Foch Gare, tu prends…",
+       "options": [
+        {
+         "id": "m6l1b12i1",
+         "text": "Le T2 direction Chenôve Centre, un arrêt jusqu'à Monge Cité de la gastronomie",
+         "correct": true,
+         "fb": "Oui, c'est l'arrêt juste après Foch Gare vers le sud."
+        },
+        {
+         "id": "m6l1b12i2",
+         "text": "Le T2 direction Dijon Valmy",
+         "correct": false,
+         "fb": "Mauvais sens : Valmy est au nord, la Cité au sud."
+        },
+        {
+         "id": "m6l1b12i3",
+         "text": "Le T1 direction Quetigny Centre",
+         "correct": false,
+         "fb": "Le T1 file vers l'est, il ne passe pas par la Cité."
+        }
+       ],
+       "fbOk": "Bonne route.",
+       "fbNo": "Regarde à nouveau la ligne T2 dans la mission tram.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b13",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "#f4ecdc",
+       "flip": false,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m6l1b14",
+       "type": "heading",
+       "text": "Avant de partir",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "pageBg": "color",
+        "pageColor": "#f4ecdc"
+       }
+      },
+      {
+       "id": "m6l1b15",
+       "type": "reflect",
+       "prompt": "Retour sur le quai de la gare : relis les mots que tu avais notés au tout début (ils sont dans tes notes). Lesquels gardes-tu, lesquels changes-tu, et pourquoi ?",
+       "placeholder": "Je garde… J'ajoute…"
+      },
+      {
+       "id": "m6l1b16",
+       "type": "surprise",
+       "title": "Un dernier cadeau",
+       "text": "Margot t'a laissé quelque chose. Ouvre-le.",
+       "visual": "cadeau",
+       "method": "clic",
+       "taps": 3,
+       "mode": "all",
+       "showOthers": false,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "l",
+       "gate": false,
+       "align": "center",
+       "items": [
+        {
+         "id": "m6l1b15i1",
+         "label": "",
+         "code": "",
+         "hint": "",
+         "rTitle": "La plume d'or",
+         "rText": "Tu as fait le tour du propriétaire. Margot te confie ses adresses de cœur, à garder pour tes prochains week-ends.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd6",
+         "rPage": "p2",
+         "rPageLabel": "Ouvrir le carnet de Margot"
+        }
+       ]
+      },
+      {
+       "id": "m6l1b17",
+       "type": "notesbtn",
+       "label": "Télécharger mes notes",
+       "align": "center",
+       "style": "soft",
+       "notes": [],
+       "format": "pdf"
+      },
+      {
+       "id": "m6l1b18",
+       "type": "divider",
+       "shape": "curve",
+       "amplitude": 18,
+       "frequency": 1,
+       "thickness": 0,
+       "colorTop": "#f4ecdc",
+       "colorBottom": "",
+       "flip": true,
+       "shiftX": 0,
+       "height": 40,
+       "useNeighborImg": false,
+       "texture": "none",
+       "textureOpacity": 18,
+       "box": {
+        "bg": "none",
+        "pageBg": "base"
+       }
+      },
+      {
+       "id": "m6l1b19",
+       "type": "certificat",
+       "title": "Dijonnais·e d'adoption",
+       "text": "Tu as terminé le parcours de découverte. Ton certificat t'attend, à ton nom.",
+       "label": "Obtenir mon certificat",
+       "style": "moderne",
+       "needAll": true,
+       "minScore": "",
+       "logo": true,
+       "showDate": true,
+       "showScore": true,
+       "to": "décerné à",
+       "mention": "a suivi avec succès le parcours",
+       "org": "",
+       "sign": "",
+       "signRole": "",
+       "signImg": ""
+      }
+     ],
+     "duration": 14,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_Panorama_02.jpg?width=800",
+     "transText": "Neuf questions, un certificat"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p1",
+   "kind": "sheet",
+   "title": "Mon mémo Dijon",
+   "subtitle": "L'essentiel pour tes premières semaines",
+   "blocks": [
+    {
+     "id": "p1b01",
+     "type": "heading",
+     "text": "Se déplacer",
+     "level": 2,
+     "align": "left",
+     "sheetSpan": true
+    },
+    {
+     "id": "p1b02",
+     "type": "list",
+     "style": "check",
+     "items": [
+      "**T1** : Dijon Gare et Quetigny Centre, par Darcy, République, CHU, Erasme, Université",
+      "**T2** : Dijon Valmy et Chenôve Centre, par Toison d'Or, République, Darcy, Foch Gare, Monge Cité de la gastronomie",
+      "Tronc commun : Foch Gare, Darcy, Godrans Les Halles, République",
+      "On valide à chaque montée, correspondance comprise",
+      "Agence DiviaMobilités : 16 place Darcy"
+     ]
+    },
+    {
+     "id": "p1b03",
+     "type": "heading",
+     "text": "Les Halles",
+     "level": 2,
+     "align": "left",
+     "sheetSpan": false
+    },
+    {
+     "id": "p1b04",
+     "type": "grid",
+     "title": "",
+     "header": true,
+     "headerCol": true,
+     "striped": true,
+     "compact": true,
+     "align": "left",
+     "widths": [
+      1,
+      2
+     ],
+     "rows": [
+      [
+       "Jour",
+       "Ouverture"
+      ],
+      [
+       "Mardi",
+       "6 h 30 à 13 h 30"
+      ],
+      [
+       "Mercredi",
+       "7 h 30 à 12 h 30"
+      ],
+      [
+       "Jeudi",
+       "7 h 30 à 12 h 30"
+      ],
+      [
+       "Vendredi",
+       "6 h 30 à 13 h 30"
+      ],
+      [
+       "Samedi",
+       "6 h 30 à 16 h 30"
+      ],
+      [
+       "Dimanche et lundi",
+       "Fermé"
+      ]
+     ]
+    },
+    {
+     "id": "p1b05",
+     "type": "heading",
+     "text": "Ma première semaine",
+     "level": 2,
+     "align": "left",
+     "sheetSpan": true
+    },
+    {
+     "id": "p1b06",
+     "type": "verif",
+     "titre": "À cocher",
+     "items": [
+      {
+       "id": "p1b07i1",
+       "texte": "Changement d'adresse déclaré"
+      },
+      {
+       "id": "p1b07i2",
+       "texte": "Inscription sur les listes électorales"
+      },
+      {
+       "id": "p1b07i3",
+       "texte": "Carte de transport"
+      },
+      {
+       "id": "p1b07i4",
+       "texte": "Jours de collecte repérés"
+      },
+      {
+       "id": "p1b07i5",
+       "texte": "Médecin traitant choisi"
+      },
+      {
+       "id": "p1b07i6",
+       "texte": "Première rencontre AVF ou associative"
+      }
+     ]
+    },
+    {
+     "id": "p1b07",
+     "type": "heading",
+     "text": "Les incontournables",
+     "level": 2,
+     "align": "left",
+     "sheetSpan": false
+    },
+    {
+     "id": "p1b08",
+     "type": "list",
+     "style": "star",
+     "items": [
+      "La chouette, main gauche, rue de la Chouette",
+      "Le musée des Beaux-Arts, gratuit",
+      "La tour Philippe le Bon, 316 marches, sur réservation",
+      "Le lac Kir et Dijon Plage l'été",
+      "La Cité de la gastronomie, tram T2"
+     ]
+    }
+   ],
+   "hideChrome": false,
+   "unlock": "start",
+   "unlockAction": "none",
+   "sheet": {
+    "cols": 2,
+    "orient": "portrait",
+    "size": 90,
+    "showCourse": true,
+    "showLogo": true,
+    "edition": "Informations relevées en décembre 2026",
+    "footer": "Vérifie horaires et tarifs avant de te déplacer.",
+    "endOffer": true,
+    "print": true,
+    "download": true
+   }
+  },
+  {
+   "id": "p2",
+   "title": "Le carnet de Margot",
+   "blocks": [
+    {
+     "id": "p2b01",
+     "type": "spacer",
+     "height": 300,
+     "fill": "image",
+     "color": "#2a1024",
+     "texture": "dots",
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dijon_-_Lac_Kir_03.jpg?width=1600",
+     "alt": "Le lac Kir et, en arrière-plan, le quartier du Belvédère à Talant",
+     "imgSize": "cover",
+     "imgX": 50,
+     "imgY": 50,
+     "imgOpacity": 100,
+     "veil": 45,
+     "veilColor": "#2a1024",
+     "veilH": 70,
+     "veilPos": "bottom",
+     "veilFade": true,
+     "text": "Le carnet de Margot",
+     "textSize": 40,
+     "textColor": "#ffffff",
+     "textAlign": "left",
+     "textPos": "bottom",
+     "textShadow": true,
+     "credit": "Photo : Christophe.Finot, Wikimedia Commons"
+    },
+    {
+     "id": "p2b02",
+     "type": "divider",
+     "shape": "wave",
+     "amplitude": 22,
+     "frequency": 2,
+     "thickness": 0,
+     "colorTop": "",
+     "colorBottom": "",
+     "flip": false,
+     "shiftX": 0,
+     "height": 56,
+     "useNeighborImg": true,
+     "texture": "none",
+     "textureOpacity": 18
+    },
+    {
+     "id": "p2b03",
+     "type": "text",
+     "html": "<p>« Voilà mes coins à moi. Rien de secret, juste ce que je montre aux amis qui viennent me voir. »</p>"
+    },
+    {
+     "id": "p2b04",
+     "type": "list",
+     "style": "arrow",
+     "items": [
+      "Le dimanche, de mai à septembre, un brunch s'installe sous les voûtes des Halles.",
+      "La fabrique de pain d'épices Mulot & Petitjean, boulevard de l'Ouest, se visite du mardi au samedi.",
+      "La promenade de l'Ouche, une coulée verte au bord de l'eau, mène jusqu'à la chartreuse de Champmol et au Puits de Moïse.",
+      "Au sommet de la tour Philippe le Bon, certaines montées proposent vin chaud et pain d'épices en hiver.",
+      "Pour les vignes, le village de Marsannay-la-Côte est à vélo du centre."
+     ]
+    },
+    {
+     "id": "p2b05",
+     "type": "note",
+     "title": "",
+     "text": "Horaires et programmes changent : vérifie toujours sur le site du lieu avant d'y aller.",
+     "tone": "warn",
+     "bg": ""
+    }
+   ],
+   "hideChrome": false,
+   "unlock": "surprise",
+   "unlockAction": "none"
+  }
+ ],
+ "badges": [
+  {
+   "id": "bd1",
+   "name": "Descendu du train",
+   "desc": "Tu as terminé ta première étape.",
+   "img": "",
+   "cond": "first_lesson",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd2",
+   "name": "Œil de chouette",
+   "desc": "Tu as suivi la piste de la chouette jusqu'au bout.",
+   "img": "",
+   "cond": "lesson_done",
+   "value": 0,
+   "target": "m3l1"
+  },
+  {
+   "id": "bd3",
+   "name": "Fine bouche",
+   "desc": "Moutarde, kir, nonnettes : le module gourmand est terminé.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m4"
+  },
+  {
+   "id": "bd4",
+   "name": "Clé des ducs",
+   "desc": "Tu as ouvert le coffre-fort des ducs.",
+   "img": "",
+   "cond": "manual",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd5",
+   "name": "Dijonnais d'adoption",
+   "desc": "Tu as atteint le score de réussite du parcours.",
+   "img": "",
+   "cond": "score_pass",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd6",
+   "name": "Plume d'or",
+   "desc": "Margot t'a confié son carnet.",
+   "img": "",
+   "cond": "manual",
+   "value": 0,
+   "target": ""
+  }
+ ],
+ "characters": [
+  {
+   "id": "ch1",
+   "name": "Margot",
+   "role": "Dijonnaise de toujours, ta guide",
+   "desc": "Née rue Monge, elle connaît chaque raccourci du centre et adore démonter les clichés sur sa ville.",
+   "aliases": "",
+   "color": "primary",
+   "img": ""
+  },
+  {
+   "id": "ch2",
+   "name": "Sami",
+   "role": "Nouvel arrivant",
+   "desc": "Arrivé de Lille il y a huit jours pour un nouveau travail. Il découvre Dijon en même temps que toi.",
+   "aliases": "",
+   "color": "",
+   "img": ""
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g01",
+   "term": "Chouette",
+   "def": "Petite sculpture d'oiseau nichée dans un contrefort de l'église Notre-Dame, que l'on caresse de la main gauche pour faire un vœu."
+  },
+  {
+   "id": "g02",
+   "term": "Parcours de la Chouette",
+   "def": "Itinéraire de 22 étapes dans le centre historique, balisé au sol par des plaques triangulaires en bronze."
+  },
+  {
+   "id": "g03",
+   "term": "Jacquemart",
+   "def": "Horloge à automates installée en 1383 sur la façade de l'église Notre-Dame."
+  },
+  {
+   "id": "g04",
+   "term": "Palais des ducs",
+   "def": "Ancienne résidence des ducs de Bourgogne, aujourd'hui hôtel de ville et musée des Beaux-Arts."
+  },
+  {
+   "id": "g05",
+   "term": "Valois",
+   "def": "Famille des quatre grands ducs de Bourgogne, de Philippe le Hardi à Charles le Téméraire."
+  },
+  {
+   "id": "g06",
+   "term": "Tour Philippe le Bon",
+   "def": "Tour de 46 mètres du palais des ducs, construite entre 1450 et 1460, que l'on gravit par 316 marches."
+  },
+  {
+   "id": "g07",
+   "term": "Pleurants",
+   "def": "Petites statues en albâtre qui forment un cortège funèbre sous les tombeaux des ducs."
+  },
+  {
+   "id": "g08",
+   "term": "Gisants",
+   "def": "Statues couchées représentant les défunts sur un tombeau."
+  },
+  {
+   "id": "g09",
+   "term": "Tuiles vernissées",
+   "def": "Tuiles émaillées de couleurs vives posées en motifs géométriques sur les toits bourguignons."
+  },
+  {
+   "id": "g10",
+   "term": "Hôtels particuliers",
+   "def": "Grandes demeures urbaines construites par de riches familles, nombreuses rue des Forges."
+  },
+  {
+   "id": "g11",
+   "term": "Place de la Libération",
+   "def": "Place royale en demi-cercle aménagée face au palais des ducs à partir de la fin du XVIIe siècle."
+  },
+  {
+   "id": "g12",
+   "term": "Climats",
+   "def": "Parcelles de vigne précisément délimitées, chacune avec son nom, inscrites au patrimoine mondial en 2015."
+  },
+  {
+   "id": "g13",
+   "term": "Halles",
+   "def": "Marché couvert de Dijon, construit à partir de 1868, ouvert du mardi au samedi."
+  },
+  {
+   "id": "g14",
+   "term": "IGP",
+   "def": "Indication géographique protégée : signe officiel qui garantit le lien entre un produit et son territoire."
+  },
+  {
+   "id": "g15",
+   "term": "Crème de cassis",
+   "def": "Liqueur de baies de cassis mise au point à Dijon en 1841."
+  },
+  {
+   "id": "g16",
+   "term": "Kir",
+   "def": "Apéritif de crème de cassis et de vin blanc, baptisé du nom du chanoine Félix Kir, maire de Dijon."
+  },
+  {
+   "id": "g17",
+   "term": "Aligoté",
+   "def": "Cépage blanc de Bourgogne, utilisé traditionnellement pour le kir."
+  },
+  {
+   "id": "g18",
+   "term": "Pain d'épices",
+   "def": "Gâteau au miel et aux épices, spécialité dijonnaise depuis des siècles."
+  },
+  {
+   "id": "g19",
+   "term": "Nonnette",
+   "def": "Petit pain d'épices rond, fourré à la confiture d'orange."
+  },
+  {
+   "id": "g20",
+   "term": "Cité internationale de la gastronomie et du vin",
+   "def": "Lieu culturel ouvert en 2022 sur le site de l'ancien hôpital général, consacré au repas gastronomique et au vin."
+  },
+  {
+   "id": "g21",
+   "term": "DiviaMobilités",
+   "def": "Réseau de transports de Dijon Métropole : bus, tram et vélos."
+  },
+  {
+   "id": "g22",
+   "term": "DiviaVélodi",
+   "def": "Service de vélos en libre-service de Dijon Métropole."
+  },
+  {
+   "id": "g23",
+   "term": "Lianes",
+   "def": "Lignes de bus à haute fréquence du réseau Divia."
+  },
+  {
+   "id": "g24",
+   "term": "Dijon Métropole",
+   "def": "Intercommunalité de 23 communes autour de Dijon."
+  },
+  {
+   "id": "g25",
+   "term": "Lac Kir",
+   "def": "Lac artificiel de 37 hectares à l'ouest de Dijon, inauguré en 1964."
+  },
+  {
+   "id": "g26",
+   "term": "France Services",
+   "def": "Guichets publics qui accompagnent gratuitement les démarches administratives du quotidien."
+  },
+  {
+   "id": "g27",
+   "term": "AVF",
+   "def": "Accueil des villes françaises : réseau d'associations qui accueillent les nouveaux habitants."
+  }
+ ],
+ "glossaryOn": true,
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Insee, Évolution de la population des principales communes et intercommunalités de Bourgogne-Franche-Comté, populations de référence 2023",
+   "url": "https://www.insee.fr/fr/statistiques/8684144"
+  },
+  {
+   "id": "s2",
+   "label": "Banatic, fiche Dijon Métropole (23 communes)",
+   "url": "https://www.banatic.interieur.gouv.fr/intercommunalite/242100410-dijon-metropole"
+  },
+  {
+   "id": "s3",
+   "label": "Unesco, Les Climats du vignoble de Bourgogne, bien n° 1425",
+   "url": "https://whc.unesco.org/fr/list/1425/"
+  },
+  {
+   "id": "s4",
+   "label": "Divia, Valider avec sa carte bancaire et titres de transport",
+   "url": "https://divia.fr/en/bus-tram/validate-with-your-bank-card"
+  },
+  {
+   "id": "s5",
+   "label": "Transbus, Le tramway de Dijon a 10 ans, 2022",
+   "url": "https://www.transbus.org/actualite/actu-2022-09-dijon-10-ans-tramway-divia.html"
+  },
+  {
+   "id": "s6",
+   "label": "Liste des stations T1 et T2 : annuaire-mairie.fr et findit.city",
+   "url": "https://findit.city/de/france/dijon/transport/tram/T2"
+  },
+  {
+   "id": "s7",
+   "label": "Le Bonbon Dijon, La chouette de Dijon, la vraie histoire, mars 2026",
+   "url": "https://lebonbon.fr/dijon/societe/chouette-dijon-vraie-histoire/"
+  },
+  {
+   "id": "s8",
+   "label": "JDS, La Chouette de Dijon",
+   "url": "https://www.jds.fr/dijon/patrimoine-historique-alsace/la-chouette-dijon-14744_L"
+  },
+  {
+   "id": "s9",
+   "label": "BFC Nature, La chouette de Notre-Dame n'est pas une chouette, 2022",
+   "url": "https://bfcnature.fr/wp-content/uploads/2023/02/20221030_qdn_bp-jsl.pdf"
+  },
+  {
+   "id": "s10",
+   "label": "JDS et Accès libre, Montée de la tour Philippe le Bon (46 m, 316 marches, 18 personnes)",
+   "url": "https://www.jds.fr/dijon/activite-experience/visites/montee-de-la-tour-philippe-le-bon-1136102_A"
+  },
+  {
+   "id": "s11",
+   "label": "Ministère de la Culture, Les tombeaux des ducs de Bourgogne",
+   "url": "https://www.culture.gouv.fr/thematiques/musees/les-musees-en-france/les-collections-des-musees-de-france/decouvrir-les-collections/les-tombeaux-des-ducs-de-bourgogne"
+  },
+  {
+   "id": "s12",
+   "label": "Evous, Musées gratuits à Dijon en 2026",
+   "url": "https://www.evous.fr/dijon/musees-gratuits.html"
+  },
+  {
+   "id": "s13",
+   "label": "JDS, Marché des Halles, horaires",
+   "url": "https://www.jds.fr/dijon/marche/marche-des-halles-31730_L"
+  },
+  {
+   "id": "s14",
+   "label": "DRAAF Bourgogne-Franche-Comté, fiche Moutarde",
+   "url": "https://draaf.bourgogne-franche-comte.agriculture.gouv.fr/IMG/pdf/FicheMoutarde_cle842612.pdf"
+  },
+  {
+   "id": "s15",
+   "label": "Revue Conflits, Dijon, terroir du cassis, 2022",
+   "url": "https://www.revueconflits.com/dijon-terroir-du-cassis/"
+  },
+  {
+   "id": "s16",
+   "label": "Bourgogne Tourisme, Tout savoir sur le pain d'épices de Dijon",
+   "url": "https://www.burgundy-tourism.com/discover-burgundy/gastronomy-and-regional-products/local-products-of-burgundy/all-about-dijon-pain-depices/"
+  },
+  {
+   "id": "s17",
+   "label": "Banque des territoires, La Cité internationale de la gastronomie et du vin ouvre le 6 mai 2022",
+   "url": "https://www.banquedesterritoires.fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-ouvre-le-6-mai-2022"
+  },
+  {
+   "id": "s18",
+   "label": "Hospitality ON, La Cité proposera un réel parcours du goût, 2022",
+   "url": "https://hospitality-on.com/fr/la-cite-internationale-de-la-gastronomie-et-du-vin-de-dijon-proposera-un-reel-parcours-du-gout"
+  },
+  {
+   "id": "s19",
+   "label": "JDS, Lac Kir et Dijon Plage",
+   "url": "https://www.jds.fr/dijon/lac-et-plan-d-eau/lac-kir-dijon-plage-14743_L"
+  },
+  {
+   "id": "s20",
+   "label": "JDS, Foire internationale et gastronomique de Dijon 2026",
+   "url": "https://www.jds.fr/dijon/foires-salons-brocantes/foires-et-salons/foire-internationale-gastronomique-dijon-170263_A"
+  },
+  {
+   "id": "s21",
+   "label": "Collectivite.fr, Mairie de Dijon et démarches",
+   "url": "https://collectivite.fr/dijon-21000"
+  },
+  {
+   "id": "s22",
+   "label": "AVF Dijon, accueil des nouveaux arrivants",
+   "url": "https://avf.asso.fr/dijon/"
+  },
+  {
+   "id": "s23",
+   "label": "Université Bourgogne Europe, programme des journées d'accueil",
+   "url": "https://www.ube.fr/wp-content/uploads/2025/12/PRI_programme-journees-d-accueil-s2.pdf"
+  },
+  {
+   "id": "s24",
+   "label": "Wikipédia, Kir (cocktail), et Difford's Guide",
+   "url": "https://en.wikipedia.org/wiki/Kir_(cocktail)"
+  },
+  {
+   "id": "s25",
+   "label": "Wikimedia Commons, photographies du cours",
+   "url": "https://commons.wikimedia.org"
+  },
+  {
+   "id": "s26",
+   "label": "JDS, Place de la Libération",
+   "url": "https://www.jds.fr/dijon/place/place-de-la-liberation-31706_L"
+  },
+  {
+   "id": "s27",
+   "label": "Mobigo, réseau Divia : tram et lignes Lianes",
+   "url": "https://tsi.mobigo.cityway.fr/en/bus-and-trams/53/divia-network-dijon/255"
+  },
+  {
+   "id": "s28",
+   "label": "DiviaMobilités, règlement Ticket d'or DiviaVélodi, mai 2026",
+   "url": "https://static.divia.fr/actus/reglement-jeu-ticket-or.pdf"
+  },
+  {
+   "id": "s29",
+   "label": "data.gouv.fr, GTFS DiviaMobilités",
+   "url": "https://www.data.gouv.fr/fr/datasets/gtfs-diviamobilites/"
+  },
+  {
+   "id": "s30",
+   "label": "Wikipédia, Church of Notre-Dame of Dijon",
+   "url": "https://en.wikipedia.org/wiki/Church_of_Notre-Dame_of_Dijon"
+  },
+  {
+   "id": "s31",
+   "label": "Routard, Palais des ducs de Bourgogne",
+   "url": "https://www.routard.com/fr/guide/france/bourgogne/cote-d-or/dijon/palais-des-ducs-de-bourgogne"
+  },
+  {
+   "id": "s32",
+   "label": "Région Bourgogne-Franche-Comté, Le guide de la réouverture du musée des Beaux-Arts, 2019",
+   "url": "https://www.bourgognefranchecomte.fr/sites/default/files/2019-05/Guide.pdf"
+  },
+  {
+   "id": "s33",
+   "label": "Le Bonbon Dijon, Le musée des Beaux-Arts, 2025",
+   "url": "https://www.lebonbon.fr/dijon/loisirs/musee-beaux-arts-dijon/"
+  },
+  {
+   "id": "s34",
+   "label": "Le Bonbon Dijon, L'incroyable histoire des Halles",
+   "url": "https://lebonbon.fr/dijon/good-news/incroyable-histoire-halles-dijon/"
+  },
+  {
+   "id": "s35",
+   "label": "Campus France, fiche ville Dijon",
+   "url": "https://ressources.campusfrance.org/pratique/villes/fr/Dijon_fr.pdf"
+  },
+  {
+   "id": "s36",
+   "label": "SeLoger, Vivre à Dijon",
+   "url": "https://edito.seloger.com/node/19449"
+  }
+ ],
+ "scenario": {
+  "on": true
+ },
+ "reviews": [
+  {
+   "id": "r01",
+   "bid": "m2l1b06",
+   "lid": "m2l1",
+   "blk": "Carte des lieux",
+   "who": "Claude",
+   "at": 1765043000000,
+   "txt": "VÉRIFIER : coordonnées des huit lieux de la carte, relevées à partir de Wikimedia Commons et de cartes en ligne, précision de l'ordre de 50 m. À contrôler sur OpenStreetMap, surtout place Darcy, place de la République et la Cité de la gastronomie.",
+   "done": false
+  },
+  {
+   "id": "r02",
+   "bid": "m2l2b07",
+   "lid": "m2l2",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765043060000,
+   "txt": "APP : « Mission tram ». L'apprenant résout six trajets réels (ligne, direction, arrêt) puis une question sur la validation en correspondance. Tester au clavier et sur téléphone dans l'aperçu, et vérifier la liste des arrêts sur divia.fr avant diffusion.",
+   "done": false
+  },
+  {
+   "id": "r03",
+   "bid": "m3l1b04",
+   "lid": "m3l1",
+   "blk": "Dézoom révélateur",
+   "who": "Claude",
+   "at": 1765043120000,
+   "txt": "IMAGE : vérifier le point de départ du dézoom (x 50, y 45) sur la photo de la chouette, il doit tomber sur la tête polie de l'oiseau. Ajuster dans l'inspecteur si besoin.",
+   "done": false
+  },
+  {
+   "id": "r04",
+   "bid": "m3l1b11",
+   "lid": "m3l1",
+   "blk": "Bingo à cocher",
+   "who": "Claude",
+   "at": 1765043180000,
+   "txt": "VÉRIFIER : coordonnées GPS des trois cases de lieu (chouette 47.3228, 5.0416, rayon 60 m · place de la Libération 47.3213, 5.0413, rayon 80 m · Halles 47.3237, 5.0399, rayon 80 m). Tester sur place avec un téléphone. Chaque case GPS a une case voisine validable à distance.",
+   "done": false
+  },
+  {
+   "id": "r05",
+   "bid": "m3l2b04",
+   "lid": "m3l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765043240000,
+   "txt": "SOURCE : les dates de règne des ducs Valois (1363, 1404, 1419, 1477) viennent de l'histoire générale et non d'une source fournie. À confirmer avec une référence locale si l'auteur le souhaite.",
+   "done": false
+  },
+  {
+   "id": "r06",
+   "bid": "m4l1b04",
+   "lid": "m4l1",
+   "blk": "Tableau",
+   "who": "Claude",
+   "at": 1765043300000,
+   "txt": "VÉRIFIER : horaires des Halles relevés sur JDS (décembre 2026). Les sources divergent sur le lundi et le mercredi. À confirmer auprès de la Ville de Dijon avant diffusion.",
+   "done": false
+  },
+  {
+   "id": "r07",
+   "bid": "m4l1b11",
+   "lid": "m4l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765043360000,
+   "txt": "APP : « Le kir à la bonne dose ». L'apprenant règle la part de crème de cassis pour trois dosages (café actuel, recette du XIXe, Difford's Guide) puis répond à deux questions. Décider si ce mini-jeu convient au public visé, la mention de modération et la version sans alcool sont affichées.",
+   "done": false
+  },
+  {
+   "id": "r08",
+   "bid": "m5l1b07",
+   "lid": "m5l1",
+   "blk": "Remarque",
+   "who": "Claude",
+   "at": 1765043420000,
+   "txt": "SOURCE : la procédure d'inscription scolaire en mairie relève de la règle générale en France, pas d'une source dijonnaise fournie. Vérifier le service compétent et le lien exact sur dijon.fr.",
+   "done": false
+  },
+  {
+   "id": "r09",
+   "bid": "m5l1b08",
+   "lid": "m5l1",
+   "blk": "Étapes à suivre",
+   "who": "Claude",
+   "at": 1765043480000,
+   "txt": "SOURCE : changement d'adresse en ligne, inscription électorale et médecin traitant relèvent des démarches nationales, sans source locale fournie. Vérifier les liens dijon.fr et service-public.fr, et l'adresse exacte du site de tri de Dijon Métropole (trionsnosdechets-dijon.fr cité en 2020).",
+   "done": false
+  },
+  {
+   "id": "r10",
+   "bid": "m6l1b19",
+   "lid": "m6l1",
+   "blk": "Certificat de réussite",
+   "who": "Claude",
+   "at": 1765043540000,
+   "txt": "DÉCISION : nom de l'organisme, nom et fonction du signataire du certificat, et signature éventuelle. Laissés vides en attendant.",
+   "done": false
+  },
+  {
+   "id": "r11",
+   "bid": "m6l1b19",
+   "lid": "m6l1",
+   "blk": "Certificat de réussite",
+   "who": "Claude",
+   "at": 1765043600000,
+   "txt": "MÉDIA : le thème n'a pas de logo. En fournir un (PNG transparent de préférence) dans Thème › Logo, il apparaîtra sur le certificat, l'ouverture et la navigation.",
+   "done": false
+  },
+  {
+   "id": "r12",
+   "bid": "m2l1b04",
+   "lid": "m2l1",
+   "blk": "Chiffres clés",
+   "who": "Claude",
+   "at": 1765043660000,
+   "txt": "SOURCE : aucune source n'a été fournie pour ce cours. Tout le contenu vient de recherches web faites le 6 décembre 2026, listées dans Cours › Sources et rattachées aux blocs. Les quelques éléments de culture générale (dates des ducs, démarches nationales) ont leur propre retour.",
+   "done": false
+  },
+  {
+   "id": "r13",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765043720000,
+   "txt": "VÉRIFIER : toutes les photos viennent de Wikimedia Commons par lien direct (Special:FilePath). Contrôler pour chacune la licence et la mention exacte de l'auteur (CC BY-SA en majorité), compléter les crédits marqués « contributeur Wikimedia », ou importer les images dans l'outil pour un cours hors ligne.",
+   "done": false
+  },
+  {
+   "id": "r14",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "Mes mots-clés",
+   "who": "Claude",
+   "at": 1765043780000,
+   "txt": "DÉCISION : tutoiement retenu pour un ton chaleureux et ludique, public adulte de nouveaux arrivants. Score de réussite fixé à 70 %, navigation libre, arrivée sur la carte du parcours (style métro). À confirmer.",
+   "done": false
+  },
+  {
+   "id": "r15",
+   "bid": "m1l1b02",
+   "lid": "m1l1",
+   "blk": "Vrai ou faux",
+   "who": "Claude",
+   "at": 1765043840000,
+   "txt": "MÉDIA : signature sonore du cours, fx_sig2 (chaleureuse), jouée à l'ouverture et sur deux moments forts. Pour un son propre à la marque, fournir un MP3 court.",
+   "done": false
+  },
+  {
+   "id": "r16",
+   "bid": "m2l2b09",
+   "lid": "m2l2",
+   "blk": "QCM",
+   "who": "Claude",
+   "at": 1765043900000,
+   "txt": "VÉRIFIER : règle de validation et message « VOYAGE VALIDÉ / VOYAGE REFUSÉ » relevés sur divia.fr (version anglaise). Les tarifs n'ont volontairement pas été cités car les sources se contredisent (1,40 € ou 1,60 €). Ajouter le prix du voyage d'une heure si l'auteur le souhaite.",
+   "done": false
+  },
+  {
+   "id": "r17",
+   "bid": "m4l2b08",
+   "lid": "m4l2",
+   "blk": "Surprise à ouvrir",
+   "who": "Claude",
+   "at": 1765043960000,
+   "txt": "VÉRIFIER : la Foire gastronomique 2026 est passée (31 octobre au 11 novembre). Mettre à jour les dates de l'édition 2027 dès leur annonce.",
+   "done": false
+  },
+  {
+   "id": "r18",
+   "bid": "m5l2b04",
+   "lid": "m5l2",
+   "blk": "Ressources utiles",
+   "who": "Claude",
+   "at": 1765044020000,
+   "txt": "VÉRIFIER : liens des ressources (office de tourisme, Divia, AVF Dijon, Cité, ESN InsiDijon, service-public.fr), testés en décembre 2026 par recherche web, pas cliqués un par un.",
+   "done": false
+  },
+  {
+   "id": "r19",
+   "bid": "m3l1b03",
+   "lid": "m3l1",
+   "blk": "Paragraphe",
+   "who": "Claude",
+   "at": 1765044080000,
+   "txt": "SOURCE : longueur du Parcours de la Chouette donnée « environ trois kilomètres » (les sources varient de 3 à 3,7 km). Le guide officiel de l'office de tourisme fait foi.",
+   "done": false
+  }
+ ]
+}

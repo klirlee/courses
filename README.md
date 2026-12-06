@@ -15,6 +15,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | onboarding/eiva-onboarding.html | Welcome to EIVA, volunteer onboarding | 0.aonboarding.html (et aaonboarding.html, identique) |
 | onboarding/eiva-onboarding-v2.html | Welcome to EIVA, volunteer onboarding (version 2) | 0.0.onboarding2.html |
 | onboarding/arad-onboarding.html | Line 1 Arad, onboarding for EIVA volunteers | 0.0.0aradonboarding.html |
+| onboarding/bienvenue-a-dijon.html | Bienvenue à Dijon, découverte de la ville pour les nouveaux arrivants (2 h) | nouveau |
+| onboarding/bienvenue-a-dijon.json | Projet Pensa Studeo du cours Bienvenue à Dijon, à importer dans l'outil | nouveau |
 
 ## Infopacks
 
@@ -55,3 +57,5 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/salle-204-minigame.html | cours/posture-travailleur-jeunesse-demo.html | 0000minigame.html |
 | annexes/coherence-cardiaque.html | cours/posture-travailleur-jeunesse-demo.html | 000coherencecardique.html |
 | annexes/cafe-apprenant.html | tests/mon-cours-course.html | disposition.html |
+| annexes/dijon-mission-tram.html | onboarding/bienvenue-a-dijon.html | nouveau |
+| annexes/dijon-kir-bonne-dose.html | onboarding/bienvenue-a-dijon.html | nouveau |
