@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le bocal de za'atar, Pensa Studeo</title>
+<style>body{margin:0;padding:24px 12px;background:#fbf5ea;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="tzz-app" class="tzz" lang="fr">
+<style>
+.tzz{--tzz-p:#7d1f35;--tzz-a:#9a4a12;--tzz-bg:#fbf5ea;--tzz-t:#2a1a14;--tzz-g:#4f7a2a;--tzz-s:#7a2540;--tzz-se:#b08a4a;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tzz-t);background:#fffaf2;border:2px solid #ead9bd;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.tzz *{box-sizing:border-box}
+.tzz-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.tzz h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--tzz-p)}
+.tzz-lang{display:flex;gap:4px}
+.tzz-lang button,.tzz-btn{font:inherit;border:2px solid var(--tzz-p);background:#fff;color:var(--tzz-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.tzz-lang button[aria-pressed="true"]{background:var(--tzz-p);color:#fff}
+.tzz-btn.tzz-main{background:var(--tzz-p);color:#fff}
+.tzz button:focus-visible,.tzz input:focus-visible{outline:3px solid var(--tzz-a);outline-offset:3px}
+.tzz-instr{margin:10px 0 14px;line-height:1.5}
+.tzz-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:560px){.tzz-grid{grid-template-columns:150px 1fr}}
+.tzz-jar{width:130px;height:200px;margin:0 auto;border:3px solid #8b7355;border-top-width:10px;border-radius:14px 14px 26px 26px;background:#fff;display:flex;flex-direction:column-reverse;overflow:hidden;position:relative}
+.tzz-layer{width:100%;transition:height .35s ease;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:#fff;overflow:hidden;white-space:nowrap}
+.tzz-row{margin-bottom:12px}
+.tzz-row label{display:flex;justify-content:space-between;font-weight:600;gap:8px}
+.tzz-row input[type=range]{width:100%;height:44px;accent-color:var(--tzz-p)}
+.tzz-val{font-variant-numeric:tabular-nums;color:var(--tzz-a);font-weight:700}
+.tzz-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tzz-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tzz-p);line-height:1.5;min-height:3em}
+.tzz-out strong{color:var(--tzz-p)}
+.tzz-pct{font-size:.9rem;margin-top:6px;color:#4a3a30}
+@media (prefers-reduced-motion:reduce){.tzz-layer{transition:none}}
+</style>
+<div class="tzz-top">
+<h3 id="tzz-title">Le bocal de za'atar</h3>
+<div class="tzz-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="tzz-instr" id="tzz-instr"></p>
+<div class="tzz-grid">
+<div><div class="tzz-jar" id="tzz-jar" role="img" aria-labelledby="tzz-pct"></div><p class="tzz-pct" id="tzz-pct"></p></div>
+<div>
+<div class="tzz-row"><label for="tzz-r0"><span data-k="thyme"></span><span class="tzz-val" id="tzz-v0"></span></label><input type="range" id="tzz-r0" min="0" max="12" step="1" value="2"></div>
+<div class="tzz-row"><label for="tzz-r1"><span data-k="sumac"></span><span class="tzz-val" id="tzz-v1"></span></label><input type="range" id="tzz-r1" min="0" max="12" step="1" value="2"></div>
+<div class="tzz-row"><label for="tzz-r2"><span data-k="sesame"></span><span class="tzz-val" id="tzz-v2"></span></label><input type="range" id="tzz-r2" min="0" max="12" step="1" value="2"></div>
+<div class="tzz-row"><label for="tzz-r3"><span data-k="salt"></span><span class="tzz-val" id="tzz-v3"></span></label><input type="range" id="tzz-r3" min="0" max="4" step="1" value="0"></div>
+<div class="tzz-actions">
+<button type="button" class="tzz-btn tzz-main" id="tzz-taste"></button>
+<button type="button" class="tzz-btn" id="tzz-reset"></button>
+</div>
+</div>
+</div>
+<div class="tzz-out" id="tzz-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('tzz-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var T={fr:{title:"Le bocal de za'atar",instr:"Compose ton mélange cuillère par cuillère avec les curseurs (au clavier : Tab, puis les flèches). Le bocal se remplit. Quand tu es prêt, demande à Téta de goûter.",thyme:"Thym sauvage séché",sumac:"Sumac",sesame:"Sésame grillé",salt:"Sel (pincées)",spoon:" c.",pinch:" p.",taste:"Faire goûter à Téta",reset:"Vider le bocal",pct:function(a,b,c){return "Dans le bocal : thym "+a+" %, sumac "+b+" %, sésame "+c+" %."},empty:"Le bocal est vide. Ajoute au moins une cuillère de thym.",
+v:{nothyme:"Téta sourit : « Sans thym, ce n'est plus du za'atar, mon cœur. » Le thym sauvage donne son nom au mélange, il doit dominer.",sour:"Téta plisse les yeux : « Trop acide ! » Le sumac pique vite. Il en faut environ une part pour quatre parts de thym.",nosumac:"« Il manque la petite note acidulée. » Ajoute un peu de sumac : c'est lui qui donne la couleur rouge et le goût de citron.",sesame:"« On dirait un bocal de sésame ! » Le sésame apporte du croquant, mais il reste en second rôle : environ moitié moins que le thym.",nosesame:"« Où est le croquant ? » Une part de sésame grillé pour deux parts de thym, et le mélange chante.",salty:"« Doucement avec le sel. » Une ou deux pincées suffisent pour un petit bocal.",ok:"Téta trempe un morceau de pain dans l'huile, puis dans ton mélange. Elle ferme les yeux : « Ça, c'est un za'atar de montagne. » Ton équilibre est proche de la règle de base : 4 parts de thym, 1 de sumac, 2 de sésame, une pincée de sel."}},
+en:{title:"The za'atar jar",instr:"Build your blend spoon by spoon with the sliders (keyboard: Tab, then the arrow keys). The jar fills up. When you are ready, ask Teta to taste it.",thyme:"Dried wild thyme",sumac:"Sumac",sesame:"Toasted sesame",salt:"Salt (pinches)",spoon:" sp.",pinch:" pn.",taste:"Let Teta taste it",reset:"Empty the jar",pct:function(a,b,c){return "In the jar: thyme "+a+"%, sumac "+b+"%, sesame "+c+"%."},empty:"The jar is empty. Add at least one spoon of thyme.",
+v:{nothyme:"Teta smiles: \"Without thyme, it is not za'atar anymore, my dear.\" Wild thyme gives the blend its name, it has to lead.",sour:"Teta squints: \"Too sour!\" Sumac is sharp. You need about one part for four parts of thyme.",nosumac:"\"The tangy note is missing.\" Add a little sumac: it brings the red colour and the lemony taste.",sesame:"\"It looks like a jar of sesame!\" Sesame adds crunch but stays in a supporting role: about half as much as thyme.",nosesame:"\"Where is the crunch?\" One part of toasted sesame for two parts of thyme, and the blend sings.",salty:"\"Go easy on the salt.\" One or two pinches are enough for a small jar.",ok:"Teta dips some bread in olive oil, then in your blend. She closes her eyes: \"Now that is a mountain za'atar.\" Your balance is close to the basic rule: 4 parts thyme, 1 sumac, 2 sesame, a pinch of salt."}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';
+var r=[0,1,2,3].map(function(i){return document.getElementById('tzz-r'+i)});
+var colors=['#4f7a2a','#7a2540','#b08a4a','#9b9b9b'];
+var jar=document.getElementById('tzz-jar');
+var layers=colors.map(function(c){var d=document.createElement('div');d.className='tzz-layer';d.style.background=c;d.style.height='0';jar.appendChild(d);return d});
+function q(id){return document.getElementById(id)}
+function paint(){var L=T[lang];var v=r.map(function(x){return +x.value});var main=v[0]+v[1]+v[2];var tot=main+v[3]*0.25;
+for(var i=0;i<4;i++){var w=i<3?v[i]:v[3]*0.25;layers[i].style.height=(tot?Math.min(100,(w/Math.max(tot,7))*100):0)+'%';q('tzz-v'+i).textContent=v[i]+(i<3?L.spoon:L.pinch);r[i].setAttribute('aria-valuetext',v[i]+(i<3?L.spoon:L.pinch))}
+var pc=main?[0,1,2].map(function(i){return Math.round(v[i]/main*100)}):[0,0,0];q('tzz-pct').textContent=main?L.pct(pc[0],pc[1],pc[2]):L.empty}
+function verdict(){var L=T[lang];var v=r.map(function(x){return +x.value});var main=v[0]+v[1]+v[2];var o=q('tzz-out');
+if(!main||v[0]===0){o.innerHTML='<strong>'+(main?'✗ ':'')+'</strong>'+(main?L.v.nothyme:L.empty);return}
+var th=v[0]/main,su=v[1]/main,se=v[2]/main,msg=[];
+if(su>0.25)msg.push(L.v.sour);else if(v[1]===0)msg.push(L.v.nosumac);
+if(se>0.4)msg.push(L.v.sesame);else if(v[2]===0)msg.push(L.v.nosesame);
+if(v[3]>2)msg.push(L.v.salty);
+if(th<0.45&&!msg.length)msg.push(L.v.nothyme);
+o.innerHTML=msg.length?'<strong>✗ </strong>'+msg.join(' '):'<strong>✓ </strong>'+L.v.ok}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tzz-title').textContent=L.title;q('tzz-instr').textContent=L.instr;
+root.querySelectorAll('[data-k]').forEach(function(s){s.textContent=L[s.dataset.k]});q('tzz-taste').textContent=L.taste;q('tzz-reset').textContent=L.reset;
+root.querySelectorAll('.tzz-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tzz-out').textContent='';paint()}
+r.forEach(function(x){x.addEventListener('input',paint)});
+q('tzz-taste').addEventListener('click',verdict);
+q('tzz-reset').addEventListener('click',function(){r.forEach(function(x,i){x.value=0});paint();q('tzz-out').textContent=''});
+root.querySelectorAll('.tzz-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

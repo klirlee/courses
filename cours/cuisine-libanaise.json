@@ -1,0 +1,4341 @@
+{
+ "meta": {
+  "title": "Sahtein ! Le carnet de cuisine libanaise de Téta",
+  "author": "Pensa Studeo",
+  "description": "Ingrédients, traditions, art de la table et six recettes libanaises, racontés par une grand-mère du Mont-Liban et son carnet tâché de citron.",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?width=1600",
+  "imageAlt": "Le rocher de Raouché au coucher du soleil, à Beyrouth"
+ },
+ "theme": {
+  "preset": "custom",
+  "name": "Grenade et safran",
+  "primary": "#7d1f35",
+  "accent": "#9a4a12",
+  "bg": "#fbf5ea",
+  "text": "#2a1a14",
+  "fh": "DM Serif Display",
+  "fb": "Hanken Grotesk",
+  "nav": "sidebar",
+  "radius": 16,
+  "rounded": true,
+  "brand": [
+   "#7d1f35",
+   "#c98a1b",
+   "#14706b",
+   "#4f7a2a",
+   "#5b2a63"
+  ],
+  "contentWidth": 780,
+  "bgTexture": "honeycomb",
+  "bgTextureColor": "#efe2c8",
+  "logo": "",
+  "logoAlt": ""
+ },
+ "settings": {
+  "lang": "fr",
+  "progressionMode": "free",
+  "scored": true,
+  "passScore": 60,
+  "showProgress": true,
+  "progressTop": true,
+  "globalProg": true,
+  "hideProgress": false,
+  "showTime": true,
+  "askName": true,
+  "allowNotes": true,
+  "notesExclude": [],
+  "allowHighlight": true,
+  "allowCapture": true,
+  "allowProgressFile": false,
+  "allowResume": true,
+  "readTools": true,
+  "dictation": true,
+  "reveal": "up",
+  "revealSpeed": 550,
+  "showBadges": true,
+  "charsHover": true,
+  "charsTab": true,
+  "navViews": {
+   "toc": true,
+   "map": true,
+   "grid": true
+  },
+  "startView": "grid",
+  "mapStyle": "carnet",
+  "mapPick": true,
+  "mapBetween": false,
+  "intro": {
+   "on": true,
+   "style": "lanternes",
+   "title": "Sahtein !",
+   "sub": "Le carnet de cuisine libanaise de Téta",
+   "lines": [
+    "Une maison dans la montagne.",
+    "Du thym qui grille, un citron qu'on presse.",
+    "Une grand-mère t'attend avec un carnet."
+   ],
+   "num": "",
+   "numLabel": "",
+   "img": "",
+   "btn": "Pousser la porte",
+   "when": "first",
+   "where": "before",
+   "speed": 1.35,
+   "sound": false,
+   "dur": 0,
+   "sfx": "",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "style",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "bgAmb": "",
+  "bgAmbVol": 0.3,
+  "askMusic": false,
+  "hideModule": false,
+  "themeFollow": true,
+  "share": {
+   "on": false,
+   "to": "",
+   "email": "",
+   "phone": "",
+   "subject": "",
+   "message": "",
+   "closing": "",
+   "channels": [
+    "native",
+    "email",
+    "whatsapp",
+    "sms",
+    "copy"
+   ],
+   "formats": [
+    "text",
+    "doc",
+    "pdf"
+   ]
+  },
+  "img": {
+   "on": true,
+   "maxW": 1600,
+   "quality": 80
+  },
+  "extAssets": true
+ },
+ "home": {
+  "enabled": true,
+  "blocks": [
+   {
+    "id": "homeb01",
+    "type": "spacer",
+    "height": 460,
+    "fill": "image",
+    "color": "#2a1a14",
+    "texture": "dots",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?width=1600",
+    "alt": "Le rocher de Raouché au coucher du soleil, sur la mer Méditerranée à Beyrouth",
+    "imgSize": "cover",
+    "imgX": 50,
+    "imgY": 55,
+    "imgOpacity": 100,
+    "veil": 55,
+    "veilColor": "#2a1a14",
+    "veilH": 75,
+    "veilPos": "bottom",
+    "veilFade": true,
+    "text": "Sahtein ! Le carnet de Téta",
+    "textSize": 52,
+    "textColor": "#ffffff",
+    "textAlign": "left",
+    "textPos": "bottom",
+    "textShadow": true,
+    "credit": "Photo : Vyacheslav Argenberg, Wikimedia Commons",
+    "srcRefs": [
+     "s35"
+    ]
+   },
+   {
+    "id": "homeb02",
+    "type": "divider",
+    "shape": "wave",
+    "amplitude": 22,
+    "frequency": 2,
+    "thickness": 0,
+    "colorTop": "",
+    "colorBottom": "",
+    "flip": false,
+    "shiftX": 0,
+    "height": 56,
+    "useNeighborImg": true,
+    "texture": "none",
+    "textureOpacity": 18
+   },
+   {
+    "id": "homeb03",
+    "type": "text",
+    "html": "<p>Dans une maison du Mont-Liban, une grand-mère garde un carnet aux pages tachées d'huile et de citron. Elle s'appelle Wardé, et tout le monde l'appelle Téta.</p><p>Ce parcours te fait entrer dans sa cuisine. Tu ouvres son garde-manger, tu t'assois à sa table un dimanche, tu suis son année de fête en fête. Puis elle te confie ses recettes, page par page, du matin jusqu'au café du soir. À chaque page, un souvenir, un panier, des gestes à cocher, un minuteur et un secret à gratter.</p>"
+   },
+   {
+    "id": "homeb04",
+    "type": "cols3",
+    "c1": "<p><strong>Le garde-manger</strong><br>Herbes, grains, épices, eaux de fleurs et bocaux de mouneh.</p>",
+    "c2": "<p><strong>La table</strong><br>Le mezzé, les mots de l'hospitalité, le calendrier des fêtes.</p>",
+    "c3": "<p><strong>Le carnet</strong><br>Six recettes à cuisiner, et un carnet à imprimer en cadeau.</p>",
+    "box": {
+     "bg": "none",
+     "bgColor": "",
+     "bgImage": "",
+     "bgSize": "cover",
+     "radius": "",
+     "pad": false,
+     "pageBg": "color",
+     "pageColor": "#f3ead8",
+     "pageImage": "",
+     "pageSize": "cover"
+    }
+   },
+   {
+    "id": "homeb05",
+    "type": "note",
+    "title": "Environ deux heures, à ton rythme",
+    "text": "<p>Avance dans l'ordre que tu veux, en une fois ou par petites bouchées. Les photos viennent de Wikimedia Commons, leurs auteurs sont cités sous chaque image.</p>",
+    "tone": "info",
+    "bg": "",
+    "box": {
+     "bg": "none",
+     "bgColor": "",
+     "bgImage": "",
+     "bgSize": "cover",
+     "radius": "",
+     "pad": false,
+     "pageBg": "base",
+     "pageColor": "",
+     "pageImage": "",
+     "pageSize": "cover"
+    }
+   }
+  ],
+  "btnLabel": "Entrer dans la cuisine",
+  "bgSrc": "none"
+ },
+ "modules": [
+  {
+   "id": "m0",
+   "title": "Sahtein",
+   "kind": "scenes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebanese_M%C3%A9z%C3%A9_%284039076597%29.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m0l1",
+     "title": "Sahtein",
+     "kind": "seq",
+     "progression": "free",
+     "blocks": [],
+     "screens": [
+      {
+       "kind": "cine",
+       "style": "brume",
+       "title": "",
+       "text": "Une cuisine dans la montagne libanaise.\nL'odeur du thym grillé passe sous la porte.\nQuelqu'un a mis la table pour toi.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s01",
+       "intro": "Il est sept heures du matin.\nLe four du boulanger souffle déjà au bout de la rue.\nTéta Wardé t'attend sur le pas de la porte, un torchon sur l'épaule.",
+       "introSpeed": 1.35,
+       "kicker": "Avant d'entrer",
+       "title": "Qu'apportes-tu à table ?",
+       "text": "Trois à cinq mots qui te viennent quand on dit « cuisine libanaise ». Tu les retrouveras dans tes notes.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m0l1b01",
+        "type": "motscles",
+        "consigne": "Écris tes mots un par un, puis Entrée.",
+        "placeholder": "Un mot, puis Entrée",
+        "suggestions": [
+         {
+          "id": "m0l1b01i1",
+          "texte": "citron"
+         },
+         {
+          "id": "m0l1b01i2",
+          "texte": "partage"
+         },
+         {
+          "id": "m0l1b01i3",
+          "texte": "persil"
+         },
+         {
+          "id": "m0l1b01i4",
+          "texte": "épices"
+         },
+         {
+          "id": "m0l1b01i5",
+          "texte": "grenade"
+         },
+         {
+          "id": "m0l1b01i6",
+          "texte": "pain chaud"
+         }
+        ],
+        "max": 5,
+        "labelAdd": "",
+        "labelSugg": ""
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s02",
+       "intro": "Sur la table, rien n'arrive seul.\nLes assiettes se posent par dizaines, au milieu.\nChacun se sert avec un morceau de pain.",
+       "introSpeed": 1.35,
+       "kicker": "Regarde",
+       "title": "",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "none",
+       "layout": "full",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m0l1b02",
+        "type": "image",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebanese_M%C3%A9z%C3%A9_%284039076597%29.jpg?width=1600",
+        "caption": "Un mezzé : on tend la main, on goûte, on fait passer.",
+        "alt": "Une table couverte de petites assiettes de mezzé libanais : crèmes, salades, olives et pain",
+        "size": "full",
+        "credit": "Photo : Flickr, Wikimedia Commons"
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s03",
+       "intro": "",
+       "introSpeed": 1.35,
+       "kicker": "La règle de la maison",
+       "title": "",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#7d1f35",
+        "image": "",
+        "veil": 0,
+        "texture": "honeycomb"
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "zoom",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m0l1b03",
+        "type": "statement",
+        "text": "À la table de Téta, ton assiette se remplit avant que tu aies dit oui.",
+        "variant": "d",
+        "color": "#c98a1b"
+       }
+      },
+      {
+       "kind": "cine",
+       "style": "aurore",
+       "title": "",
+       "text": "Sahtein.\nÀ tes deux santés.\nOuvrons le placard.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "title": "Le garde-manger de Téta",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Spices-bazaar.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m1l1",
+     "title": "Herbes, grains et huile d'olive",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m1l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/A_very_old_Olive_Tree_%284012287961%29.jpg?width=1600",
+       "alt": "Un olivier très ancien au tronc noueux, sur les hauteurs de Harissa au Liban",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 45,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Herbes, grains et huile d'olive",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Flickr, transfert russavia, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m1l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Ouvre le placard",
+       "body": "<p>Téta Wardé pousse la porte du placard avec la hanche. Il sent le thym, la poussière de blé et l'huile verte. « Avant de cuisiner, on regarde ce qu'on a », dit-elle.</p><p>Sur l'étagère du bas, des sacs de toile : du boulgour fin, du boulgour gros, des pois chiches secs. Sur la table, trois bottes de persil, des citrons, une tête d'ail. Près de l'évier, une jarre d'huile d'olive pressée au village en novembre.</p><p>Avec ça, elle peut nourrir dix personnes. Dans cette leçon, tu fais l'inventaire avec elle, ingrédient par ingrédient, avant de passer aux épices.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m1l1b04",
+       "type": "reveler",
+       "items": [
+        {
+         "id": "m1l1b04i1",
+         "avant": "Le taboulé est une salade de semoule parsemée de persil.",
+         "apres": "Au Liban, c'est le persil qui fait le plat, haché au couteau par bottes entières. Le boulgour n'en est qu'une petite part, qui boit le jus des tomates et du citron."
+        },
+        {
+         "id": "m1l1b04i2",
+         "avant": "La cuisine libanaise, c'est surtout de la viande grillée.",
+         "apres": "Les grillades et les grands mezzés sont surtout des plats de restaurant. À la maison, on cuisine selon la terre et la saison : légumes, légumineuses, céréales, herbes."
+        },
+        {
+         "id": "m1l1b04i3",
+         "avant": "Le citron et l'huile d'olive, c'est l'un ou l'autre.",
+         "apres": "C'est presque toujours les deux, ensemble. L'acidité du citron et la rondeur de l'huile assaisonnent le taboulé, le hommos, le fattouch et bien des légumes."
+        }
+       ],
+       "srcRefs": [
+        "s4",
+        "s32"
+       ]
+      },
+      {
+       "id": "m1l1b05",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le vert d'abord</h3><p>Le <strong>persil plat</strong> est le légume de base de Téta, pas une simple décoration. Elle en achète par bottes, le lave, le sèche dans un torchon et le hache au couteau. La <strong>menthe</strong> fraîche l'accompagne, en plus petite quantité.</p><p>Un taboulé pour six personnes demande environ trois bottes de persil. Le jour où tu en prépares un, tu comprends vite pourquoi les mains de Téta sentent le vert jusqu'au soir.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouleh_1.JPG?width=1000",
+       "alt": "Un bol de taboulé très vert, persil finement haché et dés de tomate",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Miansari66, Wikimedia Commons",
+       "srcRefs": [
+        "s3",
+        "s34",
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l1b06",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le blé de la maison</h3><p>Le <strong>boulgour</strong> est du blé cuit, séché puis concassé. On le moud en plusieurs grosseurs. Le fin sert au taboulé et à la <strong>kebbé</strong>, mêlé à la viande. Le gros remplace le riz dans les plats mijotés.</p><p>À côté, les <strong>pois chiches</strong> secs attendent la veille d'un repas : on les met à tremper le soir, on les cuit le matin. Ils deviendront hommos, falafel ou soupe.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bulgur2.jpg?width=1000",
+       "alt": "Grains de boulgour secs, de couleur dorée",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Joyous!, Wikimedia Commons",
+       "srcRefs": [
+        "s12",
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l1b07",
+       "type": "flashcard",
+       "layout": "grid",
+       "align": "left",
+       "size": "m",
+       "items": [
+        {
+         "id": "m1l1b07i1",
+         "front": "Tahiné",
+         "back": "Une crème de graines de sésame broyées. Mêlée aux pois chiches, elle donne le hommos. Allongée de citron et d'eau, elle devient une sauce pour le poisson ou les falafels.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b07i2",
+         "front": "Toum",
+         "back": "Une crème d'ail montée à l'huile, blanche et très puissante. Elle accompagne le poulet grillé. Le nom veut simplement dire « ail ».",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b07i3",
+         "front": "Labné",
+         "back": "Un yaourt égoutté dans un linge jusqu'à devenir épais. On le tartine au petit déjeuner avec de l'huile d'olive, ou on le roule en boules gardées dans l'huile pour l'hiver.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Labneh_%285196911587%29.jpg?width=600",
+         "alt": "Une assiette de labné nappée d'huile d'olive"
+        },
+        {
+         "id": "m1l1b07i4",
+         "front": "Huile d'olive",
+         "back": "La graisse de la cuisine libanaise. Les olives se récoltent après les premières pluies d'octobre, et le pressage peut durer jusqu'à la mi-novembre.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b07i5",
+         "front": "Citron",
+         "back": "On le presse sur presque tout : salades, crèmes, grillades, soupes de lentilles. Téta en garde toujours un saladier plein sur la table.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b07i6",
+         "front": "Pois chiches",
+         "back": "Secs, on les fait tremper une nuit avant de les cuire. Ils donnent le hommos, les falafels et la fatté du dimanche matin.",
+         "img": "",
+         "alt": ""
+        }
+       ],
+       "srcRefs": [
+        "s14"
+       ]
+      },
+      {
+       "id": "m1l1b08",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>L'huile du village</h3><p>Chez Téta, l'huile ne s'achète pas au supermarché. Elle vient des oliviers de la famille, cueillis à l'automne et pressés au moulin du village. On la verse sur le labné du matin, on en remplit le creux du hommos, on en arrose les légumes.</p><p>Dans le nord du Liban, à Bcheale, deux oliviers seraient âgés de plusieurs milliers d'années. Personne n'a pu le prouver, mais le village leur a donné un panneau, et chacun en est fier.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/AsnounOlives.JPG?width=1000",
+       "alt": "Une oliveraie au pied du Mont-Liban, à Asnoun, dans le nord du pays",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : TheEditorA, Wikimedia Commons",
+       "srcRefs": [
+        "s14",
+        "s35"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f3ead8",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l1b09",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "<p>Le placard de Téta tient en peu de choses : persil, menthe, citron, huile d'olive, ail, boulgour, pois chiches, tahiné. Avec ces huit ingrédients, tu peux déjà préparer un taboulé, un hommos et une crème d'ail.</p>"
+      },
+      {
+       "id": "m1l1b10",
+       "type": "sortcat",
+       "prompt": "Aide Téta à ranger ses courses. Où va chaque ingrédient ?",
+       "shuffle": true,
+       "showFb": true,
+       "cats": [
+        {
+         "id": "m1l1b10c1",
+         "name": "Frais, acheté au marché",
+         "color": "#4f7a2a"
+        },
+        {
+         "id": "m1l1b10c2",
+         "name": "Sec, dans le placard",
+         "color": "#9a4a12"
+        },
+        {
+         "id": "m1l1b10c3",
+         "name": "En bocal, la mouneh",
+         "color": "#7d1f35"
+        }
+       ],
+       "items": [
+        {
+         "id": "m1l1b10i1",
+         "text": "Persil plat",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i2",
+         "text": "Menthe fraîche",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i3",
+         "text": "Citrons",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i4",
+         "text": "Boulgour fin",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i5",
+         "text": "Pois chiches secs",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i6",
+         "text": "Lentilles brunes",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i7",
+         "text": "Boules de labné dans l'huile",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i8",
+         "text": "Olives en saumure",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m1l1b10i9",
+         "text": "Aubergines farcies aux noix, à l'huile",
+         "cat": 2,
+         "img": ""
+        }
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l1b11",
+       "type": "list",
+       "style": "check",
+       "altFor": "m1l1b10",
+       "items": [
+        "Frais, acheté au marché : persil plat, menthe fraîche, citrons.",
+        "Sec, dans le placard : boulgour fin, pois chiches secs, lentilles brunes.",
+        "En bocal, la mouneh : boules de labné dans l'huile, olives en saumure, aubergines farcies aux noix à l'huile."
+       ]
+      },
+      {
+       "id": "m1l1b12",
+       "type": "note",
+       "title": "Le geste de Téta",
+       "text": "<p>Lave le persil la veille, essore-le, puis laisse-le sécher sur un torchon. Haché humide, il colle au couteau et tourne en bouillie. Sec, il tombe en petits confettis verts.</p>",
+       "tone": "tip",
+       "bg": ""
+      },
+      {
+       "id": "m1l1b13",
+       "type": "reflect",
+       "prompt": "Ouvre ton propre placard. Quels ingrédients de Téta as-tu déjà chez toi ? Lequel te manque pour un premier repas libanais, et où pourrais-tu le trouver près de chez toi ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "papier",
+       "title": "",
+       "text": "Juillet, sur le toit de la maison.\nLes figues sèchent sur des draps blancs.\nTéta compte les bocaux à voix basse.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s01",
+       "intro": "Chacun a un placard qui sent l'enfance.\nUn tiroir, un bocal, une boîte en fer.\nFerme les yeux un instant.",
+       "introSpeed": 1.35,
+       "kicker": "Réflexion",
+       "title": "Le placard de ta mémoire",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m1l1b14",
+        "type": "reflect",
+        "prompt": "Une odeur, une cuisine, un placard. Lequel garde ta mémoire ? Décris-le en quelques phrases.",
+        "placeholder": "Écris librement…"
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/A_very_old_Olive_Tree_%284012287961%29.jpg?width=900"
+    },
+    {
+     "id": "m1l2",
+     "title": "Épices, eaux de fleurs et mouneh",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m1l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Spices-bazaar.jpg?width=1600",
+       "alt": "Des cônes d'épices colorées dans les sacs d'un marché oriental",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Épices, eaux de fleurs et mouneh",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Christophe Schindler (Pixabay), Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m1l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Le tiroir qui sent bon",
+       "body": "<p>Sous la fenêtre de la cuisine, Téta garde un tiroir qu'elle ouvre comme un coffret. Des sachets pliés, des pots sans étiquette, une boîte de fer pleine de clous de girofle. « Ici, on ne mesure pas, on sent », dit-elle en te tendant une pincée de poudre rouge sombre.</p><p>Cette leçon te fait passer du placard au tiroir : les mélanges d'épices, les acidités, les eaux parfumées, puis les bocaux de la mouneh, qui gardent l'été pour l'hiver.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m1l2b04",
+       "type": "zoomout",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Closeup_image_of_za%27atar%2C_a_blend_of_origanum_syriacum_%28hyssop%2C_sumac%2C_sesame_seeds_and_salt.jpg?width=1600",
+       "alt": "Gros plan sur un mélange de za'atar : brins de thym séché verts, graines de sésame claires, poudre de sumac rouge sombre",
+       "height": 380,
+       "x": 46,
+       "y": 52,
+       "zoom": 4,
+       "hint": "Dézoome lentement. Qu'y a-t-il dans la pincée de Téta ?",
+       "caption": "Du za'atar : du thym sauvage séché, du sumac rouge, du sésame grillé et un peu de sel. Le mélange porte le nom de la plante qui le domine.",
+       "credit": "Photo : Fshadid, Wikimedia Commons",
+       "srcRefs": [
+        "s17",
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l2b05",
+       "type": "text",
+       "altFor": "m1l2b04",
+       "html": "<p>L'image montre de près un mélange de za'atar : des brins de thym sauvage séché, verts, des graines de sésame claires et de la poudre de sumac rouge sombre, avec un peu de sel.</p>"
+      },
+      {
+       "id": "m1l2b06",
+       "type": "tabs",
+       "frame": true,
+       "srcRefs": [
+        "s15",
+        "s16",
+        "s17"
+       ],
+       "items": [
+        {
+         "id": "m1l2b06i1",
+         "title": "Za'atar",
+         "body": "<p>Le mot désigne à la fois une plante, un thym sauvage de la famille de l'origan, et le mélange qu'on en tire. Téta mélange environ quatre parts de thym séché, une de sumac, deux de sésame grillé, et sale à son goût.</p><p>On le mange le matin sur la man'ouché, ou simplement avec du pain trempé dans l'huile d'olive.</p>",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Majorana_syriaca_-_za%27atar.jpg?width=900",
+         "alt": "Jeunes pousses vertes de thym sauvage, Origanum syriacum"
+        },
+        {
+         "id": "m1l2b06i2",
+         "title": "Sumac",
+         "body": "<p>Des baies séchées et moulues, d'un rouge sombre. Leur goût est acide, presque citronné. Téta en saupoudre le fattouch, les oignons crus, les grillades.</p><p>Retiens sa couleur, le rouge : elle te servira plus loin, pour ouvrir un coffre.</p>",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Sumac.jpg?width=700",
+         "alt": "Un tas de poudre de sumac rouge pourpre sur l'étal d'un marché aux épices"
+        },
+        {
+         "id": "m1l2b06i3",
+         "title": "Sept épices",
+         "body": "<p>Le mélange qui parfume la viande hachée, la kebbé, le riz, les farces. Il se construit autour du piment de la Jamaïque et de la cannelle, avec du poivre noir, du clou de girofle et d'autres épices selon les familles : muscade, coriandre, cumin, cardamome, gingembre.</p><p>Curiosité : aucune de ces sept épices ne pousse au Liban. Elles sont arrivées par les routes du commerce.</p>",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l2b06i4",
+         "title": "Mélasse de grenade",
+         "body": "<p>Du jus de grenade réduit longuement jusqu'à devenir un sirop sombre, acide et sucré. Une cuillère suffit pour réveiller un fattouch ou une sauce. Elle fait partie des concentrés de la mouneh, préparés quand les fruits abondent.</p>",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/An_opened_pomegranate.JPG?width=900",
+         "alt": "Une grenade ouverte, ses grains rouges brillants serrés les uns contre les autres"
+        }
+       ]
+      },
+      {
+       "id": "m1l2b07",
+       "type": "html",
+       "code": "<div id=\"tzz-app\" class=\"tzz\" lang=\"fr\">\n<style>\n.tzz{--tzz-p:#7d1f35;--tzz-a:#9a4a12;--tzz-bg:#fbf5ea;--tzz-t:#2a1a14;--tzz-g:#4f7a2a;--tzz-s:#7a2540;--tzz-se:#b08a4a;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tzz-t);background:#fffaf2;border:2px solid #ead9bd;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tzz *{box-sizing:border-box}\n.tzz-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tzz h3{font-family:\"DM Serif Display\",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--tzz-p)}\n.tzz-lang{display:flex;gap:4px}\n.tzz-lang button,.tzz-btn{font:inherit;border:2px solid var(--tzz-p);background:#fff;color:var(--tzz-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tzz-lang button[aria-pressed=\"true\"]{background:var(--tzz-p);color:#fff}\n.tzz-btn.tzz-main{background:var(--tzz-p);color:#fff}\n.tzz button:focus-visible,.tzz input:focus-visible{outline:3px solid var(--tzz-a);outline-offset:3px}\n.tzz-instr{margin:10px 0 14px;line-height:1.5}\n.tzz-grid{display:grid;grid-template-columns:1fr;gap:16px}\n@media(min-width:560px){.tzz-grid{grid-template-columns:150px 1fr}}\n.tzz-jar{width:130px;height:200px;margin:0 auto;border:3px solid #8b7355;border-top-width:10px;border-radius:14px 14px 26px 26px;background:#fff;display:flex;flex-direction:column-reverse;overflow:hidden;position:relative}\n.tzz-layer{width:100%;transition:height .35s ease;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:#fff;overflow:hidden;white-space:nowrap}\n.tzz-row{margin-bottom:12px}\n.tzz-row label{display:flex;justify-content:space-between;font-weight:600;gap:8px}\n.tzz-row input[type=range]{width:100%;height:44px;accent-color:var(--tzz-p)}\n.tzz-val{font-variant-numeric:tabular-nums;color:var(--tzz-a);font-weight:700}\n.tzz-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}\n.tzz-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tzz-p);line-height:1.5;min-height:3em}\n.tzz-out strong{color:var(--tzz-p)}\n.tzz-pct{font-size:.9rem;margin-top:6px;color:#4a3a30}\n@media (prefers-reduced-motion:reduce){.tzz-layer{transition:none}}\n</style>\n<div class=\"tzz-top\">\n<h3 id=\"tzz-title\">Le bocal de za'atar</h3>\n<div class=\"tzz-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tzz-instr\" id=\"tzz-instr\"></p>\n<div class=\"tzz-grid\">\n<div><div class=\"tzz-jar\" id=\"tzz-jar\" role=\"img\" aria-labelledby=\"tzz-pct\"></div><p class=\"tzz-pct\" id=\"tzz-pct\"></p></div>\n<div>\n<div class=\"tzz-row\"><label for=\"tzz-r0\"><span data-k=\"thyme\"></span><span class=\"tzz-val\" id=\"tzz-v0\"></span></label><input type=\"range\" id=\"tzz-r0\" min=\"0\" max=\"12\" step=\"1\" value=\"2\"></div>\n<div class=\"tzz-row\"><label for=\"tzz-r1\"><span data-k=\"sumac\"></span><span class=\"tzz-val\" id=\"tzz-v1\"></span></label><input type=\"range\" id=\"tzz-r1\" min=\"0\" max=\"12\" step=\"1\" value=\"2\"></div>\n<div class=\"tzz-row\"><label for=\"tzz-r2\"><span data-k=\"sesame\"></span><span class=\"tzz-val\" id=\"tzz-v2\"></span></label><input type=\"range\" id=\"tzz-r2\" min=\"0\" max=\"12\" step=\"1\" value=\"2\"></div>\n<div class=\"tzz-row\"><label for=\"tzz-r3\"><span data-k=\"salt\"></span><span class=\"tzz-val\" id=\"tzz-v3\"></span></label><input type=\"range\" id=\"tzz-r3\" min=\"0\" max=\"4\" step=\"1\" value=\"0\"></div>\n<div class=\"tzz-actions\">\n<button type=\"button\" class=\"tzz-btn tzz-main\" id=\"tzz-taste\"></button>\n<button type=\"button\" class=\"tzz-btn\" id=\"tzz-reset\"></button>\n</div>\n</div>\n</div>\n<div class=\"tzz-out\" id=\"tzz-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tzz-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar T={fr:{title:\"Le bocal de za'atar\",instr:\"Compose ton mélange cuillère par cuillère avec les curseurs (au clavier : Tab, puis les flèches). Le bocal se remplit. Quand tu es prêt, demande à Téta de goûter.\",thyme:\"Thym sauvage séché\",sumac:\"Sumac\",sesame:\"Sésame grillé\",salt:\"Sel (pincées)\",spoon:\" c.\",pinch:\" p.\",taste:\"Faire goûter à Téta\",reset:\"Vider le bocal\",pct:function(a,b,c){return \"Dans le bocal : thym \"+a+\" %, sumac \"+b+\" %, sésame \"+c+\" %.\"},empty:\"Le bocal est vide. Ajoute au moins une cuillère de thym.\",\nv:{nothyme:\"Téta sourit : « Sans thym, ce n'est plus du za'atar, mon cœur. » Le thym sauvage donne son nom au mélange, il doit dominer.\",sour:\"Téta plisse les yeux : « Trop acide ! » Le sumac pique vite. Il en faut environ une part pour quatre parts de thym.\",nosumac:\"« Il manque la petite note acidulée. » Ajoute un peu de sumac : c'est lui qui donne la couleur rouge et le goût de citron.\",sesame:\"« On dirait un bocal de sésame ! » Le sésame apporte du croquant, mais il reste en second rôle : environ moitié moins que le thym.\",nosesame:\"« Où est le croquant ? » Une part de sésame grillé pour deux parts de thym, et le mélange chante.\",salty:\"« Doucement avec le sel. » Une ou deux pincées suffisent pour un petit bocal.\",ok:\"Téta trempe un morceau de pain dans l'huile, puis dans ton mélange. Elle ferme les yeux : « Ça, c'est un za'atar de montagne. » Ton équilibre est proche de la règle de base : 4 parts de thym, 1 de sumac, 2 de sésame, une pincée de sel.\"}},\nen:{title:\"The za'atar jar\",instr:\"Build your blend spoon by spoon with the sliders (keyboard: Tab, then the arrow keys). The jar fills up. When you are ready, ask Teta to taste it.\",thyme:\"Dried wild thyme\",sumac:\"Sumac\",sesame:\"Toasted sesame\",salt:\"Salt (pinches)\",spoon:\" sp.\",pinch:\" pn.\",taste:\"Let Teta taste it\",reset:\"Empty the jar\",pct:function(a,b,c){return \"In the jar: thyme \"+a+\"%, sumac \"+b+\"%, sesame \"+c+\"%.\"},empty:\"The jar is empty. Add at least one spoon of thyme.\",\nv:{nothyme:\"Teta smiles: \\\"Without thyme, it is not za'atar anymore, my dear.\\\" Wild thyme gives the blend its name, it has to lead.\",sour:\"Teta squints: \\\"Too sour!\\\" Sumac is sharp. You need about one part for four parts of thyme.\",nosumac:\"\\\"The tangy note is missing.\\\" Add a little sumac: it brings the red colour and the lemony taste.\",sesame:\"\\\"It looks like a jar of sesame!\\\" Sesame adds crunch but stays in a supporting role: about half as much as thyme.\",nosesame:\"\\\"Where is the crunch?\\\" One part of toasted sesame for two parts of thyme, and the blend sings.\",salty:\"\\\"Go easy on the salt.\\\" One or two pinches are enough for a small jar.\",ok:\"Teta dips some bread in olive oil, then in your blend. She closes her eyes: \\\"Now that is a mountain za'atar.\\\" Your balance is close to the basic rule: 4 parts thyme, 1 sumac, 2 sesame, a pinch of salt.\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';\nvar r=[0,1,2,3].map(function(i){return document.getElementById('tzz-r'+i)});\nvar colors=['#4f7a2a','#7a2540','#b08a4a','#9b9b9b'];\nvar jar=document.getElementById('tzz-jar');\nvar layers=colors.map(function(c){var d=document.createElement('div');d.className='tzz-layer';d.style.background=c;d.style.height='0';jar.appendChild(d);return d});\nfunction q(id){return document.getElementById(id)}\nfunction paint(){var L=T[lang];var v=r.map(function(x){return +x.value});var main=v[0]+v[1]+v[2];var tot=main+v[3]*0.25;\nfor(var i=0;i<4;i++){var w=i<3?v[i]:v[3]*0.25;layers[i].style.height=(tot?Math.min(100,(w/Math.max(tot,7))*100):0)+'%';q('tzz-v'+i).textContent=v[i]+(i<3?L.spoon:L.pinch);r[i].setAttribute('aria-valuetext',v[i]+(i<3?L.spoon:L.pinch))}\nvar pc=main?[0,1,2].map(function(i){return Math.round(v[i]/main*100)}):[0,0,0];q('tzz-pct').textContent=main?L.pct(pc[0],pc[1],pc[2]):L.empty}\nfunction verdict(){var L=T[lang];var v=r.map(function(x){return +x.value});var main=v[0]+v[1]+v[2];var o=q('tzz-out');\nif(!main||v[0]===0){o.innerHTML='<strong>'+(main?'✗ ':'')+'</strong>'+(main?L.v.nothyme:L.empty);return}\nvar th=v[0]/main,su=v[1]/main,se=v[2]/main,msg=[];\nif(su>0.25)msg.push(L.v.sour);else if(v[1]===0)msg.push(L.v.nosumac);\nif(se>0.4)msg.push(L.v.sesame);else if(v[2]===0)msg.push(L.v.nosesame);\nif(v[3]>2)msg.push(L.v.salty);\nif(th<0.45&&!msg.length)msg.push(L.v.nothyme);\no.innerHTML=msg.length?'<strong>✗ </strong>'+msg.join(' '):'<strong>✓ </strong>'+L.v.ok}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tzz-title').textContent=L.title;q('tzz-instr').textContent=L.instr;\nroot.querySelectorAll('[data-k]').forEach(function(s){s.textContent=L[s.dataset.k]});q('tzz-taste').textContent=L.taste;q('tzz-reset').textContent=L.reset;\nroot.querySelectorAll('.tzz-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tzz-out').textContent='';paint()}\nr.forEach(function(x){x.addEventListener('input',paint)});\nq('tzz-taste').addEventListener('click',verdict);\nq('tzz-reset').addEventListener('click',function(){r.forEach(function(x,i){x.value=0});paint();q('tzz-out').textContent=''});\nroot.querySelectorAll('.tzz-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n"
+      },
+      {
+       "id": "m1l2b08",
+       "type": "list",
+       "style": "bullet",
+       "altFor": "m1l2b07",
+       "items": [
+        "Le bocal de za'atar, version texte : la règle de base de Téta compte environ 4 parts de thym sauvage séché, 1 part de sumac, 2 parts de sésame grillé et une ou deux pincées de sel.",
+        "Trop de sumac rend le mélange trop acide. Sans sumac, il manque la note acidulée et la couleur pourpre.",
+        "Le sésame apporte le croquant mais reste en second rôle, à peu près moitié moins que le thym.",
+        "Le thym doit dominer : il donne son nom au mélange."
+       ]
+      },
+      {
+       "id": "m1l2b09",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Les eaux de fleurs</h3><p>Au printemps, on distille les fleurs de l'oranger amer. On obtient l'<strong>eau de fleur d'oranger</strong>, que Téta appelle mazaher. Sa cousine, l'eau de rose, vient des pétales. Quelques gouttes parfument les sirops, les puddings, la pâte des gâteaux de fête.</p><p>Le soir, après un repas lourd, Téta verse une cuillère à café de fleur d'oranger dans une petite tasse d'eau bouillante. C'est le café blanc, qui ne contient pas un grain de café. On le dit doux pour la digestion.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bitter_oranges_lebanon.jpg?width=1000",
+       "alt": "Des oranges amères sur leur branche, au Liban",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s18",
+        "s19",
+        "s35"
+       ]
+      },
+      {
+       "id": "m1l2b10",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "La mouneh, l'été mis en bocaux",
+       "body": "<p>Le mot <strong>mouneh</strong> vient d'un verbe arabe qui veut dire « stocker ». Pendant des siècles, dans les villages, on a préparé les provisions de l'hiver au moment de l'abondance. Les confitures commencent au printemps, la plupart des bocaux se font l'été, et l'huile arrive après les premières pluies d'automne.</p><p>Les techniques varient selon le produit : sécher, saler, faire fermenter, concentrer en sirop ou en mélasse, conserver dans la saumure ou dans l'huile. Dans le sud du pays, familles et voisins se retrouvent encore chaque septembre pour transformer la récolte ensemble.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s12",
+        "s13",
+        "s14"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#efe3cf",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l2b11",
+       "type": "grille",
+       "title": "Ta mouneh à toi",
+       "text": "<p>Pense à ta région, à ton jardin ou à ton marché. Que mettrais-tu en bocal à chaque saison pour le savourer plus tard ? Une idée par ligne.</p>",
+       "model": "libre",
+       "shape": "cercle",
+       "style": "roue",
+       "center": "Ma mouneh",
+       "cols": 2,
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "cellBg": "theme",
+       "cells": [
+        {
+         "id": "m1l2b11c1",
+         "label": "Printemps",
+         "hint": "Fruits, jeunes légumes, fleurs",
+         "color": "#4f7a2a"
+        },
+        {
+         "id": "m1l2b11c2",
+         "label": "Été",
+         "hint": "Ce qui déborde du marché",
+         "color": "#c98a1b"
+        },
+        {
+         "id": "m1l2b11c3",
+         "label": "Automne",
+         "hint": "Olives, raisins, pommes, noix",
+         "color": "#9a4a12"
+        },
+        {
+         "id": "m1l2b11c4",
+         "label": "Hiver",
+         "hint": "Ce que tu ouvrirais ce jour-là",
+         "color": "#5b2a63"
+        }
+       ],
+       "minH": 110,
+       "placeholder": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l2b12",
+       "type": "password",
+       "mode": "lock",
+       "lockStyle": "laiton",
+       "wheels": [
+        {
+         "k": "chiffres",
+         "v": "7"
+        },
+        {
+         "k": "couleurs",
+         "v": "rouge"
+        },
+        {
+         "k": "lettres",
+         "v": "Z"
+        }
+       ],
+       "pass": "7-rouge-Z",
+       "autoOpen": false,
+       "prompt": "Le coffre à épices de Téta résiste. Trois indices dorment dans cette leçon : le nombre d'épices du mélange pour la viande, la couleur de la poudre acide, l'initiale du mélange du matin.",
+       "label": "Ouvrir le coffre",
+       "hint": "Un chiffre dans les onglets, une couleur dans l'onglet Sumac, une lettre dans le dézoom.",
+       "success": "Le couvercle se soulève.",
+       "error": "Le coffre reste fermé. Relis les onglets et le dézoom.",
+       "align": "center",
+       "gate": false,
+       "onOk": "popup",
+       "okTitle": "Le mélange de Téta",
+       "okText": "<p>Dans le coffre, un papier plié en quatre : « Pour mes sept épices : deux mesures de piment de la Jamaïque, deux de cannelle, une de poivre noir, une de muscade, une de coriandre, une demi de clou de girofle, une demi de cumin. Je goûte, et je change selon la viande. »</p>",
+       "okImg": "",
+       "okAlt": "",
+       "okLabel": "Relire le papier de Téta"
+      },
+      {
+       "id": "m1l2b13",
+       "type": "vraifaux",
+       "affirmations": [
+        {
+         "id": "m1l2b13i1",
+         "texte": "Les épices du mélange « sept épices » poussent toutes dans les montagnes libanaises.",
+         "vrai": false,
+         "pourquoi": "Faux. Aucune ne pousse au Liban. Piment de la Jamaïque, cannelle, clou de girofle ou muscade sont arrivés par le commerce, et le Liban en a fait son mélange."
+        },
+        {
+         "id": "m1l2b13i2",
+         "texte": "Le café blanc contient du café très léger.",
+         "vrai": false,
+         "pourquoi": "Faux. Il ne contient que de l'eau chaude et de l'eau de fleur d'oranger, parfois un peu de sucre. Son nom vient de la petite tasse dans laquelle on le sert."
+        },
+        {
+         "id": "m1l2b13i3",
+         "texte": "Le sumac donne au plat une note acide, proche du citron.",
+         "vrai": true,
+         "pourquoi": "Vrai. Ses baies séchées et moulues sont acidulées. On s'en sert pour relever les salades et les oignons crus."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": "",
+       "srcRefs": [
+        "s15",
+        "s18"
+       ]
+      },
+      {
+       "id": "m1l2b14",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "<p>Trois familles de parfums : les mélanges secs (za'atar, sept épices), les acidités (sumac, mélasse de grenade, citron) et les eaux de fleurs (fleur d'oranger, rose). La mouneh garde tout cela d'une saison à l'autre.</p>"
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "encre",
+      "title": "",
+      "text": "Le placard est rangé.\nLes invités arrivent.\nPasse à table.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Spices-bazaar.jpg?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Autour de la table",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_lebanese_cuisine_table_setting.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m2l1",
+     "title": "Le mezzé, une table qui parle",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_lebanese_cuisine_table_setting.jpg?width=1600",
+       "alt": "Une table dressée à la libanaise, couverte d'assiettes partagées",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le mezzé, une table qui parle",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m2l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Dimanche, treize heures",
+       "body": "<p>Le dimanche, la famille arrive par vagues. Les cousins de Beyrouth, la tante qui apporte son taboulé, le voisin qui passait par là. Téta n'a pas fixé d'heure. La table se couvre d'assiettes avant même que tout le monde soit assis.</p><p>Ce défilé de petits plats s'appelle le <strong>mezzé</strong>. Le mot viendrait du persan et voudrait dire « saveur ». On ne commande pas chacun son assiette : tout se pose au milieu, tout se partage. Le repas dure, la conversation aussi.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s27"
+       ]
+      },
+      {
+       "id": "m2l1b04",
+       "type": "inlineexpand",
+       "intro": "À table, quelques mots reviennent sans cesse. Clique sur chacun pour l'entendre de la bouche de Téta :",
+       "items": [
+        {
+         "id": "m2l1b04i1",
+         "title": "Sahtein",
+         "body": "« Tes deux santés. » On le dit en servant et en commençant à manger, comme un bon appétit. On répond souvent « Sahtein » à son tour."
+        },
+        {
+         "id": "m2l1b04i2",
+         "title": "Tfaddal",
+         "body": "« Je t'en prie, sers-toi, entre. » Téta le dit en poussant un plat vers toi. Au féminin, on dit Tfaddalé."
+        },
+        {
+         "id": "m2l1b04i3",
+         "title": "Daymeh",
+         "body": "« Que ce soit toujours ainsi. » Une formule de remerciement en fin de repas, pour souhaiter que la table reste toujours aussi généreuse."
+        },
+        {
+         "id": "m2l1b04i4",
+         "title": "Yislamo idayki",
+         "body": "« Bénies soient tes mains. » Le compliment qu'on fait à la cuisinière. Téta fait semblant de ne pas l'entendre, puis elle sourit."
+        }
+       ]
+      },
+      {
+       "id": "m2l1b05",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le pain sert de cuillère</h3><p>Sur le <strong>saj</strong>, une plaque de métal bombée, Téta étale une pâte si fine qu'on voit le jour à travers. À table, ce pain remplace les couverts. On en déchire un morceau, on le plie, on cueille un peu de hommos ou de labné.</p><p>Deux usages comptent chez elle : on pose les morceaux sur le bord de son assiette, jamais sur la nappe, et on ne retourne pas le pain à l'envers. Elle y voit un manque de respect pour ce qu'il a coûté de travail.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Markouk_-_Bread_on_Saje.jpg?width=1000",
+       "alt": "Une fine galette de pain cuite sur le saj, une plaque bombée posée sur le feu",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s28",
+        "s35"
+       ]
+      },
+      {
+       "id": "m2l1b06",
+       "type": "dodont",
+       "titreOui": "Chez Téta, ça se fait",
+       "titreNon": "Chez Téta, ça froisse",
+       "srcRefs": [
+        "s29",
+        "s30",
+        "s28"
+       ],
+       "oui": [
+        {
+         "id": "m2l1b06i1",
+         "texte": "Goûter au moins une fois ce qu'on te propose, et le dire si c'est bon."
+        },
+        {
+         "id": "m2l1b06i2",
+         "texte": "Te servir dans les plats communs, avec ton pain."
+        },
+        {
+         "id": "m2l1b06i3",
+         "texte": "Remercier la cuisinière à la fin du repas."
+        }
+       ],
+       "non": [
+        {
+         "id": "m2l1b06i4",
+         "texte": "Commander ou réclamer une assiette pour toi seul."
+        },
+        {
+         "id": "m2l1b06i5",
+         "texte": "Refuser tout d'emblée, avant même d'avoir goûté."
+        },
+        {
+         "id": "m2l1b06i6",
+         "texte": "Poser ton pain à l'envers ou directement sur la nappe."
+        }
+       ]
+      },
+      {
+       "id": "m2l1b07",
+       "type": "cas",
+       "titre": "Le dîner où Lucie n'avait plus faim",
+       "srcRefs": [
+        "s30",
+        "s29"
+       ],
+       "intro": "Lucie, une amie de la famille, dîne pour la première fois chez Téta. Après le taboulé, le hommos et deux kebbés, elle pose sa fourchette. Téta s'approche avec le plat de riz.",
+       "paliers": [
+        {
+         "id": "m2l1b07i1",
+         "titre": "Ce qui se passe",
+         "corps": "Lucie dit « non merci, vraiment ». Téta la sert quand même, une grande cuillère, en riant. Lucie est gênée, elle n'ose pas laisser l'assiette pleine."
+        },
+        {
+         "id": "m2l1b07i2",
+         "titre": "Ce que Lucie ignorait",
+         "corps": "Pour Téta, nourrir son invité est une affaire d'honneur. On appelle cela le karam, la générosité. Un premier refus passe pour de la politesse, presque pour une invitation à insister."
+        },
+        {
+         "id": "m2l1b07i3",
+         "titre": "Ce qu'elle aurait pu faire",
+         "corps": "Accepter une petite part, goûter, complimenter le plat. Puis, la main sur le cœur, dire qu'elle a très bien mangé. Le geste compte autant que les mots, et Téta comprend alors que son invitée est comblée."
+        }
+       ],
+       "labelPrev": "",
+       "labelNext": ""
+      },
+      {
+       "id": "m2l1b08",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le café, dernier mot du repas</h3><p>Quand Téta sort la petite cafetière à long manche, la soirée touche à sa fin. Chez beaucoup de familles libanaises, le café arrive en dernier. C'est la façon la plus douce de dire que l'on va bientôt se quitter.</p><p>Parfois, une tante retourne sa tasse sur la soucoupe et lit l'avenir dans le marc. Pour ceux qui ne veulent pas de caféine le soir, il reste le café blanc à la fleur d'oranger.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebanese_Coffee_-_Kambis_2024-01-05.jpg?width=1000",
+       "alt": "Une petite cafetière à long manche et des tasses de café libanais",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Kambis, Wikimedia Commons",
+       "srcRefs": [
+        "s26",
+        "s35"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f3ead8",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l1b09",
+       "type": "note",
+       "title": "Et l'arak ?",
+       "text": "<p>L'arak est une eau-de-vie de raisin parfumée à l'anis, très forte. On la sert avec le mezzé, coupée d'environ deux tiers d'eau : le liquide transparent devient alors blanc laiteux, d'où son surnom de « lait des lions ». À consommer avec modération, et rien ne t'oblige à en boire pour être un bon invité.</p>",
+       "tone": "info",
+       "bg": "",
+       "srcRefs": [
+        "s20",
+        "s21"
+       ]
+      },
+      {
+       "id": "m2l1b10",
+       "type": "vraifaux",
+       "affirmations": [
+        {
+         "id": "m2l1b10i1",
+         "texte": "Chez Téta, le café arrive en début de soirée pour réveiller les invités.",
+         "vrai": false,
+         "pourquoi": "Faux. Il arrive à la fin. C'est souvent le signal, très poli, que la soirée se termine."
+        },
+        {
+         "id": "m2l1b10i2",
+         "texte": "On se sert dans les plats communs avec un morceau de pain.",
+         "vrai": true,
+         "pourquoi": "Vrai. Le pain plié sert de cuillère pour les crèmes et les salades du mezzé."
+        },
+        {
+         "id": "m2l1b10i3",
+         "texte": "Refuser un plat dès la première proposition est la marque d'un invité bien élevé.",
+         "vrai": false,
+         "pourquoi": "Faux. Accepter au moins une fois et goûter fait plaisir. Un refus trop rapide peut blesser la personne qui a cuisiné."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l1b11",
+       "type": "question",
+       "question": "Une amie libanaise t'invite. Elle veut te resservir alors que tu n'as plus faim. Que fais-tu, et que dis-tu ?",
+       "placeholder": "Décris ton geste et tes mots…",
+       "labelReponse": "Voir ce que ferait Téta",
+       "reponse": "Accepte une petite cuillère, goûte, et dis que c'est délicieux. Puis pose la main sur ton cœur ou sur ton ventre en souriant : « Sahtein, j'ai très bien mangé. » En partant, un « Daymeh » ou un « Yislamo idayki » adressé à la cuisinière fera plus pour votre amitié qu'une assiette vide.",
+       "minimum": 0,
+       "titreReponse": ""
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "pellicule",
+       "title": "",
+       "text": "Le Liban a aussi ses records de table.\nDes chiffres un peu fous, pour des plats très simples.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m2l1s01",
+       "intro": "",
+       "introSpeed": 1.35,
+       "kicker": "En chiffres",
+       "title": "Des records pour la table",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#14706b",
+        "image": "",
+        "veil": 0,
+        "texture": "honeycomb"
+       },
+       "deco": "none",
+       "layout": "wide",
+       "card": false,
+       "anim": "zoom",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l1b12",
+        "type": "cles",
+        "anim": true,
+        "source": "Guinness World Records, L'Orient Today, UNESCO, Food Heritage Foundation",
+        "srcRefs": [
+         "s5",
+         "s6",
+         "s7",
+         "s1",
+         "s2"
+        ],
+        "chiffres": [
+         {
+          "id": "m2l1b12i1",
+          "valeur": "10 452",
+          "unite": "kg",
+          "legende": "de hommos dans un seul plat, près de Beyrouth en 2010, autant que la superficie du Liban en km²"
+         },
+         {
+          "id": "m2l1b12i2",
+          "valeur": "3 557",
+          "unite": "kg",
+          "legende": "de taboulé, un autre record mondial établi au Liban"
+         },
+         {
+          "id": "m2l1b12i3",
+          "valeur": "2023",
+          "unite": "",
+          "legende": "la man'ouché entre au patrimoine culturel immatériel de l'UNESCO"
+         },
+         {
+          "id": "m2l1b12i4",
+          "valeur": "2001",
+          "unite": "",
+          "legende": "naissance de la Journée nationale du taboulé, chaque premier samedi de juillet"
+         }
+        ]
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Traditional_lebanese_cuisine_table_setting.jpg?width=900"
+    },
+    {
+     "id": "m2l2",
+     "title": "Le calendrier des tables",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Noura_-_Lebanese_sweets.jpg?width=1600",
+       "alt": "Un plateau de pâtisseries libanaises aux pistaches et au sirop",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le calendrier des tables",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m2l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "L'année se raconte en plats",
+       "body": "<p>Téta ne regarde pas souvent le calendrier accroché près du frigo. Elle sait quel jour on est à ce qui mijote. Les galettes du matin reviennent chaque jour. Les biscuits moulés annoncent Pâques. Le blé bouilli sent la Sainte-Barbe et l'hiver.</p><p>Au Liban, chrétiens et musulmans vivent côte à côte, et les tables de fête se répondent. Suis l'année de Téta sur la frise, du matin jusqu'à Noël.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m2l2b04",
+       "type": "timeline",
+       "align": "center",
+       "srcRefs": [
+        "s1",
+        "s24",
+        "s25",
+        "s11",
+        "s2",
+        "s14",
+        "s8",
+        "s9",
+        "s10"
+       ],
+       "items": [
+        {
+         "id": "m2l2b04i1",
+         "date": "Chaque matin",
+         "title": "La sobhiyé",
+         "body": "Les voisins se retrouvent autour de la man'ouché sortie du four. Ces réunions du matin, la sobhiyé, font partie de la pratique inscrite par l'UNESCO en 2023.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakish_Za%27atar.jpg?width=500",
+         "alt": "Une man'ouché au za'atar, galette dorée couverte de thym à l'huile"
+        },
+        {
+         "id": "m2l2b04i2",
+         "date": "Ramadan",
+         "title": "L'iftar",
+         "body": "Le jeûne se rompt avec des dattes et de l'eau, puis une soupe de lentilles et un fattouch. On boit du jallab, un sirop de dattes, de caroube et de raisin parfumé à la rose.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Fattoush.JPG?width=500",
+         "alt": "Un plat de fattouch, salade de légumes et de pain grillé"
+        },
+        {
+         "id": "m2l2b04i3",
+         "date": "Pâques et l'Aïd",
+         "title": "Le ma'amoul",
+         "body": "Des biscuits de semoule fourrés aux dattes, aux pistaches ou aux noix, pressés dans des moules de bois sculptés. Les familles chrétiennes les préparent pour Pâques, les familles musulmanes pour la fin du Ramadan.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MaamoulCutInHalf.jpg?width=500",
+         "alt": "Un ma'amoul coupé en deux qui montre sa farce de dattes"
+        },
+        {
+         "id": "m2l2b04i4",
+         "date": "1er samedi de juillet",
+         "title": "La Journée du taboulé",
+         "body": "Lancée en 2001 par l'artiste Ricardo Mbarkho, elle réunit les Libanais du monde entier autour d'un plat vert, blanc et rouge comme le drapeau.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouleh.JPG?width=500",
+         "alt": "Une assiette de taboulé, persil vert, tomates rouges"
+        },
+        {
+         "id": "m2l2b04i5",
+         "date": "Octobre et novembre",
+         "title": "Les olives",
+         "body": "La récolte commence après les premières pluies. On gaule, on trie, on presse. L'huile nouvelle, épaisse et verte, rejoint la mouneh.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Olive_harvesting.jpg?width=500",
+         "alt": "Une récolte d'olives à flanc de montagne, avec un âne pour porter les sacs"
+        },
+        {
+         "id": "m2l2b04i6",
+         "date": "4 décembre",
+         "title": "La Sainte-Barbe",
+         "body": "Les enfants se déguisent et vont de maison en maison en chantant. On mange la burbara, du blé bouilli aux grains de grenade, aux raisins secs et à l'anis. On sème aussi du blé ou des lentilles sur du coton, pour décorer la crèche à Noël.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pomegranate_arils.jpg?width=500",
+         "alt": "Des grains de grenade rouges et brillants"
+        },
+        {
+         "id": "m2l2b04i7",
+         "date": "Noël et naissances",
+         "title": "Le meghli",
+         "body": "Une crème de farine de riz parfumée au carvi, à l'anis et à la cannelle, couverte de noix. On la sert aux visiteurs qui viennent voir un nouveau-né, et à Noël pour une autre naissance.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B8%D0%B3%D0%BB%D0%B8_%D1%81_%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%D0%B8.JPG?width=500",
+         "alt": "Des coupes de meghli, crème brune décorée de noix et de noix de coco"
+        }
+       ]
+      },
+      {
+       "id": "m2l2b06",
+       "type": "encart_deplie",
+       "titre": "Pourquoi le meghli est-il brun ?",
+       "ouvert": false,
+       "srcRefs": [
+        "s9",
+        "s10"
+       ],
+       "corps": "<p>Le carvi, l'anis et la cannelle colorent la crème. Le chef et militant Kamal Mouzawak y voit un symbole : une crème couleur de terre, couverte de noix comme des graines prêtes à germer. Une image de renaissance, pour une naissance.</p><p>La tradition prête aussi au carvi le pouvoir d'aider la jeune mère à allaiter. Pendant les quarante jours qui suivent l'accouchement, chaque visiteur reçoit sa coupe.</p>"
+      },
+      {
+       "id": "m2l2b07",
+       "type": "grille",
+       "title": "Ton calendrier à toi",
+       "text": "<p>À ton tour. Quels plats marquent les moments de ta vie ou de ta famille ? Écris un plat, et si tu veux, la personne qui le préparait.</p>",
+       "model": "libre",
+       "shape": "grille",
+       "style": "postit",
+       "cols": 2,
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "axisX": "",
+       "axisY": "",
+       "axisArrow": false,
+       "cellBg": "theme",
+       "cells": [
+        {
+         "id": "m2l2b07c1",
+         "label": "Un plat de fête",
+         "hint": "Celui qu'on attend toute l'année",
+         "color": "#7d1f35"
+        },
+        {
+         "id": "m2l2b07c2",
+         "label": "Un plat qui console",
+         "hint": "Celui qu'on prépare quand ça ne va pas",
+         "color": "#14706b"
+        },
+        {
+         "id": "m2l2b07c3",
+         "label": "Un plat du matin",
+         "hint": "L'odeur qui te réveillait",
+         "color": "#c98a1b"
+        },
+        {
+         "id": "m2l2b07c4",
+         "label": "Un plat qu'on porte aux voisins",
+         "hint": "Pour une naissance, un deuil, un retour",
+         "color": "#4f7a2a"
+        }
+       ],
+       "minH": 100,
+       "placeholder": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f3ead8",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l2b08",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "À retenir",
+       "corps": "<p>Chez Téta, une fête se reconnaît à son plat : man'ouché du matin, iftar du Ramadan, ma'amoul de Pâques, taboulé de juillet, burbara de la Sainte-Barbe, meghli des naissances. Cuisiner ces plats, c'est transmettre la date autant que la recette.</p>",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "neige",
+      "title": "",
+      "text": "Dehors, la neige couvre les cèdres.\nDedans, une marmite chante doucement.\nTéta essuie ses mains et ouvre son carnet.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Noura_-_Lebanese_sweets.jpg?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Le carnet de recettes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouleh_1.JPG?width=900",
+   "lessons": [
+    {
+     "id": "m3l1",
+     "title": "Le matin : man'ouché au za'atar",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakish_Za%27atar.jpg?width=1600",
+       "alt": "Des man'ouchés au za'atar tout juste sorties du four",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le matin : man'ouché au za'atar",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 1 · Le souvenir",
+       "body": "<p>Chaque matin, Téta t'envoie chez <strong>Abou Michel</strong>, le boulanger du coin de la rue, avec un bol de za'atar mélangé à l'huile. Il étale la pâte, tu y verses ta garniture, il l'enfourne. Trois minutes plus tard, la galette ressort bombée, brûlante, et tu la plies en deux pour la manger en marchant.</p><p>La man'ouché est le petit déjeuner libanais par excellence. Les parents en apprennent les gestes aux enfants, sans recette écrite. Aujourd'hui, Téta fait une exception et ouvre son carnet pour toi.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s1"
+       ]
+      },
+      {
+       "id": "m3l1b04",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Autour de la galette</h3><p>Sur la table du matin, la man'ouché n'est jamais seule. Téta pose du labné arrosé d'huile, des olives, des tomates en quartiers, des concombres, quelques feuilles de menthe et un verre de thé.</p><p>Chacun roule sa part autour d'un peu de légumes. Le mot man'ouché évoquerait d'ailleurs le geste du boulanger, qui marque la pâte du bout des doigts.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Labneh_%285196911587%29.jpg?width=1000",
+       "alt": "Une assiette de labné nappée d'huile d'olive",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Leslie Seaton, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l1b05",
+       "type": "verif",
+       "titre": "Dans le panier, pour 6 galettes",
+       "items": [
+        {
+         "id": "m3l1b05i1",
+         "texte": "500 g de farine"
+        },
+        {
+         "id": "m3l1b05i2",
+         "texte": "7 g de levure de boulanger (un sachet)"
+        },
+        {
+         "id": "m3l1b05i3",
+         "texte": "1 cuillère à café de sucre et 1 de sel"
+        },
+        {
+         "id": "m3l1b05i4",
+         "texte": "3 cuillères à soupe d'huile d'olive pour la pâte"
+        },
+        {
+         "id": "m3l1b05i5",
+         "texte": "30 cl d'eau tiède environ"
+        },
+        {
+         "id": "m3l1b05i6",
+         "texte": "6 cuillères à soupe de za'atar"
+        },
+        {
+         "id": "m3l1b05i7",
+         "texte": "8 cuillères à soupe d'huile d'olive pour la garniture"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b06",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l1b06i1",
+         "texte": "Réveiller la levure",
+         "detail": "Dans un bol, la levure, le sucre et un peu d'eau tiède. Attends dix minutes qu'elle mousse."
+        },
+        {
+         "id": "m3l1b06i2",
+         "texte": "Pétrir",
+         "detail": "Ajoute la farine, le sel, l'huile, puis l'eau petit à petit. Pétris dix minutes, jusqu'à une pâte souple qui ne colle plus."
+        },
+        {
+         "id": "m3l1b06i3",
+         "texte": "Laisser lever",
+         "detail": "Couvre d'un torchon et laisse doubler de volume, environ une heure, à l'abri des courants d'air."
+        },
+        {
+         "id": "m3l1b06i4",
+         "texte": "Préparer la garniture",
+         "detail": "Mélange le za'atar et l'huile en une pâte souple, ni sèche ni noyée."
+        },
+        {
+         "id": "m3l1b06i5",
+         "texte": "Étaler et marquer",
+         "detail": "Divise en six boules. Étale chacune en disque fin, puis appuie du bout des doigts pour creuser de petits puits."
+        },
+        {
+         "id": "m3l1b06i6",
+         "texte": "Garnir et cuire",
+         "detail": "Étale la garniture jusqu'au bord. Enfourne à 250 °C, sur la plaque la plus chaude, 6 à 8 minutes."
+        }
+       ]
+      },
+      {
+       "id": "m3l1b07",
+       "type": "minuteur",
+       "title": "Dans le four",
+       "text": "La galette est prête quand le bord dore et que le za'atar sent le grillé. Lance le minuteur en enfournant.",
+       "duration": 420,
+       "style": "sablier",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_reveil",
+       "ring": "repeat",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l1b08",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "Ne garnis pas trop épais. Le za'atar à l'huile doit juste remplir les creux laissés par tes doigts. Trop d'huile, et la pâte reste molle au centre.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#9a4a12",
+       "coverText": "Le secret de Téta · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l1b09",
+       "type": "accordion",
+       "cols": 1,
+       "items": [
+        {
+         "id": "m3l1b09i1",
+         "title": "Au fromage",
+         "body": "<p>Remplace le za'atar par un fromage blanc de brebis ou de vache râpé, comme l'akkaoui. Il file et dore au four.</p>"
+        },
+        {
+         "id": "m3l1b09i2",
+         "title": "Moitié-moitié",
+         "body": "<p>Garnis une moitié de za'atar, l'autre de fromage. C'est la galette des indécis, et celle que les enfants préfèrent.</p>"
+        },
+        {
+         "id": "m3l1b09i3",
+         "title": "Au kechek",
+         "body": "<p>Le kechek est un mélange de boulgour et de lait fermenté séché, l'une des provisions de la mouneh. Mêlé à de la tomate et de l'oignon, il donne une garniture acidulée et rustique.</p>"
+        },
+        {
+         "id": "m3l1b09i4",
+         "title": "Sans four",
+         "body": "<p>Dans la montagne, on cuit la pâte très fine sur le saj, bombé et brûlant. Une poêle en fonte bien chaude peut dépanner.</p>"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b10",
+       "type": "reflect",
+       "prompt": "Ta page : avec quoi garnirais-tu ta man'ouché idéale ? Et avec qui aimerais-tu la partager un matin ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Manakish_Za%27atar.jpg?width=900"
+    },
+    {
+     "id": "m3l2",
+     "title": "Le midi : taboulé et hommos",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouleh.JPG?width=1600",
+       "alt": "Une grande assiette de taboulé, persil haché et dés de tomate",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le midi : taboulé et hommos",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Julo, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 2 · Le souvenir",
+       "body": "<p>Le samedi soir, chez Téta, on entend le couteau sur la planche bien avant de voir quelqu'un. Trois tantes hachent le persil côte à côte, chacune sa botte. Personne n'utilise de robot : « Le persil écrasé pleure », dit Téta.</p><p>Pendant ce temps, les pois chiches mis à tremper la veille frémissent dans la grande marmite. Demain, le taboulé et le hommos ouvriront le repas. Voici les deux pages les plus tachées de son carnet.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m3l2b04",
+       "type": "avantapres",
+       "titreA": "Le taboulé de la cantine",
+       "titreB": "Le taboulé de Téta",
+       "avant": "Un saladier de semoule, quelques dés de tomate et de poivron, trois feuilles de menthe, beaucoup d'huile.",
+       "apres": "Une montagne de persil haché au couteau, de la menthe, des tomates, des oignons nouveaux, une poignée de boulgour fin et beaucoup de citron. Des feuilles de laitue pour le cueillir.",
+       "quoi": "Les proportions s'inversent : le persil devient l'ingrédient principal et le grain passe au second plan. Le citron prend la place du poivron, et l'on mange avec les doigts, dans une feuille de laitue.",
+       "titreQuoi": "",
+       "srcRefs": [
+        "s3",
+        "s4"
+       ]
+      },
+      {
+       "id": "m3l2b05",
+       "type": "heading",
+       "text": "Le taboulé de Téta, pour 6",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eef2e4",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b06",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l2b06i1",
+         "texte": "3 bottes de persil plat"
+        },
+        {
+         "id": "m3l2b06i2",
+         "texte": "1 petite botte de menthe"
+        },
+        {
+         "id": "m3l2b06i3",
+         "texte": "4 tomates fermes"
+        },
+        {
+         "id": "m3l2b06i4",
+         "texte": "4 oignons nouveaux"
+        },
+        {
+         "id": "m3l2b06i5",
+         "texte": "3 cuillères à soupe de boulgour fin"
+        },
+        {
+         "id": "m3l2b06i6",
+         "texte": "Le jus de 2 à 3 citrons"
+        },
+        {
+         "id": "m3l2b06i7",
+         "texte": "6 cuillères à soupe d'huile d'olive"
+        },
+        {
+         "id": "m3l2b06i8",
+         "texte": "Sel, poivre, une pincée de sept épices"
+        },
+        {
+         "id": "m3l2b06i9",
+         "texte": "Des feuilles de laitue romaine ou de chou"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b07",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l2b07i1",
+         "texte": "Laver et sécher",
+         "detail": "La veille ou le matin, lave le persil et la menthe, puis laisse-les sécher à plat sur un torchon."
+        },
+        {
+         "id": "m3l2b07i2",
+         "texte": "Tremper le boulgour",
+         "detail": "Rince le boulgour et dépose-le au fond du saladier. Il ne cuit pas : il gonflera dans le jus."
+        },
+        {
+         "id": "m3l2b07i3",
+         "texte": "Couper les tomates",
+         "detail": "Coupe-les en petits dés et verse-les avec leur jus sur le boulgour."
+        },
+        {
+         "id": "m3l2b07i4",
+         "texte": "Hacher au couteau",
+         "detail": "Retire les grosses tiges. Serre une poignée de feuilles et tranche finement, sans repasser dix fois au même endroit."
+        },
+        {
+         "id": "m3l2b07i5",
+         "texte": "Assaisonner au dernier moment",
+         "detail": "Ajoute les oignons émincés, la menthe, le citron, l'huile, le sel et les épices juste avant de servir. Goûte, ajuste le citron."
+        }
+       ]
+      },
+      {
+       "id": "m3l2b08",
+       "type": "minuteur",
+       "title": "Le défi du persil",
+       "text": "Trois minutes pour hacher une botte entière, comme une tante de Téta. Le chronomètre court, ton couteau aussi. Prends le temps qu'il faut, rien ne te bloque.",
+       "duration": 180,
+       "style": "anneau",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_douce",
+       "ring": "once",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l2b09",
+       "type": "heading",
+       "text": "Le hommos de Téta, pour 6",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6efe3",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b10",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l2b10i1",
+         "texte": "250 g de pois chiches secs, trempés une nuit (ou 2 boîtes de 400 g égouttées)"
+        },
+        {
+         "id": "m3l2b10i2",
+         "texte": "5 cuillères à soupe de tahiné"
+        },
+        {
+         "id": "m3l2b10i3",
+         "texte": "Le jus de 2 citrons"
+        },
+        {
+         "id": "m3l2b10i4",
+         "texte": "1 gousse d'ail"
+        },
+        {
+         "id": "m3l2b10i5",
+         "texte": "Sel"
+        },
+        {
+         "id": "m3l2b10i6",
+         "texte": "Quelques glaçons ou de l'eau très froide"
+        },
+        {
+         "id": "m3l2b10i7",
+         "texte": "Huile d'olive, paprika ou cumin pour servir"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b11",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l2b11i1",
+         "texte": "Cuire",
+         "detail": "Cuis les pois chiches trempés dans de l'eau non salée jusqu'à ce qu'ils s'écrasent entre deux doigts, souvent plus d'une heure."
+        },
+        {
+         "id": "m3l2b11i2",
+         "texte": "Mixer chaud",
+         "detail": "Mixe-les encore chauds avec l'ail, en ajoutant un peu d'eau de cuisson."
+        },
+        {
+         "id": "m3l2b11i3",
+         "texte": "Monter",
+         "detail": "Ajoute le tahiné, le citron et le sel, puis l'eau glacée cuillère par cuillère, jusqu'à une crème lisse et légère."
+        },
+        {
+         "id": "m3l2b11i4",
+         "texte": "Dresser",
+         "detail": "Étale le hommos dans une assiette creuse avec le dos d'une cuillère pour former un puits. Remplis-le d'huile d'olive, saupoudre de paprika."
+        }
+       ]
+      },
+      {
+       "id": "m3l2b12",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "L'eau glacée, versée petit à petit pendant le mixage, rend le hommos plus clair et plus mousseux. Téta garde toujours quelques glaçons pour ce moment-là.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#9a4a12",
+       "coverText": "Le secret de Téta · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l2b13",
+       "type": "html",
+       "code": "<div id=\"ttb-app\" class=\"ttb\" lang=\"fr\">\n<style>\n.ttb{--ttb-p:#7d1f35;--ttb-a:#9a4a12;--ttb-t:#2a1a14;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--ttb-t);background:#fffaf2;border:2px solid #ead9bd;border-radius:18px;padding:18px;max-width:820px;margin:0 auto;box-sizing:border-box}\n.ttb *{box-sizing:border-box}\n.ttb-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.ttb h3{font-family:\"DM Serif Display\",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--ttb-p)}\n.ttb h4{margin:14px 0 6px;font-size:1rem;color:var(--ttb-a)}\n.ttb-lang{display:flex;gap:4px}\n.ttb button{font:inherit;cursor:pointer;min-height:44px}\n.ttb-lang button,.ttb-btn{border:2px solid var(--ttb-p);background:#fff;color:var(--ttb-p);border-radius:999px;padding:8px 14px;font-weight:600}\n.ttb-lang button[aria-pressed=\"true\"],.ttb-btn.ttb-main{background:var(--ttb-p);color:#fff}\n.ttb button:focus-visible{outline:3px solid var(--ttb-a);outline-offset:3px}\n.ttb-instr{margin:10px 0 12px;line-height:1.5}\n.ttb-guests{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}\n.ttb-guests output{font-size:1.4rem;font-weight:700;min-width:2ch;text-align:center;color:var(--ttb-p)}\n.ttb-step{width:44px;height:44px;border-radius:50%;border:2px solid var(--ttb-p);background:#fff;color:var(--ttb-p);font-size:1.3rem;font-weight:700}\n.ttb-dishes{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}\n.ttb-dish{text-align:left;border:2px solid #d9c3a0;background:#fff;color:var(--ttb-t);border-radius:12px;padding:8px 10px;line-height:1.25}\n.ttb-dish[aria-pressed=\"true\"]{border-color:var(--ttb-p);background:#f7e6ea;box-shadow:inset 0 0 0 1px var(--ttb-p)}\n.ttb-dish small{display:block;color:#5d4a3e;font-size:.8rem;margin-top:2px}\n.ttb-dish[aria-pressed=\"true\"]::before{content:\"✓ \";color:var(--ttb-p);font-weight:700}\n.ttb-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}\n.ttb-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--ttb-p);line-height:1.5}\n.ttb-out ul{margin:6px 0 0;padding-left:1.2em}\n.ttb-out strong{color:var(--ttb-p)}\n.ttb-note{font-size:.85rem;color:#5d4a3e;margin-top:8px}\n</style>\n<div class=\"ttb-top\">\n<h3 id=\"ttb-title\"></h3>\n<div class=\"ttb-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"ttb-instr\" id=\"ttb-instr\"></p>\n<div class=\"ttb-guests\">\n<span id=\"ttb-glab\"></span>\n<button type=\"button\" class=\"ttb-step\" id=\"ttb-minus\">−</button>\n<output id=\"ttb-g\" aria-live=\"polite\">6</output>\n<button type=\"button\" class=\"ttb-step\" id=\"ttb-plus\">+</button>\n</div>\n<div id=\"ttb-groups\"></div>\n<div class=\"ttb-actions\">\n<button type=\"button\" class=\"ttb-btn ttb-main\" id=\"ttb-check\"></button>\n<button type=\"button\" class=\"ttb-btn\" id=\"ttb-clear\"></button>\n</div>\n<div class=\"ttb-out\" id=\"ttb-out\" role=\"status\" aria-live=\"polite\"></div>\n<p class=\"ttb-note\" id=\"ttb-note\"></p>\n<script>\n(function(){\nvar root=document.getElementById('ttb-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar D=[\n{id:'hom',f:'creme',c:'blanc',q:60,u:'g',fr:\"Hommos\",en:\"Hummus\",dfr:\"pois chiches et tahiné\",den:\"chickpeas and tahini\"},\n{id:'mou',f:'creme',c:'blanc',q:50,u:'g',fr:\"Moutabbal\",en:\"Moutabal\",dfr:\"aubergine fumée\",den:\"smoky aubergine\"},\n{id:'lab',f:'creme',c:'blanc',q:40,u:'g',fr:\"Labné\",en:\"Labneh\",dfr:\"yaourt égoutté, huile\",den:\"strained yogurt, oil\"},\n{id:'tab',f:'vert',c:'vert',q:0.5,u:'botte',fr:\"Taboulé\",en:\"Tabbouleh\",dfr:\"persil, boulgour, citron\",den:\"parsley, bulgur, lemon\"},\n{id:'fat',f:'vert',c:'rouge',q:1,u:'tomate',fr:\"Fattouch\",en:\"Fattoush\",dfr:\"légumes, pain grillé, sumac\",den:\"vegetables, toasted bread, sumac\"},\n{id:'pai',f:'pain',c:'dore',q:1,u:'pain',fr:\"Pain libanais\",en:\"Lebanese bread\",dfr:\"la cuillère de la table\",den:\"the spoon of the table\"},\n{id:'man',f:'pain',c:'vert',q:1,u:'piece',fr:\"Man'ouché\",en:\"Man'ouché\",dfr:\"au za'atar, coupée en parts\",den:\"with za'atar, cut in slices\"},\n{id:'keb',f:'chaud',c:'dore',q:2,u:'piece',fr:\"Kebbé frite\",en:\"Fried kibbeh\",dfr:\"boulgour et viande\",den:\"bulgur and meat\"},\n{id:'fal',f:'chaud',c:'dore',q:3,u:'piece',fr:\"Falafel\",en:\"Falafel\",dfr:\"fèves et pois chiches\",den:\"broad beans and chickpeas\"},\n{id:'sam',f:'chaud',c:'dore',q:2,u:'piece',fr:\"Sambousek\",en:\"Sambousek\",dfr:\"chaussons au fromage\",den:\"cheese turnovers\"},\n{id:'oli',f:'petit',c:'vert',q:30,u:'g',fr:\"Olives\",en:\"Olives\",dfr:\"vertes et noires\",den:\"green and black\"},\n{id:'cor',f:'petit',c:'rouge',q:40,u:'g',fr:\"Légumes au vinaigre\",en:\"Pickles\",dfr:\"navet rose, concombre\",den:\"pink turnip, cucumber\"},\n{id:'rad',f:'petit',c:'vert',q:1,u:'assiette',fr:\"Crudités et herbes\",en:\"Raw vegetables and herbs\",dfr:\"radis, menthe, tomates\",den:\"radish, mint, tomatoes\"}\n];\nvar F=['creme','vert','pain','chaud','petit'];\nvar T={fr:{title:\"La table de Téta\",instr:\"Téta reçoit ce soir. Choisis le nombre d'invités, puis les plats de ton mezzé (bouton enfoncé = plat choisi). Demande ensuite à Téta ce qu'elle en pense. Elle regarde l'équilibre, les couleurs et ce qu'il faut préparer.\",glab:\"Invités :\",minus:\"Un invité de moins\",plus:\"Un invité de plus\",check:\"Montrer la table à Téta\",clear:\"Débarrasser\",\nfam:{creme:\"Les crèmes à saucer\",vert:\"La verdure\",pain:\"Le pain\",chaud:\"Les bouchées chaudes\",petit:\"Les petites choses\"},\nu:{g:\"g\",botte:\"botte(s) de persil\",tomate:\"tomate(s)\",pain:\"pain(s)\",piece:\"pièce(s)\",assiette:\"assiette(s)\"},\nnone:\"La table est vide. Choisis au moins trois plats.\",okT:\"Téta hoche la tête : « Une vraie table. Personne ne repartira le ventre vide. »\",\nmiss:{creme:\"Il manque une crème à saucer : le pain n'a rien à cueillir.\",vert:\"Il manque la verdure : un mezzé sans persil ni salade, c'est lourd.\",pain:\"Il manque le pain : chez Téta, il sert de cuillère.\",chaud:\"Une bouchée chaude ferait plaisir, juste avant le plat de résistance.\",petit:\"Pense aux petites choses : olives, crudités, légumes au vinaigre. Elles font patienter et rafraîchissent.\"},\ncolors:\"Côté couleurs, ta table montre : \",cn:{blanc:\"le blanc des crèmes\",vert:\"le vert des herbes\",rouge:\"le rouge des tomates et du sumac\",dore:\"le doré des fritures et du pain\"},\nmono:\" Il manque encore une ou deux couleurs : Téta aime une table qui ressemble à un jardin.\",\nmany:\"Téta rit : « Tu veux nourrir tout le village ? » Au-delà de dix plats, réduis les quantités de chacun.\",\nfew:\"C'est un peu juste pour des invités. Trois ou quatre plats de plus, et la table s'anime.\",\nlist:\"À préparer (quantités indicatives) :\",note:\"Les quantités sont des repères pour un mezzé suivi d'un plat principal. Pour un mezzé qui fait tout le repas, compte la moitié en plus.\"},\nen:{title:\"Teta's table\",instr:\"Teta has guests tonight. Choose how many people are coming, then the dishes of your mezze (pressed button = dish chosen). Then ask Teta what she thinks. She looks at balance, colours and what needs preparing.\",glab:\"Guests:\",minus:\"One guest less\",plus:\"One guest more\",check:\"Show the table to Teta\",clear:\"Clear the table\",\nfam:{creme:\"Dips\",vert:\"Greens\",pain:\"Bread\",chaud:\"Hot bites\",petit:\"Little things\"},\nu:{g:\"g\",botte:\"bunch(es) of parsley\",tomate:\"tomato(es)\",pain:\"loaf/loaves\",piece:\"piece(s)\",assiette:\"plate(s)\"},\nnone:\"The table is empty. Choose at least three dishes.\",okT:\"Teta nods: \\\"A real table. Nobody will leave hungry.\\\"\",\nmiss:{creme:\"A dip is missing: the bread has nothing to scoop.\",vert:\"Greens are missing: a mezze without parsley or salad feels heavy.\",pain:\"Bread is missing: at Teta's, it is the spoon.\",chaud:\"A hot bite would be welcome, just before the main course.\",petit:\"Think of the little things: olives, raw vegetables, pickles. They keep people waiting happily and refresh the palate.\"},\ncolors:\"Colour-wise, your table shows: \",cn:{blanc:\"the white of the dips\",vert:\"the green of the herbs\",rouge:\"the red of tomatoes and sumac\",dore:\"the gold of fried bites and bread\"},\nmono:\" One or two colours are still missing: Teta likes a table that looks like a garden.\",\nmany:\"Teta laughs: \\\"Are you feeding the whole village?\\\" Beyond ten dishes, make smaller amounts of each.\",\nfew:\"That is a little short for guests. Three or four more dishes and the table comes alive.\",\nlist:\"To prepare (rough amounts):\",note:\"Amounts are guidelines for a mezze followed by a main course. For a mezze that is the whole meal, add half again.\"}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';var g=6;var sel={};\nfunction q(i){return document.getElementById(i)}\nfunction build(){var L=T[lang];var box=q('ttb-groups');box.innerHTML='';\nF.forEach(function(f){var h=document.createElement('h4');h.textContent=L.fam[f];box.appendChild(h);var w=document.createElement('div');w.className='ttb-dishes';w.setAttribute('role','group');w.setAttribute('aria-label',L.fam[f]);\nD.filter(function(d){return d.f===f}).forEach(function(d){var b=document.createElement('button');b.type='button';b.className='ttb-dish';b.setAttribute('aria-pressed',sel[d.id]?'true':'false');\nb.innerHTML=d[lang]+'<small>'+(lang==='en'?d.den:d.dfr)+'</small>';b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false')});w.appendChild(b)});box.appendChild(w)})}\nfunction fmt(n){return (Math.round(n*10)/10).toString().replace('.',lang==='fr'?',':'.')}\nfunction check(){var L=T[lang];var ch=D.filter(function(d){return sel[d.id]});var o=q('ttb-out');\nif(ch.length<3){o.innerHTML='<strong>✗ </strong>'+L.none;return}\nvar miss=F.filter(function(f){return !ch.some(function(d){return d.f===f})});\nvar cols=['blanc','vert','rouge','dore'].filter(function(c){return ch.some(function(d){return d.c===c})});\nvar h='';\nif(!miss.length)h+='<p><strong>✓ </strong>'+L.okT+'</p>';else h+='<p><strong>✗ </strong>'+miss.map(function(f){return L.miss[f]}).join(' ')+'</p>';\nif(ch.length>10)h+='<p>'+L.many+'</p>';else if(ch.length<5&&g>4)h+='<p>'+L.few+'</p>';\nh+='<p>'+L.colors+cols.map(function(c){return L.cn[c]}).join(', ')+'.'+(cols.length<3?L.mono:'')+'</p>';\nh+='<p><strong>'+L.list+'</strong></p><ul>'+ch.map(function(d){var n=d.q*g;return '<li>'+d[lang]+' : '+fmt(n)+' '+L.u[d.u]+'</li>'}).join('')+'</ul>';\no.innerHTML=h}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('ttb-title').textContent=L.title;q('ttb-instr').textContent=L.instr;q('ttb-glab').textContent=L.glab;\nq('ttb-minus').setAttribute('aria-label',L.minus);q('ttb-plus').setAttribute('aria-label',L.plus);q('ttb-check').textContent=L.check;q('ttb-clear').textContent=L.clear;q('ttb-note').textContent=L.note;\nroot.querySelectorAll('.ttb-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('ttb-out').textContent='';build()}\nq('ttb-minus').addEventListener('click',function(){g=Math.max(2,g-1);q('ttb-g').textContent=g});\nq('ttb-plus').addEventListener('click',function(){g=Math.min(20,g+1);q('ttb-g').textContent=g});\nq('ttb-check').addEventListener('click',check);\nq('ttb-clear').addEventListener('click',function(){sel={};build();q('ttb-out').textContent=''});\nroot.querySelectorAll('.ttb-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b14",
+       "type": "list",
+       "style": "bullet",
+       "altFor": "m3l2b13",
+       "items": [
+        "La table de Téta, version texte : un mezzé équilibré réunit cinq familles de plats. Les crèmes à saucer (hommos, moutabbal, labné), la verdure (taboulé, fattouch), le pain (pain libanais, man'ouché), les bouchées chaudes (kebbé, falafel, sambousek) et les petites choses (olives, crudités, légumes au vinaigre).",
+        "Téta aime une table colorée : le blanc des crèmes, le vert des herbes, le rouge des tomates et du sumac, le doré des fritures et du pain.",
+        "Repères de quantités par invité, pour un mezzé suivi d'un plat : environ 60 g de hommos, une demi-botte de persil pour le taboulé, un pain, deux kebbés, 30 g d'olives.",
+        "Au-delà de dix plats, on réduit la quantité de chacun."
+       ]
+      },
+      {
+       "id": "m3l2b15",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "<p>Le taboulé se hache au couteau et s'assaisonne au dernier moment. Le hommos se mixe chaud et se monte à l'eau glacée. Le mezzé s'équilibre en couleurs et en familles de plats.</p>"
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "tableau",
+       "title": "",
+       "text": "Ton carnet commence à se tacher.\nC'est bon signe.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m3l2s01",
+       "intro": "Un carnet ne vaut que si on l'ouvre en cuisine.\nTrie les pages comme tu trierais tes envies de la semaine.",
+       "introSpeed": 1.35,
+       "kicker": "Ton choix",
+       "title": "Ce que tu cuisines bientôt",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m3l2b16",
+        "type": "swipesort",
+        "prompt": "Glisse à droite les plats que tu veux cuisiner bientôt, à gauche ceux que tu gardes pour plus tard.",
+        "leftLabel": "Plus tard",
+        "rightLabel": "Bientôt",
+        "cards": [
+         {
+          "id": "m3l2b16i1",
+          "text": "Une man'ouché au za'atar pour le petit déjeuner"
+         },
+         {
+          "id": "m3l2b16i2",
+          "text": "Un taboulé haché au couteau"
+         },
+         {
+          "id": "m3l2b16i3",
+          "text": "Un hommos monté à l'eau glacée"
+         },
+         {
+          "id": "m3l2b16i4",
+          "text": "Un mezzé pour six amis"
+         },
+         {
+          "id": "m3l2b16i5",
+          "text": "Une mujaddara un soir d'hiver"
+         },
+         {
+          "id": "m3l2b16i6",
+          "text": "Une mouhalabieh à la fleur d'oranger"
+         },
+         {
+          "id": "m3l2b16i7",
+          "text": "Un café blanc après le dîner"
+         }
+        ]
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tabouleh.JPG?width=900"
+    },
+    {
+     "id": "m3l3",
+     "title": "Le soir : la mujaddara",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l3b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mujaddara.jpg?width=1600",
+       "alt": "Une assiette de mujaddara, lentilles et riz couverts d'oignons frits dorés",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le soir : la mujaddara",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Bazel, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l3b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l3b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 3 · Le souvenir",
+       "body": "<p>Les soirs d'hiver, quand il ne reste presque rien dans le garde-manger, Téta sort trois choses : des lentilles brunes, une poignée de riz et des oignons. Une heure plus tard, la maison entière sent l'oignon qui caramélise.</p><p>La <strong>mujaddara</strong> est le plat des jours ordinaires, celui qui ne coûte presque rien et rassasie tout le monde. Servie tiède avec un yaourt et une salade, elle tient chaud jusqu'au matin.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m3l3b04",
+       "type": "verif",
+       "titre": "Dans le panier, pour 4",
+       "items": [
+        {
+         "id": "m3l3b04i1",
+         "texte": "250 g de lentilles brunes"
+        },
+        {
+         "id": "m3l3b04i2",
+         "texte": "100 g de riz rond (ou de boulgour gros)"
+        },
+        {
+         "id": "m3l3b04i3",
+         "texte": "3 gros oignons"
+        },
+        {
+         "id": "m3l3b04i4",
+         "texte": "10 cl d'huile d'olive"
+        },
+        {
+         "id": "m3l3b04i5",
+         "texte": "1 cuillère à café de cumin"
+        },
+        {
+         "id": "m3l3b04i6",
+         "texte": "Sel, poivre"
+        },
+        {
+         "id": "m3l3b04i7",
+         "texte": "Pour servir : yaourt, radis, salade"
+        }
+       ]
+      },
+      {
+       "id": "m3l3b05",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l3b05i1",
+         "texte": "Cuire les lentilles",
+         "detail": "Couvre les lentilles rincées d'eau froide, porte à frémissement et cuis 15 à 20 minutes. Elles doivent rester un peu fermes."
+        },
+        {
+         "id": "m3l3b05i2",
+         "texte": "Dorer les oignons",
+         "detail": "Émince les oignons en demi-lunes. Fais-les cuire doucement dans l'huile, en remuant souvent, jusqu'à une couleur brun doré."
+        },
+        {
+         "id": "m3l3b05i3",
+         "texte": "Ajouter le riz",
+         "detail": "Verse le riz rincé, le cumin, le sel et la moitié des oignons dans les lentilles. Complète d'eau à hauteur si besoin."
+        },
+        {
+         "id": "m3l3b05i4",
+         "texte": "Laisser gonfler",
+         "detail": "Couvre et cuis à feu très doux une vingtaine de minutes, jusqu'à ce que le riz ait bu toute l'eau."
+        },
+        {
+         "id": "m3l3b05i5",
+         "texte": "Servir",
+         "detail": "Dresse dans un grand plat et couvre de l'autre moitié des oignons, encore croustillants."
+        }
+       ]
+      },
+      {
+       "id": "m3l3b06",
+       "type": "metaphor",
+       "icon": "🧅",
+       "text": "<p>Téta dit que l'oignon de la mujaddara a deux vies. La première, il fond dans la marmite et parfume tout. La seconde, il croustille sur le dessus et fait chanter la cuillère.</p>"
+      },
+      {
+       "id": "m3l3b07",
+       "type": "minuteur",
+       "title": "Les oignons prennent leur temps",
+       "text": "Environ vingt minutes à feu moyen. Remue souvent, et retire-les dès qu'ils sont brun doré : un oignon noir devient amer.",
+       "duration": 1200,
+       "style": "anneau",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_bol",
+       "ring": "repeat",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l3b08",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "Pour des oignons du dessus bien croustillants, Téta les retire de l'huile avec une écumoire et les étale sur du papier, en une seule couche. Elle les garde au chaud jusqu'au service.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#9a4a12",
+       "coverText": "Le secret de Téta · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l3b09",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Et la kebbé ?</h3><p>La kebbé est souvent présentée comme le plat national du Liban. Sa base mêle le boulgour fin à la viande, ou à la pomme de terre et à la courge dans les versions de carême. On la mange crue, frite en petits ballons ou cuite au four en plateau.</p><p>Autrefois, on pilait la viande dans un grand mortier de pierre, le jorn. Dans certains villages, on entendait les pilons résonner d'une maison à l'autre. Aujourd'hui, ces mortiers servent souvent de décoration.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kibbetbatata.JPG?width=1000",
+       "alt": "Un plat de kebbé de pommes de terre au four",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s22",
+        "s23",
+        "s35"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f3ead8",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l3b10",
+       "type": "accordion",
+       "cols": 1,
+       "items": [
+        {
+         "id": "m3l3b10i1",
+         "title": "Au boulgour",
+         "body": "<p>Remplace le riz par du boulgour gros. Le plat devient plus rustique, et c'est la version des villages du sud et de la Bekaa.</p>"
+        },
+        {
+         "id": "m3l3b10i2",
+         "title": "Aux lentilles corail",
+         "body": "<p>Avec des lentilles corail, la mujaddara devient une purée dorée et fondante, souvent appelée mujaddara safra.</p>"
+        },
+        {
+         "id": "m3l3b10i3",
+         "title": "La touche du jour",
+         "body": "<p>Une cuillère de yaourt froid, des radis, une salade de chou au citron. Le contraste chaud et froid fait tout le plaisir.</p>"
+        }
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l3b11",
+       "type": "reflect",
+       "prompt": "Ta page : quel est le plat simple, presque pauvre, qui te réconforte ? Qu'a-t-il en commun avec la mujaddara de Téta ?",
+       "placeholder": "Le nom du plat, son goût, ce qu'il te rappelle…"
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Mujaddara.jpg?width=900"
+    },
+    {
+     "id": "m3l4",
+     "title": "Les douceurs : mouhalabieh et café blanc",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l4b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mhallabiyyeh_%28Arabic_milk_pudding%29.jpg?width=1600",
+       "alt": "Une coupe de mouhalabieh décorée de pistaches et de pétales de rose",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Les douceurs : mouhalabieh et café blanc",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Jktab, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l4b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l4b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 4 · Le souvenir",
+       "body": "<p>Le dessert de Téta tient dans une casserole et une cuillère en bois. Elle tourne le lait sans s'arrêter, en racontant des histoires, et ne s'interrompt que pour ajouter, à la toute fin, une cuillère de fleur d'oranger. Toute la cuisine se met alors à sentir le printemps.</p><p>La <strong>mouhalabieh</strong> est une crème de lait douce et tremblotante. Elle se prépare en vingt minutes et se mange froide, couverte de pistaches.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m3l4b04",
+       "type": "gallery",
+       "cols": 3,
+       "credit": "Photos : Jktab, contributeurs Wikimedia, Wikimedia Commons",
+       "items": [
+        {
+         "id": "m3l4b04i1",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mhallabiyyeh_%28Arabic_milk_pudding%29.jpg?width=900",
+         "alt": "Une mouhalabieh décorée de pistaches et de pétales de rose",
+         "caption": "La mouhalabieh, crème de lait parfumée"
+        },
+        {
+         "id": "m3l4b04i2",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamoul_biscotti_libanesi.jpg?width=900",
+         "alt": "Des ma'amouls moulés, saupoudrés de sucre glace",
+         "caption": "Le ma'amoul de Pâques et de l'Aïd"
+        },
+        {
+         "id": "m3l4b04i3",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%B8%D0%B3%D0%BB%D0%B8_%D1%81_%D0%B4%D0%BE%D0%B1%D0%B0%D0%B2%D0%BA%D0%B0%D0%BC%D0%B8.JPG?width=900",
+         "alt": "Des coupes de meghli brun couvertes de noix",
+         "caption": "Le meghli des naissances"
+        }
+       ],
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m3l4b05",
+       "type": "heading",
+       "text": "La mouhalabieh de Téta, pour 6",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6efe3",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l4b06",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l4b06i1",
+         "texte": "1 litre de lait entier"
+        },
+        {
+         "id": "m3l4b06i2",
+         "texte": "70 g de fécule de maïs"
+        },
+        {
+         "id": "m3l4b06i3",
+         "texte": "100 g de sucre"
+        },
+        {
+         "id": "m3l4b06i4",
+         "texte": "1 cuillère à soupe d'eau de fleur d'oranger"
+        },
+        {
+         "id": "m3l4b06i5",
+         "texte": "Pistaches non salées, concassées"
+        },
+        {
+         "id": "m3l4b06i6",
+         "texte": "Quelques pétales de rose séchés (facultatif)"
+        }
+       ]
+      },
+      {
+       "id": "m3l4b07",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l4b07i1",
+         "texte": "Délayer",
+         "detail": "Délaie la fécule dans un verre de lait froid, sans grumeaux."
+        },
+        {
+         "id": "m3l4b07i2",
+         "texte": "Chauffer",
+         "detail": "Fais chauffer le reste du lait avec le sucre. Avant l'ébullition, verse la fécule délayée en fouettant."
+        },
+        {
+         "id": "m3l4b07i3",
+         "texte": "Tourner",
+         "detail": "Remue sans t'arrêter à feu moyen, jusqu'à ce que la crème nappe épais la cuillère."
+        },
+        {
+         "id": "m3l4b07i4",
+         "texte": "Parfumer hors du feu",
+         "detail": "Retire la casserole du feu, puis ajoute l'eau de fleur d'oranger."
+        },
+        {
+         "id": "m3l4b07i5",
+         "texte": "Refroidir",
+         "detail": "Verse dans des coupes, laisse refroidir puis place au frais au moins deux heures. Décore de pistaches au moment de servir."
+        }
+       ]
+      },
+      {
+       "id": "m3l4b08",
+       "type": "minuteur",
+       "title": "Tourner sans s'arrêter",
+       "text": "Environ dix minutes de cuillère en bois. Raconte une histoire à quelqu'un pendant ce temps, comme Téta.",
+       "duration": 600,
+       "style": "tuiles",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_bol",
+       "ring": "repeat",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l4b09",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "L'eau de fleur d'oranger s'ajoute hors du feu, à la toute fin. Si elle bout, son parfum s'envole avec la vapeur.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#9a4a12",
+       "coverText": "Le secret de Téta · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l4b10",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le café blanc, en une minute</h3><p>Dans une petite tasse, verse une cuillère à café d'eau de fleur d'oranger. Ajoute de l'eau bouillante. Propose du sucre à part, chacun sucre à son goût.</p><p>C'est tout. Téta le sert après les repas trop riches, ou le soir aux invités qui craignent le café noir. On le dit apaisant et bon pour la digestion.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lebanese_Coffee_-_Kambis_2024-01-05.jpg?width=1000",
+       "alt": "Une cafetière libanaise et de petites tasses sur un plateau",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Kambis, Wikimedia Commons",
+       "srcRefs": [
+        "s18",
+        "s19",
+        "s33",
+        "s35"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l4b11",
+       "type": "bingo",
+       "title": "La semaine de Téta",
+       "text": "Huit défis pour faire entrer la cuisine de Téta dans ta semaine. Valide chaque case quand c'est fait. Une ligne complète et c'est bingo !",
+       "style": "pastel",
+       "cols": 3,
+       "goal": "line",
+       "goalN": 3,
+       "celebrate": true,
+       "gate": false,
+       "winTitle": "Sahtein !",
+       "winText": "Téta serait fière de toi. Garde la grille, et continue au fil des semaines.",
+       "chain": false,
+       "cells": [
+        {
+         "id": "m3l4b11c1",
+         "label": "Cuisiner un taboulé",
+         "emoji": "🌿",
+         "color": "",
+         "check": "photo",
+         "desc": "Une photo de ton saladier, même imparfait."
+        },
+        {
+         "id": "m3l4b11c2",
+         "label": "Dire « Sahtein » à table",
+         "emoji": "🍽️",
+         "color": "",
+         "check": "tap"
+        },
+        {
+         "id": "m3l4b11c3",
+         "label": "Préparer un café blanc",
+         "emoji": "🌸",
+         "color": "",
+         "check": "photo",
+         "desc": "La petite tasse fumante."
+        },
+        {
+         "id": "m3l4b11c4",
+         "label": "Le dosage du za'atar",
+         "emoji": "🫙",
+         "color": "",
+         "check": "choice",
+         "q": "Pour une part de sumac, combien de parts de thym met Téta ?",
+         "opts": [
+          {
+           "t": "Environ 4",
+           "ok": true
+          },
+          {
+           "t": "1, à parts égales",
+           "ok": false
+          },
+          {
+           "t": "Environ 10",
+           "ok": false
+          }
+         ],
+         "fbNo": "Relis l'onglet Za'atar de la leçon sur les épices."
+        },
+        {
+         "id": "m3l4b11c5",
+         "label": "Finir la page de la mujaddara",
+         "emoji": "🧅",
+         "color": "",
+         "check": "auto",
+         "link": {
+          "kind": "lesson",
+          "id": "m3l3"
+         }
+        },
+        {
+         "id": "m3l4b11c6",
+         "label": "Raconter un repas de ton enfance",
+         "emoji": "✍️",
+         "color": "",
+         "check": "text",
+         "q": "Un repas dont tu te souviens : qui, où, quoi ?",
+         "minChars": 40
+        },
+        {
+         "id": "m3l4b11c7",
+         "label": "Dénicher sumac ou mélasse de grenade",
+         "emoji": "🛒",
+         "color": "",
+         "check": "photo",
+         "desc": "En épicerie orientale ou au rayon du monde."
+        },
+        {
+         "id": "m3l4b11c8",
+         "label": "Inviter quelqu'un à goûter",
+         "emoji": "🤝",
+         "color": "",
+         "check": "tap"
+        },
+        {
+         "id": "m3l4b11c9",
+         "label": "Remercier la cuisinière",
+         "emoji": "🙏",
+         "color": "",
+         "check": "voice",
+         "q": "Enregistre-toi en disant « Yislamo idayki » à la personne qui a cuisiné, ou écris ce que tu lui as dit.",
+         "maxSec": 30,
+         "minSec": 2,
+         "voiceAlt": true
+        }
+       ]
+      },
+      {
+       "id": "m3l4b12",
+       "type": "reflect",
+       "prompt": "Ta page : quelle recette du carnet de Téta vas-tu cuisiner en premier, pour qui, et quand ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "nuit",
+      "title": "",
+      "text": "La vaisselle sèche sur l'égouttoir.\nTéta retourne trois tasses sur leurs soucoupes.\nLa nuit tombe sur la montagne.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Mhallabiyyeh_%28Arabic_milk_pudding%29.jpg?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "Le dernier café",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/A_sunset_on_the_Mediterranean_sea%2C_Pigeon_Rocks%2C_Beirut%2C_Lebanon.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m4l1",
+     "title": "Le dernier café",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a1a14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Corniche_Beirut_at_sunset%2C_seaside_promenade%2C_Beirut%2C_Lebanon.jpg?width=1600",
+       "alt": "La corniche de Beyrouth au coucher du soleil, la mer dorée et les promeneurs",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2a1a14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le dernier café",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Vyacheslav Argenberg, Wikimedia Commons",
+       "srcRefs": [
+        "s35"
+       ]
+      },
+      {
+       "id": "m4l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l1b03",
+       "type": "text",
+       "html": "<p>La vaisselle sèche sur l'égouttoir. Téta pose la petite cafetière sur la table et s'assoit enfin. « Avant de partir, raconte-moi ce que tu as retenu. Je veux savoir si mon carnet est entre de bonnes mains. »</p><p>Huit questions pour faire le point. Chaque réponse est commentée, même quand tu as juste.</p>"
+      },
+      {
+       "id": "m4l1b04",
+       "type": "qcm",
+       "question": "Tu prépares un taboulé à la libanaise. Quel ingrédient doit dominer dans le saladier ?",
+       "options": [
+        {
+         "id": "m4l1b04o1",
+         "text": "Le persil plat, haché au couteau",
+         "correct": true,
+         "fb": "Oui. Le taboulé libanais est d'abord une salade de persil. Il en faut environ trois bottes pour six personnes."
+        },
+        {
+         "id": "m4l1b04o2",
+         "text": "Le boulgour, gonflé à l'eau chaude",
+         "correct": false,
+         "fb": "Non. Le boulgour n'en est qu'une petite part, et il gonfle dans le jus des tomates et du citron, sans cuisson."
+        },
+        {
+         "id": "m4l1b04o3",
+         "text": "La semoule de couscous",
+         "correct": false,
+         "fb": "Non. La semoule est l'ingrédient du taboulé à la française. Au Liban, on utilise un peu de boulgour fin."
+        },
+        {
+         "id": "m4l1b04o4",
+         "text": "Le poivron et le concombre",
+         "correct": false,
+         "fb": "Non. Ils n'entrent pas dans la recette de Téta. Tomates, oignons nouveaux et menthe accompagnent le persil."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b05",
+       "type": "qcm",
+       "question": "Que trouve-t-on dans le mélange za'atar de Téta ?",
+       "options": [
+        {
+         "id": "m4l1b05o1",
+         "text": "Du thym sauvage séché, du sumac, du sésame grillé et du sel",
+         "correct": true,
+         "fb": "Exact. Le thym domine, environ quatre parts pour une de sumac et deux de sésame."
+        },
+        {
+         "id": "m4l1b05o2",
+         "text": "Du piment de la Jamaïque, de la cannelle et du clou de girofle",
+         "correct": false,
+         "fb": "Non. Ces épices composent le mélange sept épices, réservé à la viande et aux farces."
+        },
+        {
+         "id": "m4l1b05o3",
+         "text": "Du cumin, de la coriandre et du curcuma",
+         "correct": false,
+         "fb": "Non. Ce mélange n'est pas le za'atar. Le za'atar porte le nom de la plante qui le domine, un thym sauvage."
+        },
+        {
+         "id": "m4l1b05o4",
+         "text": "De l'eau de fleur d'oranger et du sucre",
+         "correct": false,
+         "fb": "Non. Ce sont les ingrédients du café blanc et des desserts, pas d'un mélange d'épices."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b06",
+       "type": "multi",
+       "question": "Parmi ces techniques, lesquelles servent traditionnellement à préparer la mouneh ? Plusieurs réponses possibles.",
+       "options": [
+        {
+         "id": "m4l1b06o1",
+         "text": "Faire sécher au soleil",
+         "correct": true,
+         "fb": "Oui. Le séchage garde les herbes, les figues ou le kechek pour l'hiver."
+        },
+        {
+         "id": "m4l1b06o2",
+         "text": "Conserver dans la saumure ou dans l'huile",
+         "correct": true,
+         "fb": "Oui. Olives, légumes au vinaigre, boules de labné dans l'huile en sont des exemples."
+        },
+        {
+         "id": "m4l1b06o3",
+         "text": "Concentrer en sirop ou en mélasse",
+         "correct": true,
+         "fb": "Oui. La mélasse de grenade et les confitures concentrent les fruits de saison."
+        },
+        {
+         "id": "m4l1b06o4",
+         "text": "Mettre au congélateur",
+         "correct": false,
+         "fb": "Non. La mouneh est une tradition bien plus ancienne que le congélateur. Elle repose sur le séchage, le sel, le sucre, l'huile et la fermentation."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b07",
+       "type": "match",
+       "question": "Associe chaque moment de l'année au plat qui l'annonce chez Téta.",
+       "pairs": [
+        {
+         "id": "m4l1b07i1",
+         "left": "La Sainte-Barbe",
+         "right": "Du blé bouilli à la grenade et à l'anis"
+        },
+        {
+         "id": "m4l1b07i2",
+         "left": "Pâques",
+         "right": "Des ma'amouls moulés et fourrés"
+        },
+        {
+         "id": "m4l1b07i3",
+         "left": "Une naissance",
+         "right": "Une crème de riz au carvi, le meghli"
+        },
+        {
+         "id": "m4l1b07i4",
+         "left": "L'iftar du Ramadan",
+         "right": "Des dattes, une soupe de lentilles, un fattouch"
+        }
+       ],
+       "fbOk": "Parfait, tu lis le calendrier comme Téta.",
+       "fbNo": "Certaines associations sont à revoir. La frise de la leçon sur le calendrier des tables t'aidera.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b08",
+       "type": "blank",
+       "instruction": "Complète les mots que Téta prononce à table.",
+       "text": "Au moment de manger, on se souhaite [Sahtein|Sahteïn|Sa7tein], « tes deux santés ». Pour inviter quelqu'un à se servir, Téta pousse le plat vers lui en disant [Tfaddal|Tfaddalé|Tfadal].",
+       "fbOk": "Tu parles déjà la langue de la table.",
+       "fbNo": "Pas encore. Relis les mots cliquables de la leçon sur le mezzé.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b09",
+       "type": "qcm",
+       "question": "Chez Téta, la petite cafetière arrive sur la table. Que signifie ce geste, le plus souvent ?",
+       "options": [
+        {
+         "id": "m4l1b09o1",
+         "text": "Le repas touche à sa fin, on va bientôt se quitter",
+         "correct": true,
+         "fb": "Oui. Servi en dernier, le café est une façon douce et polie de clore la soirée."
+        },
+        {
+         "id": "m4l1b09o2",
+         "text": "Le repas commence, il faut réveiller les invités",
+         "correct": false,
+         "fb": "Non. Le café ouvre rarement le repas. Il le ferme."
+        },
+        {
+         "id": "m4l1b09o3",
+         "text": "Téta veut lire l'avenir de chaque invité",
+         "correct": false,
+         "fb": "Pas forcément. La lecture du marc existe, mais elle reste un jeu facultatif, pas le sens du café."
+        },
+        {
+         "id": "m4l1b09o4",
+         "text": "Il est temps de servir le plat principal",
+         "correct": false,
+         "fb": "Non. Le plat principal arrive après le mezzé, bien avant le café."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b10",
+       "type": "timelineorder",
+       "question": "Remets dans l'ordre le fil d'une soirée d'iftar telle que la décrit Téta.",
+       "dates": "never",
+       "startLabel": "Au coucher du soleil",
+       "endLabel": "Tard dans la soirée",
+       "items": [
+        {
+         "id": "m4l1b10i1",
+         "date": "",
+         "title": "Rompre le jeûne avec des dattes et de l'eau",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i2",
+         "date": "",
+         "title": "Une soupe de lentilles chaude",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i3",
+         "date": "",
+         "title": "Le fattouch et les mezzés froids",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i4",
+         "date": "",
+         "title": "Le plat principal du jour",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i5",
+         "date": "",
+         "title": "Les douceurs du Ramadan et un verre de jallab",
+         "body": ""
+        }
+       ],
+       "fbOk": "Bien vu. On commence léger, puis on s'installe pour la nuit.",
+       "fbNo": "Pas tout à fait. Rappelle-toi : d'abord ce qui adoucit l'estomac, ensuite ce qui rassasie.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b11",
+       "type": "qcm",
+       "question": "Qu'a reconnu l'UNESCO en 2023 avec la man'ouché ?",
+       "options": [
+        {
+         "id": "m4l1b11o1",
+         "text": "Une pratique culinaire vivante, transmise dans les familles et les petites boulangeries",
+         "correct": true,
+         "fb": "Oui. L'inscription porte sur la pratique : la préparation, la transmission des gestes et les réunions du matin qu'elle rassemble."
+        },
+        {
+         "id": "m4l1b11o2",
+         "text": "Une appellation d'origine protégée, comme pour un fromage",
+         "correct": false,
+         "fb": "Non. L'UNESCO ne délivre pas d'appellation. Elle inscrit un patrimoine culturel immatériel."
+        },
+        {
+         "id": "m4l1b11o3",
+         "text": "Une recette officielle qu'il faut désormais respecter",
+         "correct": false,
+         "fb": "Non. Il n'existe pas de recette officielle. Chaque famille garde sa garniture et ses gestes."
+        },
+        {
+         "id": "m4l1b11o4",
+         "text": "Un record du monde de la plus grande galette",
+         "correct": false,
+         "fb": "Non. Les records de taille concernent d'autres plats libanais, comme le hommos ou le taboulé."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b12",
+       "type": "surprise",
+       "title": "Les trois tasses de Téta",
+       "text": "Téta retourne trois tasses sur leurs soucoupes. « Choisis-en une. Le marc va te parler. » C'est un jeu, bien sûr. Une seule tasse s'ouvre, et toutes mènent au même cadeau.",
+       "visual": "enveloppe",
+       "method": "clic",
+       "taps": 3,
+       "mode": "one",
+       "showOthers": true,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "m",
+       "gate": false,
+       "align": "center",
+       "items": [
+        {
+         "id": "m4l1b12i1",
+         "label": "Tasse du matin",
+         "code": "",
+         "hint": "",
+         "rTitle": "Je vois une table au soleil",
+         "rText": "Tu vas réveiller quelqu'un avec une odeur de za'atar grillé. Cette personne s'en souviendra longtemps. Téta te glisse son carnet dans la poche.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Téta"
+        },
+        {
+         "id": "m4l1b12i2",
+         "label": "Tasse du midi",
+         "code": "",
+         "hint": "",
+         "rTitle": "Je vois beaucoup de persil",
+         "rText": "Une grande tablée t'attend, et des mains qui hachent à côté des tiennes. Ne compte pas les assiettes. Téta te glisse son carnet dans la poche.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Téta"
+        },
+        {
+         "id": "m4l1b12i3",
+         "label": "Tasse du soir",
+         "code": "",
+         "hint": "",
+         "rTitle": "Je vois une marmite qui chante",
+         "rText": "Un soir d'hiver, tu vas nourrir quelqu'un avec presque rien, et ce sera un festin. Téta te glisse son carnet dans la poche.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Téta"
+        }
+       ]
+      },
+      {
+       "id": "m4l1b13",
+       "type": "notesbtn",
+       "label": "Télécharger mes notes de cuisine",
+       "align": "center",
+       "style": "soft",
+       "notes": [],
+       "format": "pdf"
+      },
+      {
+       "id": "m4l1b14",
+       "type": "certificat",
+       "title": "Le diplôme de la table de Téta",
+       "text": "Tu as parcouru le garde-manger, la table et le carnet. Ton diplôme t'attend, à accrocher près du four.",
+       "label": "Recevoir mon diplôme",
+       "style": "classique",
+       "needAll": true,
+       "minScore": "",
+       "logo": true,
+       "showDate": true,
+       "showScore": true,
+       "to": "décerné à",
+       "mention": "a été reçu à la table de Téta et a suivi le carnet",
+       "org": "",
+       "sign": "Téta Wardé",
+       "signRole": "Gardienne du carnet",
+       "signImg": ""
+      },
+      {
+       "id": "m4l1b15",
+       "type": "text",
+       "html": "<p>Téta t'accompagne jusqu'à la porte avec un sachet de za'atar et trois citrons. « Reviens quand tu veux. Et quand quelqu'un te dira Sahtein, souviens-toi de répondre. »</p>",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f3ead8",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Corniche_Beirut_at_sunset%2C_seaside_promenade%2C_Beirut%2C_Lebanon.jpg?width=900"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "pg1",
+   "title": "Le carnet de Téta",
+   "kind": "sheet",
+   "subtitle": "Six recettes libanaises à cuisiner et à transmettre",
+   "blocks": [
+    {
+     "id": "pg1b01",
+     "type": "text",
+     "sheetSpan": true,
+     "html": "<p>Pour toi, de la part de Téta. Garde ce carnet près du four, tache-le, annote-le. Une recette vit quand on la change un peu.</p>"
+    },
+    {
+     "id": "pg1b02",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Man'ouché au za'atar (6 galettes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>500 g de farine, 7 g de levure, 1 c. à café de sucre, 1 de sel</li><li>3 c. à soupe d'huile d'olive, 30 cl d'eau tiède</li><li>Garniture : 6 c. à soupe de za'atar, 8 c. à soupe d'huile d'olive</li></ul><p><strong>Gestes</strong></p><ol><li>Pétrir 10 min, laisser lever 1 h.</li><li>Étaler 6 disques fins, creuser du bout des doigts.</li><li>Garnir de za'atar à l'huile, cuire 6 à 8 min à 250 °C.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b03",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Taboulé (6 personnes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>3 bottes de persil plat, 1 petite botte de menthe</li><li>4 tomates, 4 oignons nouveaux</li><li>3 c. à soupe de boulgour fin</li><li>Jus de 2 à 3 citrons, 6 c. à soupe d'huile d'olive, sel, poivre, sept épices</li></ul><p><strong>Gestes</strong></p><ol><li>Laver et sécher les herbes à l'avance.</li><li>Boulgour au fond du saladier, tomates en dés par-dessus.</li><li>Hacher au couteau, assaisonner au dernier moment.</li><li>Servir avec des feuilles de laitue.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b04",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Hommos (6 personnes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>250 g de pois chiches secs trempés une nuit</li><li>5 c. à soupe de tahiné, jus de 2 citrons, 1 gousse d'ail, sel</li><li>Eau glacée, huile d'olive, paprika</li></ul><p><strong>Gestes</strong></p><ol><li>Cuire les pois chiches jusqu'à ce qu'ils s'écrasent.</li><li>Mixer chaud avec l'ail, puis le tahiné, le citron et le sel.</li><li>Monter à l'eau glacée, dresser en puits, arroser d'huile.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b05",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Mujaddara (4 personnes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>250 g de lentilles brunes, 100 g de riz rond</li><li>3 gros oignons, 10 cl d'huile d'olive</li><li>1 c. à café de cumin, sel, poivre</li></ul><p><strong>Gestes</strong></p><ol><li>Cuire les lentilles 15 à 20 min.</li><li>Dorer les oignons 20 min à feu moyen.</li><li>Ajouter riz, cumin et moitié des oignons, cuire 20 min à couvert.</li><li>Servir couvert des oignons croustillants.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b06",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Mouhalabieh (6 coupes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>1 litre de lait entier, 70 g de fécule de maïs, 100 g de sucre</li><li>1 c. à soupe d'eau de fleur d'oranger</li><li>Pistaches concassées</li></ul><p><strong>Gestes</strong></p><ol><li>Délayer la fécule dans un peu de lait froid.</li><li>Chauffer le reste du lait sucré, verser la fécule en fouettant.</li><li>Tourner 10 min, parfumer hors du feu.</li><li>Mettre au frais 2 h, décorer de pistaches.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b07",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Café blanc et za'atar maison",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>Café blanc : 1 c. à café d'eau de fleur d'oranger par tasse, eau bouillante, sucre à part</li><li>Za'atar : 4 parts de thym sauvage séché, 1 de sumac, 2 de sésame grillé, sel</li></ul><p><strong>Gestes</strong></p><ol><li>Verser l'eau bouillante sur la fleur d'oranger, servir aussitôt.</li><li>Pour le za'atar, mélanger, goûter, ajuster, garder en bocal fermé.</li></ol>",
+     "align": "left",
+     "color": ""
+    }
+   ],
+   "unlock": "surprise",
+   "unlockAction": "popup",
+   "unlockTitle": "Le carnet de Téta",
+   "unlockMsg": "Le carnet de recettes t'attend dans le sommaire. Imprime-le, télécharge-le, garde-le près du four.",
+   "unlockImg": "",
+   "sheet": {
+    "cols": 2,
+    "orient": "portrait",
+    "size": 90,
+    "showCourse": true,
+    "showLogo": true,
+    "edition": "Décembre 2026",
+    "footer": "Sahtein ! Le carnet de Téta",
+    "endOffer": true,
+    "print": true,
+    "download": true
+   }
+  }
+ ],
+ "badges": [
+  {
+   "id": "bd1",
+   "name": "Gardien du garde-manger",
+   "desc": "Tu connais le placard et le tiroir à épices de Téta.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m1"
+  },
+  {
+   "id": "bd2",
+   "name": "Invité d'honneur",
+   "desc": "Tu sais t'asseoir à une table libanaise et dire Sahtein.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m2"
+  },
+  {
+   "id": "bd3",
+   "name": "Les mains de Téta",
+   "desc": "Tu as parcouru toutes les pages du carnet de recettes.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m3"
+  },
+  {
+   "id": "bd4",
+   "name": "Lecteur de marc",
+   "desc": "Tu as retourné une tasse de Téta et reçu son carnet.",
+   "img": "",
+   "cond": "manual",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd5",
+   "name": "Sahtein !",
+   "desc": "Tu as atteint le score de réussite au dernier café.",
+   "img": "",
+   "cond": "score_pass",
+   "value": 0,
+   "target": ""
+  }
+ ],
+ "characters": [
+  {
+   "id": "ch1",
+   "name": "Téta Wardé",
+   "role": "grand-mère et gardienne du carnet",
+   "desc": "Elle vit dans une maison du Mont-Liban, cuisine sans balance et garde ses recettes dans un carnet taché de citron. Wardé veut dire « rose ».",
+   "aliases": "Téta, Wardé",
+   "color": "primary",
+   "img": ""
+  },
+  {
+   "id": "ch2",
+   "name": "Abou Michel",
+   "role": "boulanger du village",
+   "desc": "Il cuit chaque matin les man'ouchés du quartier dans son four à bois, avec la garniture que chacun lui apporte.",
+   "aliases": "",
+   "color": "",
+   "img": ""
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g1",
+   "term": "mezzé",
+   "def": "Assortiment de petits plats posés ensemble au milieu de la table et partagés par tous."
+  },
+  {
+   "id": "g2",
+   "term": "za'atar",
+   "def": "Thym sauvage du Levant, et mélange qu'on en tire avec du sumac, du sésame grillé et du sel."
+  },
+  {
+   "id": "g3",
+   "term": "sumac",
+   "def": "Baies séchées et moulues d'un arbuste, rouge pourpre, au goût acide proche du citron."
+  },
+  {
+   "id": "g4",
+   "term": "boulgour",
+   "def": "Blé cuit, séché puis concassé, fin pour le taboulé et la kebbé, gros pour les plats mijotés."
+  },
+  {
+   "id": "g5",
+   "term": "labné",
+   "def": "Yaourt égoutté jusqu'à devenir épais, tartiné avec de l'huile d'olive ou conservé en boules dans l'huile."
+  },
+  {
+   "id": "g6",
+   "term": "tahiné",
+   "def": "Crème de graines de sésame broyées, base du hommos et de nombreuses sauces."
+  },
+  {
+   "id": "g7",
+   "term": "mouneh",
+   "def": "Provisions de l'année préparées à la saison d'abondance : séchage, saumure, huile, sirops, mélasses."
+  },
+  {
+   "id": "g8",
+   "term": "toum",
+   "def": "Crème d'ail émulsionnée à l'huile, servie avec le poulet grillé."
+  },
+  {
+   "id": "g9",
+   "term": "sept épices",
+   "def": "Mélange d'épices pour la viande et le riz, construit autour du piment de la Jamaïque et de la cannelle."
+  },
+  {
+   "id": "g10",
+   "term": "mélasse de grenade",
+   "def": "Jus de grenade longuement réduit en sirop sombre, acide et sucré."
+  },
+  {
+   "id": "g11",
+   "term": "eau de fleur d'oranger",
+   "def": "Eau parfumée obtenue en distillant les fleurs de l'oranger amer, appelée mazaher au Liban."
+  },
+  {
+   "id": "g12",
+   "term": "man'ouché",
+   "def": "Galette garnie, souvent de za'atar à l'huile, petit déjeuner emblématique du Liban."
+  },
+  {
+   "id": "g13",
+   "term": "sobhiyé",
+   "def": "Réunion matinale entre voisins ou en famille, souvent autour de la man'ouché."
+  },
+  {
+   "id": "g14",
+   "term": "saj",
+   "def": "Plaque de métal bombée posée sur le feu, pour cuire un pain très fin."
+  },
+  {
+   "id": "g15",
+   "term": "kebbé",
+   "def": "Préparation de boulgour fin mêlé à de la viande ou à des légumes, crue, frite ou cuite au four."
+  },
+  {
+   "id": "g16",
+   "term": "taboulé",
+   "def": "Salade de persil haché au couteau, avec tomates, oignons, menthe, un peu de boulgour, citron et huile."
+  },
+  {
+   "id": "g17",
+   "term": "hommos",
+   "def": "Crème de pois chiches cuits mixés avec du tahiné, du citron et de l'ail."
+  },
+  {
+   "id": "g18",
+   "term": "fattouch",
+   "def": "Salade de légumes et d'herbes, relevée de sumac, avec des morceaux de pain grillé ou frit."
+  },
+  {
+   "id": "g19",
+   "term": "mujaddara",
+   "def": "Plat de lentilles et de riz ou de boulgour, couvert d'oignons dorés."
+  },
+  {
+   "id": "g20",
+   "term": "meghli",
+   "def": "Crème de farine de riz épicée au carvi, à l'anis et à la cannelle, servie pour fêter une naissance."
+  },
+  {
+   "id": "g21",
+   "term": "ma'amoul",
+   "def": "Biscuit de semoule fourré aux dattes, aux pistaches ou aux noix, pressé dans un moule de bois."
+  },
+  {
+   "id": "g22",
+   "term": "mouhalabieh",
+   "def": "Crème de lait épaissie à la fécule, parfumée à la fleur d'oranger ou à la rose."
+  },
+  {
+   "id": "g23",
+   "term": "arak",
+   "def": "Eau-de-vie de raisin parfumée à l'anis, qui blanchit quand on l'allonge d'eau."
+  },
+  {
+   "id": "g24",
+   "term": "Sahtein",
+   "def": "« Tes deux santés » : formule qu'on échange en se mettant à table, comme un bon appétit."
+  },
+  {
+   "id": "g25",
+   "term": "Tfaddal",
+   "def": "« Je t'en prie, sers-toi, entre » : formule d'invitation et d'hospitalité."
+  },
+  {
+   "id": "g26",
+   "term": "karam",
+   "def": "Générosité de l'hôte, valeur centrale de l'hospitalité libanaise."
+  },
+  {
+   "id": "g27",
+   "term": "iftar",
+   "def": "Repas qui rompt le jeûne au coucher du soleil pendant le Ramadan."
+  },
+  {
+   "id": "g28",
+   "term": "jallab",
+   "def": "Boisson sucrée à base de dattes, de caroube et de raisin, parfumée à l'eau de rose."
+  },
+  {
+   "id": "g29",
+   "term": "Sainte-Barbe",
+   "def": "Fête du 4 décembre, avec déguisements, chants d'enfants et blé bouilli à la grenade."
+  }
+ ],
+ "glossaryOn": true,
+ "sources": [
+  {
+   "id": "s1",
+   "label": "UNESCO, Al-Man'ouché, une pratique culinaire emblématique au Liban, inscrite en 2023 (18.COM)",
+   "url": "https://ich.unesco.org/en/RL/al-man-ouche-an-emblematic-culinary-practice-in-lebanon-02000"
+  },
+  {
+   "id": "s2",
+   "label": "Food Heritage Foundation, National Tabbouleh Day (Camille Cesbron)",
+   "url": "https://food-heritage.org/national-tabbouleh-day/"
+  },
+  {
+   "id": "s3",
+   "label": "Routard.com, Recette du taboulé, 2020",
+   "url": "https://www.routard.com/contenu-dossier/cid139307-recette-du-taboule.html"
+  },
+  {
+   "id": "s4",
+   "label": "Slate.fr, Comment le taboulé a-t-il pu évoluer d'une salade de persil à une salade de semoule ?",
+   "url": "https://www.slate.fr/story/107889/vraie-recette-taboule"
+  },
+  {
+   "id": "s5",
+   "label": "Guinness World Records, Largest serving of hummus (Beyrouth, 8 mai 2010)",
+   "url": "https://www.guinnessworldrecords.com/world-records/largest-serving-of-hummus"
+  },
+  {
+   "id": "s6",
+   "label": "L'Orient Today, From the largest serving of hummus to the longest Christmas recital: Lebanon's most unusual world records",
+   "url": "https://today.lorientlejour.com/article/1490130/from-the-largest-serving-of-hummus-to-the-longest-christmas-recital-lebanons-most-unusual-world-records.html"
+  },
+  {
+   "id": "s7",
+   "label": "The Spokesman-Review (AP), Lebanese chefs break hummus mark, 10 mai 2010",
+   "url": "https://www.spokesman.com/stories/2010/may/10/lebanese-chefs-break-hummus-mark"
+  },
+  {
+   "id": "s8",
+   "label": "Wikipedia, Eid il-Burbara",
+   "url": "https://en.wikipedia.org/wiki/Eid_il-Burbara"
+  },
+  {
+   "id": "s9",
+   "label": "NPR, Meghli, Lebanon's Own Rice Pudding, Welcomes Babies, Including Jesus, 19 décembre 2016",
+   "url": "https://www.npr.org/sections/thesalt/2016/12/19/504694918/meghli-lebanons-own-rice-pudding-welcomes-babies-including-jesus"
+  },
+  {
+   "id": "s10",
+   "label": "Wikipedia, Meghli",
+   "url": "https://en.wikipedia.org/wiki/Meghli"
+  },
+  {
+   "id": "s11",
+   "label": "NPR, Maamoul: An Ancient Cookie That Ushers In Easter And Eid In The Middle East, 2017",
+   "url": "https://www.npr.org/sections/thesalt/2017/04/11/522771745/maamoul-an-ancient-cookie-that-ushers-in-easter-and-eid-in-the-middle-east"
+  },
+  {
+   "id": "s12",
+   "label": "Lebanon Traveler, Mouneh: Lebanon's Tradition of Preserving Food (Barbara Abdeni Massaad)",
+   "url": "https://www.lebanontraveler.com/en/magazine/lebanon-traveler-marvelous-mouneh"
+  },
+  {
+   "id": "s13",
+   "label": "L'Orient Today, In southern Lebanon, Helene Khattar breaks the codes of mouneh",
+   "url": "https://today.lorientlejour.com/article/1548538/in-southern-lebanon-helene-khattar-breaks-the-codes-of-mouneh.html"
+  },
+  {
+   "id": "s14",
+   "label": "Taste & Flavors (via PressReader), Lebanon's Mouneh, 12 décembre 2019",
+   "url": "https://www.pressreader.com/lebanon/taste-flavors/20191212/282205127773138"
+  },
+  {
+   "id": "s15",
+   "label": "Épices Roellinger, Poudre 7 épices du Liban par Kamal Mouzawak",
+   "url": "https://www.epices-roellinger.com/en/products/poudre-7-epices-du-liban-par-kamal-mouzawak"
+  },
+  {
+   "id": "s16",
+   "label": "Wikipedia, Baharat (sabaa baharat)",
+   "url": "https://en.wikipedia.org/wiki/Baharat"
+  },
+  {
+   "id": "s17",
+   "label": "Cuisine culinaire, Recette du zaatar libanais (proportions)",
+   "url": "https://www.cuisineculinaire.com/?p=2014"
+  },
+  {
+   "id": "s18",
+   "label": "Food Heritage Foundation, Lebanese coffee (café blanc)",
+   "url": "https://food-heritage.org/lebanese-coffee/"
+  },
+  {
+   "id": "s19",
+   "label": "Taste of Beirut, White Coffee (Ahweh Bayda)",
+   "url": "https://tasteofbeirut.com/white-coffee-ahweh-bayda"
+  },
+  {
+   "id": "s20",
+   "label": "Wikipedia, Arak (drink)",
+   "url": "https://en.wikipedia.org/wiki/Arak_(drink)"
+  },
+  {
+   "id": "s21",
+   "label": "Culture Trip, A Brief History of Arak, Lebanon's National Drink",
+   "url": "https://theculturetrip.com/middle-east/lebanon/articles/a-brief-history-of-arak-lebanons-national-drink"
+  },
+  {
+   "id": "s22",
+   "label": "Wikipedia, Kibbeh",
+   "url": "https://en.wikipedia.org/wiki/Kibbeh"
+  },
+  {
+   "id": "s23",
+   "label": "L'Orient Today, Kibbeh through the generations",
+   "url": "https://today.lorientlejour.com/cooking-food-lebanon/1349573/kibbeh-through-the-generations.html"
+  },
+  {
+   "id": "s24",
+   "label": "Food Heritage Foundation, Traditional food of Ramadan",
+   "url": "https://food-heritage.org/traditional-food-of-ramadan/"
+  },
+  {
+   "id": "s25",
+   "label": "Arab News, Traditional MENA dishes highlight of iftar tables, 2023",
+   "url": "https://www.arabnews.com/node/2285221/amp"
+  },
+  {
+   "id": "s26",
+   "label": "Culture Trip, What Coffee Means to Lebanese People",
+   "url": "https://theculturetrip.com/middle-east/lebanon/articles/what-coffee-means-to-lebanese-people"
+  },
+  {
+   "id": "s27",
+   "label": "Le Petit Journal Beyrouth, Les mezzés, incontournables de la cuisine libanaise",
+   "url": "https://lepetitjournal.com/beyrouth/les-mezzes-incontournables-de-la-cuisine-libanaise-258876"
+  },
+  {
+   "id": "s28",
+   "label": "Jarnias Cyril, Settling in Lebanon Through the Plate (usages à table)",
+   "url": "https://www.jarniascyril.com/?p=15637"
+  },
+  {
+   "id": "s29",
+   "label": "Travel with Hello, Lebanon Cultural Guide: Etiquette, Customs, and Tips",
+   "url": "https://www.travelwithhello.com/blog/lebanon-cultural-guide"
+  },
+  {
+   "id": "s30",
+   "label": "Islands.com, Lebanese restaurant rules (karam, partage du mezzé)",
+   "url": "https://www.islands.com/2268261/lebanese-restaurant-rules-american-tourists-break-first-10-minutes/"
+  },
+  {
+   "id": "s31",
+   "label": "The National, Beirut's farmers' market (Souk el Tayeb, Kamal Mouzawak, 2004)",
+   "url": "https://www.thenationalnews.com/lifestyle/food/beirut-s-farmers-market-1.410661"
+  },
+  {
+   "id": "s32",
+   "label": "Christian Science Monitor, Traditional food means mezze in Beirut, 2010",
+   "url": "https://www.csmonitor.com/World/Global-News/2010/0428/Traditional-food-means-mezze-in-Beirut-Lebanon"
+  },
+  {
+   "id": "s33",
+   "label": "Plant Based Folk, Cafe blanc (Lebanese white coffee)",
+   "url": "https://plantbasedfolk.com/cafe-blanc/"
+  },
+  {
+   "id": "s34",
+   "label": "Julie Ann Sageer, Taboulie Recipe, Julie Taboulie's Lebanese Kitchen, 2017",
+   "url": "https://wpsu.psu.edu/wp-content/uploads/2022/01/Taboulie-Recipe-By-Julie-Ann-Sageer-Julie-Taboulies-Lebanese-Kitchen-Copyright-2017-All-Rights-Reserved.pdf"
+  },
+  {
+   "id": "s35",
+   "label": "Wikimedia Commons, photographies citées sous chaque image",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cuisine_of_Lebanon"
+  }
+ ],
+ "scenario": {
+  "on": false
+ },
+ "reviews": [
+  {
+   "id": "r01",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « A very old Olive Tree (4012287961).jpg » (auteur relevé : Flickr, transfert russavia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r02",
+   "bid": "m1l1b05",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tabouleh 1.JPG » (auteur relevé : Miansari66). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r03",
+   "bid": "m1l1b06",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Bulgur2.jpg » (auteur relevé : Joyous!). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r04",
+   "bid": "m1l1b08",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « AsnounOlives.JPG » (auteur relevé : TheEditorA). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r05",
+   "bid": "m1l2b01",
+   "lid": "m1l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Spices-bazaar.jpg » (auteur relevé : Christophe Schindler (Pixabay)). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r06",
+   "bid": "m1l2b09",
+   "lid": "m1l2",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Bitter oranges lebanon.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r07",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Traditional lebanese cuisine table setting.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r08",
+   "bid": "m2l1b05",
+   "lid": "m2l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Markouk - Bread on Saje.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r09",
+   "bid": "m2l1b08",
+   "lid": "m2l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Lebanese Coffee - Kambis 2024-01-05.jpg » (auteur relevé : Kambis). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r10",
+   "bid": "m2l2b01",
+   "lid": "m2l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Noura - Lebanese sweets.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r11",
+   "bid": "m3l1b01",
+   "lid": "m3l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Manakish Za'atar.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r12",
+   "bid": "m3l1b04",
+   "lid": "m3l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Labneh (5196911587).jpg » (auteur relevé : Leslie Seaton). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r13",
+   "bid": "m3l2b01",
+   "lid": "m3l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tabouleh.JPG » (auteur relevé : Julo). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r14",
+   "bid": "m3l3b01",
+   "lid": "m3l3",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mujaddara.jpg » (auteur relevé : Bazel). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r15",
+   "bid": "m3l3b09",
+   "lid": "m3l3",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Kibbetbatata.JPG » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r16",
+   "bid": "m3l4b01",
+   "lid": "m3l4",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mhallabiyyeh (Arabic milk pudding).jpg » (auteur relevé : Jktab). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r17",
+   "bid": "m3l4b10",
+   "lid": "m3l4",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Lebanese Coffee - Kambis 2024-01-05.jpg » (auteur relevé : Kambis). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r18",
+   "bid": "m4l1b01",
+   "lid": "m4l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Corniche Beirut at sunset, seaside promenade, Beirut, Lebanon.jpg » (auteur relevé : Vyacheslav Argenberg). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r19",
+   "bid": "homeb01",
+   "lid": "",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « A sunset on the Mediterranean sea, Pigeon Rocks, Beirut, Lebanon.jpg » (auteur relevé : Vyacheslav Argenberg). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r20",
+   "bid": "",
+   "lid": "",
+   "blk": "Cours",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : cadrage pris sans validation, à la demande de l'auteur. Public adulte curieux de cuisine, environ 2 h (estimation de l'outil), tutoiement, ton poétique, fil rouge Téta Wardé (personnage fictif). Aucun son de musique : ni ouverture sonore, ni ambiance, ni musique de scène. Seuls les minuteurs gardent un signal de fin, à retirer si besoin (champ sound à none).",
+   "done": false
+  },
+  {
+   "id": "r21",
+   "bid": "",
+   "lid": "",
+   "blk": "Cours",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : parcours noté à 60 % (8 questions finales, dont une à choix multiples), progression libre, arrivée sur la mosaïque. À confirmer.",
+   "done": false
+  },
+  {
+   "id": "r22",
+   "bid": "m4l1b14",
+   "lid": "m4l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : le diplôme est signé par le personnage fictif « Téta Wardé, Gardienne du carnet », sans organisme. Remplacer par un vrai signataire si le cours sort d'un usage loisir.",
+   "done": false
+  },
+  {
+   "id": "r23",
+   "bid": "m4l1b14",
+   "lid": "m4l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "MÉDIA : le thème n'a pas de logo. En fournir un (PNG transparent, importé dans le thème) pour le diplôme et la navigation.",
+   "done": false
+  },
+  {
+   "id": "r24",
+   "bid": "m1l2b07",
+   "lid": "m1l2",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "APP : « Le bocal de za'atar ». L'apprenant dose thym, sumac, sésame et sel avec des curseurs, puis Téta goûte et commente l'équilibre (règle de base 4-1-2). Aussi livrée en fichier autonome annexes/liban-bocal-zaatar.html.",
+   "done": false
+  },
+  {
+   "id": "r25",
+   "bid": "m3l2b13",
+   "lid": "m3l2",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "APP : « La table de Téta ». L'apprenant compose un mezzé pour un nombre d'invités, Téta commente l'équilibre des familles de plats et des couleurs, puis donne des quantités. Aussi livrée en fichier autonome annexes/liban-table-de-teta.html.",
+   "done": false
+  },
+  {
+   "id": "r26",
+   "bid": "m3l2b13",
+   "lid": "m3l2",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : les quantités par invité de l'application (60 g de hommos, une demi-botte de persil, deux kebbés…) sont des repères proposés par l'atelier, sans source. À valider par une cuisinière.",
+   "done": false
+  },
+  {
+   "id": "r27",
+   "bid": "m3l1b06",
+   "lid": "m3l1",
+   "blk": "Étapes à suivre",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : les six recettes (man'ouché, taboulé, hommos, mujaddara, mouhalabieh, café blanc) sont des versions familiales courantes, recoupées avec Routard, Julie Taboulie, Taste of Beirut et Plant Based Folk. Elles n'ont pas été testées en cuisine par l'atelier : à faire relire et tester.",
+   "done": false
+  },
+  {
+   "id": "r28",
+   "bid": "m3l1b04",
+   "lid": "m3l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : l'origine du mot man'ouché (le geste qui marque la pâte du bout des doigts) relève de la culture générale, présentée au conditionnel.",
+   "done": false
+  },
+  {
+   "id": "r29",
+   "bid": "m2l1b04",
+   "lid": "m2l1",
+   "blk": "Détail en ligne",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : les formules Sahtein, Tfaddal, Daymeh et Yislamo idayki relèvent de la culture générale du dialecte libanais. Faire relire les traductions et l'orthographe par un locuteur.",
+   "done": false
+  },
+  {
+   "id": "r30",
+   "bid": "m1l2b12",
+   "lid": "m1l2",
+   "blk": "Mot de passe",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : les proportions du mélange sept épices de Téta sont inventées pour le jeu, à partir des ingrédients cités par Épices Roellinger (Kamal Mouzawak) et Wikipedia. Chaque famille a les siennes.",
+   "done": false
+  },
+  {
+   "id": "r31",
+   "bid": "m1l1b08",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : les oliviers de Bcheale sont présentés comme « peut-être plusieurs milliers d'années », âge revendiqué par le village et jamais prouvé. Garder le conditionnel.",
+   "done": false
+  },
+  {
+   "id": "r32",
+   "bid": "m2l1b12",
+   "lid": "m2l1",
+   "blk": "Chiffres clés (scène)",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : 10 452 kg de hommos (Guinness, 8 mai 2010) et 3 557 kg de taboulé (L'Orient Today). Le lien avec la superficie du Liban (10 452 km²) vient de la légende AP reprise par The Spokesman-Review.",
+   "done": false
+  },
+  {
+   "id": "r33",
+   "bid": "m1l1b08",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "IMAGE : plusieurs photos ont été prises hors du Liban (mujaddara de style syrien, za'atar en gros plan, épices d'un bazar). Les remplacer par des photos libanaises si l'auteur en dispose.",
+   "done": false
+  },
+  {
+   "id": "r34",
+   "bid": "m3l2b08",
+   "lid": "m3l2",
+   "blk": "Minuteur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : le « défi du persil » est un minuteur ludique de 3 minutes, sans blocage. Le retirer si l'on préfère un parcours sans chronomètre.",
+   "done": false
+  },
+  {
+   "id": "r35",
+   "bid": "m0l1b02",
+   "lid": "m0l1",
+   "blk": "Image (scène)",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Lebanese Mézé (4039076597).jpg » (auteur relevé : Flickr). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r36",
+   "bid": "m1l1b07",
+   "lid": "m1l1",
+   "blk": "Cartes flash",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Labneh (5196911587).jpg » (auteur relevé : Leslie Seaton). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r37",
+   "bid": "m1l2b04",
+   "lid": "m1l2",
+   "blk": "Dézoom révélateur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Closeup image of za'atar, a blend of origanum syriacum (hyssop, sumac, sesame seeds and salt.jpg » (auteur relevé : Fshadid). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r38",
+   "bid": "m1l2b06",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Majorana syriaca - za'atar.jpg » (auteur relevé : Eitan F.). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r39",
+   "bid": "m1l2b06",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Sumac.jpg » (auteur relevé : Webaware). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r40",
+   "bid": "m1l2b06",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « An opened pomegranate.JPG » (auteur relevé : Anton Croos). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r41",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Manakish Za'atar.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r42",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Fattoush.JPG » (auteur relevé : Aziz1005). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r43",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « MaamoulCutInHalf.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r44",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tabouleh.JPG » (auteur relevé : Julo). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r45",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Olive harvesting.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r46",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Pomegranate arils.jpg » (auteur relevé : Ivar Leidus). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r47",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Мигли с добавками.JPG » (auteur relevé : Hussein Ali Qaryani). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r48",
+   "bid": "m3l4b04",
+   "lid": "m3l4",
+   "blk": "Galerie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mamoul biscotti libanesi.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  }
+ ]
+}

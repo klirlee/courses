@@ -41,6 +41,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/ma-meteo-interieure.json | Ma météo intérieure, expérience poétique sur la gestion des émotions (20 min), projet à importer dans l'outil | nouveau |
 | cours/lyon-ville-monde.html | Lyon, ville-monde : deux mille ans d'arrivées et un bingo dans les rues de Lyon (2 h 30 + terrain) | nouveau |
 | cours/lyon-ville-monde.json | Lyon, ville-monde, projet à importer dans l'outil | nouveau |
+| cours/cuisine-libanaise.html | Sahtein ! Le carnet de cuisine libanaise de Téta : ingrédients, art de la table, fêtes et six recettes (2 h) | nouveau |
+| cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -72,6 +74,8 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/authentic-bocal-affirmations.html | cours/authentic-habits.json (application « My affirmation jar », semaine 4) | nouveau |
 | annexes/authentic-saisons-interieures.html | cours/authentic-habits.json (application « My inner seasons compass », semaine 5) | nouveau |
 | annexes/lyon-dechiffre-les-enseignes.html | cours/lyon-ville-monde.json (application « Déchiffre les enseignes ») | nouveau |
+| annexes/liban-bocal-zaatar.html | cours/cuisine-libanaise.json (application « Le bocal de za'atar ») | nouveau |
+| annexes/liban-table-de-teta.html | cours/cuisine-libanaise.json (application « La table de Téta ») | nouveau |
 
 ## Audio
 

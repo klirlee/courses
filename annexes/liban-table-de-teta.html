@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La table de Téta, Pensa Studeo</title>
+<style>body{margin:0;padding:24px 12px;background:#fbf5ea;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="ttb-app" class="ttb" lang="fr">
+<style>
+.ttb{--ttb-p:#7d1f35;--ttb-a:#9a4a12;--ttb-t:#2a1a14;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ttb-t);background:#fffaf2;border:2px solid #ead9bd;border-radius:18px;padding:18px;max-width:820px;margin:0 auto;box-sizing:border-box}
+.ttb *{box-sizing:border-box}
+.ttb-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.ttb h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--ttb-p)}
+.ttb h4{margin:14px 0 6px;font-size:1rem;color:var(--ttb-a)}
+.ttb-lang{display:flex;gap:4px}
+.ttb button{font:inherit;cursor:pointer;min-height:44px}
+.ttb-lang button,.ttb-btn{border:2px solid var(--ttb-p);background:#fff;color:var(--ttb-p);border-radius:999px;padding:8px 14px;font-weight:600}
+.ttb-lang button[aria-pressed="true"],.ttb-btn.ttb-main{background:var(--ttb-p);color:#fff}
+.ttb button:focus-visible{outline:3px solid var(--ttb-a);outline-offset:3px}
+.ttb-instr{margin:10px 0 12px;line-height:1.5}
+.ttb-guests{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.ttb-guests output{font-size:1.4rem;font-weight:700;min-width:2ch;text-align:center;color:var(--ttb-p)}
+.ttb-step{width:44px;height:44px;border-radius:50%;border:2px solid var(--ttb-p);background:#fff;color:var(--ttb-p);font-size:1.3rem;font-weight:700}
+.ttb-dishes{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.ttb-dish{text-align:left;border:2px solid #d9c3a0;background:#fff;color:var(--ttb-t);border-radius:12px;padding:8px 10px;line-height:1.25}
+.ttb-dish[aria-pressed="true"]{border-color:var(--ttb-p);background:#f7e6ea;box-shadow:inset 0 0 0 1px var(--ttb-p)}
+.ttb-dish small{display:block;color:#5d4a3e;font-size:.8rem;margin-top:2px}
+.ttb-dish[aria-pressed="true"]::before{content:"✓ ";color:var(--ttb-p);font-weight:700}
+.ttb-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ttb-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--ttb-p);line-height:1.5}
+.ttb-out ul{margin:6px 0 0;padding-left:1.2em}
+.ttb-out strong{color:var(--ttb-p)}
+.ttb-note{font-size:.85rem;color:#5d4a3e;margin-top:8px}
+</style>
+<div class="ttb-top">
+<h3 id="ttb-title"></h3>
+<div class="ttb-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="ttb-instr" id="ttb-instr"></p>
+<div class="ttb-guests">
+<span id="ttb-glab"></span>
+<button type="button" class="ttb-step" id="ttb-minus">−</button>
+<output id="ttb-g" aria-live="polite">6</output>
+<button type="button" class="ttb-step" id="ttb-plus">+</button>
+</div>
+<div id="ttb-groups"></div>
+<div class="ttb-actions">
+<button type="button" class="ttb-btn ttb-main" id="ttb-check"></button>
+<button type="button" class="ttb-btn" id="ttb-clear"></button>
+</div>
+<div class="ttb-out" id="ttb-out" role="status" aria-live="polite"></div>
+<p class="ttb-note" id="ttb-note"></p>
+<script>
+(function(){
+var root=document.getElementById('ttb-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var D=[
+{id:'hom',f:'creme',c:'blanc',q:60,u:'g',fr:"Hommos",en:"Hummus",dfr:"pois chiches et tahiné",den:"chickpeas and tahini"},
+{id:'mou',f:'creme',c:'blanc',q:50,u:'g',fr:"Moutabbal",en:"Moutabal",dfr:"aubergine fumée",den:"smoky aubergine"},
+{id:'lab',f:'creme',c:'blanc',q:40,u:'g',fr:"Labné",en:"Labneh",dfr:"yaourt égoutté, huile",den:"strained yogurt, oil"},
+{id:'tab',f:'vert',c:'vert',q:0.5,u:'botte',fr:"Taboulé",en:"Tabbouleh",dfr:"persil, boulgour, citron",den:"parsley, bulgur, lemon"},
+{id:'fat',f:'vert',c:'rouge',q:1,u:'tomate',fr:"Fattouch",en:"Fattoush",dfr:"légumes, pain grillé, sumac",den:"vegetables, toasted bread, sumac"},
+{id:'pai',f:'pain',c:'dore',q:1,u:'pain',fr:"Pain libanais",en:"Lebanese bread",dfr:"la cuillère de la table",den:"the spoon of the table"},
+{id:'man',f:'pain',c:'vert',q:1,u:'piece',fr:"Man'ouché",en:"Man'ouché",dfr:"au za'atar, coupée en parts",den:"with za'atar, cut in slices"},
+{id:'keb',f:'chaud',c:'dore',q:2,u:'piece',fr:"Kebbé frite",en:"Fried kibbeh",dfr:"boulgour et viande",den:"bulgur and meat"},
+{id:'fal',f:'chaud',c:'dore',q:3,u:'piece',fr:"Falafel",en:"Falafel",dfr:"fèves et pois chiches",den:"broad beans and chickpeas"},
+{id:'sam',f:'chaud',c:'dore',q:2,u:'piece',fr:"Sambousek",en:"Sambousek",dfr:"chaussons au fromage",den:"cheese turnovers"},
+{id:'oli',f:'petit',c:'vert',q:30,u:'g',fr:"Olives",en:"Olives",dfr:"vertes et noires",den:"green and black"},
+{id:'cor',f:'petit',c:'rouge',q:40,u:'g',fr:"Légumes au vinaigre",en:"Pickles",dfr:"navet rose, concombre",den:"pink turnip, cucumber"},
+{id:'rad',f:'petit',c:'vert',q:1,u:'assiette',fr:"Crudités et herbes",en:"Raw vegetables and herbs",dfr:"radis, menthe, tomates",den:"radish, mint, tomatoes"}
+];
+var F=['creme','vert','pain','chaud','petit'];
+var T={fr:{title:"La table de Téta",instr:"Téta reçoit ce soir. Choisis le nombre d'invités, puis les plats de ton mezzé (bouton enfoncé = plat choisi). Demande ensuite à Téta ce qu'elle en pense. Elle regarde l'équilibre, les couleurs et ce qu'il faut préparer.",glab:"Invités :",minus:"Un invité de moins",plus:"Un invité de plus",check:"Montrer la table à Téta",clear:"Débarrasser",
+fam:{creme:"Les crèmes à saucer",vert:"La verdure",pain:"Le pain",chaud:"Les bouchées chaudes",petit:"Les petites choses"},
+u:{g:"g",botte:"botte(s) de persil",tomate:"tomate(s)",pain:"pain(s)",piece:"pièce(s)",assiette:"assiette(s)"},
+none:"La table est vide. Choisis au moins trois plats.",okT:"Téta hoche la tête : « Une vraie table. Personne ne repartira le ventre vide. »",
+miss:{creme:"Il manque une crème à saucer : le pain n'a rien à cueillir.",vert:"Il manque la verdure : un mezzé sans persil ni salade, c'est lourd.",pain:"Il manque le pain : chez Téta, il sert de cuillère.",chaud:"Une bouchée chaude ferait plaisir, juste avant le plat de résistance.",petit:"Pense aux petites choses : olives, crudités, légumes au vinaigre. Elles font patienter et rafraîchissent."},
+colors:"Côté couleurs, ta table montre : ",cn:{blanc:"le blanc des crèmes",vert:"le vert des herbes",rouge:"le rouge des tomates et du sumac",dore:"le doré des fritures et du pain"},
+mono:" Il manque encore une ou deux couleurs : Téta aime une table qui ressemble à un jardin.",
+many:"Téta rit : « Tu veux nourrir tout le village ? » Au-delà de dix plats, réduis les quantités de chacun.",
+few:"C'est un peu juste pour des invités. Trois ou quatre plats de plus, et la table s'anime.",
+list:"À préparer (quantités indicatives) :",note:"Les quantités sont des repères pour un mezzé suivi d'un plat principal. Pour un mezzé qui fait tout le repas, compte la moitié en plus."},
+en:{title:"Teta's table",instr:"Teta has guests tonight. Choose how many people are coming, then the dishes of your mezze (pressed button = dish chosen). Then ask Teta what she thinks. She looks at balance, colours and what needs preparing.",glab:"Guests:",minus:"One guest less",plus:"One guest more",check:"Show the table to Teta",clear:"Clear the table",
+fam:{creme:"Dips",vert:"Greens",pain:"Bread",chaud:"Hot bites",petit:"Little things"},
+u:{g:"g",botte:"bunch(es) of parsley",tomate:"tomato(es)",pain:"loaf/loaves",piece:"piece(s)",assiette:"plate(s)"},
+none:"The table is empty. Choose at least three dishes.",okT:"Teta nods: \"A real table. Nobody will leave hungry.\"",
+miss:{creme:"A dip is missing: the bread has nothing to scoop.",vert:"Greens are missing: a mezze without parsley or salad feels heavy.",pain:"Bread is missing: at Teta's, it is the spoon.",chaud:"A hot bite would be welcome, just before the main course.",petit:"Think of the little things: olives, raw vegetables, pickles. They keep people waiting happily and refresh the palate."},
+colors:"Colour-wise, your table shows: ",cn:{blanc:"the white of the dips",vert:"the green of the herbs",rouge:"the red of tomatoes and sumac",dore:"the gold of fried bites and bread"},
+mono:" One or two colours are still missing: Teta likes a table that looks like a garden.",
+many:"Teta laughs: \"Are you feeding the whole village?\" Beyond ten dishes, make smaller amounts of each.",
+few:"That is a little short for guests. Three or four more dishes and the table comes alive.",
+list:"To prepare (rough amounts):",note:"Amounts are guidelines for a mezze followed by a main course. For a mezze that is the whole meal, add half again."}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';var g=6;var sel={};
+function q(i){return document.getElementById(i)}
+function build(){var L=T[lang];var box=q('ttb-groups');box.innerHTML='';
+F.forEach(function(f){var h=document.createElement('h4');h.textContent=L.fam[f];box.appendChild(h);var w=document.createElement('div');w.className='ttb-dishes';w.setAttribute('role','group');w.setAttribute('aria-label',L.fam[f]);
+D.filter(function(d){return d.f===f}).forEach(function(d){var b=document.createElement('button');b.type='button';b.className='ttb-dish';b.setAttribute('aria-pressed',sel[d.id]?'true':'false');
+b.innerHTML=d[lang]+'<small>'+(lang==='en'?d.den:d.dfr)+'</small>';b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false')});w.appendChild(b)});box.appendChild(w)})}
+function fmt(n){return (Math.round(n*10)/10).toString().replace('.',lang==='fr'?',':'.')}
+function check(){var L=T[lang];var ch=D.filter(function(d){return sel[d.id]});var o=q('ttb-out');
+if(ch.length<3){o.innerHTML='<strong>✗ </strong>'+L.none;return}
+var miss=F.filter(function(f){return !ch.some(function(d){return d.f===f})});
+var cols=['blanc','vert','rouge','dore'].filter(function(c){return ch.some(function(d){return d.c===c})});
+var h='';
+if(!miss.length)h+='<p><strong>✓ </strong>'+L.okT+'</p>';else h+='<p><strong>✗ </strong>'+miss.map(function(f){return L.miss[f]}).join(' ')+'</p>';
+if(ch.length>10)h+='<p>'+L.many+'</p>';else if(ch.length<5&&g>4)h+='<p>'+L.few+'</p>';
+h+='<p>'+L.colors+cols.map(function(c){return L.cn[c]}).join(', ')+'.'+(cols.length<3?L.mono:'')+'</p>';
+h+='<p><strong>'+L.list+'</strong></p><ul>'+ch.map(function(d){var n=d.q*g;return '<li>'+d[lang]+' : '+fmt(n)+' '+L.u[d.u]+'</li>'}).join('')+'</ul>';
+o.innerHTML=h}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('ttb-title').textContent=L.title;q('ttb-instr').textContent=L.instr;q('ttb-glab').textContent=L.glab;
+q('ttb-minus').setAttribute('aria-label',L.minus);q('ttb-plus').setAttribute('aria-label',L.plus);q('ttb-check').textContent=L.check;q('ttb-clear').textContent=L.clear;q('ttb-note').textContent=L.note;
+root.querySelectorAll('.ttb-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('ttb-out').textContent='';build()}
+q('ttb-minus').addEventListener('click',function(){g=Math.max(2,g-1);q('ttb-g').textContent=g});
+q('ttb-plus').addEventListener('click',function(){g=Math.min(20,g+1);q('ttb-g').textContent=g});
+q('ttb-check').addEventListener('click',check);
+q('ttb-clear').addEventListener('click',function(){sel={};build();q('ttb-out').textContent=''});
+root.querySelectorAll('.ttb-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>
