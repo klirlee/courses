@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jour gras, jour maigre · À la table des manuscrits</title>
+<style>body{margin:0;padding:24px 12px;background:#faf5e9}</style>
+</head>
+<body>
+<div id="mjm-app" class="mjm" lang="fr">
+<style>
+.mjm{--mjm-p:#2b4c8c;--mjm-a:#a63228;--mjm-t:#2a1f17;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--mjm-t);background:#fffaf0;border:2px solid #e8d9b8;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.mjm *{box-sizing:border-box}
+.mjm-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.mjm h3{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--mjm-p)}
+.mjm-lang{display:flex;gap:6px}
+.mjm-lang button,.mjm-btn,.mjm-dish,.mjm-day{font:inherit;border:2px solid var(--mjm-p);background:#fff;color:var(--mjm-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.mjm-lang button[aria-pressed="true"],.mjm-btn.mjm-main,.mjm-day[aria-checked="true"]{background:var(--mjm-p);color:#fff}
+.mjm-dish{border-radius:12px;text-align:left;font-weight:500;color:var(--mjm-t);border-color:#d8c79f}
+.mjm-dish[aria-pressed="true"]{background:#e8eef8;border-color:var(--mjm-p);font-weight:700}
+.mjm-dish[aria-pressed="true"]::before{content:"✓ ";color:var(--mjm-p)}
+.mjm button:focus-visible{outline:3px solid var(--mjm-a);outline-offset:3px}
+.mjm-instr{margin:10px 0 12px;line-height:1.5}
+.mjm-days{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.mjm-list{display:flex;flex-wrap:wrap;gap:8px}
+.mjm-count{margin:12px 0 0;font-weight:700;font-variant-numeric:tabular-nums}
+.mjm-table{margin-top:10px;min-height:70px;border-radius:14px;background:#fbf6ea;border:2px dashed #cdb889;padding:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+.mjm-plate{background:#fff;border-radius:999px;padding:6px 10px;font-size:.82rem;border:1px solid #dcc9a0}
+.mjm-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mjm-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--mjm-p);line-height:1.55;min-height:3em}
+.mjm-out strong{color:var(--mjm-p)}
+.mjm-out .mjm-ko{color:var(--mjm-a)}
+.mjm-out ul{margin:6px 0 0;padding-left:1.2em}
+</style>
+<div class="mjm-top">
+<h3 id="mjm-title"></h3>
+<div class="mjm-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="mjm-instr" id="mjm-instr"></p>
+<div class="mjm-days" role="radiogroup" aria-labelledby="mjm-dayl" id="mjm-days"><span id="mjm-dayl" class="mjm-count" style="margin:0 8px 0 0;align-self:center"></span></div>
+<div class="mjm-list" role="group" aria-labelledby="mjm-title" id="mjm-list"></div>
+<p class="mjm-count" id="mjm-count" aria-live="polite"></p>
+<div class="mjm-table" id="mjm-table" role="img"></div>
+<div class="mjm-actions">
+<button type="button" class="mjm-btn mjm-main" id="mjm-check"></button>
+<button type="button" class="mjm-btn" id="mjm-reset"></button>
+</div>
+<div class="mjm-out" id="mjm-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('mjm-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var D=[
+{id:'poree',fr:'Porée verte à l’huile',en:'Green leek and chard pottage with oil',k:'ok'},
+{id:'pike',fr:'Brochet à la sauce verte',en:'Pike with green sauce',k:'fish'},
+{id:'eel',fr:'Flaons d’anguille',en:'Eel flans',k:'fish'},
+{id:'herr',fr:'Harengs saurs',en:'Smoked herrings',k:'fish'},
+{id:'blanc',fr:'Blanc-manger au lait d’amandes',en:'Blancmange with almond milk',k:'ok'},
+{id:'makke',fr:'Purée de fèves aux oignons frits',en:'Bean purée with fried onions',k:'ok'},
+{id:'riss',fr:'Rissoles de figues et noix, frites à l’huile',en:'Fig and walnut rissoles fried in oil',k:'ok'},
+{id:'hypo',fr:'Hypocras',en:'Hippocras',k:'ok'},
+{id:'civet',fr:'Civet de lièvre',en:'Hare civet',k:'meat'},
+{id:'capon',fr:'Blanc-manger de chapon',en:'Capon blancmange',k:'meat'},
+{id:'pork',fr:'Rôti de porc à la coriandre',en:'Roast pork with coriander',k:'meat'},
+{id:'crepes',fr:'Crêpes aux œufs',en:'Egg crêpes',k:'egg'},
+{id:'brie',fr:'Tarte de Brie',en:'Brie tart',k:'egg'},
+{id:'lait',fr:'Fromentée au lait de vache',en:'Frumenty with cow’s milk',k:'egg'}];
+var R={meat:{fr:"pas de viande un jour maigre",en:"no meat on a lean day"},egg:{fr:"en carême, ni œufs, ni lait, ni fromage",en:"in Lent, no eggs, milk or cheese"}};
+var T={fr:{title:"Jour gras, jour maigre",instr:"Mathurin dîne chez Aude, et elle veut le menu d'un bourgeois de Paris vers 1393. Choisis d'abord le jour, puis cinq à huit plats en touchant chaque bouton (au clavier : Tab, puis Entrée). Demande ensuite au Ménagier de relire ton menu.",day:"Le jour :",days:[{id:'lent',t:"Un vendredi de carême"},{id:'sun',t:"Le dimanche de Pâques"}],count:function(n){return n+" plat"+(n>1?"s":"")+" sur la table"},empty:"La table est vide.",tbl:"Sur la table : ",check:"Faire relire par le Ménagier",reset:"Débarrasser",
+v:{bad:"Le Ménagier raye quelques plats :",few:function(n){return "Un dîner de bourgeois compte plus de plats : "+n+" seulement. Vise cinq à huit."},many:function(n){return n+" plats pour deux, c'est un banquet de prince. Vise cinq à huit."},nofish:"Pas de poisson ? Un jour maigre, c'est lui qui remplace la viande, d'où leur nom de « jours de poisson ».",okLent:"Le Ménagier approuve. Rien de défendu, et la table reste riche : le poisson tient la place de la viande, le lait d'amandes celle du lait, l'huile celle du lard.",sunOk:"Pâques ! Le carême est fini, viandes, œufs et fromage reviennent sur la table. Le Ménagier sourit : tous tes plats sont permis aujourd'hui.",swap:"Une piste : le lait d'amandes remplace le lait de vache, l'huile remplace le lard et le beurre, le poisson remplace la viande."}},
+en:{title:"Fat day, lean day",instr:"Mathurin is dining at Aude's, and she wants the menu of a Parisian burgher around 1393. First choose the day, then five to eight dishes by pressing each button (keyboard: Tab, then Enter). Then ask the Ménagier to check your menu.",day:"The day:",days:[{id:'lent',t:"A Friday in Lent"},{id:'sun',t:"Easter Sunday"}],count:function(n){return n+" dish"+(n>1?"es":"")+" on the table"},empty:"The table is empty.",tbl:"On the table: ",check:"Ask the Ménagier",reset:"Clear the table",
+v:{bad:"The Ménagier crosses out a few dishes:",few:function(n){return "A burgher's dinner has more dishes: only "+n+". Aim for five to eight."},many:function(n){return n+" dishes for two is a prince's feast. Aim for five to eight."},nofish:"No fish? On a lean day fish takes the place of meat, hence the name \"fish days\".",okLent:"The Ménagier approves. Nothing forbidden, and the table stays rich: fish stands in for meat, almond milk for milk, oil for lard.",sunOk:"Easter! Lent is over, meat, eggs and cheese return to the table. The Ménagier smiles: all your dishes are allowed today.",swap:"A hint: almond milk replaces cow's milk, oil replaces lard and butter, fish replaces meat."}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={},day='lent';
+function q(id){return document.getElementById(id)}
+var days=q('mjm-days');
+['lent','sun'].forEach(function(id){var b=document.createElement('button');b.type='button';b.className='mjm-day';b.id='mjm-day-'+id;b.setAttribute('role','radio');b.setAttribute('aria-checked',id===day?'true':'false');b.tabIndex=id===day?0:-1;
+b.addEventListener('click',function(){setDay(id)});
+b.addEventListener('keydown',function(e){if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].indexOf(e.key)>=0){e.preventDefault();var n=day==='lent'?'sun':'lent';setDay(n);q('mjm-day-'+n).focus()}});days.appendChild(b)});
+function setDay(id){day=id;['lent','sun'].forEach(function(k){var b=q('mjm-day-'+k);b.setAttribute('aria-checked',k===id?'true':'false');b.tabIndex=k===id?0:-1});q('mjm-out').textContent=''}
+var list=q('mjm-list');
+D.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='mjm-dish';b.id='mjm-d-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');paint()});list.appendChild(b)});
+function chosen(){return D.filter(function(d){return sel[d.id]})}
+function paint(){var L=T[lang],c=chosen(),t=q('mjm-table');q('mjm-count').textContent=L.count(c.length);t.innerHTML='';
+if(!c.length){t.textContent=L.empty;t.setAttribute('aria-label',L.empty);return}
+c.forEach(function(d){var s=document.createElement('span');s.className='mjm-plate';s.textContent=d[lang];t.appendChild(s)});t.setAttribute('aria-label',L.tbl+c.map(function(d){return d[lang]}).join(', '))}
+function esc(s){return s.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function verdict(){var L=T[lang].v,c=chosen(),n=c.length,o=q('mjm-out'),m=[];
+if(n<5)m.push(L.few(n));else if(n>8)m.push(L.many(n));
+if(day==='sun'){o.innerHTML=(m.length?'<strong class="mjm-ko">✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.sunOk);return}
+var bad=c.filter(function(d){return d.k==='meat'||d.k==='egg'});
+var html='';
+if(bad.length){html+='<strong class="mjm-ko">✗ </strong>'+L.bad+'<ul>'+bad.map(function(d){return '<li>'+esc(d[lang])+' : '+R[d.k][lang]+'</li>'}).join('')+'</ul>'+L.swap}
+if(!c.some(function(d){return d.k==='fish'}))m.push(L.nofish);
+if(!bad.length&&!m.length){o.innerHTML='<strong>✓ </strong>'+L.okLent;return}
+if(m.length)html+=(html?'<br>':'<strong class="mjm-ko">✗ </strong>')+m.join(' ');
+o.innerHTML=html}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('mjm-title').textContent=L.title;q('mjm-instr').textContent=L.instr;q('mjm-dayl').textContent=L.day;
+L.days.forEach(function(d){q('mjm-day-'+d.id).textContent=d.t});
+D.forEach(function(d){q('mjm-d-'+d.id).textContent=d[l]});q('mjm-check').textContent=L.check;q('mjm-reset').textContent=L.reset;
+root.querySelectorAll('.mjm-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('mjm-out').textContent='';paint()}
+q('mjm-check').addEventListener('click',verdict);
+q('mjm-reset').addEventListener('click',function(){sel={};D.forEach(function(d){q('mjm-d-'+d.id).setAttribute('aria-pressed','false')});q('mjm-out').textContent='';paint()});
+root.querySelectorAll('.mjm-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

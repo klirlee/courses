@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le mortier d'Aude · À la table des manuscrits</title>
+<style>body{margin:0;padding:24px 12px;background:#faf5e9}</style>
+</head>
+<body>
+<div id="mmo-app" class="mmo" lang="fr">
+<style>
+.mmo{--mmo-p:#2b4c8c;--mmo-a:#a63228;--mmo-t:#2a1f17;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--mmo-t);background:#fffaf0;border:2px solid #e8d9b8;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.mmo *{box-sizing:border-box}
+.mmo-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.mmo h3{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--mmo-p)}
+.mmo h4{font-size:.95rem;margin:14px 0 6px;color:var(--mmo-a);text-transform:uppercase;letter-spacing:.06em}
+.mmo-lang{display:flex;gap:6px}
+.mmo-lang button,.mmo-btn,.mmo-ing{font:inherit;border:2px solid var(--mmo-p);background:#fff;color:var(--mmo-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.mmo-lang button[aria-pressed="true"],.mmo-btn.mmo-main{background:var(--mmo-p);color:#fff}
+.mmo-ing{border-radius:12px;font-weight:500;color:var(--mmo-t);border-color:#d8c79f}
+.mmo-ing[aria-pressed="true"]{background:#e8eef8;border-color:var(--mmo-p);font-weight:700}
+.mmo-ing[aria-pressed="true"]::before{content:"✓ ";color:var(--mmo-p)}
+.mmo button:focus-visible,.mmo input:focus-visible{outline:3px solid var(--mmo-a);outline-offset:3px}
+.mmo-instr{margin:10px 0 4px;line-height:1.5}
+.mmo-row{display:flex;flex-wrap:wrap;gap:8px}
+.mmo-bowl{margin-top:14px;min-height:72px;border-radius:50% 50% 18px 18px/30% 30% 18px 18px;background:#f4ead4;border:2px solid #cdb889;padding:14px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center}
+.mmo-grain{background:#fff;border-radius:999px;padding:5px 10px;font-size:.82rem;border:1px solid #dcc9a0}
+.mmo-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;margin-top:10px}
+.mmo-check input{width:24px;height:24px;accent-color:var(--mmo-p)}
+.mmo-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.mmo-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--mmo-p);line-height:1.55;min-height:3em}
+.mmo-out strong{color:var(--mmo-p)}
+.mmo-out .mmo-ko{color:var(--mmo-a)}
+</style>
+<div class="mmo-top">
+<h3 id="mmo-title"></h3>
+<div class="mmo-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="mmo-instr" id="mmo-instr"></p>
+<h4 id="mmo-h1"></h4><div class="mmo-row" role="group" aria-labelledby="mmo-h1" id="mmo-g1"></div>
+<h4 id="mmo-h2"></h4><div class="mmo-row" role="group" aria-labelledby="mmo-h2" id="mmo-g2"></div>
+<h4 id="mmo-h3"></h4><div class="mmo-row" role="group" aria-labelledby="mmo-h3" id="mmo-g3"></div>
+<label class="mmo-check"><input type="checkbox" id="mmo-boil"><span id="mmo-boillbl"></span></label>
+<div class="mmo-bowl" id="mmo-bowl" role="img"></div>
+<div class="mmo-actions">
+<button type="button" class="mmo-btn mmo-main" id="mmo-go"></button>
+<button type="button" class="mmo-btn" id="mmo-reset"></button>
+</div>
+<div class="mmo-out" id="mmo-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('mmo-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var G=[
+{g:'mmo-g1',items:[{id:'toast',fr:'Pain grillé (« halé »)',en:'Toasted bread'},{id:'crumb',fr:'Mie de pain blanc',en:'White breadcrumb'},{id:'roux',fr:'Farine et beurre',en:'Flour and butter'},{id:'cream',fr:'Crème',en:'Cream'}]},
+{g:'mmo-g2',items:[{id:'wine',fr:'Vin rouge',en:'Red wine'},{id:'vin',fr:'Vinaigre',en:'Vinegar'},{id:'verj',fr:'Verjus',en:'Verjuice'},{id:'milk',fr:'Lait de vache',en:'Cow’s milk'},{id:'water',fr:'Eau',en:'Water'}]},
+{g:'mmo-g3',items:[{id:'cin',fr:'Cannelle',en:'Cinnamon'},{id:'gin',fr:'Gingembre',en:'Ginger'},{id:'clove',fr:'Clou de girofle',en:'Clove'},{id:'grain',fr:'Graine de paradis',en:'Grains of paradise'},{id:'nut',fr:'Noix muscade',en:'Nutmeg'},{id:'saf',fr:'Safran',en:'Saffron'},{id:'pep',fr:'Poivre',en:'Pepper'},{id:'sug',fr:'Sucre roux',en:'Brown sugar'}]}];
+var ALL=[];G.forEach(function(g){g.items.forEach(function(i){ALL.push(i)})});
+var T={fr:{title:"Le mortier d'Aude",instr:"Aude veut une cameline, la sauce fauve qu'on servait sur le poisson et les rôtis. Mets dans le mortier ce qui te semble juste, en touchant chaque bouton (au clavier : Tab, puis Entrée). Décide si tu fais bouillir, puis demande-lui de goûter.",h1:"Pour donner du corps",h2:"Pour mouiller",h3:"Les épices",boil:"Je fais bouillir la sauce",go:"Faire goûter à Aude",reset:"Vider le mortier",empty:"Le mortier est vide.",bowl:"Dans le mortier : ",
+v:{roux:"Aude repose la cuillère. « Farine et beurre ? Les queux du XIVe siècle n'en mettaient pas dans leurs sauces. Ils les liaient au pain, broyé puis passé à l'étamine. »",cream:"La crème n'a rien à faire ici. Les sauces aux épices de Taillevent se font sans gras.",nobread:"Ta sauce est claire comme de l'eau. Il lui manque le pain trempé qui lui donne son corps.",nocin:"Aude fronce le nez : pas de cannelle ? La cameline lui doit son goût et sa couleur fauve. Le Ménagier en veut « foison ».",noacid:"Elle manque d'aigre. Vinaigre, verjus ou vin : la cameline pique un peu, c'est ce qui réveille le poisson.",milk:"Avec du lait, tu pars vers une autre sauce, la jance au lait de vache. Belle sauce, mais la cameline est ailleurs.",nogin:"Un peu de gingembre manque. Les deux manuscrits l'associent toujours à la cannelle.",many:"Beaucoup d'épices à la fois. Les queux savaient doser : la cannelle d'abord, les autres en retrait.",vi:"Tu as retrouvé la cameline du Viandier : pain bien grillé trempé dans le vin rouge, vinaigre, cannelle en tête, gingembre, quelques menues épices, du sel. Elle se range parmi les sauces qu'on ne fait pas bouillir.",to:"Tu as retrouvé la cameline de Tournai du Ménagier, version d'hiver : gingembre, cannelle, safran, muscade, mie de pain blanc, vin, bouillie et sucrée de sucre roux à la fin. L'été, la même, sans la faire bouillir.",me:"Tu as retrouvé la cameline que le Ménagier préfère à toutes : un peu de gingembre, beaucoup de cannelle, du pain grillé trempé dans le vinaigre. « À mon goût, la meilleure », écrit-il.",near:"Ta sauce tient debout et elle a bon goût, mais elle ne ressemble à aucune des camelines des manuscrits. Compare : le Viandier ne la fait pas bouillir, Tournai la sucre et la safrane l'hiver.",ok:"✓ ",ko:"✗ "}},
+en:{title:"Aude's mortar",instr:"Aude wants a cameline, the tawny sauce served with fish and roasts. Put in the mortar what seems right, by pressing each button (keyboard: Tab, then Enter). Decide whether to boil it, then ask her to taste.",h1:"For body",h2:"To moisten",h3:"The spices",boil:"I boil the sauce",go:"Let Aude taste",reset:"Empty the mortar",empty:"The mortar is empty.",bowl:"In the mortar: ",
+v:{roux:"Aude puts the spoon down. \"Flour and butter? Fourteenth-century cooks never used them in sauces. They thickened with bread, ground and strained through a cloth.\"",cream:"Cream has no place here. Taillevent's spice sauces are made without fat.",nobread:"Your sauce is as thin as water. It lacks the soaked bread that gives it body.",nocin:"Aude wrinkles her nose: no cinnamon? Cameline owes it both taste and tawny colour. The Ménagier wants \"plenty\".",noacid:"It lacks sourness. Vinegar, verjuice or wine: cameline is a little sharp, that is what wakes up the fish.",milk:"With milk you drift to another sauce, jance with cow's milk. A fine sauce, but the cameline lies elsewhere.",nogin:"A little ginger is missing. Both manuscripts always pair it with cinnamon.",many:"A lot of spices at once. Cooks knew how to balance: cinnamon first, the others in the background.",vi:"You found the Viandier's cameline: well-toasted bread soaked in red wine, vinegar, cinnamon first, ginger, a few small spices, salt. It belongs with the sauces that are not boiled.",to:"You found the Ménagier's Tournai cameline, winter version: ginger, cinnamon, saffron, nutmeg, white breadcrumb, wine, boiled and sweetened with brown sugar at the end. In summer, the same, unboiled.",me:"You found the cameline the Ménagier likes best: a little ginger, plenty of cinnamon, toasted bread soaked in vinegar. \"To my taste, the best\", he writes.",near:"Your sauce holds together and tastes good, but it matches none of the manuscripts' camelines. Compare: the Viandier does not boil it, Tournai sweetens and saffrons it in winter.",ok:"✓ ",ko:"✗ "}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={};
+function q(id){return document.getElementById(id)}
+G.forEach(function(g){var box=q(g.g);g.items.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='mmo-ing';b.id='mmo-i-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');paint()});box.appendChild(b)})});
+function chosen(){return ALL.filter(function(d){return sel[d.id]})}
+function paint(){var L=T[lang],c=chosen(),bw=q('mmo-bowl');bw.innerHTML='';
+if(!c.length){bw.textContent=L.empty;bw.setAttribute('aria-label',L.empty);return}
+c.forEach(function(d){var s=document.createElement('span');s.className='mmo-grain';s.textContent=d[lang];bw.appendChild(s)});bw.setAttribute('aria-label',L.bowl+c.map(function(d){return d[lang]}).join(', '))}
+function has(k){return !!sel[k]}
+function verdict(){var L=T[lang].v,o=q('mmo-out'),m=[],boil=q('mmo-boil').checked;
+if(has('roux'))m.push(L.roux);if(has('cream'))m.push(L.cream);if(has('milk'))m.push(L.milk);
+if(!has('toast')&&!has('crumb'))m.push(L.nobread);
+if(!has('cin'))m.push(L.nocin);
+if(!has('vin')&&!has('verj')&&!has('wine'))m.push(L.noacid);
+if(m.length){o.innerHTML='<strong class="mmo-ko">'+L.ko+'</strong>'+m.join(' ');return}
+var n=['cin','gin','clove','grain','nut','saf','pep','sug'].filter(has).length,notes=[];
+if(!has('gin'))notes.push(L.nogin);if(n>6)notes.push(L.many);
+var res;
+if(has('toast')&&has('wine')&&has('vin')&&!boil&&!has('sug')&&!has('saf'))res=L.vi;
+else if(has('crumb')&&has('wine')&&has('saf')&&has('sug')&&boil&&!has('vin'))res=L.to;
+else if(has('toast')&&has('vin')&&!has('wine')&&!boil&&!has('sug'))res=L.me;
+o.innerHTML=res?'<strong>'+L.ok+'</strong>'+res+(notes.length?'<br>'+notes.join(' '):''):'<strong>~ </strong>'+L.near+(notes.length?'<br>'+notes.join(' '):'')}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);['title','instr','h1','h2','h3'].forEach(function(k){q('mmo-'+k).textContent=L[k]});q('mmo-boillbl').textContent=L.boil;
+ALL.forEach(function(d){q('mmo-i-'+d.id).textContent=d[l]});q('mmo-go').textContent=L.go;q('mmo-reset').textContent=L.reset;
+root.querySelectorAll('.mmo-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('mmo-out').textContent='';paint()}
+q('mmo-go').addEventListener('click',verdict);
+q('mmo-reset').addEventListener('click',function(){sel={};ALL.forEach(function(d){q('mmo-i-'+d.id).setAttribute('aria-pressed','false')});q('mmo-boil').checked=false;q('mmo-out').textContent='';paint()});
+root.querySelectorAll('.mmo-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>
