@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Déchiffre les enseignes, Lyon ville-monde</title>
+<style>body{margin:0;padding:16px;background:#faf6f0}</style>
+</head>
+<body>
+<div id="lyxe-app" class="lyxe" lang="fr">
+<style>
+.lyxe{--lyxe-p:#8a1c2b;--lyxe-pd:#6b1421;--lyxe-a:#c8892a;--lyxe-ad:#7a5210;--lyxe-bg:#faf6f0;--lyxe-card:#ffffff;--lyxe-t:#1d1a19;--lyxe-m:#5b5551;--lyxe-ok:#1f6b45;--lyxe-no:#9b2335;font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--lyxe-t);background:var(--lyxe-bg);border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.lyxe *{box-sizing:border-box}
+.lyxe-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.lyxe-title{font-family:"DM Serif Display",Georgia,serif;font-size:1.45rem;margin:0;color:var(--lyxe-p);line-height:1.2}
+.lyxe-lang{display:flex;gap:6px}
+.lyxe-lang button{min-width:44px;min-height:44px;border:2px solid var(--lyxe-p);background:#fff;color:var(--lyxe-p);border-radius:999px;font-weight:700;cursor:pointer;font-size:.9rem}
+.lyxe-lang button[aria-pressed="true"]{background:var(--lyxe-p);color:#fff}
+.lyxe-instr{margin:6px 0 14px;color:var(--lyxe-m);font-size:.98rem;line-height:1.5}
+.lyxe-prog{display:flex;justify-content:space-between;font-size:.9rem;color:var(--lyxe-m);margin-bottom:8px}
+.lyxe-bar{height:8px;background:#ead9c4;border-radius:99px;overflow:hidden;margin-bottom:14px}
+.lyxe-bar span{display:block;height:100%;background:var(--lyxe-a);width:0;transition:width .4s}
+.lyxe-sign{position:relative;background:linear-gradient(135deg,#2b1a1d,#4a1f28);color:#fff7e8;border-radius:14px;padding:26px 16px 30px;text-align:center;box-shadow:0 8px 24px rgba(60,20,25,.25);border:3px solid var(--lyxe-a)}
+.lyxe-sign:before{content:"";position:absolute;left:50%;top:-14px;width:46%;height:10px;transform:translateX(-50%);border-left:2px solid #8b7b6b;border-right:2px solid #8b7b6b;border-top:2px solid #8b7b6b;border-radius:6px 6px 0 0}
+.lyxe-word{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.25;letter-spacing:.02em;word-break:break-word;font-family:"Noto Sans","Noto Sans Armenian","Noto Sans Arabic","Noto Sans Hebrew","Noto Sans Tifinagh","Ebrima","Sylfaen","Segoe UI",system-ui,sans-serif}
+.lyxe-cap{margin-top:8px;font-size:.85rem;opacity:.85}
+.lyxe-q{font-weight:700;margin:16px 0 10px;font-size:1.02rem}
+.lyxe-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:420px){.lyxe-opts{grid-template-columns:1fr}}
+.lyxe-opt{min-height:48px;padding:10px 12px;border:2px solid #d9c7b2;background:var(--lyxe-card);border-radius:12px;font-size:1rem;color:var(--lyxe-t);cursor:pointer;text-align:left;font-family:inherit}
+.lyxe-opt:hover{border-color:var(--lyxe-p)}
+.lyxe-opt[aria-disabled="true"]{cursor:default}
+.lyxe-opt.lyxe-is-ok{border-color:var(--lyxe-ok);background:#e6f3ec}
+.lyxe-opt.lyxe-is-no{border-color:var(--lyxe-no);background:#f8e6e9}
+.lyxe button:focus-visible{outline:3px solid #1f5f74;outline-offset:3px}
+.lyxe-fb{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--lyxe-a);line-height:1.5;display:none}
+.lyxe-fb.lyxe-show{display:block}
+.lyxe-fb strong{display:block;margin-bottom:4px}
+.lyxe-fb .lyxe-v-ok{color:var(--lyxe-ok)}
+.lyxe-fb .lyxe-v-no{color:var(--lyxe-no)}
+.lyxe-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.lyxe-btn{min-height:46px;padding:10px 18px;border-radius:999px;border:none;background:var(--lyxe-p);color:#fff;font-weight:700;font-size:1rem;cursor:pointer;font-family:inherit}
+.lyxe-btn.lyxe-ghost{background:#fff;color:var(--lyxe-p);border:2px solid var(--lyxe-p)}
+.lyxe-end{text-align:center;padding:10px 4px}
+.lyxe-score{font-family:"DM Serif Display",Georgia,serif;font-size:2.6rem;color:var(--lyxe-p);margin:6px 0}
+.lyxe-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<div class="lyxe-top">
+  <h3 class="lyxe-title" id="lyxe-title">Déchiffre les enseignes</h3>
+  <div class="lyxe-lang" role="group" aria-label="Langue / Language">
+    <button type="button" id="lyxe-fr" aria-pressed="true" lang="fr">FR</button>
+    <button type="button" id="lyxe-en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</div>
+<p class="lyxe-instr" id="lyxe-instr"></p>
+<div id="lyxe-play">
+  <div class="lyxe-prog"><span id="lyxe-count"></span><span id="lyxe-pts"></span></div>
+  <div class="lyxe-bar" aria-hidden="true"><span id="lyxe-barfill"></span></div>
+  <div class="lyxe-sign" role="img" id="lyxe-sign">
+    <div class="lyxe-word" id="lyxe-word" aria-hidden="true"></div>
+    <div class="lyxe-cap" id="lyxe-cap"></div>
+  </div>
+  <p class="lyxe-q" id="lyxe-q"></p>
+  <div class="lyxe-opts" id="lyxe-opts" role="group" aria-labelledby="lyxe-q"></div>
+  <div class="lyxe-fb" id="lyxe-fb" role="status" aria-live="polite"></div>
+  <div class="lyxe-actions">
+    <button type="button" class="lyxe-btn" id="lyxe-next" hidden></button>
+  </div>
+</div>
+<div id="lyxe-endbox" class="lyxe-end" hidden>
+  <p class="lyxe-q" id="lyxe-endtitle"></p>
+  <p class="lyxe-score" id="lyxe-endscore"></p>
+  <p id="lyxe-endmsg" style="line-height:1.5"></p>
+  <div class="lyxe-actions" style="justify-content:center"><button type="button" class="lyxe-btn lyxe-ghost" id="lyxe-again"></button></div>
+</div>
+<script>
+(function(){
+  var root=document.getElementById('lyxe-app');
+  if(!root||root.getAttribute('data-lyxe-ready'))return;
+  root.setAttribute('data-lyxe-ready','1');
+  var L=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';
+  var UI={
+    fr:{title:'Déchiffre les enseignes',instr:'Une enseigne apparaît. Trouve dans quelle écriture elle est rédigée, puis lis l\'indice pour savoir la reconnaître dans la rue. Au clavier : Tab pour passer d\'un bouton à l\'autre, Entrée pour choisir.',count:'Enseigne {n} sur {t}',pts:'{s} bonne(s) réponse(s)',q:'Dans quelle écriture cette enseigne est-elle rédigée ?',signLabel:'Enseigne à identifier. Description pour lecteur d\'écran : {d}',cap:'Sur la devanture',next:'Enseigne suivante',finish:'Voir mon résultat',ok:'Bien vu !',no:'Pas tout à fait.',ans:'Réponse : {r}. Le mot veut dire « {m} ».',endT:'Ta tournée des enseignes est terminée',endM:{hi:'Tu as l\'œil. Dans la rue, ces indices te permettront de deviner l\'histoire d\'une boutique avant même d\'en pousser la porte.',mid:'Un bon début. Relis les indices des écritures qui t\'ont piégé, puis va les chercher pour de vrai sur les devantures.',lo:'Ces écritures sont nouvelles pour toi, c\'est normal. Rejoue une fois, puis garde ces indices en tête pendant ta balade.'},again:'Rejouer'},
+    en:{title:'Read the shop signs',instr:'A shop sign appears. Find which writing system it uses, then read the clue so you can recognise it in the street. Keyboard: Tab to move between buttons, Enter to choose.',count:'Sign {n} of {t}',pts:'{s} correct',q:'Which writing system is this sign written in?',signLabel:'Sign to identify. Screen reader description: {d}',cap:'On the shopfront',next:'Next sign',finish:'See my result',ok:'Well spotted!',no:'Not quite.',ans:'Answer: {r}. The word means "{m}".',endT:'Your tour of the signs is over',endM:{hi:'You have a good eye. In the street, these clues will help you guess a shop\'s story before you even open the door.',mid:'A good start. Read again the clues for the scripts that tricked you, then look for them on real shopfronts.',lo:'These scripts are new to you, and that is fine. Play once more, then keep these clues in mind during your walk.'},again:'Play again'}
+  };
+  var S={
+    hy:{fr:'Arménien',en:'Armenian'},ar:{fr:'Arabe',en:'Arabic'},zh:{fr:'Chinois',en:'Chinese'},vi:{fr:'Latin, vietnamien',en:'Latin, Vietnamese'},
+    he:{fr:'Hébreu',en:'Hebrew'},cy:{fr:'Cyrillique',en:'Cyrillic'},tr:{fr:'Latin, turc',en:'Latin, Turkish'},tf:{fr:'Tifinagh (amazigh)',en:'Tifinagh (Amazigh)'}
+  };
+  var R=[
+    {k:'hy',w:'Հաց',lang:'hy',m:{fr:'pain',en:'bread'},d:{fr:'trois lettres arrondies, comme des crochets ouverts vers le bas, lues de gauche à droite',en:'three rounded letters, like hooks opening downwards, read left to right'},c:{fr:'L\'arménien a son propre alphabet. Ses lettres sont rondes, souvent en forme de crochets ou d\'arches ouvertes vers le bas, et se lisent de gauche à droite. Tu le croiseras sur une église, une école ou une épicerie de la rive gauche.',en:'Armenian has its own alphabet. Its letters are round, often shaped like hooks or arches opening downwards, and read left to right. You will see it on a church, a school or a grocery on the left bank.'}},
+    {k:'ar',w:'مخبزة',lang:'ar',m:{fr:'boulangerie',en:'bakery'},d:{fr:'des lettres liées entre elles sur une même ligne, avec des points au-dessus et au-dessous, lues de droite à gauche',en:'letters joined together on one baseline, with dots above and below, read right to left'},c:{fr:'L\'arabe se lit de droite à gauche. Les lettres s\'attachent les unes aux autres comme dans une écriture à la main, et beaucoup portent un, deux ou trois points. Boucheries, pâtisseries et librairies l\'affichent souvent à côté du français.',en:'Arabic reads right to left. Letters join each other like handwriting, and many carry one, two or three dots. Butchers, pastry shops and bookshops often show it next to French.'}},
+    {k:'zh',w:'超市',lang:'zh',m:{fr:'supermarché',en:'supermarket'},d:{fr:'deux signes carrés et détachés, faits de nombreux traits',en:'two separate square signs made of many strokes'},c:{fr:'Pas d\'alphabet ici : chaque caractère, posé dans un carré invisible, porte une syllabe et un sens. Deux caractères suffisent pour dire « supermarché ».',en:'No alphabet here: each character sits in an invisible square and carries a syllable and a meaning. Two characters are enough to say "supermarket".'}},
+    {k:'vi',w:'Tạp hóa',lang:'vi',m:{fr:'épicerie',en:'grocery'},d:{fr:'deux mots en lettres latines, avec un point sous le a et un accent sur le o',en:'two words in Latin letters, with a dot under the a and an accent on the o'},c:{fr:'Ce sont nos lettres, mais chargées de signes : points dessous, accents, crochets, parfois deux signes empilés. Ils notent les tons du vietnamien. Un indice précieux pour les épiceries et restaurants de la Guillotière.',en:'These are our letters, loaded with marks: dots underneath, accents, hooks, sometimes two marks stacked. They write the tones of Vietnamese. A useful clue around the Guillotière groceries and restaurants.'}},
+    {k:'he',w:'מאפייה',lang:'he',m:{fr:'boulangerie',en:'bakery'},d:{fr:'des lettres carrées, séparées les unes des autres, accrochées à une ligne du haut, lues de droite à gauche',en:'square letters, separate from each other, hanging from a top line, read right to left'},c:{fr:'Comme l\'arabe, l\'hébreu se lit de droite à gauche. Mais ses lettres restent séparées, presque carrées, et semblent suspendues à une ligne supérieure.',en:'Like Arabic, Hebrew reads right to left. But its letters stay apart, almost square, and seem to hang from a top line.'}},
+    {k:'cy',w:'Магазин',lang:'ru',m:{fr:'magasin',en:'shop'},d:{fr:'un mot en lettres qui ressemblent en partie aux nôtres, dont un M, un a et un 3 penché',en:'a word in letters that partly look like ours, including an M, an a and a slanted 3'},c:{fr:'Certaines lettres ressemblent aux nôtres, d\'autres pas du tout : Д, Ж, Я, П. C\'est le cyrillique, utilisé pour le russe, l\'ukrainien, le bulgare ou le serbe.',en:'Some letters look like ours, others do not at all: Д, Ж, Я, П. This is Cyrillic, used for Russian, Ukrainian, Bulgarian or Serbian.'}},
+    {k:'tr',w:'Fırın',lang:'tr',m:{fr:'four, boulangerie',en:'oven, bakery'},d:{fr:'un mot en lettres latines avec deux i sans point',en:'a word in Latin letters with two dotless i'},c:{fr:'Alphabet latin, avec un détail qui trahit le turc : le i sans point (ı), et des lettres comme ş, ğ ou ç. Repère-le sur les vitrines de boulangeries et de snacks.',en:'Latin alphabet, with a detail that gives Turkish away: the dotless i (ı), and letters like ş, ğ or ç. Look for it on bakery and snack bar windows.'}},
+    {k:'tf',w:'ⵜⴰⵎⴰⵣⵉⵖⵜ',lang:'zgh',m:{fr:'tamazight, la langue amazighe',en:'Tamazight, the Amazigh language'},d:{fr:'des formes géométriques simples, croix, ronds et traits',en:'simple geometric shapes, crosses, circles and strokes'},c:{fr:'Des croix, des ronds, des traits : c\'est le tifinagh, l\'écriture des langues amazighes (berbères) d\'Afrique du Nord. On le voit sur des drapeaux, des bijoux, des enseignes d\'associations.',en:'Crosses, circles, strokes: this is Tifinagh, the script of the Amazigh (Berber) languages of North Africa. You will see it on flags, jewellery, association signs.'}}
+  ];
+  var $=function(id){return document.getElementById(id)};
+  var order=[],i=0,score=0,answered=false,opts=[],picked=null;
+  function shuffle(a){for(var j=a.length-1;j>0;j--){var r=Math.floor(Math.random()*(j+1)),t=a[j];a[j]=a[r];a[r]=t}return a}
+  function t(s,o){return s.replace(/\{(\w+)\}/g,function(_,k){return o[k]})}
+  function start(){order=shuffle(R.slice());i=0;score=0;$('lyxe-play').hidden=false;$('lyxe-endbox').hidden=true;show()}
+  function show(){
+    answered=false;picked=null;var it=order[i],u=UI[L];
+    var others=shuffle(Object.keys(S).filter(function(k){return k!==it.k})).slice(0,3);
+    opts=shuffle(others.concat([it.k]));
+    $('lyxe-word').textContent=it.w;$('lyxe-word').setAttribute('lang',it.lang);
+    $('lyxe-sign').setAttribute('aria-label',t(u.signLabel,{d:it.d[L]}));
+    $('lyxe-fb').className='lyxe-fb';$('lyxe-fb').innerHTML='';$('lyxe-next').hidden=true;
+    paint();
+    var box=$('lyxe-opts');box.innerHTML='';
+    opts.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='lyxe-opt';b.setAttribute('data-k',k);b.textContent=S[k][L];b.addEventListener('click',function(){choose(k,b)});box.appendChild(b)});
+  }
+  function paint(){
+    var u=UI[L];$('lyxe-title').textContent=u.title;$('lyxe-instr').textContent=u.instr;$('lyxe-q').textContent=u.q;$('lyxe-cap').textContent=u.cap;
+    $('lyxe-count').textContent=t(u.count,{n:i+1,t:order.length});$('lyxe-pts').textContent=t(u.pts,{s:score});
+    $('lyxe-barfill').style.width=(100*i/order.length)+'%';
+    $('lyxe-next').textContent=i===order.length-1?u.finish:u.next;$('lyxe-again').textContent=u.again;
+    var it=order[i];if(it){$('lyxe-sign').setAttribute('aria-label',t(u.signLabel,{d:it.d[L]}))}
+    Array.prototype.forEach.call(document.querySelectorAll('#lyxe-opts .lyxe-opt'),function(b){var k=b.getAttribute('data-k');b.textContent=(b.classList.contains('lyxe-is-ok')?'✓ ':b.classList.contains('lyxe-is-no')?'✗ ':'')+S[k][L]});
+    if(answered)feedback();
+    if(!$('lyxe-endbox').hidden)end();
+  }
+  function choose(k,b){
+    if(answered)return;answered=true;picked=k;var it=order[i];
+    if(k===it.k)score++;
+    Array.prototype.forEach.call(document.querySelectorAll('#lyxe-opts .lyxe-opt'),function(x){x.setAttribute('aria-disabled','true');var kk=x.getAttribute('data-k');if(kk===it.k)x.classList.add('lyxe-is-ok');else if(kk===k)x.classList.add('lyxe-is-no')});
+    paint();$('lyxe-next').hidden=false;$('lyxe-next').focus();
+  }
+  function feedback(){
+    var it=order[i],u=UI[L],good=picked===it.k;
+    $('lyxe-fb').className='lyxe-fb lyxe-show';
+    $('lyxe-fb').innerHTML='<strong class="'+(good?'lyxe-v-ok':'lyxe-v-no')+'">'+(good?'✓ '+u.ok:'✗ '+u.no)+'</strong>'+t(u.ans,{r:S[it.k][L],m:it.m[L]})+'<br>'+it.c[L];
+  }
+  function end(){
+    var u=UI[L],n=order.length;$('lyxe-endtitle').textContent=u.endT;$('lyxe-endscore').textContent=score+' / '+n;
+    $('lyxe-endmsg').textContent=score>=6?u.endM.hi:score>=4?u.endM.mid:u.endM.lo;$('lyxe-again').textContent=u.again;
+  }
+  $('lyxe-next').addEventListener('click',function(){
+    if(i<order.length-1){i++;show();var f=document.querySelector('#lyxe-opts .lyxe-opt');if(f)f.focus()}
+    else{$('lyxe-play').hidden=true;$('lyxe-endbox').hidden=false;end();$('lyxe-again').focus()}
+  });
+  $('lyxe-again').addEventListener('click',function(){start();var f=document.querySelector('#lyxe-opts .lyxe-opt');if(f)f.focus()});
+  function setLang(l){L=l;root.setAttribute('lang',l);$('lyxe-fr').setAttribute('aria-pressed',l==='fr');$('lyxe-en').setAttribute('aria-pressed',l==='en');paint()}
+  $('lyxe-fr').addEventListener('click',function(){setLang('fr')});
+  $('lyxe-en').addEventListener('click',function(){setLang('en')});
+  root.setAttribute('lang',L);$('lyxe-fr').setAttribute('aria-pressed',L==='fr');$('lyxe-en').setAttribute('aria-pressed',L==='en');
+  start();
+})();
+</script>
+</div>
+
+</body>
+</html>

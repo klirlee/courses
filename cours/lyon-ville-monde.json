@@ -1,0 +1,4912 @@
+{
+ "meta": {
+  "title": "Lyon, ville-monde",
+  "author": "Pensa Studeo",
+  "description": "Deux mille ans d'arrivées racontés, puis une ville à explorer : Lugdunum, les Italiens de la Renaissance, la Guillotière, les Arméniens, les étudiants chinois, la Marche de 1983, et un grand bingo dans les rues de Lyon.",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg?width=1600",
+  "imageAlt": "Panorama de Lyon depuis le toit de la basilique de Fourvière"
+ },
+ "theme": {
+  "preset": "custom",
+  "name": "Lyon, soie et lumières",
+  "primary": "#8a1c2b",
+  "accent": "#94600f",
+  "bg": "#faf6f0",
+  "text": "#1d1a19",
+  "fh": "DM Serif Display",
+  "fb": "Hanken Grotesk",
+  "nav": "sidebar",
+  "radius": 16,
+  "rounded": true,
+  "brand": [
+   "#c8892a",
+   "#8a1c2b",
+   "#1f5f74",
+   "#3d6b4f",
+   "#4a2d5e"
+  ],
+  "contentWidth": 780,
+  "bgTexture": "none",
+  "bgTextureColor": "",
+  "logo": "",
+  "logoAlt": ""
+ },
+ "settings": {
+  "lang": "fr",
+  "progressionMode": "free",
+  "scored": true,
+  "passScore": 70,
+  "showProgress": true,
+  "progressTop": true,
+  "globalProg": true,
+  "hideProgress": false,
+  "showTime": true,
+  "askName": true,
+  "allowNotes": true,
+  "notesExclude": [],
+  "allowHighlight": true,
+  "allowCapture": true,
+  "allowProgressFile": false,
+  "allowResume": true,
+  "readTools": true,
+  "dictation": true,
+  "reveal": "up",
+  "revealSpeed": 550,
+  "showBadges": true,
+  "charsHover": true,
+  "charsTab": true,
+  "navViews": {
+   "toc": true,
+   "map": true,
+   "grid": true
+  },
+  "startView": "map",
+  "mapStyle": "riviere",
+  "mapPick": true,
+  "mapBetween": true,
+  "intro": {
+   "on": true,
+   "style": "lanternes",
+   "title": "Lyon, ville-monde",
+   "sub": "Deux mille ans d'arrivées, une ville à explorer",
+   "lines": [
+    "Ici, deux fleuves se rejoignent.",
+    "Depuis deux mille ans, on y arrive d'ailleurs.",
+    "Des Gaulois, des Florentins, des Piémontais.",
+    "Des Arméniens, des Algériens, des Chinois.",
+    "Aujourd'hui, c'est toi qui arrives."
+   ],
+   "num": "",
+   "numLabel": "",
+   "img": "",
+   "btn": "Je pars à l'aventure",
+   "when": "first",
+   "where": "before",
+   "speed": 1.35,
+   "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-from-here.mp3",
+   "dur": 0,
+   "sfx": "fx_sig2",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "style",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "lessonTrans": {
+   "on": true,
+   "style": "rideau",
+   "scope": "module",
+   "speed": 1,
+   "dur": 0,
+   "sound": "",
+   "sfx": "",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "principale",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "bgAmb": "",
+  "bgAmbVol": 0.3,
+  "askMusic": true,
+  "hideModule": false,
+  "themeFollow": true,
+  "share": {
+   "on": false,
+   "to": "",
+   "email": "",
+   "phone": "",
+   "subject": "",
+   "message": "",
+   "closing": "",
+   "channels": [
+    "native",
+    "email",
+    "whatsapp",
+    "sms",
+    "copy"
+   ],
+   "formats": [
+    "text",
+    "doc",
+    "pdf"
+   ]
+  },
+  "img": {
+   "on": true,
+   "maxW": 1600,
+   "quality": 80
+  },
+  "extAssets": true
+ },
+ "home": {
+  "enabled": true,
+  "blocks": [
+   {
+    "id": "homeb01",
+    "type": "spacer",
+    "height": 440,
+    "fill": "image",
+    "color": "#2a0f14",
+    "texture": "dots",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/01._Panorama_de_Lyon_pris_depuis_le_toit_de_la_Basilique_de_Fourvi%C3%A8re.jpg?width=1600",
+    "alt": "Panorama de Lyon depuis le toit de la basilique de Fourvière, la Saône, la Presqu'île et le Rhône",
+    "imgSize": "cover",
+    "imgX": 50,
+    "imgY": 55,
+    "imgOpacity": 100,
+    "veil": 55,
+    "veilColor": "#2a0f14",
+    "veilH": 75,
+    "veilPos": "bottom",
+    "veilFade": true,
+    "text": "Lyon, ville-monde",
+    "textSize": 54,
+    "textColor": "#ffffff",
+    "textAlign": "left",
+    "textPos": "bottom",
+    "textShadow": true,
+    "credit": "Photo : Otourly, Wikimedia Commons"
+   },
+   {
+    "id": "homeb02",
+    "type": "divider",
+    "shape": "wave",
+    "amplitude": 22,
+    "frequency": 2,
+    "thickness": 0,
+    "colorTop": "",
+    "colorBottom": "",
+    "flip": false,
+    "shiftX": 0,
+    "height": 56,
+    "useNeighborImg": true,
+    "texture": "none",
+    "textureOpacity": 18
+   },
+   {
+    "id": "homeb03",
+    "type": "text",
+    "srcRefs": [
+     "s1",
+     "s4",
+     "s10",
+     "s12",
+     "s23",
+     "s25"
+    ],
+    "html": "<p>Lyon a toujours été une ville d'arrivée. Des délégués de soixante peuples gaulois s'y retrouvaient chaque été. Des banquiers florentins y prêtaient au roi. Des Piémontais y ont lancé la soie, un jeune Arménien y a ouvert une épicerie, des étudiants chinois y ont soutenu leurs thèses. Aujourd'hui, près d'un Lyonnais sur cinq est né à l'étranger.</p><p>Ce parcours te raconte cette histoire, puis il te pousse dehors. Nour, guide lyonnaise, et Teo, arrivé de Turin il y a trois semaines, t'accompagnent. À la fin, un bingo de seize cases t'attend dans les rues : places, boutiques, lieux de culte, mémoriaux. Chaque lieu à atteindre a sa case jumelle, faisable depuis ton canapé.</p>"
+   },
+   {
+    "id": "homeb04",
+    "type": "list",
+    "style": "card",
+    "items": [
+     "**Lyon, carrefour** : quatre écrans pour entrer dans le voyage",
+     "**Deux mille ans de passages** : Lugdunum, les foires, les Italiens, la soie",
+     "**La Guillotière, porte d'entrée** : un quartier d'arrivées, des Piémontais aux épiceries d'aujourd'hui",
+     "**Croire, se souvenir, réclamer** : lieux de culte, mémoriaux, la Marche de 1983, le Défilé",
+     "**À toi la ville** : préparer ta balade, puis le grand bingo",
+     "**Le grand final** : neuf questions et ton certificat"
+    ]
+   },
+   {
+    "id": "homeb05",
+    "type": "note",
+    "title": "Bon à savoir",
+    "tone": "tip",
+    "bg": "",
+    "text": "Compte deux heures et demie pour le parcours en ligne, et une demi-journée si tu fais le bingo à pied. Rien n'est verrouillé : tu vas et viens comme tu veux, ta progression est gardée dans ce navigateur. Chaque leçon a sa musique, coupe-la avec le bouton en bas à droite."
+   },
+   {
+    "id": "homeb06",
+    "type": "text",
+    "srcRefs": [
+     "s36",
+     "s37"
+    ],
+    "html": "<p><em>Musiques : Tanner Helland, « From Here », « Home », « Familiar Roads », « Nevermore », « Find You », « Daybreak », « Leaving Millie », « Destiny », « Hidden Tears », « Faith », licence <a href=\"https://creativecommons.org/licenses/by/4.0/deed.fr\">CC BY 4.0</a>, <a href=\"https://tannerhelland.com/music\">tannerhelland.com/music</a>. Photos : contributeurs de Wikimedia Commons, crédités sous chaque image.</em></p>"
+   }
+  ],
+  "btnLabel": "Partir à l'aventure",
+  "bgSrc": "file",
+  "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-home.mp3",
+  "musicLoop": true
+ },
+ "modules": [
+  {
+   "id": "m1",
+   "title": "Lyon, carrefour",
+   "kind": "scenes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Pano_lyon_fourviere_nuit.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m1l1",
+     "title": "Lyon, carrefour",
+     "kind": "seq",
+     "progression": "free",
+     "blocks": [],
+     "screens": [
+      {
+       "kind": "cine",
+       "style": "brume",
+       "title": "",
+       "text": "Deux fleuves se rejoignent ici.\nLe Rhône descend des Alpes.\nLa Saône arrive du nord.\nDepuis deux mille ans, les gens suivent les fleuves.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+       "sfx": "fx_sig2",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s01",
+       "intro": "Gare de la Part-Dieu, lundi, 8 h 40.\nTeo descend du train de Turin avec une valise et trois mots de français.\nSur le quai, il entend de l'arabe, du portugais, de l'anglais.",
+       "introSpeed": 1.35,
+       "kicker": "Toi d'abord",
+       "title": "Quels mots te viennent pour Lyon ?",
+       "text": "Écris trois à six mots, sans réfléchir. Tu les retrouveras à la fin du parcours.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m1l1b01",
+        "type": "motscles",
+        "consigne": "Tes mots pour Lyon, un par un, puis Entrée.",
+        "placeholder": "Un mot, puis Entrée",
+        "suggestions": [
+         {
+          "id": "m1l1b01i1",
+          "texte": "Fourvière"
+         },
+         {
+          "id": "m1l1b01i2",
+          "texte": "soie"
+         },
+         {
+          "id": "m1l1b01i3",
+          "texte": "bouchon"
+         },
+         {
+          "id": "m1l1b01i4",
+          "texte": "Guillotière"
+         },
+         {
+          "id": "m1l1b01i5",
+          "texte": "lumières"
+         },
+         {
+          "id": "m1l1b01i6",
+          "texte": "confluent"
+         }
+        ],
+        "max": 6,
+        "labelAdd": "",
+        "labelSugg": ""
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s02",
+       "intro": "Nour attend Teo sur le parvis de la gare.\nElle lui tend un plan et quatre chiffres griffonnés au dos.",
+       "introSpeed": 1.35,
+       "kicker": "En chiffres",
+       "title": "Une ville faite d'arrivées",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#2a0f14",
+        "image": "",
+        "veil": 0,
+        "texture": "dots"
+       },
+       "deco": "none",
+       "layout": "wide",
+       "card": false,
+       "anim": "zoom",
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m1l1b02",
+        "type": "cles",
+        "anim": true,
+        "source": "Insee 2022, Hérodote, OnlyLyon Tourisme, Gault&Millau",
+        "chiffres": [
+         {
+          "id": "m1l1b02i1",
+          "valeur": "17,8",
+          "unite": "%",
+          "legende": "des Lyonnais sont nés à l'étranger"
+         },
+         {
+          "id": "m1l1b02i2",
+          "valeur": "60",
+          "unite": "",
+          "legende": "peuples gaulois réunis chaque 1er août à Lugdunum"
+         },
+         {
+          "id": "m1l1b02i3",
+          "valeur": "473",
+          "unite": "",
+          "legende": "étudiants chinois accueillis au fort Saint-Irénée"
+         },
+         {
+          "id": "m1l1b02i4",
+          "valeur": "1929",
+          "unite": "",
+          "legende": "ouverture d'une épicerie arménienne devenue légende"
+         }
+        ],
+        "srcRefs": [
+         "s1",
+         "s4",
+         "s25",
+         "s23"
+        ]
+       }
+      },
+      {
+       "kind": "cine",
+       "style": "lanternes",
+       "title": "",
+       "text": "Nour a une question pour Teo.\nEt pour toi.\nQui était là avant nous ?",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-familiar-roads.mp3",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Deux mille ans de passages",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_5_-_Th%C3%A9%C3%A2tre_antique_de_Fourvi%C3%A8re_01.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m2l1",
+     "title": "Lugdunum, la capitale des soixante peuples",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_5_-_Th%C3%A9%C3%A2tre_antique_de_Fourvi%C3%A8re_01.jpg?width=1600",
+       "alt": "Les gradins en pierre du théâtre antique de Fourvière, avec la ville en contrebas",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Lugdunum, la capitale des soixante peuples",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Pymouss, Wikimedia Commons"
+      },
+      {
+       "id": "m2l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Une colonie romaine au confluent",
+       "body": "<p>En 43 avant notre ère, Rome fonde une colonie sur la colline de Fourvière. Le site n'est pas vide : un bourg gaulois vit déjà en contrebas, dans la plaine de Vaise, et un rempart gaulois couronne la colline. Le choix tient à la géographie. Deux fleuves, et bientôt quatre grandes voies qui partent de la ville vers le reste de la Gaule. Lugdunum devient la capitale de la province de Gaule lyonnaise.</p><p>Nour s'assoit sur les gradins du théâtre avec Teo. « Une ville qui naît au croisement de deux fleuves est condamnée à recevoir du monde. Regarde d'où partent les routes, tu sauras d'où viennent les gens. »</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s2"
+       ]
+      },
+      {
+       "id": "m2l1b04",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le rendez-vous du 1er août</h3><p>En 12 avant notre ère, Drusus inaugure sur les pentes de la Croix-Rousse un autel dédié à Rome et à Auguste : le sanctuaire fédéral des Trois Gaules. Chaque 1er août, les délégués de soixante peuples gaulois y viennent. Leurs noms sont gravés sur les gradins. On y honore l'empereur, et on y discute aussi des affaires des Gaules.</p><p>Un amphithéâtre est construit à côté en 19. C'est là que meurent en 177 les premiers martyrs chrétiens de Lyon, dont Blandine. Ses vestiges se voient encore depuis la rue Lucien-Sportisse, au Jardin des Plantes. Ce sera une case de ton bingo.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Amphith%C3%A9%C3%A2tre_des_Trois_Gaules_%28Lyon%29_02.jpg?width=1600",
+       "alt": "Les vestiges ovales de l'amphithéâtre des Trois Gaules, entourés de verdure, sur les pentes de la Croix-Rousse",
+       "imagePos": "right",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 360,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : John Samuel, Wikimedia Commons",
+       "srcRefs": [
+        "s3",
+        "s4",
+        "s8"
+       ]
+      },
+      {
+       "id": "m2l1b05",
+       "type": "vraifaux",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s2",
+        "s6",
+        "s7"
+       ],
+       "affirmations": [
+        {
+         "id": "m2l1b05i1",
+         "texte": "Lugdunum a été fondée sur un site où personne ne vivait.",
+         "vrai": false,
+         "pourquoi": "Faux. Les archéologues ont trouvé un bourg gaulois à Vaise dès le Ve siècle avant notre ère et un rempart gaulois sur Fourvière. Rome s'installe chez des gens qui étaient déjà là."
+        },
+        {
+         "id": "m2l1b05i2",
+         "texte": "L'empereur Claude est né à Lyon.",
+         "vrai": true,
+         "pourquoi": "Vrai. Claude naît à Lugdunum en 10 avant notre ère. Il reste attaché à la ville, et la colonie prend même son nom."
+        },
+        {
+         "id": "m2l1b05i3",
+         "texte": "Dès la conquête, les notables gaulois pouvaient devenir sénateurs à Rome.",
+         "vrai": false,
+         "pourquoi": "Faux. Il faut attendre 48 et un discours de Claude pour que les notables des Trois Gaules obtiennent l'accès aux magistratures et au Sénat. Les sénateurs étaient réticents."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": ""
+      },
+      {
+       "id": "m2l1b06",
+       "type": "zoomin",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Claudian_table_IMG_1073-black.jpg?width=1600",
+       "alt": "La Table claudienne : une grande plaque de bronze sombre couverte de deux colonnes de texte latin gravé",
+       "height": 0,
+       "pinLabel": "num",
+       "pinColor": "#94600f",
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier",
+       "srcRefs": [
+        "s5",
+        "s6",
+        "s7"
+       ],
+       "spots": [
+        {
+         "id": "m2l1b06i1",
+         "x": 28,
+         "y": 45,
+         "zoom": 2.2,
+         "title": "Deux colonnes de bronze",
+         "body": "Il reste deux fragments d'une grande plaque, haute de 1,39 m et large de 1,93 m. On y lit environ la moitié ou les deux tiers du discours."
+        },
+        {
+         "id": "m2l1b06i2",
+         "x": 72,
+         "y": 40,
+         "zoom": 2.4,
+         "title": "Un texte gravé d'un seul jet",
+         "body": "L'absence de ratures laisse penser que le discours a d'abord été noté, puis recopié avec soin sur le bronze pour être affiché au sanctuaire fédéral."
+        },
+        {
+         "id": "m2l1b06i3",
+         "x": 62,
+         "y": 78,
+         "zoom": 2.8,
+         "title": "Cherche LVGVDVNO",
+         "body": "Le nom de la ville apparaît dans le texte, écrit en capitales latines. Au musée Lugdunum, un livret invite les visiteurs à le retrouver ligne par ligne. Essaie quand tu y passeras."
+        }
+       ]
+      },
+      {
+       "id": "m2l1b07",
+       "type": "text",
+       "html": "<p>Version texte de l'image à explorer. La Table claudienne est une plaque de bronze conservée au musée Lugdunum. Point 1 : il en reste deux fragments, 1,39 m de haut sur 1,93 m de large, soit la moitié ou les deux tiers du discours. Point 2 : le texte ne porte aucune rature, il a été recopié avec soin pour être affiché au sanctuaire fédéral. Point 3 : le nom de la ville, LVGVDVNO, figure dans le texte.</p>",
+       "altFor": "m2l1b06"
+      },
+      {
+       "id": "m2l1b08",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Le discours de 48",
+       "body": "<p>En 48, des notables gaulois demandent le droit de devenir magistrats à Rome, et donc d'entrer au Sénat. Les sénateurs freinent. Claude prend leur défense devant eux et montre ce que Rome gagnerait à les accueillir. Son discours nous est connu deux fois : par le résumé de l'historien Tacite et par une plaque de bronze retrouvée à Lyon en 1528, la Table claudienne. Elle était affichée au sanctuaire fédéral, sous les yeux des délégués.</p><p>Teo fait la grimace. « Chez nous, on se dispute encore pour savoir quand quelqu'un qui arrive devient un citoyen comme les autres. » Nour hoche la tête. La question a deux mille ans.</p>",
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s5",
+        "s6",
+        "s7"
+       ]
+      },
+      {
+       "id": "m2l1b09",
+       "type": "statement",
+       "text": "Lyon est née d'un rendez-vous : soixante peuples, un même autel, une fois par an.",
+       "variant": "b",
+       "color": "#8a1c2b"
+      },
+      {
+       "id": "m2l1b10",
+       "type": "note",
+       "title": "Un voyageur venu d'Asie Mineure",
+       "tone": "info",
+       "bg": "",
+       "text": "Après les martyrs de 177, un certain Irénée devient évêque de Lyon. Il vient d'Asie Mineure, de l'autre côté de la Méditerranée. Un quartier, une église et un fort de Fourvière portent encore son nom. Retiens ce fort Saint-Irénée : au XXe siècle, il accueillera des étudiants venus de bien plus loin."
+      },
+      {
+       "id": "m2l1b11",
+       "type": "qcm",
+       "question": "Pourquoi Rome installe-t-elle une colonie à Lugdunum en 43 avant notre ère ?",
+       "options": [
+        {
+         "id": "m2l1b11o1",
+         "text": "Pour le confluent du Rhône et de la Saône et les routes qui en partent vers toute la Gaule",
+         "correct": true,
+         "fb": "Exact. Le site est un carrefour naturel. Les grandes voies aménagées depuis Lugdunum en font vite la plaque tournante des Gaules."
+        },
+        {
+         "id": "m2l1b11o2",
+         "text": "Parce que le site était vide et facile à occuper",
+         "correct": false,
+         "fb": "Non. Un bourg gaulois existait déjà à Vaise et un rempart gaulois sur Fourvière. Rome s'installe sur un lieu habité."
+        },
+        {
+         "id": "m2l1b11o3",
+         "text": "Pour y produire de la soie",
+         "correct": false,
+         "fb": "Non, la soie arrive bien plus tard, au XVIe siècle, avec des marchands piémontais."
+        }
+       ],
+       "fbOk": "Bien vu, le carrefour explique tout.",
+       "fbNo": "Relis le début de la leçon : tout part de la géographie.",
+       "points": 10,
+       "srcRefs": [
+        "s2"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l1b12",
+       "type": "reflect",
+       "prompt": "Et ta ville d'origine ? Est-elle née d'un carrefour, d'un port, d'une mine, d'une frontière ? Écris en trois lignes ce qui y a fait venir du monde.",
+       "placeholder": "Ma ville, c'est…"
+      }
+     ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-nevermore.mp3",
+     "musicLoop": true,
+     "transText": "Tout commence sur une colline.",
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_5_-_Th%C3%A9%C3%A2tre_antique_de_Fourvi%C3%A8re_01.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "papier",
+       "title": "",
+       "text": "Quinze siècles plus tard.\nLes fleuves n'ont pas bougé.\nCe sont les marchands qui arrivent.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": ""
+      }
+     ]
+    },
+    {
+     "id": "m2l2",
+     "title": "Foires, banquiers et soie",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_du_Change_%28Lyon%2C_2026%2C_2%29.jpg?width=1600",
+       "alt": "La loge du Change, façade classique à colonnes, sur la place du Change dans le Vieux Lyon",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 45,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Foires, banquiers et soie",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Corentin Eustacchi, Wikimedia Commons"
+      },
+      {
+       "id": "m2l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b03",
+       "type": "text",
+       "html": "<p>En 1463, Louis XI confirme à Lyon quatre foires par an. La ville devient un carrefour commercial de premier plan en Europe. On y vend des draps, des épices, des soieries, et on y règle ses dettes : les foires sont aussi une place financière.</p><p>Les marchands des cités du nord de l'Italie, toutes proches, y affluent. Au début du XVIe siècle, les Florentins tiennent une cinquantaine de maisons de banque à Lyon. Les Guadagni, Capponi, Gondi ou Strozzi s'installent autour de la place du Change. Leur puissance est telle que des banquiers italiens de Lyon prêtent à la couronne de France. Pour l'historien Michel Morineau, la floraison lyonnaise du XVIe siècle fut « essentiellement l'affaire des Italiens ».</p>",
+       "srcRefs": [
+        "s9",
+        "s10"
+       ]
+      },
+      {
+       "id": "m2l2b04",
+       "type": "inlineexpand",
+       "intro": "Trois mots de l'époque, à ouvrir d'un clic :",
+       "srcRefs": [
+        "s11",
+        "s12"
+       ],
+       "items": [
+        {
+         "id": "m2l2b04i1",
+         "title": "marchands-banquiers",
+         "body": "Au sommet de la société lyonnaise, ils font commerce à la fois de marchandises et d'argent : ils achètent en gros, revendent à d'autres marchands, avancent des fonds aux fabricants et prêtent aux princes."
+        },
+        {
+         "id": "m2l2b04i2",
+         "title": "Guadagni",
+         "body": "Une famille florentine installée à Lyon. Son nom francisé, Gadagne, est resté sur l'hôtel du Vieux Lyon qui abrite aujourd'hui le musée d'histoire de la ville."
+        },
+        {
+         "id": "m2l2b04i3",
+         "title": "loge du Change",
+         "body": "L'ancienne bourse de la place du Change, bâtie au XVIIe siècle puis remaniée par Soufflot. Elle sert de temple protestant depuis 1803."
+        }
+       ]
+      },
+      {
+       "id": "m2l2b05",
+       "type": "cols",
+       "mode": "image-left",
+       "right": "<h3>Ce que Teo reconnaît</h3><p>Place du Change, Teo s'arrête net. Les cours à galeries, les arcades, les noms gravés au-dessus des portes : il se croirait dans une rue de Turin. Nour lui montre la loge, l'ancienne bourse où les marchands réglaient leurs comptes à chaque foire.</p><p>« Tes ancêtres ont fait la richesse de cette place, lui dit-elle. Les Lyonnais ont fini par oublier que c'étaient des étrangers. »</p>",
+       "left": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/La_place_du_Change_et_la_loge_de_Soufflot_en_1845.jpg?width=1600",
+       "alt": "Gravure ancienne de la place du Change en 1845, avec la loge à colonnes et des passants",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 380,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Gravure, Le Lyon de nos pères (1901), Wikimedia Commons"
+      },
+      {
+       "id": "m2l2b06",
+       "type": "heading",
+       "text": "Deux arrivées qui ont changé la ville",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l2b07",
+       "type": "tabs",
+       "frame": true,
+       "srcRefs": [
+        "s12",
+        "s13",
+        "s14",
+        "s15"
+       ],
+       "items": [
+        {
+         "id": "m2l2b07i1",
+         "title": "Le livre, 1473",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Garbeau_de_l%27%C3%A9picerie_-_AMLyon_CC4292_f1v.jpg?width=1600",
+         "alt": "Miniature peinte d'un registre lyonnais du début du XVIe siècle, aux couleurs vives",
+         "body": "<p>Le 17 septembre 1473 sort le premier livre imprimé à Lyon. Le marchand lyonnais Barthélemy Buyer s'est associé à Guillaume Le Roy, un typographe venu de Liège. Lyon devient le troisième centre d'édition d'Europe, après Venise et Paris, avec jusqu'à 181 imprimeries. Beaucoup d'imprimeurs sont étrangers : allemands, italiens, espagnols, dalmates, flamands. Les foires, qui font voyager livres et acheteurs, expliquent ce succès.</p><p><em>Image : une miniature peinte par Guillaume II Le Roy, conservée aux Archives municipales.</em></p>"
+        },
+        {
+         "id": "m2l2b07i2",
+         "title": "La soie, 1536",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Maison_des_canuts-37_m%C3%A9tier_jacquard.jpg?width=1600",
+         "alt": "Un grand métier à tisser Jacquard en bois, avec ses cartes perforées, à la Maison des Canuts",
+         "body": "<p>En 1536, François Ier soutient deux marchands piémontais installés à Lyon, Étienne Turquet et Barthélemy Naris. Ils veulent tisser sur place les velours de soie qu'on achetait en Italie. Le roi les exempte d'impôts et de service de garde. Les deux associés font venir des ouvriers du pays de Gênes, avec femmes et enfants. La Grande Fabrique est née. Trois siècles plus tard, les canuts de la Croix-Rousse tissent encore pour elle.</p><p><em>Image : un métier Jacquard du XIXe siècle à la Maison des Canuts.</em></p>"
+        },
+        {
+         "id": "m2l2b07i3",
+         "title": "Les Savoyards, 1597",
+         "img": "",
+         "alt": "",
+         "body": "<p>Les arrivées ne sont pas toutes prestigieuses. En 1597, en pleine crainte de siège, la ville oblige les Savoyards à se déclarer. En cinq jours, 1 530 personnes s'inscrivent avec leur identité, leur lieu d'origine, leur métier et le temps passé à Lyon. La Savoie est alors un État voisin. Ces registres montrent qu'à côté des banquiers, une immigration plus modeste fait vivre la ville au quotidien.</p>"
+        }
+       ]
+      },
+      {
+       "id": "m2l2b08",
+       "type": "sortcat",
+       "prompt": "D'où viennent ces apports de la Renaissance lyonnaise ? Classe chaque carte.",
+       "shuffle": true,
+       "showFb": true,
+       "srcRefs": [
+        "s9",
+        "s12",
+        "s13",
+        "s15"
+       ],
+       "cats": [
+        {
+         "id": "m2l2b08c1",
+         "name": "Venu d'Italie",
+         "color": "#8a1c2b"
+        },
+        {
+         "id": "m2l2b08c2",
+         "name": "Venu d'ailleurs en Europe",
+         "color": "#1f5f74"
+        },
+        {
+         "id": "m2l2b08c3",
+         "name": "Né à Lyon",
+         "color": "#3d6b4f"
+        }
+       ],
+       "items": [
+        {
+         "id": "m2l2b08i1",
+         "text": "Les velours de soie de Turquet et Naris",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i2",
+         "text": "Une cinquantaine de maisons de banque",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i3",
+         "text": "La faïence décorée, à partir de 1520",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i4",
+         "text": "Guillaume Le Roy, premier typographe",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i5",
+         "text": "Les 1 530 Savoyards recensés en 1597",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i6",
+         "text": "Barthélemy Buyer, l'associé de Le Roy",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m2l2b08i7",
+         "text": "Les quatre foires confirmées par Louis XI",
+         "cat": 2,
+         "img": ""
+        }
+       ]
+      },
+      {
+       "id": "m2l2b09",
+       "type": "text",
+       "html": "<p>Version texte du tri. Venus d'Italie : les velours de soie de Turquet et Naris, une cinquantaine de maisons de banque florentines, la faïence décorée introduite à partir de 1520. Venus d'ailleurs en Europe : Guillaume Le Roy, typographe de Liège, et les 1 530 Savoyards recensés en 1597. Nés à Lyon : le marchand Barthélemy Buyer et les quatre foires confirmées par Louis XI.</p>",
+       "altFor": "m2l2b08"
+      },
+      {
+       "id": "m2l2b10",
+       "type": "qcm",
+       "question": "Pourquoi l'imprimerie a-t-elle si bien réussi à Lyon dès la fin du XVe siècle ?",
+       "options": [
+        {
+         "id": "m2l2b10o1",
+         "text": "Les foires faisaient circuler les livres et les acheteurs dans toute l'Europe",
+         "correct": true,
+         "fb": "Oui. Les ateliers travaillent au rythme des foires, avec des pics de production au moment où elles se terminent."
+        },
+        {
+         "id": "m2l2b10o2",
+         "text": "Le roi interdisait l'imprimerie à Paris",
+         "correct": false,
+         "fb": "Non. Paris imprime dès 1470, trois ans avant Lyon. Les deux villes dominent ensemble la production française."
+        },
+        {
+         "id": "m2l2b10o3",
+         "text": "Les imprimeurs lyonnais refusaient les ouvriers étrangers",
+         "correct": false,
+         "fb": "C'est l'inverse : Allemands, Italiens, Espagnols, Dalmates et Flamands s'installent dans les ateliers lyonnais."
+        }
+       ],
+       "fbOk": "Exact, les foires portent le livre.",
+       "fbNo": "Pense au lien entre foires et imprimerie.",
+       "points": 10,
+       "srcRefs": [
+        "s13",
+        "s14"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l2b11",
+       "type": "question",
+       "question": "Teo te demande : « Ces banquiers florentins, c'étaient des immigrés, non ? » Que lui réponds-tu ?",
+       "placeholder": "Ta réponse…",
+       "labelReponse": "Voir la réponse de Nour",
+       "minimum": 0,
+       "titreReponse": "",
+       "reponse": "On peut le dire, avec une nuance. Ils venaient d'ailleurs, restaient parfois plusieurs générations et francisaient leur nom, comme les Guadagni devenus Gadagne. Mais leur fortune leur ouvrait toutes les portes, jusqu'à celle du roi. Les ouvriers génois de la soie ou les Savoyards recensés en 1597 n'avaient pas ces privilèges. À Lyon, on est toujours arrivé de deux façons : par le haut et par le bas."
+      },
+      {
+       "id": "m2l2b12",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "corps": "Du XVe au XVIe siècle, ce sont les échanges qui attirent les étrangers : foires, banque, livre, soie. Les nouveaux venus apportent des savoir-faire que la ville finit par présenter comme les siens. La soie lyonnaise a des origines italiennes."
+      }
+     ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-find-you.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_du_Change_%28Lyon%2C_2026%2C_2%29.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "pellicule",
+       "title": "",
+       "text": "De la Renaissance à l'âge industriel.\nLa soie fait la fortune de la ville.\nIl faut des bras, beaucoup de bras.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "pensee",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m2l2s01",
+       "intro": "Avant de traverser le Rhône,\nNour demande à Teo de remettre ses notes en ordre.",
+       "introSpeed": 1.35,
+       "kicker": "À toi",
+       "title": "Remets ces arrivées dans l'ordre",
+       "text": "Glisse les cartes, ou utilise leurs flèches au clavier.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "pensee",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m2l2b90",
+        "type": "timelineorder",
+        "question": "Du plus ancien au plus récent.",
+        "dates": "after",
+        "startLabel": "Plus ancien",
+        "endLabel": "Plus récent",
+        "items": [
+         {
+          "id": "m2l2b90i1",
+          "date": "43 av. J.-C.",
+          "title": "Rome fonde Lugdunum",
+          "body": ""
+         },
+         {
+          "id": "m2l2b90i2",
+          "date": "12 av. J.-C.",
+          "title": "Inauguration du sanctuaire fédéral des Trois Gaules",
+          "body": ""
+         },
+         {
+          "id": "m2l2b90i3",
+          "date": "48",
+          "title": "Discours de Claude pour les notables gaulois",
+          "body": ""
+         },
+         {
+          "id": "m2l2b90i4",
+          "date": "1463",
+          "title": "Quatre foires par an confirmées par Louis XI",
+          "body": ""
+         },
+         {
+          "id": "m2l2b90i5",
+          "date": "1473",
+          "title": "Premier livre imprimé à Lyon",
+          "body": ""
+         },
+         {
+          "id": "m2l2b90i6",
+          "date": "1536",
+          "title": "Turquet et Naris lancent la soie",
+          "body": ""
+         }
+        ],
+        "fbOk": "Parfait. Seize siècles d'arrivées, dans le bon ordre.",
+        "fbNo": "Quelques cartes ont glissé. Compare avec les dates révélées.",
+        "points": 10,
+        "srcRefs": [
+         "s2",
+         "s4",
+         "s6",
+         "s9",
+         "s13",
+         "s12"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "La Guillotière, porte d'entrée",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_du_pont_Lyon.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m3l1",
+     "title": "De l'autre côté du pont",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Grande_rue_de_la_Guilloti%C3%A8re_01.JPG?width=1600",
+       "alt": "La grande rue de la Guillotière, ses immeubles anciens et ses commerces en rez-de-chaussée",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "De l'autre côté du pont",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+      },
+      {
+       "id": "m3l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b03",
+       "type": "text",
+       "html": "<p>Pendant des siècles, le pont de la Guillotière est le seul passage sur un Rhône sauvage. De l'autre côté, un faubourg s'étire le long de la grande rue : auberges, relais, voyageurs. Le bourg devient une commune à part entière, puis il est rattaché à Lyon en 1852. Il compte alors 50 000 habitants, des ateliers de verrerie, de chimie et de bougies. C'est le nouveau quartier ouvrier.</p><p>« Ici, on dit encore “de l'autre côté du pont”, sourit Nour en traversant avec Teo. Pour les bourgeois de la Presqu'île, c'était presque l'étranger. »</p>",
+       "srcRefs": [
+        "s16"
+       ]
+      },
+      {
+       "id": "m3l1b04",
+       "type": "beforeafter",
+       "showLabels": true,
+       "start": 50,
+       "starts": [],
+       "srcRefs": [
+        "s16"
+       ],
+       "items": [
+        {
+         "id": "m3l1b04i1",
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/COMBIER_55_-_LYON_-_Place_du_Pont%2C_Rue_de_Marseille%2C_Mairie_du_IIIe_arrondissement_et_Grande_rue_de_la_Guilloti%C3%A8re.JPG?width=1600",
+         "alt": "Carte postale de 1918 : la place du Pont avec l'ancienne mairie de la Guillotière, des tramways et des passants",
+         "label": "1918"
+        },
+        {
+         "id": "m3l1b04i2",
+         "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_du_pont_Lyon.jpg?width=1600",
+         "alt": "Photographie de 2005 : la même place, devenue place Gabriel-Péri, avec l'ancienne mairie à gauche",
+         "label": "2005"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b05",
+       "type": "text",
+       "html": "<p>Version texte de la comparaison. À gauche, une carte postale de 1918 : la place du Pont, l'ancienne mairie de la commune de la Guillotière, la rue de Marseille et la grande rue. À droite, la même place en 2005, rebaptisée place Gabriel-Péri. L'ancienne mairie est toujours là, sur la gauche.</p>",
+       "altFor": "m3l1b04"
+      },
+      {
+       "id": "m3l1b06",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Une porte d'entrée depuis cent cinquante ans",
+       "body": "<p>Au XIXe siècle, les premiers à s'y installer viennent des Alpes, avec un métier en poche : peintres et paveurs piémontais, vitriers tessinois. Ils logent dans des chambrées collectives, nombreuses autour de la place du Pont, l'actuelle place Gabriel-Péri. À partir des années 1880, les séjours saisonniers cèdent la place à une installation durable, et les Italiens deviennent largement majoritaires parmi les étrangers du quartier.</p><p>Après la Première Guerre mondiale arrivent des Arméniens. Dans l'entre-deux-guerres, l'immigration algérienne commence à s'implanter. Dans les années 1970, des commerces asiatiques ouvrent au sud du quartier. Chaque nouvelle vague y trouve des loyers modestes, des compatriotes et des boutiques qui parlent sa langue.</p>",
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s17",
+        "s18",
+        "s19"
+       ]
+      },
+      {
+       "id": "m3l1b07",
+       "type": "timeline",
+       "align": "center",
+       "srcRefs": [
+        "s16",
+        "s17",
+        "s18",
+        "s19"
+       ],
+       "items": [
+        {
+         "id": "m3l1b07i1",
+         "date": "Vers 1850",
+         "title": "Les chambrées de la place du Pont",
+         "body": "Piémontais et Tessinois logent à plusieurs par pièce, près du pont.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l1b07i2",
+         "date": "1852",
+         "title": "Rattachement à Lyon",
+         "body": "La commune de la Guillotière devient une partie du 3e arrondissement.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l1b07i3",
+         "date": "1880 à 1914",
+         "title": "Les Italiens s'installent",
+         "body": "Les migrations saisonnières reculent, les familles restent.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l1b07i4",
+         "date": "Années 1920",
+         "title": "Arrivée des Arméniens",
+         "body": "Des rescapés du génocide s'installent sur la rive gauche et à l'est de Lyon.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l1b07i5",
+         "date": "Entre-deux-guerres",
+         "title": "Premiers Algériens",
+         "body": "L'immigration algérienne commence à s'implanter dans la ville.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m3l1b07i6",
+         "date": "Années 1970",
+         "title": "Les commerces asiatiques",
+         "body": "Des épiceries et restaurants ouvrent au sud du quartier. Certains n'ont presque pas changé.",
+         "img": "",
+         "alt": ""
+        }
+       ]
+      },
+      {
+       "id": "m3l1b08",
+       "type": "cles",
+       "anim": true,
+       "source": "Insee, recensement de la population 2022",
+       "srcRefs": [
+        "s1"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "chiffres": [
+        {
+         "id": "m3l1cl1",
+         "valeur": "17,8",
+         "unite": "%",
+         "legende": "des Lyonnais sont nés à l'étranger"
+        },
+        {
+         "id": "m3l1cl2",
+         "valeur": "13",
+         "unite": "%",
+         "legende": "en moyenne en France métropolitaine"
+        },
+        {
+         "id": "m3l1cl3",
+         "valeur": "22",
+         "unite": "%",
+         "legende": "dans le 8e et le 9e arrondissement, les plus forts taux"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b09",
+       "type": "chart",
+       "kind": "doughnut",
+       "title": "Où sont nés les Lyonnais nés à l'étranger ?",
+       "frame": true,
+       "legend": true,
+       "dataTable": "toggle",
+       "summary": "Plus de la moitié des Lyonnais nés à l'étranger sont nés en Afrique, l'Algérie arrivant largement en tête, devant l'Union européenne et l'Asie.",
+       "source": "Insee, recensement 2022, Insee Flash n° 165",
+       "srcRefs": [
+        "s1"
+       ],
+       "labels": [
+        "Algérie",
+        "Maroc",
+        "Tunisie",
+        "Autres pays d'Afrique",
+        "Union européenne",
+        "Asie",
+        "Autres régions du monde"
+       ],
+       "series": [
+        {
+         "name": "Part des natifs de l'étranger (%)",
+         "data": [
+          22,
+          8,
+          7,
+          19,
+          17,
+          13,
+          14
+         ],
+         "color": ""
+        }
+       ]
+      },
+      {
+       "id": "m3l1b10",
+       "type": "carte",
+       "titre": "La Guillotière en six repères",
+       "intro": "<p>Repère ces lieux avant ta balade. Deux d'entre eux sont des cases de ton bingo.</p>",
+       "fond": "osm",
+       "image": "",
+       "nord": "",
+       "sud": "",
+       "ouest": "",
+       "est": "",
+       "tuiles": "",
+       "attribution": "",
+       "hauteur": 420,
+       "zoom": 15,
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "lieux": [
+        {
+         "id": "m3l1b10i1",
+         "nom": "Place Gabriel-Péri, ancienne place du Pont",
+         "cat": "culture",
+         "desc": "Le cœur historique du quartier, autrefois bordé de chambrées d'ouvriers. L'ancienne mairie de la Guillotière s'y dresse toujours.",
+         "lat": "45.7553",
+         "lon": "4.8429"
+        },
+        {
+         "id": "m3l1b10i2",
+         "nom": "Pont de la Guillotière",
+         "cat": "transport",
+         "desc": "Longtemps le seul passage sur le Rhône. Traverse-le à pied pour sentir la frontière d'autrefois.",
+         "lat": "45.7556",
+         "lon": "4.8381"
+        },
+        {
+         "id": "m3l1b10i3",
+         "nom": "Place Djebraïl-Bahadourian et l'épicerie",
+         "cat": "shop",
+         "desc": "Une épicerie fondée en 1929 par un jeune Arménien, devenue une adresse de tout Lyon.",
+         "lat": "45.7576",
+         "lon": "4.8458"
+        },
+        {
+         "id": "m3l1b10i4",
+         "nom": "Grande rue de la Guillotière",
+         "cat": "shop",
+         "desc": "L'ancienne route d'entrée dans Lyon, bordée de commerces de toutes origines.",
+         "lat": "45.7522",
+         "lon": "4.8442"
+        },
+        {
+         "id": "m3l1b10i5",
+         "nom": "Rues du sud du quartier, commerces asiatiques",
+         "cat": "shop",
+         "desc": "Épiceries et restaurants ouverts depuis les années 1970, autour de la rue de Marseille et des rues voisines.",
+         "lat": "45.7525",
+         "lon": "4.8420"
+        },
+        {
+         "id": "m3l1b10i6",
+         "nom": "Église apostolique arménienne Saint-Jacques",
+         "cat": "culture",
+         "desc": "La paroisse arménienne de Lyon, au 40 rue d'Arménie, avec ses vitraux offerts en mémoire des victimes du génocide.",
+         "lat": "45.7545",
+         "lon": "4.8520"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b11",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>La mémoire à hauteur de trottoir</h3><p>Des géographes lyonnais ont étudié les boutiques du quartier. Au sud, certains commerces asiatiques ouverts dans les années 1970 n'ont presque pas bougé. D'autres, repris par les enfants des fondateurs, ont changé leur offre ou se sont tournés vers les touristes. Au nord, plus méditerranéen, deux réussites, l'une d'origine arménienne, l'autre marocaine, attirent des clients de toute l'agglomération.</p><p>Leur conclusion : pendant que les étages se transforment et que les loyers montent, les rez-de-chaussée résistent et gardent la mémoire des arrivées.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Une_%C3%A9picerie_asiatique_Cours_Lafayette%2C_Lyon.JPG?width=1600",
+       "alt": "Devanture d'une épicerie asiatique à Lyon, avec ses enseignes et ses cagettes de fruits",
+       "imagePos": "right",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 380,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Benoît Prieur, Wikimedia Commons (cours Lafayette)",
+       "srcRefs": [
+        "s19"
+       ]
+      },
+      {
+       "id": "m3l1b12",
+       "type": "reveler",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ebe8",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s16",
+        "s17",
+        "s19"
+       ],
+       "items": [
+        {
+         "id": "m3l1b12i1",
+         "avant": "« La Guillotière, c'est un quartier d'immigration récent. »",
+         "apres": "Il accueille des arrivants depuis plus de cent cinquante ans. Les premiers étaient piémontais et tessinois, au milieu du XIXe siècle."
+        },
+        {
+         "id": "m3l1b12i2",
+         "avant": "« Les commerces étrangers, c'est pour les étrangers. »",
+         "apres": "Les chercheurs observent l'inverse pour plusieurs boutiques du quartier, qui attirent une clientèle venue de toute l'agglomération."
+        },
+        {
+         "id": "m3l1b12i3",
+         "avant": "« Ce quartier a toujours fait peur. »",
+         "apres": "Il porte depuis longtemps une image de quartier rebelle, nourrie par les insurrections du XIXe siècle et les rumeurs. Une image se vérifie sur place, en marchant et en parlant aux gens."
+        }
+       ]
+      },
+      {
+       "id": "m3l1b13",
+       "type": "reflect",
+       "prompt": "Pense à un quartier d'arrivée que tu connais, ici ou ailleurs. Quelles traces des vagues successives y vois-tu encore : une enseigne, un nom de rue, une église, une odeur de boulangerie ?",
+       "placeholder": "Dans ce quartier, je remarque…"
+      }
+     ],
+     "transText": "De l'autre côté du pont, une autre Lyon.",
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-daybreak.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Grande_rue_de_la_Guilloti%C3%A8re_01.JPG?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "aeroport",
+       "title": "",
+       "text": "Arrivée : des rescapés arméniens, années 1920\nArrivée : des étudiants chinois, 1921\nArrivée : des ouvriers algériens, entre-deux-guerres\nCorrespondance : la Guillotière",
+       "speed": 1,
+       "dur": 0,
+       "sound": "",
+       "sfx": ""
+      }
+     ]
+    },
+    {
+     "id": "m3l2",
+     "title": "Arrivées du XXe siècle",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_3e_-_Place_Bahadourian_%28mars_2019%29.jpg?width=1600",
+       "alt": "La place Djebraïl-Bahadourian, ses arbres et ses immeubles clairs, dans le 3e arrondissement",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Arrivées du XXe siècle",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Sebleouf, Wikimedia Commons"
+      },
+      {
+       "id": "m3l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l2b03",
+       "type": "text",
+       "html": "<p>Le XXe siècle multiplie les arrivées. Nour a choisi d'en raconter trois à Teo, parce qu'elles ont laissé des lieux qu'on voit encore en marchant. Ouvre chaque onglet, puis suis l'histoire d'une famille d'épiciers.</p>"
+      },
+      {
+       "id": "m3l2b04",
+       "type": "tabs",
+       "frame": true,
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s20",
+        "s21",
+        "s25",
+        "s26",
+        "s1",
+        "s18"
+       ],
+       "items": [
+        {
+         "id": "m3l2b04i1",
+         "title": "Les Arméniens",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue_du_24_avril_1915_%C3%A0_D%C3%A9cines_et_centre_national_de_la_m%C3%A9moire_arm%C3%A9nienne.jpg?width=1600",
+         "alt": "La plaque de la rue du 24-Avril-1915 à Décines, devant le Centre national de la mémoire arménienne",
+         "body": "<p>Après le génocide des Arméniens de 1915 et l'exode qui suit, des rescapés arrivent dans la région lyonnaise au début des années 1920, souvent par Marseille. Beaucoup trouvent du travail dans les usines de l'est lyonnais. Décines devient une « petite Arménie », avec son foyer du peuple et un tissu associatif très dense. En 1965, une rue y prend le nom de rue du 24-Avril-1915. Depuis 2013, le Centre national de la mémoire arménienne y conserve archives et témoignages de la diaspora. On estime à environ 40 000 les habitants de la Métropole d'origine arménienne.</p>"
+        },
+        {
+         "id": "m3l2b04i2",
+         "title": "Les étudiants chinois",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_Saint-Ir%C3%A9n%C3%A9e_Lyon.JPG?width=1600",
+         "alt": "L'entrée en pierre du fort Saint-Irénée, sur la colline de Fourvière",
+         "body": "<p>En 1921 ouvre, dans le fort Saint-Irénée, l'Institut franco-chinois : la première université chinoise créée hors de Chine. Jusqu'en 1946, il accueille 473 étudiants, dont 118 soutiennent une thèse. Son ouverture commence par un conflit. En septembre 1921, des étudiants-ouvriers chinois venus de toute la France, qui espéraient y être admis, occupent le fort. Ils sont arrêtés, et 104 d'entre eux sont renvoyés de force en Chine en novembre. Le Nouvel Institut franco-chinois, en entrée libre, raconte aujourd'hui cette histoire.</p>"
+        },
+        {
+         "id": "m3l2b04i3",
+         "title": "Les Algériens",
+         "img": "",
+         "alt": "",
+         "body": "<p>Dans l'entre-deux-guerres, l'immigration algérienne commence à s'implanter à Lyon. Elle grandit après 1945 avec les besoins de l'industrie et du bâtiment, d'abord avec des hommes seuls, puis avec des familles. En 2022, l'Algérie reste le premier pays de naissance des Lyonnais nés à l'étranger : 20 300 personnes. Les enfants de ces familles, nés en France, seront au cœur d'un moment fort de l'histoire du pays en 1983. Tu le découvriras au module suivant.</p>"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b05",
+       "type": "cas",
+       "titre": "Bahadourian, une épicerie qui raconte la ville",
+       "srcRefs": [
+        "s23",
+        "s24"
+       ],
+       "intro": "1928. Un jeune Arménien d'une vingtaine d'années, Djebraïl Bahadourian, que tout le monde appellera Gabriel, arrive à Lyon. Il n'a presque rien.",
+       "paliers": [
+        {
+         "id": "m3l2b05i1",
+         "titre": "1929, une échoppe à la Guillotière",
+         "corps": "Il ouvre une petite épicerie dans le quartier où vivent de nombreux Arméniens. On y trouve ce qui manque à ceux qui ont tout quitté : épices, feuilles de vigne, pâtisseries d'Orient."
+        },
+        {
+         "id": "m3l2b05i2",
+         "titre": "Une deuxième génération",
+         "corps": "Son fils Armand développe l'affaire. L'épicerie devient une référence pour des produits venus des cinq continents. Rue Villeroy, elle a aujourd'hui la taille d'un petit supermarché, et elle tient un stand aux Halles Paul-Bocuse."
+        },
+        {
+         "id": "m3l2b05i3",
+         "titre": "Une place à son nom",
+         "corps": "La place voisine porte le nom de Djebraïl Bahadourian. Ses petits-fils ont fondé une chaîne de magasins de produits frais présente dans toute la France. Une famille arrivée sans rien a marqué le commerce de toute une région."
+        },
+        {
+         "id": "m3l2b05i4",
+         "titre": "Ce que Nour en retient",
+         "corps": "Les commerces sont souvent la première trace visible d'une communauté. Ils nourrissent d'abord les nouveaux venus, puis attirent tout le monde. Chez Bahadourian, écrivait un journaliste, toutes les communautés se croisent. Une bonne porte d'entrée pour ta balade."
+        }
+       ],
+       "labelPrev": "",
+       "labelNext": ""
+      },
+      {
+       "id": "m3l2b06",
+       "type": "cols",
+       "mode": "image-left",
+       "right": "<p>Teo pousse la porte. Il ressort vingt minutes plus tard avec du sumac, un pot de tahini et l'adresse d'un club de foot amateur où l'on parle italien le dimanche.</p><p>« Je suis venu acheter des épices, dit-il. J'ai trouvé un quartier. »</p>",
+       "left": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Bahadourian_Lyon7_fr.JPG?width=1600",
+       "alt": "La devanture du magasin Bahadourian, avec son enseigne et ses vitrines",
+       "imagePos": "left",
+       "ratio": "wide-text",
+       "imgFit": "cover",
+       "imgH": 280,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Alorange, Wikimedia Commons (2008)"
+      },
+      {
+       "id": "m3l2b07",
+       "type": "match",
+       "question": "Associe chaque lieu à l'histoire qu'il raconte.",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s17",
+        "s20",
+        "s23",
+        "s25"
+       ],
+       "pairs": [
+        {
+         "id": "m3l2b07i1",
+         "left": "Fort Saint-Irénée",
+         "right": "L'Institut franco-chinois, de 1921 à 1946"
+        },
+        {
+         "id": "m3l2b07i2",
+         "left": "Décines",
+         "right": "La « petite Arménie » des années 1920"
+        },
+        {
+         "id": "m3l2b07i3",
+         "left": "Place du Pont",
+         "right": "Les chambrées des ouvriers piémontais"
+        },
+        {
+         "id": "m3l2b07i4",
+         "left": "Rue Villeroy",
+         "right": "Une épicerie fondée en 1929"
+        }
+       ],
+       "fbOk": "Bravo, tu as remis chaque histoire à sa place.",
+       "fbNo": "Certaines paires sont à revoir. Relis les onglets et l'étude de cas.",
+       "points": 10
+      },
+      {
+       "id": "m3l2b08",
+       "type": "grille",
+       "title": "Ma propre histoire de mobilité",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "text": "Toutes les familles ont bougé un jour, d'un pays, d'une région ou d'un quartier. Remplis ces quatre étapes pour la tienne, ou pour celle d'une personne que tu connais bien. Ce que tu écris reste dans tes notes.",
+       "model": "libre",
+       "shape": "fleches",
+       "style": "jalons",
+       "cols": 2,
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "cellBg": "theme",
+       "cells": [
+        {
+         "id": "m3l2b08c1",
+         "label": "D'où vient ta famille ?",
+         "hint": "Un pays, une région, un village, un quartier",
+         "color": ""
+        },
+        {
+         "id": "m3l2b08c2",
+         "label": "Qui est parti, et pourquoi ?",
+         "hint": "Travail, études, guerre, amour, hasard",
+         "color": ""
+        },
+        {
+         "id": "m3l2b08c3",
+         "label": "Ce qui est resté",
+         "hint": "Un plat, un mot, un objet, une habitude",
+         "color": ""
+        },
+        {
+         "id": "m3l2b08c4",
+         "label": "Ce que tu transmets",
+         "hint": "Ce que tu aimerais que d'autres gardent",
+         "color": ""
+        }
+       ],
+       "minH": 110,
+       "placeholder": ""
+      },
+      {
+       "id": "m3l2b09",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "Les arrivées du XXe siècle n'ont ni les mêmes causes ni les mêmes trajectoires : exil après un génocide, études, travail. Chacune a pourtant laissé des lieux concrets, une rue, un fort, une épicerie, un centre de mémoire. Ces lieux sont autant de portes pour comprendre la ville."
+      }
+     ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-leaving-millie-live-piano.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_3e_-_Place_Bahadourian_%28mars_2019%29.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "nuit",
+       "title": "",
+       "text": "Les quartiers se remplissent.\nLes enfants grandissent ici.\nIls sont d'ici.\nOn leur demande pourtant d'où ils viennent.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "introspection",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m3l2s01",
+       "intro": "Peut-être qu'on t'a déjà demandé : « Tu viens d'où ? »\nOu c'est toi qui l'as demandé, sans y penser.",
+       "introSpeed": 1.35,
+       "kicker": "Réflexion",
+       "title": "Que se passe-t-il dans cette question ?",
+       "text": "Écris ce qu'elle réveille chez toi, quand on te la pose ou quand tu la poses.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "fade",
+       "sound": "introspection",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m3l2b90",
+        "type": "reflect",
+        "prompt": "« Tu viens d'où ? » Ce que cette question réveille chez moi :",
+        "placeholder": "Quand on me la pose… Quand je la pose…"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "Croire, se souvenir, réclamer",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Coupole_de_la_mosqu%C3%A9e_de_Lyon.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m4l1",
+     "title": "Lieux de culte, lieux de mémoire",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_T6_passe_devant_la_grande_mosqu%C3%A9e_de_Lyon.jpg?width=1600",
+       "alt": "Le tramway passe devant la Grande Mosquée de Lyon, son minaret et sa coupole",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Lieux de culte, lieux de mémoire",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+      },
+      {
+       "id": "m4l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l1b03",
+       "type": "text",
+       "html": "<p>Toutes les communautés arrivées à Lyon ont voulu, tôt ou tard, un lieu de culte pour prier ensemble et un mémorial pour se souvenir. Leur construction raconte aussi la façon dont la ville les a reçues. Certaines ont été rapides. D'autres ont demandé des années de démarches, de recours et de débats au conseil municipal.</p>",
+       "srcRefs": [
+        "s27",
+        "s28"
+       ]
+      },
+      {
+       "id": "m4l1b04",
+       "type": "timeline",
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s27",
+        "s28",
+        "s22"
+       ],
+       "items": [
+        {
+         "id": "m4l1b04i1",
+         "date": "1864",
+         "title": "La Grande Synagogue, quai Tilsitt",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Synagogue_Lyon2_fr_facade.JPG?width=800",
+         "alt": "La façade de la Grande Synagogue sur le quai Tilsitt, au bord de la Saône",
+         "body": "Construite en 1863 et 1864 par Abraham Hirsch, futur architecte en chef de la Ville, dans un style néo-byzantin. Inscrite aux monuments historiques en 1984. Pour des raisons de sécurité, elle n'ouvre qu'à l'occasion de visites organisées."
+        },
+        {
+         "id": "m4l1b04i2",
+         "date": "Jusqu'en 1939",
+         "title": "Une église prêtée aux Arméniens",
+         "img": "",
+         "alt": "",
+         "body": "L'ancienne église provisoire du Sacré-Cœur, rue Baraban, sert à la paroisse arménienne jusqu'à sa démolition en 1939. La paroisse apostolique Saint-Jacques est aujourd'hui rue d'Arménie, dans le 3e."
+        },
+        {
+         "id": "m4l1b04i3",
+         "date": "1994",
+         "title": "La Grande Mosquée, boulevard Pinel",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Coupole_de_la_mosqu%C3%A9e_de_Lyon.jpg?width=800",
+         "alt": "La coupole verte de la Grande Mosquée de Lyon contre le ciel",
+         "body": "Inaugurée le 30 septembre 1994, au terme de quatorze ans de procédure, avec un premier permis annulé et de nombreux recours. Elle abrite aussi une bibliothèque et des cours de langue arabe. Les visiteurs y sont reçus de 9 h à 12 h et de 14 h à 18 h, sauf le vendredi."
+        },
+        {
+         "id": "m4l1b04i4",
+         "date": "2006",
+         "title": "Le mémorial de la place Antonin-Poncet",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_2e_-_Place_Antonin_Poncet_-_M%C3%A9morial_lyonnais_du_g%C3%A9nocide_arm%C3%A9nien_-_Citation_de_Kostan_Zarian.jpeg?width=800",
+         "alt": "Une inscription gravée sur l'une des pierres blanches du mémorial de la place Antonin-Poncet",
+         "body": "Trente-six pierres blanches dressées en mémoire des victimes du génocide des Arméniens et de tous les crimes contre l'humanité. Chaque 24 avril, une cérémonie s'y tient. Son installation a été contestée devant la justice administrative, mais le mémorial est resté en place."
+        }
+       ]
+      },
+      {
+       "id": "m4l1b05",
+       "type": "gallery",
+       "cols": 3,
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "items": [
+        {
+         "id": "m4l1b05i1",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Syna_Lyon-Vue_generale_interieure.JPG?width=900",
+         "alt": "L'intérieur de la Grande Synagogue, ses galeries et sa coupole",
+         "caption": "Grande Synagogue, vue intérieure (FLLL)"
+        },
+        {
+         "id": "m4l1b05i2",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Syna_Lyon-Vue_du_dome.JPG?width=900",
+         "alt": "La coupole de la Grande Synagogue vue d'en dessous",
+         "caption": "La coupole néo-byzantine (FLLL)"
+        },
+        {
+         "id": "m4l1b05i3",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_8e_-_Grande_mosqu%C3%A9e_de_Lyon_-_Atrium.jpg?width=900",
+         "alt": "L'atrium de la Grande Mosquée de Lyon, avec ses colonnes",
+         "caption": "Grande Mosquée, l'atrium"
+        },
+        {
+         "id": "m4l1b05i4",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Coupole_de_la_mosqu%C3%A9e_de_Lyon.jpg?width=900",
+         "alt": "La coupole de la Grande Mosquée",
+         "caption": "Grande Mosquée, la coupole"
+        },
+        {
+         "id": "m4l1b05i5",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89glise_arm%C3%A9nienne_Saint-Jacques_de_Lyon_-_m%C3%A9morial_du_g%C3%A9nocide.jpg?width=900",
+         "alt": "Le mémorial du génocide devant l'église arménienne Saint-Jacques",
+         "caption": "Église arménienne Saint-Jacques, rue d'Arménie"
+        },
+        {
+         "id": "m4l1b05i6",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Temple_du_Change_%28Lyon%2C_2026%2C_2%29.jpg?width=900",
+         "alt": "La loge du Change, devenue temple protestant",
+         "caption": "Temple du Change, protestant depuis 1803"
+        }
+       ]
+      },
+      {
+       "id": "m4l1b06",
+       "type": "dodont",
+       "titreOui": "Pour visiter un lieu de culte",
+       "titreNon": "À éviter",
+       "oui": [
+        {
+         "id": "m4l1do1",
+         "texte": "Te renseigner sur les horaires de visite et éviter les heures de prière ou d'office."
+        },
+        {
+         "id": "m4l1do2",
+         "texte": "Prévoir une tenue sobre et suivre ce qu'on te demande à l'entrée : chaussures, tête couverte."
+        },
+        {
+         "id": "m4l1do3",
+         "texte": "Demander avant de photographier, surtout les personnes."
+        },
+        {
+         "id": "m4l1do4",
+         "texte": "Poser tes questions à la personne qui accueille : c'est souvent ce qu'elle espère."
+        }
+       ],
+       "non": [
+        {
+         "id": "m4l1dn1",
+         "texte": "Entrer pendant une cérémonie comme dans un musée."
+        },
+        {
+         "id": "m4l1dn2",
+         "texte": "Photographier les fidèles sans leur accord."
+        },
+        {
+         "id": "m4l1dn3",
+         "texte": "Comparer les religions à voix haute sur place."
+        },
+        {
+         "id": "m4l1dn4",
+         "texte": "Te présenter à la synagogue sans visite organisée : elle n'est pas ouverte au public."
+        }
+       ]
+      },
+      {
+       "id": "m4l1b07",
+       "type": "carte",
+       "titre": "Croire et se souvenir, la carte",
+       "intro": "<p>Sept lieux, de la Saône à Décines. Les quatre premiers sont des cases de ton bingo.</p>",
+       "fond": "osm",
+       "image": "",
+       "nord": "",
+       "sud": "",
+       "ouest": "",
+       "est": "",
+       "tuiles": "",
+       "attribution": "",
+       "hauteur": 440,
+       "zoom": 0,
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "lieux": [
+        {
+         "id": "m4l1b07i1",
+         "nom": "Grande Synagogue, 13 quai Tilsitt",
+         "cat": "culture",
+         "desc": "Néo-byzantine, achevée en 1864. Visites organisées seulement.",
+         "lat": "45.7571",
+         "lon": "4.8277"
+        },
+        {
+         "id": "m4l1b07i2",
+         "nom": "Mémorial de la place Antonin-Poncet",
+         "cat": "culture",
+         "desc": "Trente-six pierres blanches, inaugurées le 24 avril 2006.",
+         "lat": "45.7565",
+         "lon": "4.8338"
+        },
+        {
+         "id": "m4l1b07i3",
+         "nom": "Grande Mosquée, 146 boulevard Pinel",
+         "cat": "culture",
+         "desc": "Inaugurée en 1994. Visites hors heures de prière, sauf le vendredi.",
+         "lat": "45.7368",
+         "lon": "4.8902"
+        },
+        {
+         "id": "m4l1b07i4",
+         "nom": "Amphithéâtre des Trois Gaules",
+         "cat": "culture",
+         "desc": "Lieu de réunion des délégués gaulois et des martyrs de 177.",
+         "lat": "45.7706",
+         "lon": "4.8302"
+        },
+        {
+         "id": "m4l1b07i5",
+         "nom": "Temple du Change, place du Change",
+         "cat": "culture",
+         "desc": "L'ancienne bourse des marchands, temple protestant depuis 1803.",
+         "lat": "45.7644",
+         "lon": "4.8284"
+        },
+        {
+         "id": "m4l1b07i6",
+         "nom": "Église apostolique arménienne Saint-Jacques",
+         "cat": "culture",
+         "desc": "40 rue d'Arménie, Lyon 3e.",
+         "lat": "45.7545",
+         "lon": "4.8520"
+        },
+        {
+         "id": "m4l1b07i7",
+         "nom": "Centre national de la mémoire arménienne, Décines",
+         "cat": "culture",
+         "desc": "32 rue du 24-Avril-1915. Archives, expositions, bibliothèque.",
+         "lat": "45.7690",
+         "lon": "4.9590"
+        }
+       ]
+      },
+      {
+       "id": "m4l1b08",
+       "type": "vraifaux",
+       "srcRefs": [
+        "s27",
+        "s28",
+        "s22"
+       ],
+       "affirmations": [
+        {
+         "id": "m4l1b08i1",
+         "texte": "La Grande Mosquée de Lyon a été construite en quelques mois.",
+         "vrai": false,
+         "pourquoi": "Faux. Le projet a duré quatorze ans, avec un premier permis annulé, puis de nombreux recours avant l'inauguration de 1994."
+        },
+        {
+         "id": "m4l1b08i2",
+         "texte": "La Grande Synagogue a été bâtie à la même époque que la basilique de Fourvière.",
+         "vrai": true,
+         "pourquoi": "Vrai. La synagogue est achevée en 1864, la basilique ouvre en 1870. Les deux chantiers profitent des progrès techniques de l'époque."
+        },
+        {
+         "id": "m4l1b08i3",
+         "texte": "Le mémorial de la place Antonin-Poncet ne concerne que les Arméniens.",
+         "vrai": false,
+         "pourquoi": "Faux. Il est dédié aux victimes du génocide des Arméniens et de tous les crimes contre l'humanité."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": ""
+      },
+      {
+       "id": "m4l1b09",
+       "type": "question",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "question": "Un ami te dit : « Une mosquée ou une synagogue, ça ne fait pas partie du patrimoine lyonnais. » Que lui réponds-tu, avec des faits ?",
+       "placeholder": "Ta réponse…",
+       "labelReponse": "Voir une réponse possible",
+       "minimum": 0,
+       "titreReponse": "",
+       "reponse": "La synagogue du quai Tilsitt est inscrite aux monuments historiques depuis 1984. La Grande Mosquée participe aux Journées du patrimoine depuis 2002. La loi de 1905 garantit à chacun le libre exercice de son culte, et le patrimoine d'une ville comprend ce que ses habitants y ont bâti au fil des arrivées, des colonnes de Fourvière aux coupoles du boulevard Pinel.",
+       "srcRefs": [
+        "s27",
+        "s28"
+       ]
+      }
+     ],
+     "transText": "Prier, se souvenir, réclamer, danser.",
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-destiny.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_T6_passe_devant_la_grande_mosqu%C3%A9e_de_Lyon.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "block",
+       "id": "m4l1s01",
+       "intro": "Vénissieux, quartier des Minguettes, été 1983.\nDes tours et des barres sur un plateau, au sud de Lyon.\nUn jeune homme préside une association de quartier.",
+       "introSpeed": 1.35,
+       "kicker": "1983",
+       "title": "Ce qui va naître ici",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "none",
+       "layout": "wide",
+       "card": false,
+       "anim": "fade",
+       "sound": "courage",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m4l1b90",
+        "type": "image",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Barre_quartier_minguettes.jpg?width=1600",
+        "caption": "Une barre du quartier des Minguettes, à Vénissieux (photo Nirckly, 2007)",
+        "alt": "Une longue barre d'immeubles du quartier des Minguettes sous un ciel clair",
+        "size": "full"
+       }
+      }
+     ]
+    },
+    {
+     "id": "m4l2",
+     "title": "Réclamer l'égalité, danser ensemble",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Minguettes_ensemble.jpg?width=1600",
+       "alt": "Vue d'ensemble des immeubles du quartier des Minguettes à Vénissieux",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Réclamer l'égalité, danser ensemble",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+      },
+      {
+       "id": "m4l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l2b03",
+       "type": "text",
+       "html": "<p>Au début des années 1980, les enfants des immigrés maghrébins ont grandi. Ils sont nés en France, y vont à l'école, et se heurtent au racisme et aux contrôles répétés. En 1983, la ZUP des Minguettes, à Vénissieux, connaît des affrontements avec la police. Des jeunes font une grève de la faim et créent l'association SOS Avenir Minguettes, présidée par Toumi Djaïdja.</p><p>En juin, un policier le blesse grièvement par balle. Il ne répond pas par la colère. Avec le prêtre Christian Delorme et le pasteur Jean Costil, il imagine une marche pacifique, inspirée de Martin Luther King et de Gandhi. Elle s'appellera la Marche pour l'égalité et contre le racisme.</p>",
+       "srcRefs": [
+        "s29",
+        "s31",
+        "s32"
+       ]
+      },
+      {
+       "id": "m4l2b04",
+       "type": "timeline",
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ebe8",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s29",
+        "s30",
+        "s38"
+       ],
+       "items": [
+        {
+         "id": "m4l2b04i1",
+         "date": "Été 1983",
+         "title": "Les Minguettes",
+         "body": "Affrontements, grève de la faim, naissance de SOS Avenir Minguettes.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m4l2b04i2",
+         "date": "15 octobre 1983",
+         "title": "Départ de Marseille",
+         "body": "Les marcheurs partent dans l'indifférence. Ils sont dix-sept ou trente-deux selon les sources, dont plusieurs jeunes des Minguettes.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m4l2b04i3",
+         "date": "29 octobre 1983",
+         "title": "Étape à Lyon",
+         "body": "La marche arrive à Lyon, puis passe par les Minguettes.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m4l2b04i4",
+         "date": "3 décembre 1983",
+         "title": "Arrivée à Paris",
+         "body": "Près de 100 000 personnes les accueillent. La presse surnomme l'événement « Marche des beurs ».",
+         "img": "",
+         "alt": ""
+        }
+       ]
+      },
+      {
+       "id": "m4l2b05",
+       "type": "quote",
+       "text": "« La Marche pour l'égalité est l'expression d'une soif de justice. »",
+       "author": "Toumi Djaïdja, cité par La Libre Belgique",
+       "srcRefs": [
+        "s32"
+       ]
+      },
+      {
+       "id": "m4l2b06",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "1996, la ville défile",
+       "body": "<p>Treize ans plus tard naît à Lyon une tout autre idée. Guy Darmet, directeur de la Biennale de la danse, s'inspire des écoles de samba du carnaval de Rio. Il propose aux habitants des quartiers et des communes de l'agglomération de préparer, pendant des mois, une parade dansée avec des chorégraphes. Le premier Défilé de la Biennale traverse la Presqu'île, des Terreaux à Bellecour, devant plus de 200 000 spectateurs.</p><p>Le Défilé revient depuis à chaque Biennale. En 2014, il réunit 5 872 participants. Entre 2014 et 2018, environ un participant de la Métropole sur cinq habite un quartier prioritaire de la politique de la ville.</p>",
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "srcRefs": [
+        "s33",
+        "s34"
+       ]
+      },
+      {
+       "id": "m4l2b07",
+       "type": "image",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Biennale_de_la_danse_%28Lyon%2C_2025%29.jpg?width=1600",
+       "caption": "Biennale de la danse, Lyon, 2025",
+       "alt": "Une scène de la Biennale de la danse à Lyon en 2025, des danseurs costumés dans la rue",
+       "size": "full",
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+      },
+      {
+       "id": "m4l2b08",
+       "type": "matrice",
+       "consigne": "Place chaque événement ou lieu selon ce qu'il cherche à faire, et pour qui. Il n'y a pas de bonne réponse unique, ton classement rejoint tes notes.",
+       "axeX": "Pour une communauté ou pour toute la ville",
+       "axeY": "Se souvenir ou agir aujourd'hui",
+       "quadrants": [
+        {
+         "id": "m4l2b08q1",
+         "nom": "Agir, pour une communauté"
+        },
+        {
+         "id": "m4l2b08q2",
+         "nom": "Agir, avec toute la ville"
+        },
+        {
+         "id": "m4l2b08q3",
+         "nom": "Se souvenir, pour une communauté"
+        },
+        {
+         "id": "m4l2b08q4",
+         "nom": "Se souvenir, avec toute la ville"
+        }
+       ],
+       "elements": [
+        {
+         "id": "m4l2b08e1",
+         "texte": "La Marche pour l'égalité de 1983"
+        },
+        {
+         "id": "m4l2b08e2",
+         "texte": "Le Défilé de la Biennale"
+        },
+        {
+         "id": "m4l2b08e3",
+         "texte": "La cérémonie du 24 avril"
+        },
+        {
+         "id": "m4l2b08e4",
+         "texte": "Le Centre national de la mémoire arménienne"
+        },
+        {
+         "id": "m4l2b08e5",
+         "texte": "Une épicerie de la Guillotière"
+        },
+        {
+         "id": "m4l2b08e6",
+         "texte": "Le Nouvel Institut franco-chinois"
+        }
+       ],
+       "labelNone": ""
+      },
+      {
+       "id": "m4l2b09",
+       "type": "qcm",
+       "question": "Pourquoi dit-on que la Marche de 1983 est née aux Minguettes alors qu'elle part de Marseille ?",
+       "options": [
+        {
+         "id": "m4l2b09o1",
+         "text": "Parce que l'idée et une partie des marcheurs viennent de ce quartier de Vénissieux",
+         "correct": true,
+         "fb": "Oui. Toumi Djaïdja et SOS Avenir Minguettes en sont à l'origine. Partir de Marseille permettait de traverser la France jusqu'à Paris."
+        },
+        {
+         "id": "m4l2b09o2",
+         "text": "Parce que la marche s'est terminée aux Minguettes",
+         "correct": false,
+         "fb": "Non, elle arrive à Paris le 3 décembre. Elle passe par Lyon et les Minguettes fin octobre."
+        },
+        {
+         "id": "m4l2b09o3",
+         "text": "Parce que Marseille avait refusé de l'accueillir",
+         "correct": false,
+         "fb": "Rien ne l'indique. Le départ se fait à Marseille, dans l'indifférence générale."
+        }
+       ],
+       "fbOk": "Exact, tout part des Minguettes.",
+       "fbNo": "Relis le début de la leçon.",
+       "points": 10,
+       "srcRefs": [
+        "s29",
+        "s31"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m4l2b10",
+       "type": "question",
+       "question": "Teo te demande : « Et alors, ça a changé quoi, cette marche ? » Que lui réponds-tu ?",
+       "placeholder": "Ta réponse…",
+       "labelReponse": "Voir la réponse de Nour",
+       "minimum": 0,
+       "titreReponse": "",
+       "reponse": "Elle a fait entrer sur la scène publique la deuxième génération de l'immigration maghrébine, qui réclamait l'égalité des droits et la fin des violences racistes. Son héritage reste discuté : Toumi Djaïdja estime qu'elle a été récupérée ensuite. Quarante ans plus tard, peu de manuels scolaires en parlent, et beaucoup de jeunes n'en ont jamais entendu parler. C'est aussi pour ça que Nour la raconte.",
+       "srcRefs": [
+        "s32",
+        "s38"
+       ]
+      },
+      {
+       "id": "m4l2b11",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "À Lyon, la rencontre entre cultures a pris deux visages à treize ans d'écart : une marche pour réclamer l'égalité, une parade pour danser ensemble. Les deux sont nées dans les quartiers populaires de l'agglomération, et les deux continuent de faire débat."
+      }
+     ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-hidden-tears.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Barre_quartier_minguettes.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "block",
+       "id": "m4l2s01",
+       "intro": "Assez d'histoire pour aujourd'hui.\nLa suite se passe dehors, sur les trottoirs.",
+       "introSpeed": 1.35,
+       "kicker": "Avant de sortir",
+       "title": "Prêt à pousser la porte ?",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#17323d",
+        "image": "",
+        "veil": 0,
+        "texture": "waves"
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "elan",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m4l2b90",
+        "type": "echelle",
+        "question": "À quel point te sens-tu à l'aise pour entrer dans un commerce dont tu ne lis pas l'enseigne ?",
+        "bas": "Pas du tout",
+        "haut": "Tout à fait",
+        "max": 10,
+        "depart": 5,
+        "labelPos": ""
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "À toi la ville",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_Panorama.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m5l1",
+     "title": "Préparer ta dérive",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m5l1b01",
+       "type": "spacer",
+       "height": 340,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_7e_-_Berge_Karen_Blixen_-_Depuis_le_quai_Gailleton%2C_au_niveau_de_la_place_Antonin_Poncet.jpeg?width=1600",
+       "alt": "Les berges du Rhône côté Guillotière, vues depuis le quai Gailleton",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Préparer ta dérive",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+      },
+      {
+       "id": "m5l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l1b03",
+       "type": "text",
+       "html": "<p>Une dérive, c'est marcher sans itinéraire figé, en laissant la ville décider un peu pour toi. Tu vas en faire une version guidée : des lieux précis à atteindre, et entre eux, des rues à regarder autrement.</p><p>Garde une idée en tête. Tu pars lire les couches d'histoire que tu viens de découvrir, et rencontrer ceux qui les font vivre aujourd'hui. Les habitants d'un quartier n'y sont pas un décor.</p>"
+      },
+      {
+       "id": "m5l1b04",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Regarder sans réduire",
+       "body": "<p>Teo l'a vécu à l'envers. À Turin, des touristes photographiaient la boutique de son grand-père « parce que c'était typique ». Personne ne lui a jamais demandé depuis quand elle existait.</p><p>Un stéréotype tient dans une image figée. L'expérience interculturelle commence quand tu acceptes que ton regard, lui aussi, vient de quelque part. Les spécialistes parlent de décentrement : repérer ce qui te semble normal, pour mieux voir ce qui ne l'est que pour toi.</p>",
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m5l1b05",
+       "type": "dodont",
+       "titreOui": "En balade, à faire",
+       "titreNon": "À éviter",
+       "oui": [
+        {
+         "id": "m5l1do1",
+         "texte": "Entrer, saluer, acheter quelque chose, même petit."
+        },
+        {
+         "id": "m5l1do2",
+         "texte": "Demander l'histoire de la boutique quand le moment s'y prête."
+        },
+        {
+         "id": "m5l1do3",
+         "texte": "Demander avant de photographier une personne ou l'intérieur d'un commerce."
+        },
+        {
+         "id": "m5l1do4",
+         "texte": "Goûter ce que tu ne connais pas, et demander comment ça se mange."
+        }
+       ],
+       "non": [
+        {
+         "id": "m5l1dn1",
+         "texte": "Photographier les gens comme un paysage exotique."
+        },
+        {
+         "id": "m5l1dn2",
+         "texte": "Commenter à voix haute les prix, les odeurs ou les tenues."
+        },
+        {
+         "id": "m5l1dn3",
+         "texte": "Deviner la nationalité ou la religion de quelqu'un à son allure."
+        },
+        {
+         "id": "m5l1dn4",
+         "texte": "Traiter le quartier comme une attraction : des gens y vivent et y travaillent."
+        }
+       ]
+      },
+      {
+       "id": "m5l1b06",
+       "type": "heading",
+       "text": "Entraîne ton œil",
+       "level": 2,
+       "align": "left",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m5l1b07",
+       "type": "html",
+       "code": "<div id=\"lyxe-app\" class=\"lyxe\" lang=\"fr\">\n<style>\n.lyxe{--lyxe-p:#8a1c2b;--lyxe-pd:#6b1421;--lyxe-a:#c8892a;--lyxe-ad:#7a5210;--lyxe-bg:#faf6f0;--lyxe-card:#ffffff;--lyxe-t:#1d1a19;--lyxe-m:#5b5551;--lyxe-ok:#1f6b45;--lyxe-no:#9b2335;font-family:\"Hanken Grotesk\",system-ui,-apple-system,\"Segoe UI\",sans-serif;color:var(--lyxe-t);background:var(--lyxe-bg);border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.lyxe *{box-sizing:border-box}\n.lyxe-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}\n.lyxe-title{font-family:\"DM Serif Display\",Georgia,serif;font-size:1.45rem;margin:0;color:var(--lyxe-p);line-height:1.2}\n.lyxe-lang{display:flex;gap:6px}\n.lyxe-lang button{min-width:44px;min-height:44px;border:2px solid var(--lyxe-p);background:#fff;color:var(--lyxe-p);border-radius:999px;font-weight:700;cursor:pointer;font-size:.9rem}\n.lyxe-lang button[aria-pressed=\"true\"]{background:var(--lyxe-p);color:#fff}\n.lyxe-instr{margin:6px 0 14px;color:var(--lyxe-m);font-size:.98rem;line-height:1.5}\n.lyxe-prog{display:flex;justify-content:space-between;font-size:.9rem;color:var(--lyxe-m);margin-bottom:8px}\n.lyxe-bar{height:8px;background:#ead9c4;border-radius:99px;overflow:hidden;margin-bottom:14px}\n.lyxe-bar span{display:block;height:100%;background:var(--lyxe-a);width:0;transition:width .4s}\n.lyxe-sign{position:relative;background:linear-gradient(135deg,#2b1a1d,#4a1f28);color:#fff7e8;border-radius:14px;padding:26px 16px 30px;text-align:center;box-shadow:0 8px 24px rgba(60,20,25,.25);border:3px solid var(--lyxe-a)}\n.lyxe-sign:before{content:\"\";position:absolute;left:50%;top:-14px;width:46%;height:10px;transform:translateX(-50%);border-left:2px solid #8b7b6b;border-right:2px solid #8b7b6b;border-top:2px solid #8b7b6b;border-radius:6px 6px 0 0}\n.lyxe-word{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.25;letter-spacing:.02em;word-break:break-word;font-family:\"Noto Sans\",\"Noto Sans Armenian\",\"Noto Sans Arabic\",\"Noto Sans Hebrew\",\"Noto Sans Tifinagh\",\"Ebrima\",\"Sylfaen\",\"Segoe UI\",system-ui,sans-serif}\n.lyxe-cap{margin-top:8px;font-size:.85rem;opacity:.85}\n.lyxe-q{font-weight:700;margin:16px 0 10px;font-size:1.02rem}\n.lyxe-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}\n@media (max-width:420px){.lyxe-opts{grid-template-columns:1fr}}\n.lyxe-opt{min-height:48px;padding:10px 12px;border:2px solid #d9c7b2;background:var(--lyxe-card);border-radius:12px;font-size:1rem;color:var(--lyxe-t);cursor:pointer;text-align:left;font-family:inherit}\n.lyxe-opt:hover{border-color:var(--lyxe-p)}\n.lyxe-opt[aria-disabled=\"true\"]{cursor:default}\n.lyxe-opt.lyxe-is-ok{border-color:var(--lyxe-ok);background:#e6f3ec}\n.lyxe-opt.lyxe-is-no{border-color:var(--lyxe-no);background:#f8e6e9}\n.lyxe button:focus-visible{outline:3px solid #1f5f74;outline-offset:3px}\n.lyxe-fb{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--lyxe-a);line-height:1.5;display:none}\n.lyxe-fb.lyxe-show{display:block}\n.lyxe-fb strong{display:block;margin-bottom:4px}\n.lyxe-fb .lyxe-v-ok{color:var(--lyxe-ok)}\n.lyxe-fb .lyxe-v-no{color:var(--lyxe-no)}\n.lyxe-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}\n.lyxe-btn{min-height:46px;padding:10px 18px;border-radius:999px;border:none;background:var(--lyxe-p);color:#fff;font-weight:700;font-size:1rem;cursor:pointer;font-family:inherit}\n.lyxe-btn.lyxe-ghost{background:#fff;color:var(--lyxe-p);border:2px solid var(--lyxe-p)}\n.lyxe-end{text-align:center;padding:10px 4px}\n.lyxe-score{font-family:\"DM Serif Display\",Georgia,serif;font-size:2.6rem;color:var(--lyxe-p);margin:6px 0}\n.lyxe-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}\n</style>\n<div class=\"lyxe-top\">\n  <h3 class=\"lyxe-title\" id=\"lyxe-title\">Déchiffre les enseignes</h3>\n  <div class=\"lyxe-lang\" role=\"group\" aria-label=\"Langue / Language\">\n    <button type=\"button\" id=\"lyxe-fr\" aria-pressed=\"true\" lang=\"fr\">FR</button>\n    <button type=\"button\" id=\"lyxe-en\" aria-pressed=\"false\" lang=\"en\">EN</button>\n  </div>\n</div>\n<p class=\"lyxe-instr\" id=\"lyxe-instr\"></p>\n<div id=\"lyxe-play\">\n  <div class=\"lyxe-prog\"><span id=\"lyxe-count\"></span><span id=\"lyxe-pts\"></span></div>\n  <div class=\"lyxe-bar\" aria-hidden=\"true\"><span id=\"lyxe-barfill\"></span></div>\n  <div class=\"lyxe-sign\" role=\"img\" id=\"lyxe-sign\">\n    <div class=\"lyxe-word\" id=\"lyxe-word\" aria-hidden=\"true\"></div>\n    <div class=\"lyxe-cap\" id=\"lyxe-cap\"></div>\n  </div>\n  <p class=\"lyxe-q\" id=\"lyxe-q\"></p>\n  <div class=\"lyxe-opts\" id=\"lyxe-opts\" role=\"group\" aria-labelledby=\"lyxe-q\"></div>\n  <div class=\"lyxe-fb\" id=\"lyxe-fb\" role=\"status\" aria-live=\"polite\"></div>\n  <div class=\"lyxe-actions\">\n    <button type=\"button\" class=\"lyxe-btn\" id=\"lyxe-next\" hidden></button>\n  </div>\n</div>\n<div id=\"lyxe-endbox\" class=\"lyxe-end\" hidden>\n  <p class=\"lyxe-q\" id=\"lyxe-endtitle\"></p>\n  <p class=\"lyxe-score\" id=\"lyxe-endscore\"></p>\n  <p id=\"lyxe-endmsg\" style=\"line-height:1.5\"></p>\n  <div class=\"lyxe-actions\" style=\"justify-content:center\"><button type=\"button\" class=\"lyxe-btn lyxe-ghost\" id=\"lyxe-again\"></button></div>\n</div>\n<script>\n(function(){\n  var root=document.getElementById('lyxe-app');\n  if(!root||root.getAttribute('data-lyxe-ready'))return;\n  root.setAttribute('data-lyxe-ready','1');\n  var L=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';\n  var UI={\n    fr:{title:'Déchiffre les enseignes',instr:'Une enseigne apparaît. Trouve dans quelle écriture elle est rédigée, puis lis l\\'indice pour savoir la reconnaître dans la rue. Au clavier : Tab pour passer d\\'un bouton à l\\'autre, Entrée pour choisir.',count:'Enseigne {n} sur {t}',pts:'{s} bonne(s) réponse(s)',q:'Dans quelle écriture cette enseigne est-elle rédigée ?',signLabel:'Enseigne à identifier. Description pour lecteur d\\'écran : {d}',cap:'Sur la devanture',next:'Enseigne suivante',finish:'Voir mon résultat',ok:'Bien vu !',no:'Pas tout à fait.',ans:'Réponse : {r}. Le mot veut dire « {m} ».',endT:'Ta tournée des enseignes est terminée',endM:{hi:'Tu as l\\'œil. Dans la rue, ces indices te permettront de deviner l\\'histoire d\\'une boutique avant même d\\'en pousser la porte.',mid:'Un bon début. Relis les indices des écritures qui t\\'ont piégé, puis va les chercher pour de vrai sur les devantures.',lo:'Ces écritures sont nouvelles pour toi, c\\'est normal. Rejoue une fois, puis garde ces indices en tête pendant ta balade.'},again:'Rejouer'},\n    en:{title:'Read the shop signs',instr:'A shop sign appears. Find which writing system it uses, then read the clue so you can recognise it in the street. Keyboard: Tab to move between buttons, Enter to choose.',count:'Sign {n} of {t}',pts:'{s} correct',q:'Which writing system is this sign written in?',signLabel:'Sign to identify. Screen reader description: {d}',cap:'On the shopfront',next:'Next sign',finish:'See my result',ok:'Well spotted!',no:'Not quite.',ans:'Answer: {r}. The word means \"{m}\".',endT:'Your tour of the signs is over',endM:{hi:'You have a good eye. In the street, these clues will help you guess a shop\\'s story before you even open the door.',mid:'A good start. Read again the clues for the scripts that tricked you, then look for them on real shopfronts.',lo:'These scripts are new to you, and that is fine. Play once more, then keep these clues in mind during your walk.'},again:'Play again'}\n  };\n  var S={\n    hy:{fr:'Arménien',en:'Armenian'},ar:{fr:'Arabe',en:'Arabic'},zh:{fr:'Chinois',en:'Chinese'},vi:{fr:'Latin, vietnamien',en:'Latin, Vietnamese'},\n    he:{fr:'Hébreu',en:'Hebrew'},cy:{fr:'Cyrillique',en:'Cyrillic'},tr:{fr:'Latin, turc',en:'Latin, Turkish'},tf:{fr:'Tifinagh (amazigh)',en:'Tifinagh (Amazigh)'}\n  };\n  var R=[\n    {k:'hy',w:'Հաց',lang:'hy',m:{fr:'pain',en:'bread'},d:{fr:'trois lettres arrondies, comme des crochets ouverts vers le bas, lues de gauche à droite',en:'three rounded letters, like hooks opening downwards, read left to right'},c:{fr:'L\\'arménien a son propre alphabet. Ses lettres sont rondes, souvent en forme de crochets ou d\\'arches ouvertes vers le bas, et se lisent de gauche à droite. Tu le croiseras sur une église, une école ou une épicerie de la rive gauche.',en:'Armenian has its own alphabet. Its letters are round, often shaped like hooks or arches opening downwards, and read left to right. You will see it on a church, a school or a grocery on the left bank.'}},\n    {k:'ar',w:'مخبزة',lang:'ar',m:{fr:'boulangerie',en:'bakery'},d:{fr:'des lettres liées entre elles sur une même ligne, avec des points au-dessus et au-dessous, lues de droite à gauche',en:'letters joined together on one baseline, with dots above and below, read right to left'},c:{fr:'L\\'arabe se lit de droite à gauche. Les lettres s\\'attachent les unes aux autres comme dans une écriture à la main, et beaucoup portent un, deux ou trois points. Boucheries, pâtisseries et librairies l\\'affichent souvent à côté du français.',en:'Arabic reads right to left. Letters join each other like handwriting, and many carry one, two or three dots. Butchers, pastry shops and bookshops often show it next to French.'}},\n    {k:'zh',w:'超市',lang:'zh',m:{fr:'supermarché',en:'supermarket'},d:{fr:'deux signes carrés et détachés, faits de nombreux traits',en:'two separate square signs made of many strokes'},c:{fr:'Pas d\\'alphabet ici : chaque caractère, posé dans un carré invisible, porte une syllabe et un sens. Deux caractères suffisent pour dire « supermarché ».',en:'No alphabet here: each character sits in an invisible square and carries a syllable and a meaning. Two characters are enough to say \"supermarket\".'}},\n    {k:'vi',w:'Tạp hóa',lang:'vi',m:{fr:'épicerie',en:'grocery'},d:{fr:'deux mots en lettres latines, avec un point sous le a et un accent sur le o',en:'two words in Latin letters, with a dot under the a and an accent on the o'},c:{fr:'Ce sont nos lettres, mais chargées de signes : points dessous, accents, crochets, parfois deux signes empilés. Ils notent les tons du vietnamien. Un indice précieux pour les épiceries et restaurants de la Guillotière.',en:'These are our letters, loaded with marks: dots underneath, accents, hooks, sometimes two marks stacked. They write the tones of Vietnamese. A useful clue around the Guillotière groceries and restaurants.'}},\n    {k:'he',w:'מאפייה',lang:'he',m:{fr:'boulangerie',en:'bakery'},d:{fr:'des lettres carrées, séparées les unes des autres, accrochées à une ligne du haut, lues de droite à gauche',en:'square letters, separate from each other, hanging from a top line, read right to left'},c:{fr:'Comme l\\'arabe, l\\'hébreu se lit de droite à gauche. Mais ses lettres restent séparées, presque carrées, et semblent suspendues à une ligne supérieure.',en:'Like Arabic, Hebrew reads right to left. But its letters stay apart, almost square, and seem to hang from a top line.'}},\n    {k:'cy',w:'Магазин',lang:'ru',m:{fr:'magasin',en:'shop'},d:{fr:'un mot en lettres qui ressemblent en partie aux nôtres, dont un M, un a et un 3 penché',en:'a word in letters that partly look like ours, including an M, an a and a slanted 3'},c:{fr:'Certaines lettres ressemblent aux nôtres, d\\'autres pas du tout : Д, Ж, Я, П. C\\'est le cyrillique, utilisé pour le russe, l\\'ukrainien, le bulgare ou le serbe.',en:'Some letters look like ours, others do not at all: Д, Ж, Я, П. This is Cyrillic, used for Russian, Ukrainian, Bulgarian or Serbian.'}},\n    {k:'tr',w:'Fırın',lang:'tr',m:{fr:'four, boulangerie',en:'oven, bakery'},d:{fr:'un mot en lettres latines avec deux i sans point',en:'a word in Latin letters with two dotless i'},c:{fr:'Alphabet latin, avec un détail qui trahit le turc : le i sans point (ı), et des lettres comme ş, ğ ou ç. Repère-le sur les vitrines de boulangeries et de snacks.',en:'Latin alphabet, with a detail that gives Turkish away: the dotless i (ı), and letters like ş, ğ or ç. Look for it on bakery and snack bar windows.'}},\n    {k:'tf',w:'ⵜⴰⵎⴰⵣⵉⵖⵜ',lang:'zgh',m:{fr:'tamazight, la langue amazighe',en:'Tamazight, the Amazigh language'},d:{fr:'des formes géométriques simples, croix, ronds et traits',en:'simple geometric shapes, crosses, circles and strokes'},c:{fr:'Des croix, des ronds, des traits : c\\'est le tifinagh, l\\'écriture des langues amazighes (berbères) d\\'Afrique du Nord. On le voit sur des drapeaux, des bijoux, des enseignes d\\'associations.',en:'Crosses, circles, strokes: this is Tifinagh, the script of the Amazigh (Berber) languages of North Africa. You will see it on flags, jewellery, association signs.'}}\n  ];\n  var $=function(id){return document.getElementById(id)};\n  var order=[],i=0,score=0,answered=false,opts=[],picked=null;\n  function shuffle(a){for(var j=a.length-1;j>0;j--){var r=Math.floor(Math.random()*(j+1)),t=a[j];a[j]=a[r];a[r]=t}return a}\n  function t(s,o){return s.replace(/\\{(\\w+)\\}/g,function(_,k){return o[k]})}\n  function start(){order=shuffle(R.slice());i=0;score=0;$('lyxe-play').hidden=false;$('lyxe-endbox').hidden=true;show()}\n  function show(){\n    answered=false;picked=null;var it=order[i],u=UI[L];\n    var others=shuffle(Object.keys(S).filter(function(k){return k!==it.k})).slice(0,3);\n    opts=shuffle(others.concat([it.k]));\n    $('lyxe-word').textContent=it.w;$('lyxe-word').setAttribute('lang',it.lang);\n    $('lyxe-sign').setAttribute('aria-label',t(u.signLabel,{d:it.d[L]}));\n    $('lyxe-fb').className='lyxe-fb';$('lyxe-fb').innerHTML='';$('lyxe-next').hidden=true;\n    paint();\n    var box=$('lyxe-opts');box.innerHTML='';\n    opts.forEach(function(k){var b=document.createElement('button');b.type='button';b.className='lyxe-opt';b.setAttribute('data-k',k);b.textContent=S[k][L];b.addEventListener('click',function(){choose(k,b)});box.appendChild(b)});\n  }\n  function paint(){\n    var u=UI[L];$('lyxe-title').textContent=u.title;$('lyxe-instr').textContent=u.instr;$('lyxe-q').textContent=u.q;$('lyxe-cap').textContent=u.cap;\n    $('lyxe-count').textContent=t(u.count,{n:i+1,t:order.length});$('lyxe-pts').textContent=t(u.pts,{s:score});\n    $('lyxe-barfill').style.width=(100*i/order.length)+'%';\n    $('lyxe-next').textContent=i===order.length-1?u.finish:u.next;$('lyxe-again').textContent=u.again;\n    var it=order[i];if(it){$('lyxe-sign').setAttribute('aria-label',t(u.signLabel,{d:it.d[L]}))}\n    Array.prototype.forEach.call(document.querySelectorAll('#lyxe-opts .lyxe-opt'),function(b){var k=b.getAttribute('data-k');b.textContent=(b.classList.contains('lyxe-is-ok')?'✓ ':b.classList.contains('lyxe-is-no')?'✗ ':'')+S[k][L]});\n    if(answered)feedback();\n    if(!$('lyxe-endbox').hidden)end();\n  }\n  function choose(k,b){\n    if(answered)return;answered=true;picked=k;var it=order[i];\n    if(k===it.k)score++;\n    Array.prototype.forEach.call(document.querySelectorAll('#lyxe-opts .lyxe-opt'),function(x){x.setAttribute('aria-disabled','true');var kk=x.getAttribute('data-k');if(kk===it.k)x.classList.add('lyxe-is-ok');else if(kk===k)x.classList.add('lyxe-is-no')});\n    paint();$('lyxe-next').hidden=false;$('lyxe-next').focus();\n  }\n  function feedback(){\n    var it=order[i],u=UI[L],good=picked===it.k;\n    $('lyxe-fb').className='lyxe-fb lyxe-show';\n    $('lyxe-fb').innerHTML='<strong class=\"'+(good?'lyxe-v-ok':'lyxe-v-no')+'\">'+(good?'✓ '+u.ok:'✗ '+u.no)+'</strong>'+t(u.ans,{r:S[it.k][L],m:it.m[L]})+'<br>'+it.c[L];\n  }\n  function end(){\n    var u=UI[L],n=order.length;$('lyxe-endtitle').textContent=u.endT;$('lyxe-endscore').textContent=score+' / '+n;\n    $('lyxe-endmsg').textContent=score>=6?u.endM.hi:score>=4?u.endM.mid:u.endM.lo;$('lyxe-again').textContent=u.again;\n  }\n  $('lyxe-next').addEventListener('click',function(){\n    if(i<order.length-1){i++;show();var f=document.querySelector('#lyxe-opts .lyxe-opt');if(f)f.focus()}\n    else{$('lyxe-play').hidden=true;$('lyxe-endbox').hidden=false;end();$('lyxe-again').focus()}\n  });\n  $('lyxe-again').addEventListener('click',function(){start();var f=document.querySelector('#lyxe-opts .lyxe-opt');if(f)f.focus()});\n  function setLang(l){L=l;root.setAttribute('lang',l);$('lyxe-fr').setAttribute('aria-pressed',l==='fr');$('lyxe-en').setAttribute('aria-pressed',l==='en');paint()}\n  $('lyxe-fr').addEventListener('click',function(){setLang('fr')});\n  $('lyxe-en').addEventListener('click',function(){setLang('en')});\n  root.setAttribute('lang',L);$('lyxe-fr').setAttribute('aria-pressed',L==='fr');$('lyxe-en').setAttribute('aria-pressed',L==='en');\n  start();\n})();\n</script>\n</div>\n"
+      },
+      {
+       "id": "m5l1b08",
+       "type": "text",
+       "html": "<p>Version texte de l'application. Huit écritures à reconnaître sur les devantures. Arménien : lettres rondes en forme de crochets ouverts vers le bas, de gauche à droite (Հաց, pain). Arabe : de droite à gauche, lettres liées, points au-dessus et au-dessous (مخبزة, boulangerie). Chinois : caractères carrés, un signe par syllabe (超市, supermarché). Vietnamien : lettres latines chargées d'accents et de points (Tạp hóa, épicerie). Hébreu : de droite à gauche, lettres carrées séparées (מאפייה, boulangerie). Cyrillique : lettres comme Д, Ж, Я (Магазин, magasin). Turc : alphabet latin avec un i sans point (Fırın, four). Tifinagh : croix, ronds et traits, l'écriture des langues amazighes (ⵜⴰⵎⴰⵣⵉⵖⵜ, tamazight).</p>",
+       "altFor": "m5l1b07"
+      },
+      {
+       "id": "m5l1b09",
+       "type": "etapes",
+       "titre": "Ta check-list avant de partir",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "etapes": [
+        {
+         "id": "m5l1e1",
+         "texte": "Choisir ton secteur",
+         "detail": "Fourvière et le Vieux Lyon pour l'Antiquité et la Renaissance, la Guillotière et le 3e pour le XXe siècle, le 8e pour la Grande Mosquée."
+        },
+        {
+         "id": "m5l1e2",
+         "texte": "Charger ton téléphone et autoriser la localisation",
+         "detail": "Les cases GPS du bingo vérifient ta position. Elle n'est ni gardée ni envoyée."
+        },
+        {
+         "id": "m5l1e3",
+         "texte": "Prévoir un peu de monnaie",
+         "detail": "Acheter quelque chose reste la meilleure façon d'engager la conversation."
+        },
+        {
+         "id": "m5l1e4",
+         "texte": "Vérifier les horaires",
+         "detail": "Lieux de culte, Nouvel Institut franco-chinois (en semaine, l'après-midi), musées. La synagogue ne se visite qu'en visite organisée."
+        },
+        {
+         "id": "m5l1e5",
+         "texte": "Partir avec une question",
+         "detail": "Tire-la au sort juste en dessous. Elle t'aidera à franchir la porte."
+        }
+       ]
+      },
+      {
+       "id": "m5l1b10",
+       "type": "wheel",
+       "prompt": "Tourne la roue : voici la question que tu poseras à un commerçant pendant ta balade.",
+       "spinLabel": "Tourner",
+       "size": 320,
+       "once": false,
+       "items": [
+        {
+         "id": "m5l1b10i1",
+         "label": "Depuis quand",
+         "text": "« Depuis quand êtes-vous installé ici ? » Une question simple qui ouvre souvent une histoire de famille.",
+         "color": "#c8892a"
+        },
+        {
+         "id": "m5l1b10i2",
+         "label": "Le plus vendu",
+         "text": "« Qu'est-ce qui se vend le mieux chez vous ? » Tu apprendras ce que cuisinent les gens du quartier.",
+         "color": "#8a1c2b"
+        },
+        {
+         "id": "m5l1b10i3",
+         "label": "La recette",
+         "text": "Montre un produit inconnu et demande comment on le prépare. Tu repartiras avec une recette.",
+         "color": "#1f5f74"
+        },
+        {
+         "id": "m5l1b10i4",
+         "label": "La rue",
+         "text": "« Qu'est-ce qui a changé dans la rue depuis que vous êtes là ? » Le commerçant est la mémoire du trottoir.",
+         "color": "#3d6b4f"
+        },
+        {
+         "id": "m5l1b10i5",
+         "label": "Dire merci",
+         "text": "« Comment on dit merci dans votre langue ? » Puis dis-le en partant.",
+         "color": "#4a2d5e"
+        },
+        {
+         "id": "m5l1b10i6",
+         "label": "L'enfance",
+         "text": "« Quel produit vous rappelle votre enfance ? » Écoute la réponse jusqu'au bout.",
+         "color": "#8a1c2b"
+        }
+       ]
+      },
+      {
+       "id": "m5l1b11",
+       "type": "grille",
+       "title": "Avant, pendant, après ta balade",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "text": "Remplis la première colonne maintenant. Reviens écrire dans les deux autres pendant et après ta balade : la grille est gardée.",
+       "model": "avantpendant",
+       "shape": "grille",
+       "style": "tableau",
+       "cols": 3,
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "cellBg": "theme",
+       "cells": [
+        {
+         "id": "m5l1g1",
+         "label": "Avant",
+         "hint": "Ce que j'imagine trouver, ce qui m'inquiète un peu",
+         "color": ""
+        },
+        {
+         "id": "m5l1g2",
+         "label": "Pendant",
+         "hint": "Ce qui me surprend, ce que j'entends, ce que je goûte",
+         "color": ""
+        },
+        {
+         "id": "m5l1g3",
+         "label": "Après",
+         "hint": "Ce que je retiens, ce que je ferais autrement",
+         "color": ""
+        }
+       ],
+       "minH": 120,
+       "placeholder": ""
+      }
+     ],
+     "transText": "À toi de jouer.",
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-find-you-march-remix.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_7e_-_Berge_Karen_Blixen_-_Depuis_le_quai_Gailleton%2C_au_niveau_de_la_place_Antonin_Poncet.jpeg?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "chemin",
+       "title": "",
+       "text": "Prends ton téléphone.\nLace tes chaussures.\nLe bingo t'attend.",
+       "speed": 1,
+       "dur": 0,
+       "sound": "",
+       "sfx": ""
+      }
+     ]
+    },
+    {
+     "id": "m5l2",
+     "title": "Le grand bingo de Lyon-monde",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m5l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_Panorama.jpg?width=1600",
+       "alt": "Panorama de Lyon vu depuis Fourvière, la Presqu'île, le Rhône et la rive gauche",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le grand bingo de Lyon-monde",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Elwood j blues, Wikimedia Commons"
+      },
+      {
+       "id": "m5l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m5l2b03",
+       "type": "text",
+       "html": "<p>Seize cases. Huit lieux à atteindre, huit défis à relever d'où tu veux. Une case GPS se valide quand ton téléphone se trouve à moins de 120 à 200 mètres du lieu, avec une flèche pour te guider. Juste à côté de chacune, une case jumelle se fait depuis chez toi.</p><p>Huit cases validées et c'est gagné. Rien ne bloque la suite du cours : tu peux étaler le jeu sur plusieurs jours, ta grille est gardée.</p>"
+      },
+      {
+       "id": "m5l2b05",
+       "type": "carte",
+       "titre": "Les huit lieux du bingo, et deux bonus",
+       "intro": "<p>Commence par le secteur le plus proche de chez toi. Les deux derniers lieux ne sont pas dans le bingo, ils valent le détour.</p>",
+       "fond": "osm",
+       "image": "",
+       "nord": "",
+       "sud": "",
+       "ouest": "",
+       "est": "",
+       "tuiles": "",
+       "attribution": "",
+       "hauteur": 460,
+       "zoom": 0,
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eaf1f3",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "lieux": [
+        {
+         "id": "m5l2b05i1",
+         "nom": "Amphithéâtre des Trois Gaules, rue Lucien-Sportisse",
+         "cat": "culture",
+         "desc": "Les vestiges se voient depuis la rue et le Jardin des Plantes. Cherche le panneau qui rappelle les soixante peuples.",
+         "lat": "45.7706",
+         "lon": "4.8302"
+        },
+        {
+         "id": "m5l2b05i2",
+         "nom": "Place du Change, Vieux Lyon",
+         "cat": "culture",
+         "desc": "Regarde la loge, puis les façades : où logeaient les marchands des foires ?",
+         "lat": "45.7644",
+         "lon": "4.8284"
+        },
+        {
+         "id": "m5l2b05i3",
+         "nom": "Place Gabriel-Péri, la Guillotière",
+         "cat": "culture",
+         "desc": "Repère l'ancienne mairie de la Guillotière et compte les langues que tu entends en cinq minutes.",
+         "lat": "45.7553",
+         "lon": "4.8429"
+        },
+        {
+         "id": "m5l2b05i4",
+         "nom": "Place Djebraïl-Bahadourian, Lyon 3e",
+         "cat": "shop",
+         "desc": "Entre dans l'épicerie, respire, achète une épice que tu ne connais pas.",
+         "lat": "45.7576",
+         "lon": "4.8458"
+        },
+        {
+         "id": "m5l2b05i5",
+         "nom": "Mémorial de la place Antonin-Poncet",
+         "cat": "culture",
+         "desc": "Lis une inscription gravée sur les pierres. Reste une minute en silence.",
+         "lat": "45.7565",
+         "lon": "4.8338"
+        },
+        {
+         "id": "m5l2b05i6",
+         "nom": "Grande Synagogue, 13 quai Tilsitt",
+         "cat": "culture",
+         "desc": "Regarde la façade depuis le quai d'en face, côté Fourvière.",
+         "lat": "45.7571",
+         "lon": "4.8277"
+        },
+        {
+         "id": "m5l2b05i7",
+         "nom": "Grande Mosquée, 146 boulevard Pinel",
+         "cat": "culture",
+         "desc": "Hors heures de prière et sauf le vendredi, demande à l'accueil si une visite est possible.",
+         "lat": "45.7368",
+         "lon": "4.8902"
+        },
+        {
+         "id": "m5l2b05i8",
+         "nom": "Fort Saint-Irénée, 2 rue Sœur-Bouvier",
+         "cat": "culture",
+         "desc": "Passe la porte du fort. Le Nouvel Institut franco-chinois ouvre en semaine, l'après-midi.",
+         "lat": "45.7537",
+         "lon": "4.8127"
+        },
+        {
+         "id": "m5l2b05i9",
+         "nom": "Le Rize, Villeurbanne",
+         "cat": "culture",
+         "desc": "Centre mémoires et société : archives, médiathèque et expositions sur les habitants et leurs cultures.",
+         "lat": "45.7660",
+         "lon": "4.8870"
+        },
+        {
+         "id": "m5l2b05i10",
+         "nom": "Centre national de la mémoire arménienne, Décines",
+         "cat": "culture",
+         "desc": "Archives et témoignages de la diaspora arménienne, rue du 24-Avril-1915.",
+         "lat": "45.7690",
+         "lon": "4.9590"
+        }
+       ]
+      },
+      {
+       "id": "m5l2b04",
+       "type": "bingo",
+       "title": "Mon bingo de Lyon-monde",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f4ece1",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "text": "Valide chaque case quand c'est fait. Chaque lieu à atteindre a sa voisine faisable depuis chez toi. Huit cases et c'est bingo !",
+       "style": "carte",
+       "cols": 4,
+       "goal": "count",
+       "goalN": 8,
+       "celebrate": true,
+       "gate": false,
+       "winTitle": "Bingo, Lyonnais du monde !",
+       "winText": "Tu as lu la ville en plusieurs langues. Garde ta grille : les cases qui restent t'attendent pour une prochaine balade.",
+       "chain": false,
+       "cells": [
+        {
+         "id": "m5l2b04c01",
+         "label": "Amphithéâtre des Trois Gaules",
+         "emoji": "🏛️",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7706,
+         "lng": 4.8302,
+         "radius": 150,
+         "place": "Amphithéâtre des Trois Gaules, rue Lucien-Sportisse",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Les vestiges se voient depuis la rue et le Jardin des Plantes. Cherche le panneau qui rappelle les soixante peuples."
+        },
+        {
+         "id": "m5l2b04c02",
+         "label": "Combien de peuples ?",
+         "emoji": "🔢",
+         "color": "",
+         "check": "choice",
+         "q": "Combien de peuples gaulois se réunissaient chaque 1er août au sanctuaire fédéral ?",
+         "opts": [
+          {
+           "t": "12",
+           "ok": false
+          },
+          {
+           "t": "60",
+           "ok": true
+          },
+          {
+           "t": "300",
+           "ok": false
+          }
+         ],
+         "fbNo": "Relis la leçon sur Lugdunum : leurs noms étaient gravés sur les gradins.",
+         "desc": ""
+        },
+        {
+         "id": "m5l2b04c03",
+         "label": "Place du Change",
+         "emoji": "🏦",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7644,
+         "lng": 4.8284,
+         "radius": 120,
+         "place": "Place du Change, Vieux Lyon",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Regarde la loge, puis les façades : où logeaient les marchands des foires ?"
+        },
+        {
+         "id": "m5l2b04c04",
+         "label": "La ville des banquiers",
+         "emoji": "💰",
+         "color": "",
+         "check": "answer",
+         "q": "De quelle ville italienne venaient la plupart des banquiers de Lyon au début du XVIe siècle ?",
+         "answers": "Florence|Florentins|Florentin",
+         "hint": "Pense aux Guadagni et aux Strozzi.",
+         "fbNo": "Raté. Les Guadagni, Capponi et Strozzi sont toscans.",
+         "desc": ""
+        },
+        {
+         "id": "m5l2b04c05",
+         "label": "Une écriture inconnue",
+         "emoji": "📸",
+         "color": "",
+         "check": "photo",
+         "desc": "Photographie une enseigne ou une étiquette dans une écriture que tu ne lis pas. Demande l'accord du commerçant si l'on voit l'intérieur ou des personnes. Chez toi, une étiquette de ton placard compte aussi."
+        },
+        {
+         "id": "m5l2b04c06",
+         "label": "Place Gabriel-Péri",
+         "emoji": "🌉",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7553,
+         "lng": 4.8429,
+         "radius": 150,
+         "place": "Place Gabriel-Péri, la Guillotière",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Repère l'ancienne mairie de la Guillotière et compte les langues que tu entends en cinq minutes."
+        },
+        {
+         "id": "m5l2b04c07",
+         "label": "L'ancien nom",
+         "emoji": "🪧",
+         "color": "",
+         "check": "answer",
+         "q": "Quel était l'ancien nom de la place Gabriel-Péri ?",
+         "answers": "place du Pont|du Pont|Pont",
+         "hint": "Elle se trouve au débouché d'un ouvrage célèbre.",
+         "fbNo": "Pas tout à fait. Pense au seul passage sur le Rhône pendant des siècles.",
+         "desc": ""
+        },
+        {
+         "id": "m5l2b04c08",
+         "label": "Place Bahadourian",
+         "emoji": "🫙",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7576,
+         "lng": 4.8458,
+         "radius": 150,
+         "place": "Place Djebraïl-Bahadourian, Lyon 3e",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Entre dans l'épicerie, respire, achète une épice que tu ne connais pas."
+        },
+        {
+         "id": "m5l2b04c09",
+         "label": "Mémorial, place Antonin-Poncet",
+         "emoji": "🕯️",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7565,
+         "lng": 4.8338,
+         "radius": 120,
+         "place": "Mémorial de la place Antonin-Poncet",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Lis une inscription gravée sur les pierres. Reste une minute en silence."
+        },
+        {
+         "id": "m5l2b04c10",
+         "label": "Goûter l'ailleurs",
+         "emoji": "🍵",
+         "color": "",
+         "check": "text",
+         "q": "Goûte un produit venu d'ailleurs et décris-le en une phrase : goût, texture, souvenir.",
+         "minChars": 40,
+         "desc": "Une pâtisserie, une épice, un thé, un fruit inconnu : à toi de choisir."
+        },
+        {
+         "id": "m5l2b04c11",
+         "label": "Grande Synagogue",
+         "emoji": "🕍",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7571,
+         "lng": 4.8277,
+         "radius": 150,
+         "place": "Grande Synagogue, 13 quai Tilsitt",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Regarde la façade depuis le quai d'en face, côté Fourvière."
+        },
+        {
+         "id": "m5l2b04c12",
+         "label": "Bonjour, merci",
+         "emoji": "🗣️",
+         "color": "",
+         "check": "voice",
+         "q": "Dis bonjour et merci dans une langue que tu ne parlais pas ce matin.",
+         "maxSec": 30,
+         "minSec": 2,
+         "voiceAlt": true,
+         "desc": "Demande à un commerçant, à un voisin, à un collègue. Tu peux aussi l'écrire."
+        },
+        {
+         "id": "m5l2b04c13",
+         "label": "Grande Mosquée",
+         "emoji": "🕌",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7368,
+         "lng": 4.8902,
+         "radius": 200,
+         "place": "Grande Mosquée, 146 boulevard Pinel",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Hors heures de prière et sauf le vendredi, demande à l'accueil si une visite est possible."
+        },
+        {
+         "id": "m5l2b04c14",
+         "label": "Une date à retenir",
+         "emoji": "📅",
+         "color": "",
+         "check": "choice",
+         "q": "En quelle année la Grande Mosquée de Lyon a-t-elle été inaugurée ?",
+         "opts": [
+          {
+           "t": "1964",
+           "ok": false
+          },
+          {
+           "t": "1994",
+           "ok": true
+          },
+          {
+           "t": "2014",
+           "ok": false
+          }
+         ],
+         "fbNo": "Non. Pense aux quatorze ans de procédure qui ont précédé.",
+         "desc": ""
+        },
+        {
+         "id": "m5l2b04c15",
+         "label": "Fort Saint-Irénée",
+         "emoji": "🏯",
+         "color": "",
+         "check": "gps",
+         "lat": 45.7537,
+         "lng": 4.8127,
+         "radius": 200,
+         "place": "Fort Saint-Irénée, 2 rue Sœur-Bouvier",
+         "showMap": true,
+         "showDist": true,
+         "showDir": true,
+         "desc": "Passe la porte du fort. Le Nouvel Institut franco-chinois ouvre en semaine, l'après-midi."
+        },
+        {
+         "id": "m5l2b04c16",
+         "label": "Combien d'étudiants ?",
+         "emoji": "🎓",
+         "color": "",
+         "check": "choice",
+         "q": "Combien d'étudiants chinois l'Institut franco-chinois a-t-il accueillis entre 1921 et 1946 ?",
+         "opts": [
+          {
+           "t": "47",
+           "ok": false
+          },
+          {
+           "t": "473",
+           "ok": true
+          },
+          {
+           "t": "4 730",
+           "ok": false
+          }
+         ],
+         "fbNo": "Pas tout à fait. Le chiffre figurait au dos du plan de Nour.",
+         "desc": ""
+        }
+       ],
+       "srcRefs": [
+        "s4",
+        "s10",
+        "s16",
+        "s23",
+        "s22",
+        "s27",
+        "s28",
+        "s25"
+       ]
+      },
+      {
+       "id": "m5l2b06",
+       "type": "ardoise",
+       "title": "Ta carte sensible",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "text": "De retour chez toi, dessine ta propre carte de la balade : les lieux, et aussi ce que tu as entendu, senti, goûté. Flèches, formes et texte sont là pour t'aider.",
+       "bg": "points",
+       "img": "",
+       "imgAlt": "",
+       "ratio": "4:3",
+       "alt": true,
+       "altLabel": "Tu peux aussi raconter ta balade par écrit : par où es-tu passé, qu'est-ce qui t'a marqué ?",
+       "notes": true
+      },
+      {
+       "id": "m5l2b07",
+       "type": "ressources",
+       "titre": "Pour prolonger sur place",
+       "items": [
+        {
+         "id": "m5l2b07i1",
+         "nature": "lien",
+         "intitule": "Musée d'histoire de Lyon, Gadagne",
+         "precision": "Vieux Lyon. Les salles sur la Renaissance et les Italiens",
+         "url": "https://www.gadagne-lyon.fr"
+        },
+        {
+         "id": "m5l2b07i2",
+         "nature": "lien",
+         "intitule": "Lugdunum, musée et théâtres romains",
+         "precision": "Fourvière. La Table claudienne y est exposée",
+         "url": "https://lugdunum.grandlyon.com/fr"
+        },
+        {
+         "id": "m5l2b07i3",
+         "nature": "lien",
+         "intitule": "Nouvel Institut franco-chinois",
+         "precision": "Fort Saint-Irénée, entrée libre en semaine",
+         "url": "https://www.nifc.fr"
+        },
+        {
+         "id": "m5l2b07i4",
+         "nature": "lien",
+         "intitule": "Centre national de la mémoire arménienne",
+         "precision": "Décines-Charpieu",
+         "url": "https://www.cnma.fr"
+        },
+        {
+         "id": "m5l2b07i5",
+         "nature": "lien",
+         "intitule": "Le Rize, Centre Mémoires et Société",
+         "precision": "Villeurbanne",
+         "url": "https://lerize.villeurbanne.fr"
+        },
+        {
+         "id": "m5l2b07i6",
+         "nature": "lien",
+         "intitule": "Biennale de la danse et son Défilé",
+         "precision": "Tous les deux ans, en septembre",
+         "url": "https://www.labiennaledelyon.com"
+        }
+       ]
+      }
+     ],
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-home.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Lyon_Panorama.jpg?width=900",
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "feux",
+       "title": "",
+       "text": "Tu as traversé deux mille ans.\nEt quelques rues.\nUne dernière étape t'attend.",
+       "speed": 1,
+       "dur": 0,
+       "sound": "",
+       "sfx": "fx_sig2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "Le grand final",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Fete-lumieres-lyon.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m6l1",
+     "title": "Le quiz du Lyonnais du monde",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m6l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2a0f14",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Fete-lumieres-lyon.jpg?width=1600",
+       "alt": "Lyon illuminée pendant la Fête des Lumières, façades colorées dans la nuit",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 55,
+       "veilColor": "#2a0f14",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le quiz du Lyonnais du monde",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Dimitry Djouce, Flickr, via Wikimedia Commons"
+      },
+      {
+       "id": "m6l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m6l1b03",
+       "type": "text",
+       "html": "<p>Neuf questions pour faire le point, de Lugdunum à ta balade. Chaque réponse est commentée, les bonnes comme les mauvaises. Il te faut 70 % des points du cours pour obtenir ton certificat. Nour et Teo t'attendent à la sortie.</p>"
+      },
+      {
+       "id": "m6l1b04",
+       "type": "qcm",
+       "question": "En 48, qui défend devant le Sénat le droit des notables gaulois à devenir magistrats à Rome ?",
+       "options": [
+        {
+         "id": "m6l1b04o1",
+         "text": "L'empereur Claude, né à Lugdunum",
+         "correct": true,
+         "fb": "Exact. Son discours est connu par Tacite et par la Table claudienne, retrouvée à Lyon en 1528."
+        },
+        {
+         "id": "m6l1b04o2",
+         "text": "Jules César",
+         "correct": false,
+         "fb": "Non. César a conquis la Gaule un siècle plus tôt. Le discours de 48 est celui de Claude."
+        },
+        {
+         "id": "m6l1b04o3",
+         "text": "Drusus",
+         "correct": false,
+         "fb": "Drusus inaugure le sanctuaire fédéral en 12 avant notre ère. Le discours de 48 est prononcé par Claude."
+        }
+       ],
+       "fbOk": "Bravo !",
+       "fbNo": "Pas tout à fait.",
+       "points": 10,
+       "srcRefs": [
+        "s6",
+        "s7"
+       ]
+      },
+      {
+       "id": "m6l1b05",
+       "type": "qcm",
+       "question": "À qui doit-on la première manufacture de velours de soie à Lyon, en 1536 ?",
+       "options": [
+        {
+         "id": "m6l1b05o1",
+         "text": "À deux marchands piémontais, Turquet et Naris, soutenus par François Ier",
+         "correct": true,
+         "fb": "Oui. Ils font venir des ouvriers du pays de Gênes avec leurs familles. La soie lyonnaise a des origines italiennes."
+        },
+        {
+         "id": "m6l1b05o2",
+         "text": "Aux canuts de la Croix-Rousse",
+         "correct": false,
+         "fb": "Les canuts tissent bien plus tard, surtout au XIXe siècle, pour une industrie née au XVIe."
+        },
+        {
+         "id": "m6l1b05o3",
+         "text": "À des banquiers florentins de la place du Change",
+         "correct": false,
+         "fb": "Ils financent le commerce, mais le projet de manufacture est celui de Turquet et Naris."
+        }
+       ],
+       "fbOk": "Exact.",
+       "fbNo": "Relis l'onglet sur la soie.",
+       "points": 10,
+       "srcRefs": [
+        "s12"
+       ]
+      },
+      {
+       "id": "m6l1b06",
+       "type": "match",
+       "question": "Associe chaque adresse au lieu qu'elle abrite.",
+       "srcRefs": [
+        "s27",
+        "s28",
+        "s22",
+        "s3"
+       ],
+       "pairs": [
+        {
+         "id": "m6l1b06i1",
+         "left": "Quai Tilsitt",
+         "right": "La Grande Synagogue, achevée en 1864"
+        },
+        {
+         "id": "m6l1b06i2",
+         "left": "Boulevard Pinel",
+         "right": "La Grande Mosquée, inaugurée en 1994"
+        },
+        {
+         "id": "m6l1b06i3",
+         "left": "Place Antonin-Poncet",
+         "right": "Un mémorial de trente-six pierres blanches"
+        },
+        {
+         "id": "m6l1b06i4",
+         "left": "Rue Lucien-Sportisse",
+         "right": "Les vestiges de l'amphithéâtre des Trois Gaules"
+        }
+       ],
+       "fbOk": "Parfait, tu as la carte en tête.",
+       "fbNo": "Quelques adresses se sont mélangées. Reprends la carte de la leçon sur les lieux de culte.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b07",
+       "type": "timelineorder",
+       "question": "Remets ces moments de l'histoire lyonnaise dans l'ordre.",
+       "dates": "after",
+       "startLabel": "Plus ancien",
+       "endLabel": "Plus récent",
+       "srcRefs": [
+        "s2",
+        "s9",
+        "s12",
+        "s16",
+        "s25",
+        "s29"
+       ],
+       "items": [
+        {
+         "id": "m6l1b07i1",
+         "date": "43 av. J.-C.",
+         "title": "Fondation de Lugdunum",
+         "body": ""
+        },
+        {
+         "id": "m6l1b07i2",
+         "date": "1463",
+         "title": "Quatre foires par an",
+         "body": ""
+        },
+        {
+         "id": "m6l1b07i3",
+         "date": "1536",
+         "title": "Naissance de la soierie lyonnaise",
+         "body": ""
+        },
+        {
+         "id": "m6l1b07i4",
+         "date": "1852",
+         "title": "La Guillotière rattachée à Lyon",
+         "body": ""
+        },
+        {
+         "id": "m6l1b07i5",
+         "date": "1921",
+         "title": "Ouverture de l'Institut franco-chinois",
+         "body": ""
+        },
+        {
+         "id": "m6l1b07i6",
+         "date": "1983",
+         "title": "La Marche pour l'égalité",
+         "body": ""
+        }
+       ],
+       "fbOk": "Deux mille ans dans le bon ordre, bravo.",
+       "fbNo": "Compare avec les dates révélées : une ou deux cartes ont glissé.",
+       "points": 10
+      },
+      {
+       "id": "m6l1b08",
+       "type": "qcm",
+       "question": "Selon l'Insee, quelle part des habitants de Lyon est née à l'étranger en 2022 ?",
+       "options": [
+        {
+         "id": "m6l1b08o1",
+         "text": "Environ un sur cinq (17,8 %)",
+         "correct": true,
+         "fb": "Exact. C'est nettement plus que la moyenne de la France métropolitaine, autour de 13 %."
+        },
+        {
+         "id": "m6l1b08o2",
+         "text": "Environ un sur deux",
+         "correct": false,
+         "fb": "Non. Quatre Lyonnais sur dix sont nés à Lyon ou dans la Métropole, et trois sur dix dans une autre région française."
+        },
+        {
+         "id": "m6l1b08o3",
+         "text": "Moins d'un sur vingt",
+         "correct": false,
+         "fb": "C'est bien plus. Près de 92 500 Lyonnais sont nés à l'étranger."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Mauvais ordre de grandeur.",
+       "points": 10,
+       "srcRefs": [
+        "s1"
+       ]
+      },
+      {
+       "id": "m6l1b09",
+       "type": "blank",
+       "instruction": "Complète le texte avec les mots qui manquent.",
+       "srcRefs": [
+        "s16",
+        "s23"
+       ],
+       "text": "En 1852, la [Guillotière] est rattachée à Lyon. Sa place centrale, l'ancienne place du [Pont], s'appelle aujourd'hui place Gabriel-Péri. En 1929, Djebraïl [Bahadourian] ouvre son épicerie dans le quartier.",
+       "fbOk": "Parfait, tu connais le quartier.",
+       "fbNo": "Un ou deux mots manquent. Relis la leçon « De l'autre côté du pont ».",
+       "points": 10
+      },
+      {
+       "id": "m6l1b10",
+       "type": "multi",
+       "question": "Tu entres dans une épicerie de la Guillotière tenue par une famille d'origine vietnamienne. Quelles attitudes sont les bonnes ? Plusieurs réponses possibles.",
+       "options": [
+        {
+         "id": "m6l1b10o1",
+         "text": "Saluer et acheter quelque chose",
+         "correct": true,
+         "fb": "Oui. C'est la façon la plus simple d'être un client comme les autres, et d'ouvrir la conversation."
+        },
+        {
+         "id": "m6l1b10o2",
+         "text": "Demander avant de photographier les rayons ou les personnes",
+         "correct": true,
+         "fb": "Oui. Une boutique est un lieu de travail, et chacun décide de son image."
+        },
+        {
+         "id": "m6l1b10o3",
+         "text": "Demander comment se prépare un produit que tu ne connais pas",
+         "correct": true,
+         "fb": "Oui. Les commerçants aiment souvent partager une recette."
+        },
+        {
+         "id": "m6l1b10o4",
+         "text": "Deviner à voix haute le pays d'origine des commerçants",
+         "correct": false,
+         "fb": "Non. Ils sont peut-être nés à Lyon. Si l'échange s'y prête, laisse-les raconter leur histoire."
+        },
+        {
+         "id": "m6l1b10o5",
+         "text": "Filmer les rayons pour ta story, « parce que c'est typique »",
+         "correct": false,
+         "fb": "Non. C'est exactement ce qui gênait Teo à Turin : on transforme des gens en décor."
+        }
+       ],
+       "fbOk": "Parfait, tu es prêt pour la balade.",
+       "fbNo": "Revois la liste « En balade, à faire ».",
+       "points": 10
+      },
+      {
+       "id": "m6l1b11",
+       "type": "qcm",
+       "question": "D'où est partie la Marche pour l'égalité et contre le racisme, le 15 octobre 1983 ?",
+       "options": [
+        {
+         "id": "m6l1b11o1",
+         "text": "De Marseille",
+         "correct": true,
+         "fb": "Exact. Elle part de Marseille, passe par Lyon et les Minguettes fin octobre, et arrive à Paris le 3 décembre."
+        },
+        {
+         "id": "m6l1b11o2",
+         "text": "Des Minguettes, à Vénissieux",
+         "correct": false,
+         "fb": "L'idée y est née, avec Toumi Djaïdja et SOS Avenir Minguettes, mais le départ se fait à Marseille."
+        },
+        {
+         "id": "m6l1b11o3",
+         "text": "De Lyon",
+         "correct": false,
+         "fb": "La marche passe par Lyon le 29 octobre, deux semaines après son départ."
+        }
+       ],
+       "fbOk": "Exact.",
+       "fbNo": "Relis la chronologie de la Marche.",
+       "points": 10,
+       "srcRefs": [
+        "s29",
+        "s30"
+       ]
+      },
+      {
+       "id": "m6l1b12",
+       "type": "qcm",
+       "question": "Une amie te dit : « Le Défilé de la Biennale, c'est un spectacle de danseurs professionnels. » Que lui réponds-tu ?",
+       "options": [
+        {
+         "id": "m6l1b12o1",
+         "text": "Il est préparé pendant des mois par des groupes d'habitants amateurs, avec des chorégraphes",
+         "correct": true,
+         "fb": "Oui. C'est ce qui en fait un moment de rencontre entre quartiers, depuis 1996."
+        },
+        {
+         "id": "m6l1b12o2",
+         "text": "Elle a raison, les habitants le regardent depuis les trottoirs",
+         "correct": false,
+         "fb": "Les habitants le regardent, mais ils le dansent aussi : près de 5 900 participants en 2014."
+        },
+        {
+         "id": "m6l1b12o3",
+         "text": "Il est réservé aux habitants des quartiers prioritaires",
+         "correct": false,
+         "fb": "Non. Environ un participant sur cinq en vient. Le Défilé mélange justement les publics."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Relis la partie sur 1996.",
+       "points": 10,
+       "srcRefs": [
+        "s33",
+        "s34"
+       ]
+      },
+      {
+       "id": "m6l1b13",
+       "type": "surprise",
+       "title": "",
+       "text": "Une dernière enveloppe t'attend. Ouvre-la.",
+       "visual": "enveloppe",
+       "method": "clic",
+       "taps": 3,
+       "mode": "all",
+       "showOthers": false,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "l",
+       "gate": false,
+       "align": "center",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ebe8",
+        "pageImage": "",
+        "pageSize": "cover"
+       },
+       "items": [
+        {
+         "id": "m6l1b13i1",
+         "label": "",
+         "code": "",
+         "hint": "",
+         "rTitle": "Une lettre de Nour",
+         "rText": "<p>Teo reste finalement deux ans. Il a appris à dire merci en arménien et en arabe, et il ne traverse plus le pont de la Guillotière sans s'arrêter place Gabriel-Péri.</p><p>Toi aussi, garde une case de ton bingo pour plus tard. Et pousse jusqu'à Décines, Villeurbanne et Vénissieux : la page qui s'ouvre te montre où aller.</p>",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd3",
+         "rPage": "pg2",
+         "rPageLabel": "Ouvrir la page : l'agglomération-monde"
+        }
+       ]
+      },
+      {
+       "id": "m6l1b14",
+       "type": "reflect",
+       "prompt": "Au tout début, tu as écrit des mots pour Lyon. Lesquels garderais-tu aujourd'hui ? Lesquels ajouterais-tu ?",
+       "placeholder": "Je garde… J'ajoute…",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m6l1b15",
+       "type": "notesbtn",
+       "label": "Télécharger mes notes de voyage",
+       "align": "center",
+       "style": "solid",
+       "notes": [],
+       "format": "pdf"
+      },
+      {
+       "id": "m6l1b16",
+       "type": "certificat",
+       "title": "Lyon, ville-monde",
+       "text": "Tu as parcouru deux mille ans d'arrivées et lu la ville en plusieurs langues. Ton certificat t'attend.",
+       "label": "Obtenir mon certificat",
+       "style": "moderne",
+       "needAll": true,
+       "minScore": "",
+       "logo": true,
+       "showDate": true,
+       "showScore": true,
+       "to": "décerné à",
+       "mention": "a exploré avec curiosité le parcours",
+       "org": "",
+       "sign": "",
+       "signRole": "",
+       "signImg": ""
+      }
+     ],
+     "transText": "Dernière ligne droite.",
+     "bgSrc": "file",
+     "music": "https://pensastudeo.github.io/courses/audio/dijon/tanner-helland-faith-love-remix.mp3",
+     "musicLoop": true,
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Fete-lumieres-lyon.jpg?width=900"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "pg1",
+   "title": "Carnet de route Lyon-monde",
+   "kind": "sheet",
+   "subtitle": "Les lieux, les dates, les bons gestes",
+   "blocks": [
+    {
+     "id": "pg1b01",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Ton carnet de route",
+     "align": "left",
+     "color": "",
+     "sheetSpan": true,
+     "body": "<p>Les lieux, les dates et les bons gestes du parcours, sur une page à glisser dans ta poche.</p>"
+    },
+    {
+     "id": "pg1b02",
+     "type": "grid",
+     "title": "Les lieux du parcours",
+     "header": true,
+     "headerCol": false,
+     "striped": true,
+     "compact": true,
+     "align": "left",
+     "widths": [
+      3,
+      3,
+      4
+     ],
+     "sheetSpan": true,
+     "rows": [
+      [
+       "Lieu",
+       "Adresse",
+       "Ce qu'il raconte"
+      ],
+      [
+       "Amphithéâtre des Trois Gaules",
+       "Rue Lucien-Sportisse, Lyon 1er",
+       "Les soixante peuples gaulois, les martyrs de 177"
+      ],
+      [
+       "Lugdunum, musée",
+       "17 rue Cléberg, Lyon 5e",
+       "La Table claudienne, discours de 48"
+      ],
+      [
+       "Place du Change",
+       "Vieux Lyon, Lyon 5e",
+       "Les foires, les banquiers florentins"
+      ],
+      [
+       "Place Gabriel-Péri",
+       "Lyon 3e et 7e",
+       "L'ancienne place du Pont, porte d'entrée des arrivants"
+      ],
+      [
+       "Bahadourian",
+       "20 rue Villeroy, Lyon 3e",
+       "Une épicerie arménienne fondée en 1929"
+      ],
+      [
+       "Église arménienne Saint-Jacques",
+       "40 rue d'Arménie, Lyon 3e",
+       "La paroisse apostolique arménienne"
+      ],
+      [
+       "Mémorial",
+       "Place Antonin-Poncet, Lyon 2e",
+       "Trente-six pierres, inaugurées en 2006"
+      ],
+      [
+       "Grande Synagogue",
+       "13 quai Tilsitt, Lyon 2e",
+       "Néo-byzantine, achevée en 1864"
+      ],
+      [
+       "Grande Mosquée",
+       "146 boulevard Pinel, Lyon 8e",
+       "Inaugurée en 1994"
+      ],
+      [
+       "Fort Saint-Irénée",
+       "2 rue Sœur-Bouvier, Lyon 5e",
+       "L'Institut franco-chinois, 1921 à 1946"
+      ],
+      [
+       "CNMA",
+       "32 rue du 24-Avril-1915, Décines",
+       "La mémoire de la diaspora arménienne"
+      ],
+      [
+       "Le Rize",
+       "23 rue Valentin-Haüy, Villeurbanne",
+       "Les mémoires des habitants"
+      ]
+     ]
+    },
+    {
+     "id": "pg1b03",
+     "type": "list",
+     "style": "check",
+     "sheetCol": 1,
+     "items": [
+      "Entrer, saluer, acheter quelque chose",
+      "Demander avant de photographier",
+      "Goûter et demander comment ça se mange",
+      "Écouter l'histoire de la boutique jusqu'au bout"
+     ]
+    },
+    {
+     "id": "pg1b04",
+     "type": "retenir",
+     "genre": "astuce",
+     "titre": "Six questions pour engager la conversation",
+     "sheetCol": 2,
+     "corps": "<ul><li>Depuis quand êtes-vous installé ici ?</li><li>Qu'est-ce qui se vend le mieux ?</li><li>Comment ça se prépare ?</li><li>Qu'est-ce qui a changé dans la rue ?</li><li>Comment dit-on merci chez vous ?</li><li>Quel produit vous rappelle votre enfance ?</li></ul>"
+    }
+   ],
+   "unlock": "start",
+   "unlockAction": "none",
+   "sheet": {
+    "cols": 2,
+    "orient": "portrait",
+    "size": 90,
+    "showCourse": true,
+    "showLogo": true,
+    "edition": "Décembre 2026",
+    "footer": "Lyon, ville-monde, Pensa Studeo",
+    "endOffer": true,
+    "print": true,
+    "download": true
+   }
+  },
+  {
+   "id": "pg2",
+   "title": "L'agglomération-monde",
+   "blocks": [
+    {
+     "id": "pg2b01",
+     "type": "spacer",
+     "height": 300,
+     "fill": "image",
+     "color": "#2a0f14",
+     "texture": "dots",
+     "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Rue_du_24_avril_1915_%C3%A0_D%C3%A9cines_et_centre_national_de_la_m%C3%A9moire_arm%C3%A9nienne.jpg?width=1600",
+     "alt": "La rue du 24-Avril-1915 à Décines, devant le Centre national de la mémoire arménienne",
+     "imgSize": "cover",
+     "imgX": 50,
+     "imgY": 50,
+     "imgOpacity": 100,
+     "veil": 55,
+     "veilColor": "#2a0f14",
+     "veilH": 70,
+     "veilPos": "bottom",
+     "veilFade": true,
+     "text": "L'agglomération-monde",
+     "textSize": 40,
+     "textColor": "#ffffff",
+     "textAlign": "left",
+     "textPos": "bottom",
+     "textShadow": true,
+     "credit": "Photo : Wikimedia Commons, auteur à vérifier"
+    },
+    {
+     "id": "pg2b02",
+     "type": "divider",
+     "shape": "wave",
+     "amplitude": 22,
+     "frequency": 2,
+     "thickness": 0,
+     "colorTop": "",
+     "colorBottom": "",
+     "flip": false,
+     "shiftX": 0,
+     "height": 50,
+     "useNeighborImg": true,
+     "texture": "none",
+     "textureOpacity": 18
+    },
+    {
+     "id": "pg2b03",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Décines, la petite Arménie",
+     "align": "left",
+     "color": "",
+     "srcRefs": [
+      "s20",
+      "s21"
+     ],
+     "body": "<p>Rue du 24-Avril-1915, tout se tient : le Centre national de la mémoire arménienne, la maison de la culture arménienne et un mémorial du génocide inauguré en 1972, œuvre du sculpteur Robert Darnas. Prends le temps d'entrer au CNMA : ses archives donnent les noms, les âges et les métiers des premiers arrivants.</p>"
+    },
+    {
+     "id": "pg2b04",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Villeurbanne, Le Rize",
+     "align": "left",
+     "color": "",
+     "srcRefs": [
+      "s35"
+     ],
+     "body": "<p>Le Rize réunit archives municipales, médiathèque et salles d'exposition. Sa mission : rassembler les Villeurbannais autour de leurs cultures et faire circuler leurs mémoires. Ses expositions racontent souvent le passé ouvrier de la ville et ceux qui sont venus d'ailleurs pour y travailler.</p>"
+    },
+    {
+     "id": "pg2b05",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Vénissieux, les Minguettes",
+     "align": "left",
+     "color": "",
+     "srcRefs": [
+      "s29"
+     ],
+     "body": "<p>C'est de ce plateau qu'est partie l'idée de la Marche de 1983. Le quartier a beaucoup changé depuis, et plusieurs tours ont été démolies. En octobre 2023, pour les quarante ans, des habitants racontaient encore ce que la Marche avait changé dans leur vie.</p>"
+    }
+   ],
+   "unlock": "surprise",
+   "unlockAction": "none",
+   "hideChrome": false
+  }
+ ],
+ "badges": [
+  {
+   "id": "bd1",
+   "name": "Premier pont franchi",
+   "desc": "Tu as terminé ta première leçon.",
+   "img": "",
+   "cond": "first_lesson",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd2",
+   "name": "De l'autre côté du pont",
+   "desc": "Tu connais l'histoire de la Guillotière.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m3"
+  },
+  {
+   "id": "bd3",
+   "name": "Lanterne de Lyon",
+   "desc": "Tu as ouvert la lettre de Nour.",
+   "img": "",
+   "cond": "manual",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd4",
+   "name": "Lyonnais du monde",
+   "desc": "Tu as atteint le score de réussite du parcours.",
+   "img": "",
+   "cond": "score_pass",
+   "value": 0,
+   "target": ""
+  }
+ ],
+ "characters": [
+  {
+   "id": "ch1",
+   "name": "Nour",
+   "role": "guide-conférencière lyonnaise",
+   "desc": "Elle a grandi à la Guillotière. Son grand-père est arrivé d'Algérie dans les années 1950 pour travailler dans une usine de l'est lyonnais. Elle connaît chaque épicerie du quartier.",
+   "aliases": "",
+   "color": "",
+   "img": ""
+  },
+  {
+   "id": "ch2",
+   "name": "Teo",
+   "role": "nouvel arrivant, venu de Turin",
+   "desc": "Ingénieur de 29 ans, arrivé à Lyon pour un an. Il parle italien, anglais et un peu de français, et pose beaucoup de questions.",
+   "aliases": "",
+   "color": "primary",
+   "img": ""
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g1",
+   "term": "Lugdunum",
+   "def": "Nom latin de Lyon, colonie romaine fondée en 43 avant notre ère sur la colline de Fourvière."
+  },
+  {
+   "id": "g2",
+   "term": "sanctuaire fédéral",
+   "def": "Lieu de culte et de réunion inauguré en 12 avant notre ère sur les pentes de la Croix-Rousse, où venaient les délégués des peuples gaulois."
+  },
+  {
+   "id": "g3",
+   "term": "Table claudienne",
+   "def": "Plaque de bronze découverte à Lyon en 1528, qui reproduit une partie du discours de l'empereur Claude au Sénat en 48."
+  },
+  {
+   "id": "g4",
+   "term": "foires",
+   "def": "Grands marchés internationaux, tenus plusieurs fois par an, qui attiraient des marchands étrangers. Lyon en obtient quatre par an en 1463."
+  },
+  {
+   "id": "g5",
+   "term": "marchands-banquiers",
+   "def": "Négociants qui faisaient commerce à la fois de marchandises et d'argent : achats en gros, prêts, avances aux fabricants."
+  },
+  {
+   "id": "g6",
+   "term": "Grande Fabrique",
+   "def": "Nom donné à l'industrie lyonnaise de la soie, organisée à partir du XVIe siècle."
+  },
+  {
+   "id": "g7",
+   "term": "canuts",
+   "def": "Ouvriers tisserands de la soie à Lyon, très nombreux à la Croix-Rousse au XIXe siècle."
+  },
+  {
+   "id": "g8",
+   "term": "faubourg",
+   "def": "Quartier situé hors des murs d'une ville, souvent le long d'une route d'entrée."
+  },
+  {
+   "id": "g9",
+   "term": "chambrées",
+   "def": "Logements collectifs où plusieurs ouvriers partageaient la même pièce."
+  },
+  {
+   "id": "g10",
+   "term": "immigré",
+   "def": "Selon l'Insee, personne née étrangère à l'étranger et vivant en France. Elle a pu devenir française depuis."
+  },
+  {
+   "id": "g11",
+   "term": "génocide des Arméniens",
+   "def": "Extermination planifiée des Arméniens de l'Empire ottoman à partir d'avril 1915, qui fit environ 1,5 million de victimes."
+  },
+  {
+   "id": "g12",
+   "term": "diaspora",
+   "def": "Ensemble des membres d'un peuple dispersés hors de leur pays d'origine, qui gardent des liens entre eux."
+  },
+  {
+   "id": "g13",
+   "term": "Institut franco-chinois",
+   "def": "Université chinoise installée au fort Saint-Irénée de 1921 à 1946, la première créée hors de Chine."
+  },
+  {
+   "id": "g14",
+   "term": "étudiants-ouvriers",
+   "def": "Jeunes Chinois venus en France après la Première Guerre mondiale pour travailler et étudier à la fois."
+  },
+  {
+   "id": "g15",
+   "term": "ZUP",
+   "def": "Zone à urbaniser en priorité : procédure qui a permis de construire de grands ensembles de logements dans les années 1960."
+  },
+  {
+   "id": "g16",
+   "term": "Marche pour l'égalité",
+   "def": "Marche pacifique contre le racisme, partie de Marseille le 15 octobre 1983 et arrivée à Paris le 3 décembre, née d'une initiative de jeunes des Minguettes."
+  },
+  {
+   "id": "g17",
+   "term": "Défilé",
+   "def": "Parade dansée de la Biennale de la danse de Lyon, préparée par des groupes d'habitants amateurs avec des chorégraphes, depuis 1996."
+  },
+  {
+   "id": "g18",
+   "term": "lieu de culte",
+   "def": "Bâtiment où une communauté se réunit pour prier : église, temple, synagogue, mosquée, pagode."
+  },
+  {
+   "id": "g19",
+   "term": "mémorial",
+   "def": "Monument élevé pour garder la mémoire d'un événement ou de ses victimes."
+  },
+  {
+   "id": "g20",
+   "term": "interculturelle",
+   "def": "Qui naît de la rencontre et des échanges entre personnes de cultures différentes."
+  },
+  {
+   "id": "g21",
+   "term": "décentrement",
+   "def": "Effort pour prendre conscience de ses propres repères culturels avant de juger ceux des autres."
+  },
+  {
+   "id": "g22",
+   "term": "stéréotype",
+   "def": "Image figée et simplifiée d'un groupe, appliquée à chacun de ses membres."
+  },
+  {
+   "id": "g23",
+   "term": "tifinagh",
+   "def": "Écriture des langues amazighes (berbères) d'Afrique du Nord, faite de formes géométriques."
+  },
+  {
+   "id": "g24",
+   "term": "dérive",
+   "def": "Marche sans itinéraire figé, où l'on se laisse guider par les rues et les rencontres."
+  }
+ ],
+ "glossaryOn": true,
+ "sources": [
+  {
+   "id": "s1",
+   "label": "Insee, « Où les Lyonnais sont-ils nés ? », Insee Flash Auvergne-Rhône-Alpes n° 165, décembre 2025",
+   "url": "https://www.insee.fr/fr/statistiques/8677728"
+  },
+  {
+   "id": "s2",
+   "label": "Musées Gadagne, Portraits, de 43 av. J.-C. au 3e siècle (livret de salle)",
+   "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_Portraits_Livret-43AvJC-3eSiecleAp.pdf"
+  },
+  {
+   "id": "s3",
+   "label": "Ville de Lyon, Amphithéâtre romain des Trois Gaules",
+   "url": "https://www.lyon.fr/lieu/antiquite/amphitheatre-romain-des-trois-gaules"
+  },
+  {
+   "id": "s4",
+   "label": "Hérodote, « 1er août 12 av. J.-C. : Drusus inaugure le sanctuaire des Trois-Gaules »",
+   "url": "https://www.herodote.net/almanach/jour.php?ID=3092"
+  },
+  {
+   "id": "s5",
+   "label": "Lugdunum, musée et théâtres romains, ressources sur la Table claudienne",
+   "url": "https://lugdunum.grandlyon.com/fr/content/download/540/3728?version=3"
+  },
+  {
+   "id": "s6",
+   "label": "BnF, notice « Oratio de jure honorum Gallis dando » (discours de Claude, 48)",
+   "url": "https://data.bnf.fr/17125633/claude_1_oratio_de_jure_honorum_gallis_dando/en.pdf"
+  },
+  {
+   "id": "s7",
+   "label": "Vikidia, Tables claudiennes",
+   "url": "https://fr.vikidia.org/wiki/Tables_Claudiennes"
+  },
+  {
+   "id": "s8",
+   "label": "OnlyLyon Tourisme, Amphithéâtre des Trois Gaules (martyrs de 177)",
+   "url": "https://www.visiterlyon.com/decouvrir/sites-et-monuments/sites-et-monuments-remarquables/amphitheatre-des-trois-gaules"
+  },
+  {
+   "id": "s9",
+   "label": "Lyon Capitale, « Petite histoire des marchands italiens à Lyon »",
+   "url": "https://www.lyoncapitale.fr/?p=213441"
+  },
+  {
+   "id": "s10",
+   "label": "Lyon Capitale, banquiers italiens de Lyon au XVIe siècle",
+   "url": "https://www.lyoncapitale.fr/?p=213976"
+  },
+  {
+   "id": "s11",
+   "label": "Musées Gadagne, fiche thématique « Banquiers et marchands au 16e siècle »",
+   "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_FicheTheme_16e-BanquiersMarchands.pdf"
+  },
+  {
+   "id": "s12",
+   "label": "Musées Gadagne, fiche thématique « Influences italiennes, 16e siècle »",
+   "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_FicheTheme_16e-InfluencesItaliennes.pdf"
+  },
+  {
+   "id": "s13",
+   "label": "Musées Gadagne, fiche thématique « Imprimeurs, 16e siècle »",
+   "url": "https://www.gadagne-lyon.fr/sites/gadagne/files/medias/documents/2020-11/MHL-Gadagne_FicheTheme_16e-Imprimeurs.pdf"
+  },
+  {
+   "id": "s14",
+   "label": "Studi Francesi, « Guillaume Le Roy, prototypographe lyonnais »",
+   "url": "https://journals.openedition.org/studifrancesi/70147"
+  },
+  {
+   "id": "s15",
+   "label": "Presses universitaires de Lyon, « L'implantation savoyarde à Lyon à la fin du XVIe siècle »",
+   "url": "https://books.openedition.org/pul/15065"
+  },
+  {
+   "id": "s16",
+   "label": "Lyon Capitale, « La Guillotière » (histoire du quartier)",
+   "url": "https://www.lyoncapitale.fr/?p=199246"
+  },
+  {
+   "id": "s17",
+   "label": "J.-L. de Ochandiano, conférence sur l'immigration dans le 7e arrondissement, 2012 (HAL)",
+   "url": "https://halshs.archives-ouvertes.fr/halshs-00998520v1/file/Conference_immigration_7e_10.05.2012.pdf"
+  },
+  {
+   "id": "s18",
+   "label": "Millénaire 3, Grand Lyon, cahier sur les migrations et le multiculturalisme lyonnais",
+   "url": "https://millenaire3.grandlyon.com/content/download/2206/35090"
+  },
+  {
+   "id": "s19",
+   "label": "D. Chevalier, F. Duchêne, T. Zanetti, « Palimpsestes mémoriels... commerces de La Guillotière », BAGF, 2021",
+   "url": "https://signal.sciencespo-lyon.fr/article/809143"
+  },
+  {
+   "id": "s20",
+   "label": "Millénaire 3, « La communauté arménienne de Décines »",
+   "url": "https://millenaire3.grandlyon.com/content/download/3370/57819"
+  },
+  {
+   "id": "s21",
+   "label": "RFGénéalogie, « Un centre de mémoire pour les Français d'origine arménienne » (CNMA, 2013)",
+   "url": "https://www.rfgenealogie.com/infos/un-centre-de-memoire-pour-les-francais-d-origine-armenienne"
+  },
+  {
+   "id": "s22",
+   "label": "Ville de Lyon, Commémoration du génocide arménien de 1915 (mémorial de la place Antonin-Poncet)",
+   "url": "https://www.lyon.fr/node/930255"
+  },
+  {
+   "id": "s23",
+   "label": "Lyon Capitale et Gault&Millau, épicerie Bahadourian (fondée en 1929)",
+   "url": "https://fr.gaultmillau.com/fr/artisans/bahadourian"
+  },
+  {
+   "id": "s24",
+   "label": "Le Journal des entreprises, reprise de Toupargel par Grand Frais (famille Bahadourian, arrivée en 1928)",
+   "url": "https://www.lejournaldesentreprises.com/article/rachat-de-toupargel-par-grand-frais-dans-les-coulisses-dune-reprise-record-175-millions-deuros-406481"
+  },
+  {
+   "id": "s25",
+   "label": "OnlyLyon Tourisme, Nouvel Institut franco-chinois de Lyon",
+   "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/les-musees-de-lyon/nouvel-institut-franco-chinois-de-lyon"
+  },
+  {
+   "id": "s26",
+   "label": "Lyon Capitale, « Lyon 1921 : les étudiants chinois jetés en prison et expulsés » et « Ça s'est passé un 21 septembre »",
+   "url": "https://www.lyoncapitale.fr/?p=87222"
+  },
+  {
+   "id": "s27",
+   "label": "Ville de Lyon, Grande synagogue, et OnlyLyon Tourisme, La Grande Synagogue de Lyon",
+   "url": "https://www.lyon.fr/node/28581"
+  },
+  {
+   "id": "s28",
+   "label": "Ville de Lyon, Grande mosquée de Lyon, et Millénaire 3, « La grande mosquée de Lyon et les mosquées de l'agglomération »",
+   "url": "https://www.lyon.fr/node/28580"
+  },
+  {
+   "id": "s29",
+   "label": "Politis, « Aux Minguettes, que reste-t-il de la marche pour l'égalité... » (2023)",
+   "url": "https://www.politis.fr/articles/2023/10/aux-minguettes-que-reste-t-il-de-la-marche-pour-legalite-et-contre-le-racisme-de-1983"
+  },
+  {
+   "id": "s30",
+   "label": "INA, Fresques, « L'arrivée de la Marche pour l'égalité et contre le racisme à Paris »",
+   "url": "https://fresques.ina.fr/sudorama/fiche-media/00000000269/l-arrivee-de-la-marche-pour-l-egalite-et-contre-le-racisme-a-paris.html"
+  },
+  {
+   "id": "s31",
+   "label": "Lyon Capitale, « Lyon capitale des banlieues citoyennes » (Delorme, Costil, Djaïdja)",
+   "url": "https://www.lyoncapitale.fr/actualite/lyon-capitale-des-banlieues-citoyennes"
+  },
+  {
+   "id": "s32",
+   "label": "La Libre Belgique, portrait de Toumi Djaïdja",
+   "url": "https://www.lalibre.be/archive/toumi-djaidja-5295778b3570386f7f35cd42"
+  },
+  {
+   "id": "s33",
+   "label": "Biennale de la danse, dossier de presse du Défilé 2014, et Lyon Capitale, « Il y a 20 ans : le journal de la biennale »",
+   "url": "https://www.labiennaledelyon.com/files/d193320f/defile_2014_dossier_de_presse.pdf"
+  },
+  {
+   "id": "s34",
+   "label": "UrbaLyon, Les mixités dans le Défilé de la Biennale de la danse, études 2014 à 2018",
+   "url": "https://www.urbalyon.org/sites/default/storage_files/productions/2021-06/Synth%C3%A8se%20%C3%A9tudes%20qualitatives%20participation%20D%C3%A9fil%C3%A9%20biennale%20de%20la%20danse.pdf"
+  },
+  {
+   "id": "s35",
+   "label": "OnlyLyon Tourisme, Le Rize, Centre Mémoires et Société (Villeurbanne)",
+   "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/artisans-d-art-galeries/le-rize-centre-memoires-et-societe"
+  },
+  {
+   "id": "s36",
+   "label": "Tanner Helland, musiques originales, licence CC BY 4.0",
+   "url": "https://tannerhelland.com/music"
+  },
+  {
+   "id": "s37",
+   "label": "Wikimedia Commons, photographies et gravures sous licences libres (auteurs cités sous chaque image)",
+   "url": "https://commons.wikimedia.org"
+  },
+  {
+   "id": "s38",
+   "label": "Politis, « La Marche pour l'égalité et contre le racisme ? Je ne connais pas ! » (2023)",
+   "url": "https://www.politis.fr/articles/2023/12/la-marche-pour-legalite-et-contre-le-racisme-je-ne-connais-pas/"
+  }
+ ],
+ "scenario": {
+  "on": false
+ },
+ "reviews": [
+  {
+   "id": "r01",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796634000000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Lyon 5 - Théâtre antique de Fourvière 01.jpg », crédit (Photo : Pymouss, Wikimedia Commons) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r02",
+   "bid": "m2l1b04",
+   "lid": "m2l1",
+   "blk": "Deux colonnes",
+   "who": "Claude",
+   "at": 1796634060000,
+   "txt": "VÉRIFIER : photo « Amphithéâtre des Trois Gaules (Lyon) 02.jpg » (John Samuel), licence à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r03",
+   "bid": "m2l1b06",
+   "lid": "m2l1",
+   "blk": "Image à explorer",
+   "who": "Claude",
+   "at": 1796634120000,
+   "txt": "VÉRIFIER : photo « Claudian table IMG 1073-black.jpg », auteur et licence à confirmer. Positions des trois points provisoires, à recaler sur l'image (le mot LVGVDVNO en particulier).",
+   "done": false
+  },
+  {
+   "id": "r04",
+   "bid": "m2l1b10",
+   "lid": "m2l1",
+   "blk": "Remarque",
+   "who": "Claude",
+   "at": 1796634180000,
+   "txt": "SOURCE : l'origine d'Irénée (Asie Mineure, Smyrne) vient de la culture générale, aucune source fournie ne la cite. À confirmer ou à sourcer (musée Lugdunum, diocèse).",
+   "done": false
+  },
+  {
+   "id": "r05",
+   "bid": "m2l2b01",
+   "lid": "m2l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796634240000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Temple du Change (Lyon, 2026, 2).jpg », crédit (Photo : Corentin Eustacchi, Wikimedia Commons) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r06",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Détail en ligne",
+   "who": "Claude",
+   "at": 1796634300000,
+   "txt": "SOURCE : le lien entre la famille Guadagni et l'hôtel de Gadagne vient de la culture générale. À confirmer avec le musée Gadagne.",
+   "done": false
+  },
+  {
+   "id": "r07",
+   "bid": "m2l2b05",
+   "lid": "m2l2",
+   "blk": "Deux colonnes",
+   "who": "Claude",
+   "at": 1796634360000,
+   "txt": "VÉRIFIER : gravure « La place du Change et la loge de Soufflot en 1845.jpg », domaine public probable, à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r08",
+   "bid": "m2l2b07",
+   "lid": "m2l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1796634420000,
+   "txt": "VÉRIFIER : images « Garbeau de l'épicerie - AMLyon CC4292 f1v.jpg » (Archives municipales de Lyon) et « Maison des canuts-37 métier jacquard.jpg » (Mdclyon4), licences à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r09",
+   "bid": "m3l1b01",
+   "lid": "m3l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796634480000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Grande rue de la Guillotière 01.JPG », crédit (Photo : Wikimedia Commons, auteur à vérifier) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r10",
+   "bid": "m3l1b04",
+   "lid": "m3l1",
+   "blk": "Curseur de comparaison",
+   "who": "Claude",
+   "at": 1796634540000,
+   "txt": "VÉRIFIER : carte postale Combier n° 55 (datée de 1918, domaine public probable) et photo « Place du pont Lyon.jpg » (Arno, 2005). Les deux cadrages diffèrent un peu : à remplacer si une paire mieux alignée existe.",
+   "done": false
+  },
+  {
+   "id": "r11",
+   "bid": "m3l1b09",
+   "lid": "m3l1",
+   "blk": "Graphique",
+   "who": "Claude",
+   "at": 1796634600000,
+   "txt": "VÉRIFIER : les parts « Autres pays d'Afrique » (19 %) et « Autres régions du monde » (14 %) sont déduites des totaux publiés par l'Insee (Afrique 56 %, UE 17 %, Asie 13 %). À confirmer dans les données détaillées.",
+   "done": false
+  },
+  {
+   "id": "r12",
+   "bid": "m3l1b10",
+   "lid": "m3l1",
+   "blk": "Carte des lieux",
+   "who": "Claude",
+   "at": 1796634660000,
+   "txt": "VÉRIFIER : coordonnées des six repères (place Gabriel-Péri d'après Wikimedia Commons, les cinq autres estimées), en particulier Bahadourian (20 rue Villeroy), l'église arménienne (40 rue d'Arménie) et le secteur des commerces asiatiques.",
+   "done": false
+  },
+  {
+   "id": "r13",
+   "bid": "m3l1b11",
+   "lid": "m3l1",
+   "blk": "Deux colonnes",
+   "who": "Claude",
+   "at": 1796634720000,
+   "txt": "IMAGE : la photo disponible montre une épicerie du cours Lafayette, pas de la Guillotière (légende précise). À remplacer si possible par une devanture du sud de la Guillotière, 1200x900, sans visage reconnaissable. Recherche : « épicerie asiatique Guillotière Lyon devanture ».",
+   "done": false
+  },
+  {
+   "id": "r14",
+   "bid": "m3l2b01",
+   "lid": "m3l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796634780000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Lyon 3e - Place Bahadourian (mars 2019).jpg », crédit (Photo : Sebleouf, Wikimedia Commons) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r15",
+   "bid": "m3l2b04",
+   "lid": "m3l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1796634840000,
+   "txt": "SOURCE : la croissance de l'immigration algérienne après 1945 (industrie, bâtiment, hommes seuls puis familles) vient de la culture générale. À sourcer, par exemple avec les Archives municipales de Lyon ou le Musée national de l'histoire de l'immigration.",
+   "done": false
+  },
+  {
+   "id": "r16",
+   "bid": "m3l2b04",
+   "lid": "m3l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1796634900000,
+   "txt": "VÉRIFIER : photos « Rue du 24 avril 1915 à Décines et centre national de la mémoire arménienne.jpg » et « Fort Saint-Irénée Lyon.JPG » (JeanBono), licences à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r17",
+   "bid": "m3l2b06",
+   "lid": "m3l2",
+   "blk": "Deux colonnes",
+   "who": "Claude",
+   "at": 1796634960000,
+   "txt": "VÉRIFIER : photo « Bahadourian Lyon7 fr.JPG » (Alorange, 2008), licence à confirmer. La devanture a pu changer depuis 2008.",
+   "done": false
+  },
+  {
+   "id": "r18",
+   "bid": "m4l1b01",
+   "lid": "m4l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796635020000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Le T6 passe devant la grande mosquée de Lyon.jpg », crédit (Photo : Wikimedia Commons, auteur à vérifier) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r19",
+   "bid": "m4l1b04",
+   "lid": "m4l1",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1796635080000,
+   "txt": "VÉRIFIER : horaires de visite de la Grande Mosquée (source : site de la Ville de Lyon), images de la synagogue (Alorange), de la coupole et de l'inscription du mémorial, licences à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r20",
+   "bid": "m4l1b05",
+   "lid": "m4l1",
+   "blk": "Galerie",
+   "who": "Claude",
+   "at": 1796635140000,
+   "txt": "VÉRIFIER : six photos Wikimedia Commons (FLLL pour la synagogue, auteurs à préciser pour la mosquée et l'église arménienne, Corentin Eustacchi pour le temple), licences et crédits à ajouter.",
+   "done": false
+  },
+  {
+   "id": "r21",
+   "bid": "m4l1b07",
+   "lid": "m4l1",
+   "blk": "Carte des lieux",
+   "who": "Claude",
+   "at": 1796635200000,
+   "txt": "VÉRIFIER : coordonnées de la carte. Synagogue (Wikipédia), mémorial (Wikimedia Commons), mosquée (Wikipédia) et place du Change sont sourcées. Amphithéâtre, église arménienne et CNMA de Décines sont estimés.",
+   "done": false
+  },
+  {
+   "id": "r22",
+   "bid": "m4l1b90",
+   "lid": "m4l1",
+   "blk": "Image (scène)",
+   "who": "Claude",
+   "at": 1796635260000,
+   "txt": "VÉRIFIER : photo « Barre quartier minguettes.jpg » (Nirckly, 2007), licence à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r23",
+   "bid": "m4l2b01",
+   "lid": "m4l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796635320000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Minguettes ensemble.jpg », crédit (Photo : Wikimedia Commons, auteur à vérifier) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r24",
+   "bid": "m4l2b05",
+   "lid": "m4l2",
+   "blk": "Citation",
+   "who": "Claude",
+   "at": 1796635380000,
+   "txt": "VÉRIFIER : citation de Toumi Djaïdja tirée d'un portrait de La Libre Belgique (archive en ligne, publié autour du trentième anniversaire). Date exacte à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r25",
+   "bid": "m4l2b07",
+   "lid": "m4l2",
+   "blk": "Image",
+   "who": "Claude",
+   "at": 1796635440000,
+   "txt": "VÉRIFIER : photo « Biennale de la danse (Lyon, 2025).jpg », auteur, licence et contenu à contrôler (l'image montre-t-elle bien le Défilé, des visages reconnaissables ?). Si besoin, IMAGE : photo du Défilé vu de haut, rue de la République, groupes costumés, 1600x900, mots clés « défilé biennale danse Lyon », « Lyon dance parade ».",
+   "done": false
+  },
+  {
+   "id": "r26",
+   "bid": "m5l1b01",
+   "lid": "m5l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796635500000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Lyon 7e - Berge Karen Blixen - Depuis le quai Gailleton, au niveau de la place Antonin Poncet.jpeg », crédit (Photo : Wikimedia Commons, auteur à vérifier) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r27",
+   "bid": "m5l1b04",
+   "lid": "m5l1",
+   "blk": "Titre + texte",
+   "who": "Claude",
+   "at": 1796635560000,
+   "txt": "SOURCE : la notion de décentrement (travaux de Margalit Cohen-Emerique sur l'approche interculturelle) vient de la culture générale, aucune source fournie. À sourcer ou à valider.",
+   "done": false
+  },
+  {
+   "id": "r28",
+   "bid": "m5l1b07",
+   "lid": "m5l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1796635620000,
+   "txt": "APP : « Déchiffre les enseignes ». L'apprenant identifie huit écritures sur des enseignes (arménien, arabe, chinois, vietnamien, hébreu, cyrillique, turc, tifinagh) et lit l'indice qui permet de les reconnaître dans la rue. Fichier autonome : annexes/lyon-dechiffre-les-enseignes.html.",
+   "done": false
+  },
+  {
+   "id": "r29",
+   "bid": "m5l1b07",
+   "lid": "m5l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1796635680000,
+   "txt": "VÉRIFIER : affichage des écritures arménienne, hébraïque et tifinagh sur un vieux téléphone Android et sous Windows (polices système). Les huit mots ont été choisis pour leur sens simple (pain, boulangerie, supermarché, épicerie, magasin, four, tamazight) : relecture par des locuteurs souhaitable.",
+   "done": false
+  },
+  {
+   "id": "r30",
+   "bid": "m5l2b01",
+   "lid": "m5l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796635740000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Lyon Panorama.jpg », crédit (Photo : Elwood j blues, Wikimedia Commons) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r31",
+   "bid": "m5l2b05",
+   "lid": "m5l2",
+   "blk": "Carte des lieux",
+   "who": "Claude",
+   "at": 1796635800000,
+   "txt": "VÉRIFIER : coordonnées du Rize (23 rue Valentin-Haüy, Villeurbanne) et du CNMA (32 rue du 24-Avril-1915, Décines), estimées.",
+   "done": false
+  },
+  {
+   "id": "r32",
+   "bid": "m5l2b04",
+   "lid": "m5l2",
+   "blk": "Bingo",
+   "who": "Claude",
+   "at": 1796635860000,
+   "txt": "VÉRIFIER : coordonnées des huit cases GPS. Sourcées : place Gabriel-Péri, mémorial Antonin-Poncet, synagogue, mosquée, place du Change. Estimées : amphithéâtre des Trois Gaules, place Bahadourian, fort Saint-Irénée. Tester sur place avec un téléphone (rayons de 120 à 200 m).",
+   "done": false
+  },
+  {
+   "id": "r33",
+   "bid": "m5l2b04",
+   "lid": "m5l2",
+   "blk": "Bingo",
+   "who": "Claude",
+   "at": 1796635920000,
+   "txt": "DÉCISION : objectif fixé à 8 cases sur 16, pour qu'un apprenant à distance puisse gagner avec les seules cases jumelles. Monter à 12 ou passer à « une ligne » si le cours est animé sur le terrain.",
+   "done": false
+  },
+  {
+   "id": "r34",
+   "bid": "m5l2b07",
+   "lid": "m5l2",
+   "blk": "Ressources utiles",
+   "who": "Claude",
+   "at": 1796635980000,
+   "txt": "VÉRIFIER : les six liens (adresses relevées dans les sources, non ouvertes depuis l'atelier).",
+   "done": false
+  },
+  {
+   "id": "r35",
+   "bid": "m6l1b01",
+   "lid": "m6l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796636040000,
+   "txt": "VÉRIFIER : photo Wikimedia Commons « Fete-lumieres-lyon.jpg », crédit (Photo : Dimitry Djouce, Flickr, via Wikimedia Commons) et licence à confirmer, cadrage à contrôler sur téléphone.",
+   "done": false
+  },
+  {
+   "id": "r36",
+   "bid": "m6l1b16",
+   "lid": "m6l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1796636100000,
+   "txt": "DÉCISION : organisme, nom et fonction du signataire du certificat à renseigner (champs org, sign, signRole).",
+   "done": false
+  },
+  {
+   "id": "r37",
+   "bid": "m6l1b16",
+   "lid": "m6l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1796636160000,
+   "txt": "MÉDIA : aucun logo dans le thème (theme.logo). Fournir un logo PNG à fond transparent pour la barre de navigation et le certificat.",
+   "done": false
+  },
+  {
+   "id": "r38",
+   "bid": "homeb01",
+   "lid": "home",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796636220000,
+   "txt": "VÉRIFIER : photo « 01. Panorama de Lyon pris depuis le toit de la Basilique de Fourvière.jpg » (Otourly), licence à confirmer.",
+   "done": false
+  },
+  {
+   "id": "r39",
+   "bid": "homeb03",
+   "lid": "home",
+   "blk": "Paragraphe",
+   "who": "Claude",
+   "at": 1796636280000,
+   "txt": "SOURCE : aucune source n'a été fournie pour ce cours. Tout le contenu vient de recherches web du 7 décembre 2026 (38 sources déclarées dans Cours › Sources). Les éléments de culture générale sont signalés un par un.",
+   "done": false
+  },
+  {
+   "id": "r40",
+   "bid": "homeb03",
+   "lid": "home",
+   "blk": "Paragraphe",
+   "who": "Claude",
+   "at": 1796636340000,
+   "txt": "DÉCISION : cadrage fixé sans validation, à confirmer. Public adulte (nouveaux arrivants, curieux, acteurs de l'interculturel), tutoiement, 2 h 30 en ligne plus une demi-journée de terrain, progression libre sans aucun blocage, score de réussite 70 %, certificat.",
+   "done": false
+  },
+  {
+   "id": "r41",
+   "bid": "homeb06",
+   "lid": "home",
+   "blk": "Paragraphe",
+   "who": "Claude",
+   "at": 1796636400000,
+   "txt": "DÉCISION : les musiques reprennent les morceaux de Tanner Helland (CC BY 4.0) déjà hébergés pour « Bienvenue à Dijon » (courses/audio/dijon). À garder, ou à remplacer par d'autres morceaux propres à ce cours (MÉDIA).",
+   "done": false
+  },
+  {
+   "id": "r42",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1796636460000,
+   "txt": "VÉRIFIER : écoute des musiques de leçon, choisies d'après leur instrumentation sans écoute possible dans l'atelier.",
+   "done": false
+  },
+  {
+   "id": "r43",
+   "bid": "m4l1b08",
+   "lid": "m4l1",
+   "blk": "Vrai ou faux",
+   "who": "Claude",
+   "at": 1796636520000,
+   "txt": "SOURCE : la comparaison avec la basilique de Fourvière (ouverte en 1870) vient de la page Wikipédia de la Grande synagogue.",
+   "done": false
+  },
+  {
+   "id": "r44",
+   "bid": "m2l1b05",
+   "lid": "m2l1",
+   "blk": "Vrai ou faux",
+   "who": "Claude",
+   "at": 1796636580000,
+   "txt": "SOURCE : la naissance de Claude à Lugdunum en 10 avant notre ère est confirmée par le dossier de presse du musée des Beaux-Arts (exposition « Claude », 2018). Le fait que la colonie prenne son nom vient de la fiche Gadagne sur Lyon gallo-romaine.",
+   "done": false
+  }
+ ]
+}
