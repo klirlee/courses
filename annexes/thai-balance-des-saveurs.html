@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La balance de Yai · Aroy mak !</title>
+<style>body{margin:0;padding:24px 12px;background:#fdf8ee}</style>
+</head>
+<body>
+<div id="tsv-app" class="tsv" lang="fr">
+<style>
+.tsv{--tsv-p:#8a1d4f;--tsv-a:#9c4a08;--tsv-j:#1d6f5a;--tsv-t:#2b1720;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tsv-t);background:#fffaf0;border:2px solid #efd9b4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.tsv *{box-sizing:border-box}
+.tsv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.tsv h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--tsv-p)}
+.tsv-lang,.tsv-mode{display:flex;gap:6px;flex-wrap:wrap}
+.tsv-lang button,.tsv-mode button,.tsv-btn{font:inherit;border:2px solid var(--tsv-p);background:#fff;color:var(--tsv-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.tsv-lang button[aria-pressed="true"],.tsv-mode button[aria-pressed="true"],.tsv-btn.tsv-main{background:var(--tsv-p);color:#fff}
+.tsv button:focus-visible,.tsv input:focus-visible{outline:3px solid var(--tsv-a);outline-offset:3px}
+.tsv-instr{margin:10px 0 12px;line-height:1.5}
+.tsv-lbl{font-weight:700;margin:4px 0 6px}
+.tsv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+@media(min-width:560px){.tsv-grid{grid-template-columns:1fr 1fr}}
+.tsv-row{margin-bottom:10px}
+.tsv-row label{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.tsv-row input[type=range]{width:100%;height:44px;accent-color:var(--tsv-p)}
+.tsv-val{font-variant-numeric:tabular-nums;color:var(--tsv-a);font-weight:700}
+.tsv-bars{background:#fff;border-radius:14px;padding:12px;border:1px solid #efd9b4}
+.tsv-bar{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:8px;margin:8px 0;font-size:.92rem}
+.tsv-track{height:18px;background:#f4ead8;border-radius:9px;overflow:hidden}
+.tsv-fill{height:100%;border-radius:9px;transition:width .3s ease}
+.tsv-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tsv-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tsv-p);line-height:1.5;min-height:3em}
+.tsv-out strong{color:var(--tsv-p)}
+@media (prefers-reduced-motion:reduce){.tsv-fill{transition:none}}
+</style>
+<div class="tsv-top">
+<h3 id="tsv-title"></h3>
+<div class="tsv-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="tsv-instr" id="tsv-instr"></p>
+<p class="tsv-lbl" id="tsv-modelbl"></p>
+<div class="tsv-mode" role="group" aria-labelledby="tsv-modelbl">
+<button type="button" id="tsv-m0" data-m="thai" aria-pressed="true"></button>
+<button type="button" id="tsv-m1" data-m="lao" aria-pressed="false"></button>
+</div>
+<div class="tsv-grid">
+<div>
+<div class="tsv-row"><label for="tsv-r0"><span data-k="salt"></span><span class="tsv-val" id="tsv-v0"></span></label><input type="range" id="tsv-r0" min="0" max="4" step="0.5" value="1"></div>
+<div class="tsv-row"><label for="tsv-r1"><span data-k="sour"></span><span class="tsv-val" id="tsv-v1"></span></label><input type="range" id="tsv-r1" min="0" max="4" step="0.5" value="1"></div>
+<div class="tsv-row"><label for="tsv-r2"><span data-k="sweet"></span><span class="tsv-val" id="tsv-v2"></span></label><input type="range" id="tsv-r2" min="0" max="4" step="0.5" value="1"></div>
+<div class="tsv-row"><label for="tsv-r3"><span data-k="hot"></span><span class="tsv-val" id="tsv-v3"></span></label><input type="range" id="tsv-r3" min="0" max="8" step="1" value="1"></div>
+</div>
+<div class="tsv-bars" role="img" id="tsv-bars" aria-labelledby="tsv-sum">
+<div class="tsv-bar"><span data-k="bsalt"></span><div class="tsv-track"><div class="tsv-fill" id="tsv-f0" style="background:#1f3f8a"></div></div></div>
+<div class="tsv-bar"><span data-k="bsour"></span><div class="tsv-track"><div class="tsv-fill" id="tsv-f1" style="background:#1d6f5a"></div></div></div>
+<div class="tsv-bar"><span data-k="bsweet"></span><div class="tsv-track"><div class="tsv-fill" id="tsv-f2" style="background:#d98a1a"></div></div></div>
+<div class="tsv-bar"><span data-k="bhot"></span><div class="tsv-track"><div class="tsv-fill" id="tsv-f3" style="background:#c43a2f"></div></div></div>
+<p id="tsv-sum" style="margin:8px 0 0;font-size:.9rem"></p>
+</div>
+</div>
+<div class="tsv-actions">
+<button type="button" class="tsv-btn tsv-main" id="tsv-taste"></button>
+<button type="button" class="tsv-btn" id="tsv-reset"></button>
+</div>
+<div class="tsv-out" id="tsv-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('tsv-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var T={fr:{title:"La balance de Yai",instr:"Le pilon a écrasé l'ail, les piments et la papaye. Il reste à doser la sauce. Règle les quatre curseurs (au clavier : Tab, puis les flèches), choisis ta version, puis tends la cuillère à Yai Malee.",modelbl:"Ta version",thai:"Som tam Thai, à la Bangkok",lao:"Som tam Lao, à l'Isan",salt:"Nam pla (salé)",sour:"Citron vert (acide)",sweet:"Sucre de palme (sucré)",hot:"Piments oiseau (piquant)",bsalt:"Salé",bsour:"Acide",bsweet:"Sucré",bhot:"Piquant",sp:" c. à s.",ch:" piment",chs:" piments",taste:"Faire goûter à Yai",reset:"Recommencer",
+sum:function(a,b,c,d){return "Ta sauce : "+a+" c. de nam pla, "+b+" de citron vert, "+c+" de sucre de palme, "+d+" piment"+(d>1?"s":"")+"."},
+v:{empty:"La cuillère est vide. Ajoute au moins du nam pla et du citron vert.",nosalt:"Yai goûte et cherche quelque chose : « Où est le sel de la mer ? » Sans nam pla, la sauce n'a pas de fond. Ajoute-en une cuillère, puis goûte à nouveau.",salty:"Yai grimace : « Trop salé. » Pour corriger, ajoute du citron vert et une pincée de sucre de palme, jamais de l'eau.",sour:"Yai plisse les yeux : « Ça pique la langue ! » Trop acide. Adoucis avec un peu de sucre de palme ou un trait de nam pla.",sweet:"« C'est un dessert ? » Trop sucré. Ajoute du citron vert et un peu de nam pla pour retrouver l'équilibre.",flat:"« Il manque la rondeur. » Le sucre de palme lie le salé et l'acide. Ajoute une demi-cuillère.",laosweet:"L'oncle Somchai hausse un sourcil : « À l'Isan, on sucre à peine. » Pour la version Lao, garde le sucre très bas et laisse parler le pla ra.",laomild:"« Ça, c'est du som tam pour touriste ! » En Isan, le feu monte vite. Trois piments au moins pour la version Lao.",nohot:"« Et le feu ? » Un som tam sans piment perd sa voix. Un seul piment suffit pour commencer.",fire:"Yai s'évente avec la main : « Même ton oncle pleurerait. » Au-delà de six piments, le plat devient une épreuve.",okThai:"Yai ferme les yeux, puis hoche la tête : « Aroy mak ! » Salé et acide se tiennent la main, le sucre les arrondit, le piment réveille le tout. C'est l'équilibre d'un som tam Thai de Bangkok.",okLao:"L'oncle Somchai rit : « Ça, c'est l'Isan ! » Peu de sucre, du feu, du salé franc. Il ne manque plus qu'une cuillère de pla ra et une boule de riz gluant."}},
+en:{title:"Yai's balance",instr:"The pestle has crushed the garlic, the chillies and the papaya. Now balance the dressing. Set the four sliders (keyboard: Tab, then the arrow keys), pick your style, then hand the spoon to Yai Malee.",modelbl:"Your style",thai:"Som tam Thai, Bangkok style",lao:"Som tam Lao, Isan style",salt:"Fish sauce (salty)",sour:"Lime juice (sour)",sweet:"Palm sugar (sweet)",hot:"Bird's eye chillies (hot)",bsalt:"Salty",bsour:"Sour",bsweet:"Sweet",bhot:"Hot",sp:" tbsp",ch:" chilli",chs:" chillies",taste:"Let Yai taste it",reset:"Start again",
+sum:function(a,b,c,d){return "Your dressing: "+a+" tbsp fish sauce, "+b+" lime juice, "+c+" palm sugar, "+d+" chilli"+(d>1?"es":"")+"."},
+v:{empty:"The spoon is empty. Add at least some fish sauce and lime juice.",nosalt:"Yai tastes and searches: \"Where is the salt of the sea?\" Without fish sauce the dressing has no depth. Add a spoonful, then taste again.",salty:"Yai frowns: \"Too salty.\" To fix it, add lime juice and a pinch of palm sugar, never water.",sour:"Yai squints: \"It stings my tongue!\" Too sour. Soften it with a little palm sugar or a dash of fish sauce.",sweet:"\"Is this a dessert?\" Too sweet. Add lime juice and a little fish sauce to bring it back.",flat:"\"It needs roundness.\" Palm sugar ties salty and sour together. Add half a spoon.",laosweet:"Uncle Somchai raises an eyebrow: \"In Isan we barely sweeten.\" For the Lao style, keep sugar very low and let the pla ra speak.",laomild:"\"That is som tam for tourists!\" In Isan the heat climbs fast. At least three chillies for the Lao style.",nohot:"\"Where is the fire?\" Som tam without chilli loses its voice. One chilli is enough to start.",fire:"Yai fans herself: \"Even your uncle would cry.\" Beyond six chillies, the dish turns into an ordeal.",okThai:"Yai closes her eyes, then nods: \"Aroy mak!\" Salty and sour hold hands, sugar rounds them off, chilli wakes everything up. That is the balance of a Bangkok som tam Thai.",okLao:"Uncle Somchai laughs: \"Now that is Isan!\" Little sugar, plenty of fire, a frank saltiness. All it needs now is a spoon of pla ra and a ball of sticky rice."}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',mode='thai';
+function q(id){return document.getElementById(id)}
+var r=[0,1,2,3].map(function(i){return q('tsv-r'+i)});
+function unit(i,v){var L=T[lang];if(i<3)return v+L.sp;return v+(v>1?L.chs:L.ch)}
+function paint(){var L=T[lang];var v=r.map(function(x){return +x.value});
+for(var i=0;i<4;i++){q('tsv-v'+i).textContent=unit(i,v[i]);r[i].setAttribute('aria-valuetext',unit(i,v[i]));q('tsv-f'+i).style.width=(i<3?v[i]/4:v[i]/8)*100+'%'}
+q('tsv-sum').textContent=L.sum(v[0],v[1],v[2],v[3])}
+function verdict(){var L=T[lang].v;var v=r.map(function(x){return +x.value});var s=v[0],a=v[1],u=v[2],h=v[3],o=q('tsv-out'),m=[];
+if(s+a+u===0){o.textContent=L.empty;return}
+if(s===0)m.push(L.nosalt);else if(s>a+1)m.push(L.salty);else if(a>s+1)m.push(L.sour);
+if(mode==='thai'){if(u>Math.max(s,a)+0.5)m.push(L.sweet);else if(u<1&&s>0&&a>0)m.push(L.flat)}
+else{if(u>1)m.push(L.laosweet);if(h<3)m.push(L.laomild)}
+if(h===0&&mode==='thai')m.push(L.nohot);if(h>6)m.push(L.fire);
+o.innerHTML=m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+(mode==='thai'?L.okThai:L.okLao)}
+function setMode(md){mode=md;root.querySelectorAll('.tsv-mode button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===md?'true':'false')});q('tsv-out').textContent=''}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tsv-title').textContent=L.title;q('tsv-instr').textContent=L.instr;q('tsv-modelbl').textContent=L.modelbl;q('tsv-m0').textContent=L.thai;q('tsv-m1').textContent=L.lao;
+root.querySelectorAll('[data-k]').forEach(function(e){e.textContent=L[e.dataset.k]});q('tsv-taste').textContent=L.taste;q('tsv-reset').textContent=L.reset;
+root.querySelectorAll('.tsv-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tsv-out').textContent='';paint()}
+r.forEach(function(x){x.addEventListener('input',paint)});
+root.querySelectorAll('.tsv-mode button').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.m)})});
+q('tsv-taste').addEventListener('click',verdict);
+q('tsv-reset').addEventListener('click',function(){r.forEach(function(x,i){x.value=1});setMode('thai');paint()});
+root.querySelectorAll('.tsv-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

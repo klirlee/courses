@@ -1,0 +1,4598 @@
+{
+ "meta": {
+  "title": "Aroy mak ! Le carnet de cuisine thaïe de Yai Malee",
+  "author": "Pensa Studeo",
+  "description": "Herbes, riz, quatre saveurs, art de la table et six recettes thaïes, racontés par une grand-mère au bord d'un khlong de Bangkok et son carnet taché de piment.",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun_and_Sunset.jpg?width=1600",
+  "imageAlt": "Le temple Wat Arun au coucher du soleil, à Bangkok"
+ },
+ "theme": {
+  "preset": "custom",
+  "name": "Orchidée et safran",
+  "primary": "#8a1d4f",
+  "accent": "#9c4a08",
+  "bg": "#fdf8ee",
+  "text": "#2b1720",
+  "fh": "DM Serif Display",
+  "fb": "Hanken Grotesk",
+  "nav": "sidebar",
+  "radius": 16,
+  "rounded": true,
+  "brand": [
+   "#8a1d4f",
+   "#d98a1a",
+   "#1d6f5a",
+   "#1f3f8a",
+   "#c43a2f"
+  ],
+  "contentWidth": 780,
+  "bgTexture": "waves",
+  "bgTextureColor": "#f1e3c8",
+  "logo": "",
+  "logoAlt": ""
+ },
+ "settings": {
+  "lang": "fr",
+  "progressionMode": "free",
+  "scored": true,
+  "passScore": 60,
+  "showProgress": true,
+  "progressTop": true,
+  "globalProg": true,
+  "hideProgress": false,
+  "showTime": true,
+  "askName": true,
+  "allowNotes": true,
+  "notesExclude": [],
+  "allowHighlight": true,
+  "allowCapture": true,
+  "allowProgressFile": false,
+  "allowResume": true,
+  "readTools": true,
+  "dictation": true,
+  "reveal": "up",
+  "revealSpeed": 550,
+  "showBadges": true,
+  "charsHover": true,
+  "charsTab": true,
+  "navViews": {
+   "toc": true,
+   "map": true,
+   "grid": true
+  },
+  "startView": "grid",
+  "mapStyle": "riviere",
+  "mapPick": true,
+  "mapBetween": false,
+  "intro": {
+   "on": true,
+   "style": "soleil",
+   "title": "Aroy mak !",
+   "sub": "Le carnet de cuisine thaïe de Yai Malee",
+   "lines": [
+    "Une maison de bois au bord de l'eau.",
+    "De la citronnelle qu'on écrase, un riz qui embaume.",
+    "Une grand-mère te demande si tu as mangé."
+   ],
+   "num": "",
+   "numLabel": "",
+   "img": "",
+   "btn": "Monter dans la barque",
+   "when": "first",
+   "where": "before",
+   "speed": 1.35,
+   "sound": false,
+   "dur": 0,
+   "sfx": "",
+   "logo": {
+    "on": false,
+    "img": "",
+    "pos": "tl",
+    "size": "m",
+    "bg": "none"
+   },
+   "look": {
+    "pos": "auto",
+    "align": "center",
+    "size": 1,
+    "colors": "style",
+    "bg": "",
+    "fg": "",
+    "accent": ""
+   }
+  },
+  "bgAmb": "",
+  "bgAmbVol": 0.3,
+  "askMusic": false,
+  "hideModule": false,
+  "themeFollow": true,
+  "share": {
+   "on": false,
+   "to": "",
+   "email": "",
+   "phone": "",
+   "subject": "",
+   "message": "",
+   "closing": "",
+   "channels": [
+    "native",
+    "email",
+    "whatsapp",
+    "sms",
+    "copy"
+   ],
+   "formats": [
+    "text",
+    "doc",
+    "pdf"
+   ]
+  },
+  "img": {
+   "on": true,
+   "maxW": 1600,
+   "quality": 80
+  },
+  "extAssets": true
+ },
+ "home": {
+  "enabled": true,
+  "blocks": [
+   {
+    "id": "homeb01",
+    "type": "spacer",
+    "height": 460,
+    "fill": "image",
+    "color": "#2b1720",
+    "texture": "dots",
+    "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun_and_Sunset.jpg?width=1600",
+    "alt": "Le temple Wat Arun se découpe sur un ciel orangé au coucher du soleil, au bord du fleuve à Bangkok",
+    "imgSize": "cover",
+    "imgX": 50,
+    "imgY": 55,
+    "imgOpacity": 100,
+    "veil": 55,
+    "veilColor": "#2b1720",
+    "veilH": 75,
+    "veilPos": "bottom",
+    "veilFade": true,
+    "text": "Aroy mak ! Le carnet de Yai Malee",
+    "textSize": 52,
+    "textColor": "#ffffff",
+    "textAlign": "left",
+    "textPos": "bottom",
+    "textShadow": true,
+    "credit": "Photo : Yosemite, Wikimedia Commons",
+    "srcRefs": [
+     "s29"
+    ]
+   },
+   {
+    "id": "homeb02",
+    "type": "divider",
+    "shape": "wave",
+    "amplitude": 22,
+    "frequency": 2,
+    "thickness": 0,
+    "colorTop": "",
+    "colorBottom": "",
+    "flip": false,
+    "shiftX": 0,
+    "height": 56,
+    "useNeighborImg": true,
+    "texture": "none",
+    "textureOpacity": 18
+   },
+   {
+    "id": "homeb03",
+    "type": "text",
+    "html": "<p>Au bord d'un khlong de Bangkok, dans une maison de bois sur pilotis, une grand-mère garde un carnet aux pages tachées de piment et de lait de coco. Elle s'appelle Malee, comme la fleur de jasmin, et tout le monde l'appelle Yai.</p><p>Ce parcours te fait monter dans sa barque. Tu vides son panier du marché, tu t'assois sur sa natte un soir de semaine, tu suis son année de l'aumône du matin aux lumières de novembre. Puis elle te confie ses recettes, page par page, du marché du matin aux douceurs de la saison chaude.</p>"
+   },
+   {
+    "id": "homeb04",
+    "type": "cols3",
+    "c1": "<p><strong>Le panier</strong><br>Herbes, racines, deux riz, quatre saveurs et un mortier.</p>",
+    "c2": "<p><strong>La natte</strong><br>Le riz partagé, la cuillère et la fourchette, le calendrier des fêtes.</p>",
+    "c3": "<p><strong>Le carnet</strong><br>Six recettes à cuisiner, et un carnet à imprimer en cadeau.</p>",
+    "box": {
+     "bg": "none",
+     "bgColor": "",
+     "bgImage": "",
+     "bgSize": "cover",
+     "radius": "",
+     "pad": false,
+     "pageBg": "color",
+     "pageColor": "#f6ecd9",
+     "pageImage": "",
+     "pageSize": "cover"
+    }
+   },
+   {
+    "id": "homeb05",
+    "type": "note",
+    "title": "Environ deux heures et demie, à ton rythme",
+    "text": "<p>Avance dans l'ordre que tu veux, en une fois ou par petites bouchées. Les photos viennent de Wikimedia Commons, leurs auteurs sont cités sous chaque image.</p>",
+    "tone": "info",
+    "bg": "",
+    "box": {
+     "bg": "none",
+     "bgColor": "",
+     "bgImage": "",
+     "bgSize": "cover",
+     "radius": "",
+     "pad": false,
+     "pageBg": "base",
+     "pageColor": "",
+     "pageImage": "",
+     "pageSize": "cover"
+    }
+   }
+  ],
+  "btnLabel": "Monter dans la barque",
+  "bgSrc": "none"
+ },
+ "modules": [
+  {
+   "id": "m0",
+   "title": "Kin khao reu yang ?",
+   "kind": "scenes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Each_morning_Thai_monks_go_out_and_collect_food_freely_donated_by_boat.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m0l1",
+     "title": "Kin khao reu yang ?",
+     "kind": "seq",
+     "progression": "free",
+     "blocks": [],
+     "screens": [
+      {
+       "kind": "cine",
+       "style": "vagues",
+       "title": "",
+       "text": "Bangkok, cinq heures du matin.\nLe khlong respire sous la brume.\nUne casserole de riz fume déjà dans une cuisine en bois.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s01",
+       "intro": "Sur le ponton, une vieille dame aux cheveux blancs t'attend.\nElle s'appelle Malee, comme la fleur de jasmin.\nAvant même de te dire bonjour, elle te demande si tu as mangé.",
+       "introSpeed": 1.35,
+       "kicker": "Avant d'embarquer",
+       "title": "Qu'apportes-tu dans ta barque ?",
+       "text": "Trois à cinq mots qui te viennent quand on dit « cuisine thaïe ». Tu les retrouveras dans tes notes.",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m0l1b01",
+        "type": "motscles",
+        "consigne": "Écris tes mots un par un, puis Entrée.",
+        "placeholder": "Un mot, puis Entrée",
+        "suggestions": [
+         {
+          "id": "m0l1b01i1",
+          "texte": "citron vert"
+         },
+         {
+          "id": "m0l1b01i2",
+          "texte": "piment"
+         },
+         {
+          "id": "m0l1b01i3",
+          "texte": "riz"
+         },
+         {
+          "id": "m0l1b01i4",
+          "texte": "coco"
+         },
+         {
+          "id": "m0l1b01i5",
+          "texte": "partage"
+         },
+         {
+          "id": "m0l1b01i6",
+          "texte": "marché"
+         }
+        ],
+        "max": 5,
+        "labelAdd": "",
+        "labelSugg": ""
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s02",
+       "intro": "Une barque glisse sans bruit.\nYai Malee se met à genoux sur les planches, un bol de riz chaud entre les mains.\nLe premier repas de la journée ne sera pas pour elle.",
+       "introSpeed": 1.35,
+       "kicker": "Regarde",
+       "title": "",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "none",
+       "layout": "full",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m0l1b02",
+        "type": "image",
+        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Each_morning_Thai_monks_go_out_and_collect_food_freely_donated_by_boat.jpg?width=1600",
+        "caption": "Au lever du jour, un moine passe en barque. On lui offre une part de ce qu'on a cuisiné.",
+        "alt": "Un moine en robe safran assis dans une barque reçoit de la nourriture tendue depuis la rive",
+        "size": "full",
+        "credit": "Photo : contributeur Wikimedia, Wikimedia Commons"
+       }
+      },
+      {
+       "kind": "block",
+       "id": "m0l1s03",
+       "intro": "",
+       "introSpeed": 1.35,
+       "kicker": "La règle de la maison",
+       "title": "",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#8a1d4f",
+        "image": "",
+        "veil": 0,
+        "texture": "waves"
+       },
+       "deco": "none",
+       "layout": "center",
+       "card": false,
+       "anim": "zoom",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m0l1b03",
+        "type": "statement",
+        "text": "Chez Yai, on ne demande pas « comment vas-tu ». On demande « as-tu mangé du riz ? ».",
+        "variant": "d",
+        "color": "#d98a1a"
+       }
+      },
+      {
+       "kind": "cine",
+       "style": "soleil",
+       "title": "",
+       "text": "Kin khao reu yang ?\nAs-tu mangé ?\nPas encore ? Alors entre.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1",
+   "title": "Le panier de Yai",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/DFC_6121_Fresh_bundles_of_galangal_and_kaffir_lime_leaves_at_a_Thai_market_in_Klet_Kaeo_Sattahip_-_essentials_for_aromatic_Southern_Thai_cooking.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m1l1",
+     "title": "Herbes, racines et riz",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m1l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/DFC_6121_Fresh_bundles_of_galangal_and_kaffir_lime_leaves_at_a_Thai_market_in_Klet_Kaeo_Sattahip_-_essentials_for_aromatic_Southern_Thai_cooking.jpg?width=1600",
+       "alt": "Des bottes de galanga et de feuilles de combava sur l'étal d'un marché thaïlandais",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Herbes, racines et riz",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia (série DFC), Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m1l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m1l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Le panier de Yai",
+       "body": "<p>Yai Malee revient du marché avec un panier qui sent la forêt après la pluie. Des tiges de citronnelle dépassent comme des épées. En dessous, une racine rose et noueuse, des feuilles vertes en forme de huit, un bouquet de basilic aux tiges violettes.</p><p>« Ce n'est rien, tout ça, dit-elle en riant. Mais sans eux, ma cuisine n'a plus de voix. »</p><p>Dans cette leçon, tu vides le panier avec elle. Tu apprends à reconnaître les herbes et les racines qui parfument presque tout, puis les deux riz de la maison, celui de la cuillère et celui des doigts.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m1l1b04",
+       "type": "reveler",
+       "items": [
+        {
+         "id": "m1l1b04i1",
+         "avant": "La cuisine thaïe, c'est surtout du piment.",
+         "apres": "Le piment n'est qu'une voix parmi d'autres. Un bon plat équilibre le salé, l'acide, le sucré et le piquant, et beaucoup de plats de famille piquent à peine."
+        },
+        {
+         "id": "m1l1b04i2",
+         "avant": "Le curry thaï se fait avec une poudre jaune.",
+         "apres": "Il se fait avec une pâte d'herbes fraîches et d'épices pilées au mortier : piments, citronnelle, galanga, échalotes, ail."
+        },
+        {
+         "id": "m1l1b04i3",
+         "avant": "Le pad thaï est un plat ancestral.",
+         "apres": "Il s'est imposé assez récemment, dans les années 1930 et 1940, quand le gouvernement l'a mis en avant. Tu découvriras pourquoi dans le carnet."
+        }
+       ],
+       "srcRefs": [
+        "s22",
+        "s7"
+       ]
+      },
+      {
+       "id": "m1l1b05",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le trio de la marmite</h3><p>La <strong>citronnelle</strong> donne une odeur de citron sans acidité. Yai écrase la base de la tige avec le plat du couteau pour la réveiller. Le <strong>galanga</strong> ressemble au gingembre, mais il est plus dur et plus poivré, avec une note de pin. Les feuilles de <strong>combava</strong> vont par deux, collées comme un chiffre huit, et sentent l'agrume.</p><p>Ces trois-là partent ensemble dans la soupe tom yum. On ne les mange pas : ils parfument le bouillon, puis on les pousse sur le bord du bol.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatch_kaeng_phet.jpg?width=1000",
+       "alt": "Une main tient de la racine de galanga, des tiges de citronnelle, des piments séchés et des feuilles de combava",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s1",
+        "s29"
+       ]
+      },
+      {
+       "id": "m1l1b06",
+       "type": "flashcard",
+       "layout": "grid",
+       "align": "left",
+       "size": "m",
+       "items": [
+        {
+         "id": "m1l1b06i1",
+         "front": "Basilic sacré",
+         "back": "Le kaphrao, aux feuilles un peu velues et au goût poivré. Il donne son nom au pad kaphrao, le sauté le plus commandé dans la rue.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Holy_Basil_%28Ocimum_tenuiflorum%29_1.jpg?width=600",
+         "alt": "Des feuilles et des fleurs de basilic sacré"
+        },
+        {
+         "id": "m1l1b06i2",
+         "front": "Basilic thaï",
+         "back": "Le horapha, aux tiges violettes et au parfum d'anis. On le jette à la fin dans le curry vert.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b06i3",
+         "front": "Racine de coriandre",
+         "back": "Yai garde la racine et la pile avec l'ail et le poivre blanc. Cette base parfume les marinades et les pâtes de curry.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b06i4",
+         "front": "Piment oiseau",
+         "back": "Petit, vert ou rouge, très fort. On l'écrase plutôt qu'on ne le hache, pour qu'il libère son feu dans la sauce.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b06i5",
+         "front": "Échalote thaïe",
+         "back": "Petite et rose, plus douce que l'oignon. Elle entre dans presque toutes les pâtes pilées.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l1b06i6",
+         "front": "Feuille de combava",
+         "back": "On la froisse dans la soupe, ou on la cisèle en fils très fins sur un curry ou une salade.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/C_hystrix_kaffir_lime_leaves.jpg?width=600",
+         "alt": "Des feuilles de combava doubles, d'un vert brillant"
+        }
+       ],
+       "srcRefs": [
+        "s20",
+        "s21",
+        "s29"
+       ]
+      },
+      {
+       "id": "m1l1b07",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le riz qui sent la fleur</h3><p>Le <strong>riz hom mali</strong>, que l'on appelle chez nous riz au jasmin, embaume la cuisine dès que le couvercle se soulève. Le meilleur pousse dans l'<strong>Isan</strong>, le grand plateau du nord-est. On le repique pendant la saison des pluies et on le récolte quand elles s'arrêtent, à la fin de l'année.</p><p>Celui des plaines de Thung Kula Rong-Hai a reçu une indication géographique, en Thaïlande puis dans l'Union européenne en 2013. Yai n'achète que celui-là, et elle le lave trois fois avant de le cuire.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Growing_rice_in_Kaset_Wisai%2C_Isan_-_panoramio.jpg?width=1000",
+       "alt": "Une rizière verte sous un ciel nuageux, dans l'Isan",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : All Fronts Quiet, Wikimedia Commons",
+       "srcRefs": [
+        "s16",
+        "s17",
+        "s27",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l1b08",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le riz des doigts</h3><p>Le <strong>riz gluant</strong> se fait tremper toute une nuit, puis cuit à la vapeur dans un panier de bambou. Dans le nord et dans l'Isan, c'est le riz de tous les jours. On le garde au chaud dans un petit panier tressé à couvercle.</p><p>On le mange avec la main droite : on en roule une boulette du bout des doigts, on l'aplatit un peu et on s'en sert pour cueillir la sauce ou la salade. À Bangkok, Yai le réserve surtout aux desserts, comme le riz gluant à la mangue.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kin_khao_niao.JPG?width=1000",
+       "alt": "Une main façonne une boulette de riz gluant au-dessus d'une sauce aux piments",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s27",
+        "s4",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l1b09",
+       "type": "sortcat",
+       "prompt": "Riz hom mali ou riz gluant ? Range chaque habitude dans le bon panier.",
+       "shuffle": true,
+       "showFb": true,
+       "cats": [
+        {
+         "id": "m1l1b09c1",
+         "name": "Riz hom mali",
+         "color": "#1d6f5a"
+        },
+        {
+         "id": "m1l1b09c2",
+         "name": "Riz gluant",
+         "color": "#8a1d4f"
+        }
+       ],
+       "items": [
+        {
+         "id": "m1l1b09i1",
+         "text": "Se mange à la cuillère",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i2",
+         "text": "Accompagne le curry vert d'un repas à Bangkok",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i3",
+         "text": "Cuit à la casserole en absorbant l'eau",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i4",
+         "text": "Trempe une nuit avant de cuire à la vapeur",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i5",
+         "text": "Se roule en boulette du bout des doigts",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i6",
+         "text": "Se garde au chaud dans un panier de bambou tressé",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l1b09i7",
+         "text": "Accompagne le som tam et le poulet grillé de l'Isan",
+         "cat": 1,
+         "img": ""
+        }
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l1b10",
+       "type": "list",
+       "style": "check",
+       "altFor": "m1l1b09",
+       "items": [
+        "Riz hom mali : se mange à la cuillère, accompagne le curry vert d'un repas à Bangkok, cuit à la casserole en absorbant l'eau.",
+        "Riz gluant : trempe une nuit avant de cuire à la vapeur, se roule en boulette du bout des doigts, se garde au chaud dans un panier de bambou tressé, accompagne le som tam et le poulet grillé de l'Isan."
+       ]
+      },
+      {
+       "id": "m1l1b11",
+       "type": "note",
+       "title": "Le geste de Yai",
+       "text": "<p>Avant de jeter la citronnelle dans la marmite, coupe-la en tronçons de trois doigts et tape-les avec le dos du couteau. Les fibres s'ouvrent et le parfum se libère dans le bouillon. Garde les feuilles extérieures pour une tisane.</p>",
+       "tone": "tip",
+       "bg": ""
+      },
+      {
+       "id": "m1l1b12",
+       "type": "reflect",
+       "prompt": "Fais l'inventaire de ta cuisine. Quelles herbes du panier de Yai pourrais-tu trouver près de chez toi ? Lesquelles faudra-t-il chercher dans une épicerie asiatique ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "papier",
+       "title": "",
+       "text": "Juillet, la saison des pluies.\nL'eau tambourine sur le toit de tôle.\nYai trie le riz grain par grain, à la lumière de la fenêtre.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m1l1s01",
+       "intro": "Chacun garde une odeur qui le ramène quelque part.\nUne cuisine, un marché, une marmite.\nFerme les yeux un instant.",
+       "introSpeed": 1.35,
+       "kicker": "Réflexion",
+       "title": "L'odeur de ta mémoire",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "particles",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": true,
+       "block": {
+        "id": "m1l1b13",
+        "type": "reflect",
+        "prompt": "Une herbe, une épice, un riz. Laquelle garde ta mémoire ? Décris l'odeur, et où tu l'as sentie pour la première fois.",
+        "placeholder": "Écris librement…"
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/DFC_6121_Fresh_bundles_of_galangal_and_kaffir_lime_leaves_at_a_Thai_market_in_Klet_Kaeo_Sattahip_-_essentials_for_aromatic_Southern_Thai_cooking.jpg?width=900"
+    },
+    {
+     "id": "m1l2",
+     "title": "Les quatre saveurs et le mortier",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m1l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Curry_pastes_Thailand.JPG?width=1600",
+       "alt": "Des pâtes de curry rouges, vertes et brunes en tas coniques sur l'étal d'un marché",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Les quatre saveurs et le mortier",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m1l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m1l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "La table des quatre voix",
+       "body": "<p>Sur la table de Yai, il y a toujours un petit plateau à quatre pots : de la sauce poisson aux piments, du sucre, du vinaigre au piment, du piment séché en poudre. Chacun ajuste son assiette à son goût, sans vexer la cuisinière.</p><p>Ce plateau raconte la règle de la cuisine thaïe. Un plat réussi fait chanter ensemble le salé, l'acide, le sucré et le piquant. L'amer et le crémeux viennent parfois s'y ajouter.</p><p>Dans cette leçon, tu goûtes chaque voix avec Yai, puis tu découvres l'outil qui les fait se rencontrer : le mortier.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s22"
+       ]
+      },
+      {
+       "id": "m1l2b04",
+       "type": "tabs",
+       "frame": true,
+       "srcRefs": [
+        "s15",
+        "s22",
+        "s23",
+        "s29"
+       ],
+       "items": [
+        {
+         "id": "m1l2b04i1",
+         "title": "Le salé",
+         "body": "<p>Le <strong>nam pla</strong>, ou « eau de poisson », remplace le sel dans la cuisine de Yai. On sale des anchois, environ trois parts de poisson pour deux de sel, et on les laisse fermenter dans de grandes jarres au moins huit mois, souvent plus d'un an. Le liquide ambré qui s'écoule est la première qualité.</p><p>Son odeur surprend au flacon. Dans le plat, elle disparaît et laisse un goût profond, presque de viande.</p>",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thaifishsauce0609.jpg?width=900",
+         "alt": "Des bouteilles de sauce poisson alignées dans un rayon de supermarché thaïlandais"
+        },
+        {
+         "id": "m1l2b04i2",
+         "title": "L'acide",
+         "body": "<p>Le <strong>citron vert</strong> se presse au dernier moment, souvent hors du feu, pour garder sa fraîcheur. Le <strong>tamarin</strong> apporte une acidité plus ronde et fruitée : on délaie sa pulpe brune dans un peu d'eau tiède, puis on la passe. C'est lui qui donne au pad thaï sa couleur et son goût aigre-doux.</p>",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l2b04i3",
+         "title": "Le sucré",
+         "body": "<p>Le <strong>sucre de palme</strong> se vend en petits pains ou en pâte, couleur de caramel clair. Yai le râpe ou l'écrase au pilon. Il sucre moins fort que le sucre blanc et arrondit les angles entre le salé et l'acide. Le lait de coco apporte une autre douceur, plus crémeuse.</p>",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m1l2b04i4",
+         "title": "Le piquant",
+         "body": "<p>Le piment oiseau, frais ou séché, et le poivre. Sur la table, il y a toujours un bol de nam pla aux piments hachés, le phrik nam pla, qu'on verse sur le riz comme on ajouterait du sel. Chacun décide de son feu.</p>",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Phrik_nam_pla.jpg?width=900",
+         "alt": "Un petit bol de sauce poisson où flottent des rondelles de piments verts et rouges"
+        }
+       ]
+      },
+      {
+       "id": "m1l2b05",
+       "type": "zoomout",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_green_curry_paste.jpg?width=1600",
+       "alt": "Gros plan sur une pâte de curry vert fraîchement pilée, granuleuse et d'un vert olive",
+       "height": 380,
+       "x": 50,
+       "y": 50,
+       "zoom": 4,
+       "hint": "Dézoome lentement. De quelle couleur est cette pâte, et d'où vient-elle ?",
+       "caption": "Une pâte de curry vert faite à la main avec des ingrédients frais. En thaï, vert se dit khiao.",
+       "credit": "Photo : Papa November, Wikimedia Commons",
+       "srcRefs": [
+        "s22",
+        "s23",
+        "s29"
+       ]
+      },
+      {
+       "id": "m1l2b06",
+       "type": "text",
+       "altFor": "m1l2b05",
+       "html": "<p>L'image montre de très près une pâte de curry vert pilée à la main. Sa texture est granuleuse, d'un vert olive, avec des fibres d'herbes encore visibles. En thaï, vert se dit khiao.</p>"
+      },
+      {
+       "id": "m1l2b07",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le krok, le cœur de la cuisine</h3><p>Chez Yai, on entend le mortier avant de sentir le plat. Celui de pierre, lourd comme un enfant endormi, broie les racines dures et les graines pour les pâtes de curry. Celui de terre cuite, plus haut, avec un pilon de bois, sert à froisser sans écraser : c'est lui qui fait le som tam.</p><p>Pour une <strong>pâte de curry</strong>, Yai commence par le plus dur, citronnelle et galanga, avec une pincée de sel qui accroche. Elle ajoute ensuite les échalotes, l'ail, les piments, puis la pâte de crevettes. Un mixeur va plus vite, mais le pilon écrase les fibres au lieu de les couper, et le parfum change.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_mortar_%28stone%29_and_pestle.jpg?width=1000",
+       "alt": "Un lourd mortier de granit gris et son pilon posés sur une table",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s23",
+        "s24",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l2b08",
+       "type": "sortcat",
+       "prompt": "À quelle voix appartient chaque ingrédient ? Range-le sous la bonne saveur.",
+       "shuffle": true,
+       "showFb": true,
+       "cats": [
+        {
+         "id": "m1l2b08c1",
+         "name": "Salé",
+         "color": "#1f3f8a"
+        },
+        {
+         "id": "m1l2b08c2",
+         "name": "Acide",
+         "color": "#1d6f5a"
+        },
+        {
+         "id": "m1l2b08c3",
+         "name": "Sucré",
+         "color": "#9c4a08"
+        },
+        {
+         "id": "m1l2b08c4",
+         "name": "Piquant",
+         "color": "#c43a2f"
+        }
+       ],
+       "items": [
+        {
+         "id": "m1l2b08i1",
+         "text": "Nam pla",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i2",
+         "text": "Pâte de crevettes",
+         "cat": 0,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i3",
+         "text": "Citron vert",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i4",
+         "text": "Pulpe de tamarin",
+         "cat": 1,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i5",
+         "text": "Sucre de palme",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i6",
+         "text": "Lait de coco",
+         "cat": 2,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i7",
+         "text": "Piment oiseau",
+         "cat": 3,
+         "img": ""
+        },
+        {
+         "id": "m1l2b08i8",
+         "text": "Poivre blanc",
+         "cat": 3,
+         "img": ""
+        }
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m1l2b09",
+       "type": "list",
+       "style": "check",
+       "altFor": "m1l2b08",
+       "items": [
+        "Salé : nam pla, pâte de crevettes.",
+        "Acide : citron vert, pulpe de tamarin.",
+        "Sucré : sucre de palme, lait de coco.",
+        "Piquant : piment oiseau, poivre blanc."
+       ]
+      },
+      {
+       "id": "m1l2b10",
+       "type": "password",
+       "mode": "lock",
+       "lockStyle": "laiton",
+       "wheels": [
+        {
+         "k": "chiffres",
+         "v": "4"
+        },
+        {
+         "k": "couleurs",
+         "v": "vert"
+        },
+        {
+         "k": "lettres",
+         "v": "K"
+        }
+       ],
+       "pass": "4-vert-K",
+       "autoOpen": false,
+       "prompt": "Yai range ses recettes dans une boîte à cadenas. Trois indices dorment dans cette leçon : le nombre de voix qui chantent dans un plat, la couleur de la pâte qu'on dit khiao, l'initiale du mortier.",
+       "label": "Ouvrir la boîte",
+       "hint": "Un chiffre dans l'introduction, une couleur dans le dézoom, une lettre dans le texte sur le mortier.",
+       "success": "Le cadenas cède.",
+       "error": "La boîte reste fermée. Relis l'introduction, le dézoom et le texte sur le mortier.",
+       "align": "center",
+       "gate": false,
+       "onOk": "popup",
+       "okTitle": "Le petit bol de Yai",
+       "okText": "<p>Dans la boîte, une fiche écrite au crayon : « Phrik nam pla. Quatre cuillères de nam pla, une cuillère de jus de citron vert, une gousse d'ail en lamelles, autant de piments oiseau que tu as de courage. Laisse reposer dix minutes. Pose le bol au milieu de la table, et chacun en verse sur son riz. »</p>",
+       "okImg": "",
+       "okAlt": "",
+       "okLabel": "Relire la fiche de Yai"
+      },
+      {
+       "id": "m1l2b11",
+       "type": "vraifaux",
+       "affirmations": [
+        {
+         "id": "m1l2b11i1",
+         "texte": "Le nam pla est fait de poisson et de sel laissés à fermenter de longs mois.",
+         "vrai": true,
+         "pourquoi": "Vrai. Des anchois et du sel fermentent dans des jarres pendant au moins huit mois, souvent plus d'un an."
+        },
+        {
+         "id": "m1l2b11i2",
+         "texte": "Le citron vert doit cuire longtemps pour bien parfumer une soupe.",
+         "vrai": false,
+         "pourquoi": "Faux. On le presse au dernier moment, souvent hors du feu. Longtemps chauffé, il perd sa fraîcheur."
+        },
+        {
+         "id": "m1l2b11i3",
+         "texte": "Pour une pâte de curry, on pile d'abord les ingrédients les plus durs.",
+         "vrai": true,
+         "pourquoi": "Vrai. Citronnelle et galanga passent en premier, avec un peu de sel. Les ingrédients tendres et humides viennent ensuite."
+        }
+       ],
+       "labelVrai": "",
+       "labelFaux": "",
+       "msgOk": "",
+       "msgNo": "",
+       "srcRefs": [
+        "s15",
+        "s23"
+       ]
+      },
+      {
+       "id": "m1l2b12",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "<p>Quatre voix font un plat thaï : le salé du nam pla, l'acide du citron vert et du tamarin, le sucré du sucre de palme, le piquant du piment. Le mortier les fait se rencontrer, et le plateau à condiments laisse chacun finir l'accord à son goût.</p>"
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "encre",
+      "title": "",
+      "text": "Le panier est vide.\nLes quatre voix sont accordées.\nLa natte attend les invités.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Curry_pastes_Thailand.JPG?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "Sur la natte",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Khantok_with_dishes%2C_served_in_Chiang_Mai_%282026%29.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m2l1",
+     "title": "Kin khao, le riz partagé",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Khantok_with_dishes%2C_served_in_Chiang_Mai_%282026%29.jpg?width=1600",
+       "alt": "Un plateau rond et bas, le khantok, couvert de petits bols de plats du nord de la Thaïlande",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 60,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Kin khao, le riz partagé",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : contributeur Wikimedia, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m2l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Le soir, sur la natte",
+       "body": "<p>Le soir, Yai étend une natte sur le plancher de la maison. Les petits-enfants arrivent avec leurs cartables, l'oncle Somchai avec son odeur de charbon de bois. Au milieu, elle pose quatre ou cinq plats, et devant chacun, une assiette de riz.</p><p>En thaï, manger se dit <strong>kin khao</strong>, littéralement « manger du riz ». Tout le reste accompagne le riz. On ne commande pas un plat pour soi. Tout se partage au milieu, et chacun prend un peu de chaque plat, une cuillère à la fois, sur son riz.</p><p>Quand on croise quelqu'un, on lui demande « Kin khao reu yang ? », « As-tu mangé ? ». On lui répond « kin laew », déjà mangé, ou « yang », pas encore. Dans ce cas, mieux vaut avoir faim.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s2",
+        "s3",
+        "s25"
+       ]
+      },
+      {
+       "id": "m2l1b04",
+       "type": "inlineexpand",
+       "intro": "À table, Yai prononce toujours les mêmes mots. Clique sur chacun pour l'entendre :",
+       "items": [
+        {
+         "id": "m2l1b04i1",
+         "title": "Kin khao reu yang ?",
+         "body": "« As-tu mangé ? » La question remplace souvent le bonjour. Elle veut dire : est-ce que tu vas bien ?"
+        },
+        {
+         "id": "m2l1b04i2",
+         "title": "Aroy",
+         "body": "« C'est bon. » Pour aller plus loin, on dit aroy mak, « très bon ». Yai fait mine de ne pas l'entendre, puis elle sourit."
+        },
+        {
+         "id": "m2l1b04i3",
+         "title": "Im laew",
+         "body": "« Je suis rassasié. » Une façon polie de refuser une nouvelle cuillère, la main posée sur le ventre."
+        },
+        {
+         "id": "m2l1b04i4",
+         "title": "Kin laew",
+         "body": "« J'ai déjà mangé. » La réponse à la question du bonjour. Avec yang, « pas encore », tu risques une invitation à table."
+        }
+       ],
+       "srcRefs": [
+        "s2",
+        "s3"
+       ]
+      },
+      {
+       "id": "m2l1b05",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>La cuillère et la fourchette</h3><p>Chez Yai, pas de couteau sur la table : tout est déjà coupé en bouchées. La <strong>cuillère</strong> se tient dans la main droite, la fourchette dans la gauche. La fourchette sert seulement à pousser la nourriture dans la cuillère, et c'est la cuillère qui va à la bouche.</p><p>Les baguettes restent réservées aux soupes de nouilles. Le riz gluant se mange avec les doigts de la main droite. Pour se servir dans un plat commun, on utilise la cuillère de service posée dedans, pas la sienne.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_condiment_set_%28fish_sauce%2C_sugar%2C_chilli_vinegar%2C_chilli_powder%2C_etc.%29.jpg?width=1000",
+       "alt": "Un plateau de quatre petits pots de condiments sur une table de restaurant thaïlandais",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Susan Slater, Wikimedia Commons",
+       "srcRefs": [
+        "s4",
+        "s5",
+        "s6",
+        "s29"
+       ]
+      },
+      {
+       "id": "m2l1b06",
+       "type": "dodont",
+       "titreOui": "Chez Yai, ça se fait",
+       "titreNon": "Chez Yai, ça froisse",
+       "srcRefs": [
+        "s4",
+        "s5",
+        "s6"
+       ],
+       "oui": [
+        {
+         "id": "m2l1b06i1",
+         "texte": "Prendre une petite part de chaque plat, puis revenir."
+        },
+        {
+         "id": "m2l1b06i2",
+         "texte": "Te servir avec la cuillère de service du plat."
+        },
+        {
+         "id": "m2l1b06i3",
+         "texte": "Poser cuillère et fourchette ensemble sur l'assiette quand tu as fini."
+        }
+       ],
+       "non": [
+        {
+         "id": "m2l1b06i4",
+         "texte": "Remplir ton assiette d'un seul plat, comme au restaurant."
+        },
+        {
+         "id": "m2l1b06i5",
+         "texte": "Porter la fourchette à ta bouche."
+        },
+        {
+         "id": "m2l1b06i6",
+         "texte": "Réclamer des baguettes pour manger le riz et le curry."
+        }
+       ]
+      },
+      {
+       "id": "m2l1b07",
+       "type": "cas",
+       "titre": "Le premier dîner de Paul",
+       "srcRefs": [
+        "s4",
+        "s6"
+       ],
+       "intro": "Paul, un ami de la petite-fille de Yai, dîne pour la première fois sur la natte. Quatre plats l'attendent au milieu. Il prend le plat de curry vert, le vide à moitié dans son assiette et attaque à la fourchette.",
+       "paliers": [
+        {
+         "id": "m2l1b07i1",
+         "titre": "Ce qui se passe",
+         "corps": "Personne ne dit rien. Le petit cousin regarde le plat de curry à moitié vide, puis sa mère. Yai pousse doucement vers Paul la cuillère de service du plat suivant."
+        },
+        {
+         "id": "m2l1b07i2",
+         "titre": "Ce que Paul ignorait",
+         "corps": "Chaque plat appartient à toute la tablée. On en prend une ou deux cuillerées, on les mange avec son riz, puis on passe au plat suivant. La fourchette ne monte pas jusqu'à la bouche : elle pousse dans la cuillère."
+        },
+        {
+         "id": "m2l1b07i3",
+         "titre": "Ce qu'il aurait pu faire",
+         "corps": "Regarder comment font les autres, puis prendre un peu de chaque plat, l'un après l'autre. Et dire aroy mak à Yai. Le lendemain, Paul l'a fait. Elle lui a resservi du riz trois fois."
+        }
+       ],
+       "labelPrev": "",
+       "labelNext": ""
+      },
+      {
+       "id": "m2l1b08",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Le khantoke du Nord</h3><p>Dans le pays lanna, autour de Chiang Mai, on mange assis par terre autour d'un plateau rond et bas, le <strong>khantoke</strong>. On y pose des bols de plats du Nord et un panier de riz gluant.</p><p>Le dîner khantoke est aussi une tradition d'accueil. On fait remonter le premier grand dîner de ce genre à 1906, à Chiang Mai. Aujourd'hui, les restaurants de la ville le proposent avec des danses traditionnelles. Yai, elle, a hérité du plateau de sa propre grand-mère, et elle le sort pour les grandes occasions.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang_Mai._Benjarong_Khantoke._Traditional_Thai_dance._2016-10-14_20-33-33.jpg?width=1000",
+       "alt": "Un dîner khantoke à Chiang Mai : des convives assis devant des plateaux bas regardent des danseuses en costume traditionnel",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Shesmax, Wikimedia Commons",
+       "srcRefs": [
+        "s11",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l1b09",
+       "type": "html",
+       "code": "<div id=\"tpl-app\" class=\"tpl\" lang=\"fr\">\n<style>\n.tpl{--tpl-p:#8a1d4f;--tpl-a:#9c4a08;--tpl-t:#2b1720;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tpl-t);background:#fffaf0;border:2px solid #efd9b4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tpl *{box-sizing:border-box}\n.tpl-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tpl h3{font-family:\"DM Serif Display\",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--tpl-p)}\n.tpl-lang{display:flex;gap:6px}\n.tpl-lang button,.tpl-btn,.tpl-dish{font:inherit;border:2px solid var(--tpl-p);background:#fff;color:var(--tpl-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tpl-lang button[aria-pressed=\"true\"],.tpl-btn.tpl-main{background:var(--tpl-p);color:#fff}\n.tpl-dish{border-radius:12px;text-align:left;font-weight:500;color:var(--tpl-t);border-color:#d9c3a0}\n.tpl-dish[aria-pressed=\"true\"]{background:#fbe7f0;border-color:var(--tpl-p);color:var(--tpl-t);font-weight:700}\n.tpl-dish[aria-pressed=\"true\"]::before{content:\"✓ \";color:var(--tpl-p)}\n.tpl button:focus-visible,.tpl input:focus-visible{outline:3px solid var(--tpl-a);outline-offset:3px}\n.tpl-instr{margin:10px 0 12px;line-height:1.5}\n.tpl-row label{display:flex;justify-content:space-between;font-weight:700}\n.tpl-row input[type=range]{width:100%;height:44px;accent-color:var(--tpl-p)}\n.tpl-fam{margin:12px 0 4px;font-weight:700;font-size:.95rem}\n.tpl-list{display:flex;flex-wrap:wrap;gap:8px}\n.tpl-tray{margin-top:14px;min-height:96px;border-radius:50%/40%;background:radial-gradient(ellipse at center,#f8e9cf 0,#e8cfa4 70%,#c9a46d 100%);display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:18px 26px}\n.tpl-bowl{background:#fff;border-radius:999px;padding:6px 10px;font-size:.82rem;box-shadow:0 2px 0 rgba(0,0,0,.12);border:2px solid #fff}\n.tpl-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}\n.tpl-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tpl-p);line-height:1.5;min-height:3em}\n.tpl-out strong{color:var(--tpl-p)}\n.tpl-out ul{margin:6px 0 0;padding-left:1.2em}\n</style>\n<div class=\"tpl-top\">\n<h3 id=\"tpl-title\"></h3>\n<div class=\"tpl-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tpl-instr\" id=\"tpl-instr\"></p>\n<div class=\"tpl-row\"><label for=\"tpl-n\"><span id=\"tpl-nl\"></span><span id=\"tpl-nv\"></span></label><input type=\"range\" id=\"tpl-n\" min=\"2\" max=\"8\" step=\"1\" value=\"4\"></div>\n<div id=\"tpl-fams\"></div>\n<div class=\"tpl-tray\" id=\"tpl-tray\" role=\"img\" aria-live=\"off\"></div>\n<div class=\"tpl-actions\">\n<button type=\"button\" class=\"tpl-btn tpl-main\" id=\"tpl-check\"></button>\n<button type=\"button\" class=\"tpl-btn\" id=\"tpl-reset\"></button>\n</div>\n<div class=\"tpl-out\" id=\"tpl-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tpl-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar D=[\n{id:'rice',f:'rice',fr:'Riz hom mali',en:'Hom mali jasmine rice',t:['soft']},\n{id:'sticky',f:'rice',fr:'Riz gluant',en:'Sticky rice',t:['soft']},\n{id:'tomyum',f:'soup',fr:'Tom yum kung',en:'Tom yum kung',t:['sour','hot']},\n{id:'green',f:'soup',fr:'Kaeng khiao wan',en:'Green curry',t:['creamy','hot']},\n{id:'tomkha',f:'soup',fr:'Tom kha kai',en:'Tom kha kai',t:['creamy','sour']},\n{id:'jued',f:'soup',fr:'Kaeng jued, bouillon clair',en:'Kaeng jued, clear broth',t:['soft']},\n{id:'kaphrao',f:'stir',fr:'Pad kaphrao',en:'Pad kaphrao',t:['salty','hot']},\n{id:'phakbung',f:'stir',fr:'Liseron d’eau sauté',en:'Stir-fried morning glory',t:['salty']},\n{id:'omelet',f:'stir',fr:'Khai jiao, omelette',en:'Khai jiao, omelette',t:['soft','salty']},\n{id:'somtam',f:'yam',fr:'Som tam',en:'Som tam',t:['sour','hot']},\n{id:'yamwunsen',f:'yam',fr:'Yam wun sen',en:'Yam wun sen',t:['sour']},\n{id:'namphrik',f:'yam',fr:'Nam phrik et légumes crus',en:'Nam phrik and raw vegetables',t:['hot','salty']},\n{id:'kaiyang',f:'grill',fr:'Kai yang, poulet grillé',en:'Kai yang, grilled chicken',t:['salty']},\n{id:'plathot',f:'grill',fr:'Pla thot, poisson frit',en:'Pla thot, fried fish',t:['salty']}];\nvar T={fr:{title:\"Le plateau de Yai\",instr:\"Ce soir, Yai Malee reçoit. Choisis le nombre de convives, puis pose les plats sur le plateau en touchant chaque bouton (au clavier : Tab, puis Entrée). Tout se partage au milieu, chacun garde seulement son assiette de riz. Quand le plateau te plaît, demande l'avis de Yai.\",n:\"Convives\",fams:{rice:\"Le riz\",soup:\"À la cuillère : soupes et curries\",stir:\"Sautés du wok\",yam:\"Le frais et l'acide\",grill:\"Grillé ou frit\"},check:\"Demander l'avis de Yai\",reset:\"Vider le plateau\",trayEmpty:\"Le plateau est vide.\",trayLbl:\"Sur le plateau : \",\nv:{norice:\"Yai pose la main sur ton bras : « Et le riz ? » En thaï, manger se dit kin khao, manger du riz. Sans lui, ce n'est pas un repas.\",few:function(n,k){return \"Pour \"+n+\" convives, \"+k+\" plat\"+(k>1?\"s\":\"\")+\" à partager, c'est un peu juste. Chez Yai, on compte à peu près un plat par personne, riz à part.\"},many:function(n,k){return k+\" plats pour \"+n+\" convives ? Yai rit : « On va manger jusqu'à Songkran. » Retire un ou deux plats.\"},nosoup:\"Il manque un plat à la cuillère, une soupe ou un curry. C'est lui qui humecte le riz.\",nofresh:\"Il manque la fraîcheur : une salade acidulée, un som tam ou un nam phrik avec des légumes crus.\",allhot:\"Tout pique ! Pense à un plat doux, une omelette ou un bouillon clair, pour les enfants et les palais tendres.\",sticky:\"Joli choix : riz gluant et som tam, c'est le duo de l'Isan. Dans ce cas, on mange le riz avec les doigts.\",ok:\"Yai fait le tour du plateau des yeux et sourit : « Il y a du salé, de l'acide, du doux, du feu. Kin khao ! » Ton repas est équilibré.\",qty:function(n){return \"Repère de Yai pour \"+n+\" : environ \"+(n*75)+\" g de riz cru, et chaque plat posé une seule fois, au milieu.\"}}},\nen:{title:\"Yai's tray\",instr:\"Tonight Yai Malee has guests. Pick the number of people, then set the dishes on the tray by pressing each button (keyboard: Tab, then Enter). Everything is shared in the middle, each person only keeps a plate of rice. When the tray looks right, ask Yai.\",n:\"Guests\",fams:{rice:\"The rice\",soup:\"Spoon dishes: soups and curries\",stir:\"Wok stir-fries\",yam:\"Fresh and sour\",grill:\"Grilled or fried\"},check:\"Ask Yai what she thinks\",reset:\"Clear the tray\",trayEmpty:\"The tray is empty.\",trayLbl:\"On the tray: \",\nv:{norice:\"Yai puts a hand on your arm: \\\"And the rice?\\\" In Thai, to eat is kin khao, to eat rice. Without it, it is not a meal.\",few:function(n,k){return \"For \"+n+\" guests, \"+k+\" shared dish\"+(k>1?\"es is\":\" is\")+\" a little thin. At Yai's, count about one dish per person, rice aside.\"},many:function(n,k){return k+\" dishes for \"+n+\" guests? Yai laughs: \\\"We will be eating until Songkran.\\\" Take one or two away.\"},nosoup:\"A spoon dish is missing, a soup or a curry. It is what moistens the rice.\",nofresh:\"Freshness is missing: a sour salad, a som tam or a nam phrik with raw vegetables.\",allhot:\"Everything is hot! Think of a mild dish, an omelette or a clear broth, for children and tender palates.\",sticky:\"Nice choice: sticky rice with som tam is the Isan pair. In that case, eat the rice with your fingers.\",ok:\"Yai looks around the tray and smiles: \\\"Salty, sour, mild, fire. Kin khao!\\\" Your meal is balanced.\",qty:function(n){return \"Yai's guide for \"+n+\": about \"+(n*75)+\" g of uncooked rice, and each dish set down once, in the middle.\"}}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={};\nfunction q(id){return document.getElementById(id)}\nvar fams=q('tpl-fams'),order=['rice','soup','stir','yam','grill'];\norder.forEach(function(f){var h=document.createElement('p');h.className='tpl-fam';h.id='tpl-h-'+f;fams.appendChild(h);var w=document.createElement('div');w.className='tpl-list';w.setAttribute('role','group');w.setAttribute('aria-labelledby','tpl-h-'+f);fams.appendChild(w);\nD.filter(function(d){return d.f===f}).forEach(function(d){var b=document.createElement('button');b.type='button';b.className='tpl-dish';b.id='tpl-d-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');tray()});w.appendChild(b)})});\nfunction chosen(){return D.filter(function(d){return sel[d.id]})}\nfunction tray(){var L=T[lang],c=chosen(),t=q('tpl-tray');t.innerHTML='';\nif(!c.length){t.textContent=L.trayEmpty;t.setAttribute('aria-label',L.trayEmpty);return}\nc.forEach(function(d){var s=document.createElement('span');s.className='tpl-bowl';s.textContent=d[lang];t.appendChild(s)});\nt.setAttribute('aria-label',L.trayLbl+c.map(function(d){return d[lang]}).join(', '))}\nfunction nval(){var n=+q('tpl-n').value;q('tpl-nv').textContent=n;q('tpl-n').setAttribute('aria-valuetext',n+' '+T[lang].n.toLowerCase());return n}\nfunction verdict(){var L=T[lang].v,n=nval(),c=chosen(),o=q('tpl-out'),m=[];\nvar rice=c.filter(function(d){return d.f==='rice'}),dishes=c.filter(function(d){return d.f!=='rice'}),k=dishes.length;\nif(!rice.length)m.push(L.norice);\nif(k<n-1)m.push(L.few(n,k));else if(k>n+2)m.push(L.many(n,k));\nif(k&&!dishes.some(function(d){return d.f==='soup'}))m.push(L.nosoup);\nif(k&&!dishes.some(function(d){return d.f==='yam'}))m.push(L.nofresh);\nif(k>=3&&!dishes.some(function(d){return d.t.indexOf('soft')>-1||d.t.indexOf('creamy')>-1}))m.push(L.allhot);\nvar extra=(sel.sticky&&sel.somtam)?' '+L.sticky:'';\no.innerHTML=(m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok)+extra+'<br>'+L.qty(n)}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tpl-title').textContent=L.title;q('tpl-instr').textContent=L.instr;q('tpl-nl').textContent=L.n;\norder.forEach(function(f){q('tpl-h-'+f).textContent=L.fams[f]});D.forEach(function(d){q('tpl-d-'+d.id).textContent=d[l]});\nq('tpl-check').textContent=L.check;q('tpl-reset').textContent=L.reset;\nroot.querySelectorAll('.tpl-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tpl-out').textContent='';nval();tray()}\nq('tpl-n').addEventListener('input',nval);\nq('tpl-check').addEventListener('click',verdict);\nq('tpl-reset').addEventListener('click',function(){sel={};D.forEach(function(d){q('tpl-d-'+d.id).setAttribute('aria-pressed','false')});q('tpl-out').textContent='';tray()});\nroot.querySelectorAll('.tpl-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l1b10",
+       "type": "list",
+       "style": "bullet",
+       "altFor": "m2l1b09",
+       "items": [
+        "Le plateau de Yai, version texte : un repas familial thaï se compose de riz pour chacun et de plats partagés au milieu.",
+        "Yai compte à peu près un plat par convive, riz à part. Trop peu, les plats se vident vite. Trop, on ne finit pas.",
+        "Un repas équilibré réunit un plat à la cuillère (soupe ou curry), un plat frais et acide (salade, som tam, nam phrik et légumes crus), et souvent un sauté ou un grillé.",
+        "Si tout pique, ajoute un plat doux, comme une omelette ou un bouillon clair, pour les enfants.",
+        "Riz gluant et som tam forment le duo de l'Isan, mangé avec les doigts.",
+        "Repère de Yai : environ 75 g de riz cru par personne."
+       ]
+      },
+      {
+       "id": "m2l1b11",
+       "type": "question",
+       "question": "Tu es invité chez une amie thaïlandaise. Quatre plats sont posés au milieu. Comment te sers-tu, et que dis-tu à la fin ?",
+       "placeholder": "Décris tes gestes et tes mots…",
+       "labelReponse": "Voir ce que ferait Yai",
+       "reponse": "Prends une ou deux cuillerées d'un plat avec la cuillère de service, mange-les avec ton riz, puis passe au plat suivant. Tiens la cuillère dans la main droite et pousse avec la fourchette. À la fin, pose tes couverts sur l'assiette, la main sur le ventre : « Im laew, aroy mak. » Je suis rassasié, c'était délicieux.",
+       "minimum": 0,
+       "titreReponse": ""
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "pellicule",
+       "title": "",
+       "text": "La cuisine thaïe tient aussi dans quelques chiffres.\nDes dates, des mois, des proportions.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m2l1s01",
+       "intro": "",
+       "introSpeed": 1.35,
+       "kicker": "En chiffres",
+       "title": "Ce que racontent les nombres",
+       "text": "",
+       "bg": {
+        "mode": "solid",
+        "color": "#1d6f5a",
+        "image": "",
+        "veil": 0,
+        "texture": "waves"
+       },
+       "deco": "none",
+       "layout": "wide",
+       "card": false,
+       "anim": "zoom",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m2l1b12",
+        "type": "cles",
+        "anim": true,
+        "source": "UNESCO, Wikipedia, Mental Floss, Bangkok Post",
+        "srcRefs": [
+         "s1",
+         "s11",
+         "s8",
+         "s15"
+        ],
+        "chiffres": [
+         {
+          "id": "m2l1b12i1",
+          "valeur": "2024",
+          "unite": "",
+          "legende": "le tom yum kung entre au patrimoine culturel immatériel de l'UNESCO"
+         },
+         {
+          "id": "m2l1b12i2",
+          "valeur": "1906",
+          "unite": "",
+          "legende": "date à laquelle on fait remonter le premier grand dîner khantoke de Chiang Mai"
+         },
+         {
+          "id": "m2l1b12i3",
+          "valeur": "2",
+          "unite": "bols",
+          "legende": "de nouilles de riz pour un bol de riz, l'argument du pad thaï en temps de pénurie"
+         },
+         {
+          "id": "m2l1b12i4",
+          "valeur": "8",
+          "unite": "mois",
+          "legende": "au moins, pour qu'un nam pla fermente dans sa jarre"
+         }
+        ]
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Khantok_with_dishes%2C_served_in_Chiang_Mai_%282026%29.jpg?width=900"
+    },
+    {
+     "id": "m2l2",
+     "title": "Le calendrier des tables",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m2l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_%2822715933524%29.jpg?width=1600",
+       "alt": "Des mains posent sur la rivière Ping des krathongs de feuilles de bananier ornés de fleurs et de bougies allumées",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le calendrier des tables",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Flickr, transfert Commons, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m2l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m2l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "L'année au fil de l'eau",
+       "body": "<p>Yai n'a pas besoin de calendrier. Elle sait quel mois on est à ce qui mûrit sur le marché. Les mangues annoncent la saison chaude et la nouvelle année. Les drapeaux jaunes devant les échoppes disent que le festival végétarien commence. La pleine lune de novembre fait sortir les feuilles de bananier.</p><p>Chaque matin, avant tout le reste, il y a l'aumône aux moines. Suis l'année de Yai sur la frise, de l'aube jusqu'aux lumières sur la rivière.</p>",
+       "align": "left",
+       "color": ""
+      },
+      {
+       "id": "m2l2b04",
+       "type": "timeline",
+       "align": "center",
+       "srcRefs": [
+        "s13",
+        "s14",
+        "s18",
+        "s19",
+        "s12",
+        "s16",
+        "s1",
+        "s29"
+       ],
+       "items": [
+        {
+         "id": "m2l2b04i1",
+         "date": "Chaque matin",
+         "title": "Le tak bat",
+         "body": "Au lever du soleil, les moines passent avec leur bol. On y dépose du riz chaud et une part des plats de la maison, emballés dans des feuilles de bananier, de pandan ou de lotus. Tak veut dire puiser à la cuillère, bat est le bol.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiang_Khan_alms_ceremony_1.jpg?width=500",
+         "alt": "Une file de moines en robe safran reçoit l'aumône dans une rue de Chiang Khan, à l'aube"
+        },
+        {
+         "id": "m2l2b04i2",
+         "date": "Mars à mai",
+         "title": "La saison des mangues",
+         "body": "Les mangues mûres arrivent avec la chaleur. Le riz gluant à la mangue, nappé de lait de coco, devient le dessert de toutes les tables.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_with_glutinous_rice.jpg?width=500",
+         "alt": "Des tranches de mangue jaune à côté d'un dôme de riz gluant nappé de lait de coco"
+        },
+        {
+         "id": "m2l2b04i3",
+         "date": "13 au 15 avril",
+         "title": "Songkran et le khao chae",
+         "body": "Le nouvel an thaï se fête à grands seaux d'eau. Pour la chaleur, on mange le khao chae : du riz plongé dans une eau froide parfumée au jasmin, avec de petits plats salés à côté. La recette vient du peuple môn et a longtemps été un plat de cour.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m2l2b04i4",
+         "date": "Mai à décembre",
+         "title": "Le riz des champs",
+         "body": "On repique le riz quand arrivent les pluies, on le récolte quand elles s'arrêtent. Le riz nouveau de fin d'année est le plus parfumé.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tranplant-rice-tahiland.JPG?width=500",
+         "alt": "Des paysans repiquent le riz dans une rizière inondée de la province de Chaiyaphum"
+        },
+        {
+         "id": "m2l2b04i5",
+         "date": "Septembre ou octobre",
+         "title": "Le Kin Jay",
+         "body": "Pendant neuf jours, au neuvième mois lunaire chinois, beaucoup mangent végétarien, sans ail ni oignon. Des drapeaux jaunes marqués en rouge signalent les échoppes qui suivent la règle. À Phuket, le festival prend une ampleur spectaculaire.",
+         "img": "",
+         "alt": ""
+        },
+        {
+         "id": "m2l2b04i6",
+         "date": "Pleine lune de novembre",
+         "title": "Loy Krathong",
+         "body": "On fabrique de petits radeaux de tronc et de feuilles de bananier, ornés de fleurs, d'encens et d'une bougie, et on les confie à la rivière. On y laisse partir les malheurs de l'année.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/A_hand-made_Loi_Krathong.jpg?width=500",
+         "alt": "Un krathong fait main, en tronc et feuilles de bananier pliées, orné de fleurs"
+        },
+        {
+         "id": "m2l2b04i7",
+         "date": "3 décembre 2024",
+         "title": "Le tom yum kung à l'UNESCO",
+         "body": "La soupe aigre et piquante aux crevettes entre au patrimoine culturel immatériel de l'humanité. L'UNESCO salue des savoirs nés le long des rivières de la plaine centrale et transmis de bouche à oreille.",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_yum_goong-01.jpg?width=500",
+         "alt": "Une marmite fumante de tom yum aux crevettes, au bouillon rouge orangé"
+        }
+       ]
+      },
+      {
+       "id": "m2l2b05",
+       "type": "encart_deplie",
+       "titre": "Pourquoi donner le meilleur aux moines ?",
+       "ouvert": false,
+       "srcRefs": [
+        "s13"
+       ],
+       "corps": "<p>Offrir de la nourriture aux moines est l'une des façons les plus courantes de faire le mérite pour les bouddhistes de Thaïlande. On cuisine tôt, on choisit ce qu'on a de mieux, on emballe avec soin.</p><p>Les jours de grande fête bouddhiste, les familles vont au temple avec des plats préparés à la maison, rangés dans une gamelle à étages, le pinto. Ce jour-là, la cuisine de Yai commence avant le lever du soleil.</p>"
+      },
+      {
+       "id": "m2l2b06",
+       "type": "grille",
+       "title": "Ton calendrier à toi",
+       "text": "<p>À ton tour. Quels plats marquent les saisons de ta vie ou de ta famille ? Écris un plat, et si tu veux, la personne qui le préparait.</p>",
+       "model": "libre",
+       "shape": "grille",
+       "style": "postit",
+       "cols": 2,
+       "heads": false,
+       "colHeads": [],
+       "rowHeads": [],
+       "axisX": "",
+       "axisY": "",
+       "axisArrow": false,
+       "cellBg": "theme",
+       "cells": [
+        {
+         "id": "m2l2b06c1",
+         "label": "Un plat de saison chaude",
+         "hint": "Celui qui rafraîchit",
+         "color": "#1d6f5a"
+        },
+        {
+         "id": "m2l2b06c2",
+         "label": "Un plat qu'on offre",
+         "hint": "À un voisin, à un temple, à une fête",
+         "color": "#8a1d4f"
+        },
+        {
+         "id": "m2l2b06c3",
+         "label": "Un plat du matin",
+         "hint": "L'odeur qui te réveillait",
+         "color": "#d98a1a"
+        },
+        {
+         "id": "m2l2b06c4",
+         "label": "Un plat de nouvel an",
+         "hint": "Celui qui ouvre l'année chez toi",
+         "color": "#1f3f8a"
+        }
+       ],
+       "minH": 100,
+       "placeholder": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m2l2b07",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "À retenir",
+       "corps": "<p>Chez Yai, l'année se lit dans l'assiette : l'aumône de chaque matin, les mangues et le khao chae de Songkran, le riz repiqué sous la pluie, le Kin Jay aux drapeaux jaunes, les krathongs de novembre. Et depuis 2024, le tom yum kung appartient au patrimoine de l'humanité.</p>",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "lanternes",
+      "title": "",
+      "text": "Sur la rivière, les petites bougies s'éloignent.\nYai essuie ses mains sur son tablier.\nElle ouvre son carnet à la première page.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_people_setting_their_candle-lit_krathongs_in_the_Ping_river_at_night_during_Loy_Krathong_2015-10_%2822715933524%29.jpg?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "Le carnet de recettes",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m3l1",
+     "title": "Le matin du marché : som tam",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Damnoen_Saduak_-_March%C3%A9_flottant.jpg?width=1600",
+       "alt": "Des barques chargées de fruits et de légumes se croisent sur un canal du marché flottant de Damnoen Saduak",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le matin du marché : som tam",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : PA, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l1b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 1 · Le souvenir",
+       "body": "<p>Au coin du soi, la ruelle de Yai, l'oncle <strong>Somchai</strong> tient un chariot depuis trente ans. Un grand mortier de terre, un pilon de bois, une montagne de papaye verte râpée. On l'entend avant de le voir : toc, toc, toc, le pilon contre la terre cuite.</p><p>Il demande toujours la même chose : « Combien de piments ? » Les écoliers en prennent un. Les chauffeurs de moto-taxi en prennent cinq. Le <strong>som tam</strong> veut dire « acide pilé ». Il est né dans l'Isan et au Laos, et il est arrivé à Bangkok avec les gens du Nord-Est venus travailler en ville après la guerre.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s10"
+       ]
+      },
+      {
+       "id": "m3l1b04",
+       "type": "avantapres",
+       "titreA": "Le som tam Lao",
+       "titreB": "Le som tam Thai",
+       "avant": "La version de l'Isan et du Laos : du pla ra, un poisson fermenté au goût puissant, du crabe de rizière saumuré, très peu de sucre, beaucoup de piment.",
+       "apres": "La version de Bangkok : des crevettes séchées, des cacahuètes grillées, du sucre de palme en plus, une sauce plus douce et plus ronde.",
+       "quoi": "La base reste la même, papaye verte, citron vert, piment, ail, tomates et haricots kilomètre, froissés au mortier. Le pla ra et le sucre changent tout le caractère du plat. Oncle Somchai demande toujours : « Thai ou Lao ? »",
+       "titreQuoi": "",
+       "srcRefs": [
+        "s10"
+       ]
+      },
+      {
+       "id": "m3l1b05",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le trio de l'Isan</h3><p>Dans le Nord-Est, le som tam ne voyage jamais seul. On le sert avec un panier de <strong>riz gluant</strong> et du kai yang, un poulet mariné grillé sur la braise. Une boulette de riz, un peu de salade, un morceau de poulet : la main droite fait tout le travail.</p><p>Ce trio se mange aujourd'hui dans tout le pays, au bord des routes, dans les cantines, sur les nattes des fêtes de quartier.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Som_tam_khao_niao_kai_yang.jpg?width=1000",
+       "alt": "Une assiette de som tam, un panier de riz gluant et du poulet grillé sur une table",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s10",
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l1b06",
+       "type": "heading",
+       "text": "Le som tam de l'oncle Somchai, pour 2",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eef4ea",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l1b07",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l1b07i1",
+         "texte": "200 g de papaye verte râpée en longs filaments"
+        },
+        {
+         "id": "m3l1b07i2",
+         "texte": "1 gousse d'ail"
+        },
+        {
+         "id": "m3l1b07i3",
+         "texte": "1 à 3 piments oiseau"
+        },
+        {
+         "id": "m3l1b07i4",
+         "texte": "1 cuillère à soupe de crevettes séchées"
+        },
+        {
+         "id": "m3l1b07i5",
+         "texte": "1 cuillère à soupe de cacahuètes grillées"
+        },
+        {
+         "id": "m3l1b07i6",
+         "texte": "4 haricots kilomètre coupés en tronçons"
+        },
+        {
+         "id": "m3l1b07i7",
+         "texte": "6 tomates cerises coupées en deux"
+        },
+        {
+         "id": "m3l1b07i8",
+         "texte": "2 cuillères à soupe de nam pla"
+        },
+        {
+         "id": "m3l1b07i9",
+         "texte": "2 cuillères à soupe de jus de citron vert"
+        },
+        {
+         "id": "m3l1b07i10",
+         "texte": "1 cuillère et demie de sucre de palme"
+        }
+       ]
+      },
+      {
+       "id": "m3l1b08",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l1b08i1",
+         "texte": "Piler l'ail et le piment",
+         "detail": "Dans le mortier de terre, écrase grossièrement l'ail et les piments. Pas de purée : des morceaux qui éclatent."
+        },
+        {
+         "id": "m3l1b08i2",
+         "texte": "Ajouter le sucre et le croquant",
+         "detail": "Ajoute le sucre de palme, les crevettes séchées et les cacahuètes. Pile quelques coups pour faire fondre le sucre."
+        },
+        {
+         "id": "m3l1b08i3",
+         "texte": "Froisser les légumes",
+         "detail": "Ajoute les haricots et les tomates. Tape doucement, juste assez pour qu'ils rendent leur jus."
+        },
+        {
+         "id": "m3l1b08i4",
+         "texte": "Assaisonner",
+         "detail": "Verse le nam pla et le jus de citron vert. Mélange au pilon."
+        },
+        {
+         "id": "m3l1b08i5",
+         "texte": "Tourner la papaye",
+         "detail": "Ajoute la papaye. D'une main, tape légèrement avec le pilon. De l'autre, retourne avec une cuillère. Goûte, ajuste, sers aussitôt."
+        }
+       ]
+      },
+      {
+       "id": "m3l1b09",
+       "type": "minuteur",
+       "title": "Le rythme du pilon",
+       "text": "Une minute de toc, toc, toc pour froisser la papaye, pas plus. Elle doit rester croquante.",
+       "duration": 60,
+       "style": "anneau",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_douce",
+       "ring": "once",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l1b10",
+       "type": "html",
+       "code": "<div id=\"tsv-app\" class=\"tsv\" lang=\"fr\">\n<style>\n.tsv{--tsv-p:#8a1d4f;--tsv-a:#9c4a08;--tsv-j:#1d6f5a;--tsv-t:#2b1720;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tsv-t);background:#fffaf0;border:2px solid #efd9b4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tsv *{box-sizing:border-box}\n.tsv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tsv h3{font-family:\"DM Serif Display\",Georgia,serif;font-weight:400;font-size:1.5rem;margin:0;color:var(--tsv-p)}\n.tsv-lang,.tsv-mode{display:flex;gap:6px;flex-wrap:wrap}\n.tsv-lang button,.tsv-mode button,.tsv-btn{font:inherit;border:2px solid var(--tsv-p);background:#fff;color:var(--tsv-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tsv-lang button[aria-pressed=\"true\"],.tsv-mode button[aria-pressed=\"true\"],.tsv-btn.tsv-main{background:var(--tsv-p);color:#fff}\n.tsv button:focus-visible,.tsv input:focus-visible{outline:3px solid var(--tsv-a);outline-offset:3px}\n.tsv-instr{margin:10px 0 12px;line-height:1.5}\n.tsv-lbl{font-weight:700;margin:4px 0 6px}\n.tsv-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}\n@media(min-width:560px){.tsv-grid{grid-template-columns:1fr 1fr}}\n.tsv-row{margin-bottom:10px}\n.tsv-row label{display:flex;justify-content:space-between;gap:8px;font-weight:600}\n.tsv-row input[type=range]{width:100%;height:44px;accent-color:var(--tsv-p)}\n.tsv-val{font-variant-numeric:tabular-nums;color:var(--tsv-a);font-weight:700}\n.tsv-bars{background:#fff;border-radius:14px;padding:12px;border:1px solid #efd9b4}\n.tsv-bar{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:8px;margin:8px 0;font-size:.92rem}\n.tsv-track{height:18px;background:#f4ead8;border-radius:9px;overflow:hidden}\n.tsv-fill{height:100%;border-radius:9px;transition:width .3s ease}\n.tsv-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}\n.tsv-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tsv-p);line-height:1.5;min-height:3em}\n.tsv-out strong{color:var(--tsv-p)}\n@media (prefers-reduced-motion:reduce){.tsv-fill{transition:none}}\n</style>\n<div class=\"tsv-top\">\n<h3 id=\"tsv-title\"></h3>\n<div class=\"tsv-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tsv-instr\" id=\"tsv-instr\"></p>\n<p class=\"tsv-lbl\" id=\"tsv-modelbl\"></p>\n<div class=\"tsv-mode\" role=\"group\" aria-labelledby=\"tsv-modelbl\">\n<button type=\"button\" id=\"tsv-m0\" data-m=\"thai\" aria-pressed=\"true\"></button>\n<button type=\"button\" id=\"tsv-m1\" data-m=\"lao\" aria-pressed=\"false\"></button>\n</div>\n<div class=\"tsv-grid\">\n<div>\n<div class=\"tsv-row\"><label for=\"tsv-r0\"><span data-k=\"salt\"></span><span class=\"tsv-val\" id=\"tsv-v0\"></span></label><input type=\"range\" id=\"tsv-r0\" min=\"0\" max=\"4\" step=\"0.5\" value=\"1\"></div>\n<div class=\"tsv-row\"><label for=\"tsv-r1\"><span data-k=\"sour\"></span><span class=\"tsv-val\" id=\"tsv-v1\"></span></label><input type=\"range\" id=\"tsv-r1\" min=\"0\" max=\"4\" step=\"0.5\" value=\"1\"></div>\n<div class=\"tsv-row\"><label for=\"tsv-r2\"><span data-k=\"sweet\"></span><span class=\"tsv-val\" id=\"tsv-v2\"></span></label><input type=\"range\" id=\"tsv-r2\" min=\"0\" max=\"4\" step=\"0.5\" value=\"1\"></div>\n<div class=\"tsv-row\"><label for=\"tsv-r3\"><span data-k=\"hot\"></span><span class=\"tsv-val\" id=\"tsv-v3\"></span></label><input type=\"range\" id=\"tsv-r3\" min=\"0\" max=\"8\" step=\"1\" value=\"1\"></div>\n</div>\n<div class=\"tsv-bars\" role=\"img\" id=\"tsv-bars\" aria-labelledby=\"tsv-sum\">\n<div class=\"tsv-bar\"><span data-k=\"bsalt\"></span><div class=\"tsv-track\"><div class=\"tsv-fill\" id=\"tsv-f0\" style=\"background:#1f3f8a\"></div></div></div>\n<div class=\"tsv-bar\"><span data-k=\"bsour\"></span><div class=\"tsv-track\"><div class=\"tsv-fill\" id=\"tsv-f1\" style=\"background:#1d6f5a\"></div></div></div>\n<div class=\"tsv-bar\"><span data-k=\"bsweet\"></span><div class=\"tsv-track\"><div class=\"tsv-fill\" id=\"tsv-f2\" style=\"background:#d98a1a\"></div></div></div>\n<div class=\"tsv-bar\"><span data-k=\"bhot\"></span><div class=\"tsv-track\"><div class=\"tsv-fill\" id=\"tsv-f3\" style=\"background:#c43a2f\"></div></div></div>\n<p id=\"tsv-sum\" style=\"margin:8px 0 0;font-size:.9rem\"></p>\n</div>\n</div>\n<div class=\"tsv-actions\">\n<button type=\"button\" class=\"tsv-btn tsv-main\" id=\"tsv-taste\"></button>\n<button type=\"button\" class=\"tsv-btn\" id=\"tsv-reset\"></button>\n</div>\n<div class=\"tsv-out\" id=\"tsv-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tsv-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar T={fr:{title:\"La balance de Yai\",instr:\"Le pilon a écrasé l'ail, les piments et la papaye. Il reste à doser la sauce. Règle les quatre curseurs (au clavier : Tab, puis les flèches), choisis ta version, puis tends la cuillère à Yai Malee.\",modelbl:\"Ta version\",thai:\"Som tam Thai, à la Bangkok\",lao:\"Som tam Lao, à l'Isan\",salt:\"Nam pla (salé)\",sour:\"Citron vert (acide)\",sweet:\"Sucre de palme (sucré)\",hot:\"Piments oiseau (piquant)\",bsalt:\"Salé\",bsour:\"Acide\",bsweet:\"Sucré\",bhot:\"Piquant\",sp:\" c. à s.\",ch:\" piment\",chs:\" piments\",taste:\"Faire goûter à Yai\",reset:\"Recommencer\",\nsum:function(a,b,c,d){return \"Ta sauce : \"+a+\" c. de nam pla, \"+b+\" de citron vert, \"+c+\" de sucre de palme, \"+d+\" piment\"+(d>1?\"s\":\"\")+\".\"},\nv:{empty:\"La cuillère est vide. Ajoute au moins du nam pla et du citron vert.\",nosalt:\"Yai goûte et cherche quelque chose : « Où est le sel de la mer ? » Sans nam pla, la sauce n'a pas de fond. Ajoute-en une cuillère, puis goûte à nouveau.\",salty:\"Yai grimace : « Trop salé. » Pour corriger, ajoute du citron vert et une pincée de sucre de palme, jamais de l'eau.\",sour:\"Yai plisse les yeux : « Ça pique la langue ! » Trop acide. Adoucis avec un peu de sucre de palme ou un trait de nam pla.\",sweet:\"« C'est un dessert ? » Trop sucré. Ajoute du citron vert et un peu de nam pla pour retrouver l'équilibre.\",flat:\"« Il manque la rondeur. » Le sucre de palme lie le salé et l'acide. Ajoute une demi-cuillère.\",laosweet:\"L'oncle Somchai hausse un sourcil : « À l'Isan, on sucre à peine. » Pour la version Lao, garde le sucre très bas et laisse parler le pla ra.\",laomild:\"« Ça, c'est du som tam pour touriste ! » En Isan, le feu monte vite. Trois piments au moins pour la version Lao.\",nohot:\"« Et le feu ? » Un som tam sans piment perd sa voix. Un seul piment suffit pour commencer.\",fire:\"Yai s'évente avec la main : « Même ton oncle pleurerait. » Au-delà de six piments, le plat devient une épreuve.\",okThai:\"Yai ferme les yeux, puis hoche la tête : « Aroy mak ! » Salé et acide se tiennent la main, le sucre les arrondit, le piment réveille le tout. C'est l'équilibre d'un som tam Thai de Bangkok.\",okLao:\"L'oncle Somchai rit : « Ça, c'est l'Isan ! » Peu de sucre, du feu, du salé franc. Il ne manque plus qu'une cuillère de pla ra et une boule de riz gluant.\"}},\nen:{title:\"Yai's balance\",instr:\"The pestle has crushed the garlic, the chillies and the papaya. Now balance the dressing. Set the four sliders (keyboard: Tab, then the arrow keys), pick your style, then hand the spoon to Yai Malee.\",modelbl:\"Your style\",thai:\"Som tam Thai, Bangkok style\",lao:\"Som tam Lao, Isan style\",salt:\"Fish sauce (salty)\",sour:\"Lime juice (sour)\",sweet:\"Palm sugar (sweet)\",hot:\"Bird's eye chillies (hot)\",bsalt:\"Salty\",bsour:\"Sour\",bsweet:\"Sweet\",bhot:\"Hot\",sp:\" tbsp\",ch:\" chilli\",chs:\" chillies\",taste:\"Let Yai taste it\",reset:\"Start again\",\nsum:function(a,b,c,d){return \"Your dressing: \"+a+\" tbsp fish sauce, \"+b+\" lime juice, \"+c+\" palm sugar, \"+d+\" chilli\"+(d>1?\"es\":\"\")+\".\"},\nv:{empty:\"The spoon is empty. Add at least some fish sauce and lime juice.\",nosalt:\"Yai tastes and searches: \\\"Where is the salt of the sea?\\\" Without fish sauce the dressing has no depth. Add a spoonful, then taste again.\",salty:\"Yai frowns: \\\"Too salty.\\\" To fix it, add lime juice and a pinch of palm sugar, never water.\",sour:\"Yai squints: \\\"It stings my tongue!\\\" Too sour. Soften it with a little palm sugar or a dash of fish sauce.\",sweet:\"\\\"Is this a dessert?\\\" Too sweet. Add lime juice and a little fish sauce to bring it back.\",flat:\"\\\"It needs roundness.\\\" Palm sugar ties salty and sour together. Add half a spoon.\",laosweet:\"Uncle Somchai raises an eyebrow: \\\"In Isan we barely sweeten.\\\" For the Lao style, keep sugar very low and let the pla ra speak.\",laomild:\"\\\"That is som tam for tourists!\\\" In Isan the heat climbs fast. At least three chillies for the Lao style.\",nohot:\"\\\"Where is the fire?\\\" Som tam without chilli loses its voice. One chilli is enough to start.\",fire:\"Yai fans herself: \\\"Even your uncle would cry.\\\" Beyond six chillies, the dish turns into an ordeal.\",okThai:\"Yai closes her eyes, then nods: \\\"Aroy mak!\\\" Salty and sour hold hands, sugar rounds them off, chilli wakes everything up. That is the balance of a Bangkok som tam Thai.\",okLao:\"Uncle Somchai laughs: \\\"Now that is Isan!\\\" Little sugar, plenty of fire, a frank saltiness. All it needs now is a spoon of pla ra and a ball of sticky rice.\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',mode='thai';\nfunction q(id){return document.getElementById(id)}\nvar r=[0,1,2,3].map(function(i){return q('tsv-r'+i)});\nfunction unit(i,v){var L=T[lang];if(i<3)return v+L.sp;return v+(v>1?L.chs:L.ch)}\nfunction paint(){var L=T[lang];var v=r.map(function(x){return +x.value});\nfor(var i=0;i<4;i++){q('tsv-v'+i).textContent=unit(i,v[i]);r[i].setAttribute('aria-valuetext',unit(i,v[i]));q('tsv-f'+i).style.width=(i<3?v[i]/4:v[i]/8)*100+'%'}\nq('tsv-sum').textContent=L.sum(v[0],v[1],v[2],v[3])}\nfunction verdict(){var L=T[lang].v;var v=r.map(function(x){return +x.value});var s=v[0],a=v[1],u=v[2],h=v[3],o=q('tsv-out'),m=[];\nif(s+a+u===0){o.textContent=L.empty;return}\nif(s===0)m.push(L.nosalt);else if(s>a+1)m.push(L.salty);else if(a>s+1)m.push(L.sour);\nif(mode==='thai'){if(u>Math.max(s,a)+0.5)m.push(L.sweet);else if(u<1&&s>0&&a>0)m.push(L.flat)}\nelse{if(u>1)m.push(L.laosweet);if(h<3)m.push(L.laomild)}\nif(h===0&&mode==='thai')m.push(L.nohot);if(h>6)m.push(L.fire);\no.innerHTML=m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+(mode==='thai'?L.okThai:L.okLao)}\nfunction setMode(md){mode=md;root.querySelectorAll('.tsv-mode button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===md?'true':'false')});q('tsv-out').textContent=''}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tsv-title').textContent=L.title;q('tsv-instr').textContent=L.instr;q('tsv-modelbl').textContent=L.modelbl;q('tsv-m0').textContent=L.thai;q('tsv-m1').textContent=L.lao;\nroot.querySelectorAll('[data-k]').forEach(function(e){e.textContent=L[e.dataset.k]});q('tsv-taste').textContent=L.taste;q('tsv-reset').textContent=L.reset;\nroot.querySelectorAll('.tsv-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tsv-out').textContent='';paint()}\nr.forEach(function(x){x.addEventListener('input',paint)});\nroot.querySelectorAll('.tsv-mode button').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.m)})});\nq('tsv-taste').addEventListener('click',verdict);\nq('tsv-reset').addEventListener('click',function(){r.forEach(function(x,i){x.value=1});setMode('thai');paint()});\nroot.querySelectorAll('.tsv-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l1b11",
+       "type": "list",
+       "style": "bullet",
+       "altFor": "m3l1b10",
+       "items": [
+        "La balance de Yai, version texte : pour un som tam Thai pour deux, un bon point de départ est 2 cuillères à soupe de nam pla, 2 de jus de citron vert, 1 à 2 de sucre de palme, et de 1 à 4 piments oiseau selon ton goût.",
+        "Trop salé : ajoute du citron vert et une pincée de sucre de palme. Trop acide : un peu de sucre ou un trait de nam pla. Trop sucré : du citron vert et du nam pla.",
+        "Pour le som tam Lao de l'Isan, garde le sucre très bas, monte le piment à trois ou plus, et ajoute du pla ra.",
+        "Au-delà de six piments, le plat devient une épreuve."
+       ]
+      },
+      {
+       "id": "m3l1b12",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "La papaye se froisse, elle ne s'écrase pas. L'oncle Somchai tape d'une main et tourne de l'autre avec une grande cuillère, pour que la sauce enrobe chaque filament sans les briser.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#8a1d4f",
+       "coverText": "Le secret de Yai · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l1b13",
+       "type": "accordion",
+       "cols": 1,
+       "items": [
+        {
+         "id": "m3l1b13i1",
+         "title": "Sans papaye verte",
+         "body": "<p>Le concombre, la carotte râpée ou la pomme verte acide font de bons som tam de dépannage. Yai prépare le sien au concombre quand la papaye manque.</p>"
+        },
+        {
+         "id": "m3l1b13i2",
+         "title": "Au crabe ou à l'œuf salé",
+         "body": "<p>Le som tam pu se fait avec de petits crabes de rizière saumurés. Le som tam khai khem ajoute de l'œuf de cane salé, coupé en quartiers.</p>"
+        },
+        {
+         "id": "m3l1b13i3",
+         "title": "Sans mortier",
+         "body": "<p>Un grand saladier et une cuillère en bois peuvent dépanner. Écrase l'ail et le piment au fond du bol avec le manche, puis mélange à la main.</p>"
+        }
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l1b14",
+       "type": "reflect",
+       "prompt": "Ta page : quelle version préfères-tu, Thai ou Lao ? Combien de piments demanderais-tu à l'oncle Somchai, et pourquoi ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Som_Tam_green_papaya_salad%2C_Bangkok%2C_Thailand.jpg?width=900"
+    },
+    {
+     "id": "m3l2",
+     "title": "Le midi dans la rue : pad kaphrao et pad thaï",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l2b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraphao_mu_khai_dao.jpg?width=1600",
+       "alt": "Une assiette de riz couverte de porc sauté au basilic sacré et d'un œuf frit aux bords croustillants",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le midi dans la rue : pad kaphrao et pad thaï",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l2b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l2b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 2 · Le souvenir",
+       "body": "<p>À midi, Bangkok mange dans la rue. Sur les trottoirs, les woks crépitent au-dessus des flammes, et les employés de bureau s'assoient sur de petits tabourets en plastique. Yai, elle, a ses habitudes : une assiette de riz, un sauté au basilic sacré, et par-dessus, un œuf frit.</p><p>Ce repas sur une seule assiette s'appelle aahaan jaan diaw. Le <strong>pad kaphrao</strong> en est le roi. Son nom veut simplement dire « sauté au basilic sacré », tant cette herbe compte. L'œuf frit qui le couronne, le <strong>khai dao</strong>, est l'« œuf étoile », à cause de ses bords dentelés et croustillants.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s20",
+        "s21"
+       ]
+      },
+      {
+       "id": "m3l2b04",
+       "type": "heading",
+       "text": "Le pad kaphrao de Yai, pour 2",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eef4ea",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b05",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l2b05i1",
+         "texte": "250 g de porc ou de poulet haché au couteau"
+        },
+        {
+         "id": "m3l2b05i2",
+         "texte": "3 gousses d'ail"
+        },
+        {
+         "id": "m3l2b05i3",
+         "texte": "2 à 5 piments oiseau"
+        },
+        {
+         "id": "m3l2b05i4",
+         "texte": "1 cuillère à soupe de sauce d'huître"
+        },
+        {
+         "id": "m3l2b05i5",
+         "texte": "1 cuillère à café de sauce soja claire"
+        },
+        {
+         "id": "m3l2b05i6",
+         "texte": "1 cuillère à soupe de nam pla"
+        },
+        {
+         "id": "m3l2b05i7",
+         "texte": "1 cuillère à café de sucre"
+        },
+        {
+         "id": "m3l2b05i8",
+         "texte": "2 grosses poignées de feuilles de basilic sacré"
+        },
+        {
+         "id": "m3l2b05i9",
+         "texte": "2 œufs"
+        },
+        {
+         "id": "m3l2b05i10",
+         "texte": "Huile, riz hom mali cuit"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b06",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l2b06i1",
+         "texte": "Piler",
+         "detail": "Écrase ensemble l'ail et les piments au mortier, en pâte grossière."
+        },
+        {
+         "id": "m3l2b06i2",
+         "texte": "Frire l'œuf",
+         "detail": "Chauffe un doigt d'huile dans le wok. Casse l'œuf dedans et arrose le blanc d'huile chaude jusqu'à ce que les bords dorent et croustillent. Réserve."
+        },
+        {
+         "id": "m3l2b06i3",
+         "texte": "Saisir",
+         "detail": "Dans un peu d'huile, fais sauter la pâte d'ail et de piment quelques secondes, puis ajoute la viande. Écrase-la à la spatule, à feu vif."
+        },
+        {
+         "id": "m3l2b06i4",
+         "texte": "Assaisonner",
+         "detail": "Ajoute la sauce d'huître, la sauce soja, le nam pla, le sucre et un trait d'eau. Laisse réduire une minute."
+        },
+        {
+         "id": "m3l2b06i5",
+         "texte": "Le basilic en dernier",
+         "detail": "Coupe le feu, jette le basilic sacré, mélange juste pour le faire tomber. Sers sur le riz, l'œuf par-dessus."
+        }
+       ]
+      },
+      {
+       "id": "m3l2b07",
+       "type": "minuteur",
+       "title": "Le wok n'attend pas",
+       "text": "Trois minutes à feu vif, du premier grésillement au basilic. Prépare tout avant d'allumer.",
+       "duration": 180,
+       "style": "sablier",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_reveil",
+       "ring": "repeat",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l2b08",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "Si tu ne trouves pas de basilic sacré, ne le remplace pas par du basilic thaï à l'anis. Un basilic italien en est plus proche. Et garde toujours un bol de phrik nam pla pour l'œuf.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#8a1d4f",
+       "coverText": "Le secret de Yai · gratte ici",
+       "brush": 30,
+       "threshold": 50,
+       "srcRefs": [
+        "s31",
+        "s21"
+       ]
+      },
+      {
+       "id": "m3l2b09",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le pad thaï, un plat de gouvernement</h3><p>Les nouilles sautées sont arrivées de Chine il y a des siècles. Le <strong>pad thaï</strong> tel qu'on le connaît s'est imposé bien plus tard, sous le Premier ministre Plaek Phibunsongkhram, au pouvoir de 1938 à 1944 puis de 1948 à 1957.</p><p>Il voulait unir le pays autour d'un plat national. La guerre et les inondations provoquaient aussi une pénurie de riz. Or un bol de riz donne deux bols de nouilles de riz. Le gouvernement a diffusé la recette et encouragé les vendeurs ambulants. Le nom dit tout : sauté à la thaïe.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Pad_Thai.JPG?width=1000",
+       "alt": "Une assiette de pad thaï garnie de crevettes, de pousses de soja et d'un quartier de citron vert",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Terence Ong, Wikimedia Commons",
+       "srcRefs": [
+        "s7",
+        "s8",
+        "s9",
+        "s26",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b10",
+       "type": "heading",
+       "text": "Le pad thaï de Yai, pour 2",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l2b11",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l2b11i1",
+         "texte": "120 g de nouilles de riz plates, trempées 30 minutes à l'eau tiède"
+        },
+        {
+         "id": "m3l2b11i2",
+         "texte": "2 cuillères à soupe de pulpe de tamarin délayée"
+        },
+        {
+         "id": "m3l2b11i3",
+         "texte": "2 cuillères à soupe de nam pla"
+        },
+        {
+         "id": "m3l2b11i4",
+         "texte": "2 cuillères à soupe de sucre de palme"
+        },
+        {
+         "id": "m3l2b11i5",
+         "texte": "8 crevettes décortiquées"
+        },
+        {
+         "id": "m3l2b11i6",
+         "texte": "50 g de tofu ferme en dés"
+        },
+        {
+         "id": "m3l2b11i7",
+         "texte": "2 œufs"
+        },
+        {
+         "id": "m3l2b11i8",
+         "texte": "1 cuillère à soupe de navet salé haché et 1 de crevettes séchées"
+        },
+        {
+         "id": "m3l2b11i9",
+         "texte": "Ciboulette chinoise, pousses de soja, cacahuètes concassées, citron vert"
+        }
+       ]
+      },
+      {
+       "id": "m3l2b12",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l2b12i1",
+         "texte": "La sauce d'abord",
+         "detail": "Fais fondre ensemble tamarin, nam pla et sucre de palme. Goûte : aigre, salé, sucré, dans cet ordre."
+        },
+        {
+         "id": "m3l2b12i2",
+         "texte": "Dorer",
+         "detail": "Dans le wok, fais dorer le tofu, le navet salé et les crevettes séchées, puis les crevettes fraîches."
+        },
+        {
+         "id": "m3l2b12i3",
+         "texte": "Les nouilles",
+         "detail": "Ajoute les nouilles égouttées et la sauce. Remue sans cesse, avec un trait d'eau si elles collent."
+        },
+        {
+         "id": "m3l2b12i4",
+         "texte": "L'œuf",
+         "detail": "Pousse les nouilles sur le côté, casse les œufs, brouille-les, puis mélange le tout."
+        },
+        {
+         "id": "m3l2b12i5",
+         "texte": "Finir",
+         "detail": "Ajoute la ciboulette et une poignée de pousses de soja. Sers avec les cacahuètes, le citron vert et le piment à part."
+        }
+       ]
+      },
+      {
+       "id": "m3l2b13",
+       "type": "retenir",
+       "genre": "retenir",
+       "titre": "",
+       "corps": "<p>Le pad kaphrao se fait en trois minutes à feu vif, le basilic sacré hors du feu, l'œuf étoile par-dessus. Le pad thaï repose sur sa sauce aigre-douce au tamarin. Les deux se servent avec de quoi ajuster sur la table.</p>"
+      }
+     ],
+     "transAfter": [
+      {
+       "kind": "cine",
+       "style": "fenetre",
+       "title": "",
+       "text": "L'averse de quatre heures tombe d'un coup.\nLes marchands tirent leurs bâches.\nTon carnet a déjà deux taches de piment.",
+       "speed": 1.35,
+       "dur": 0,
+       "sound": "",
+       "sfx": "",
+       "noEnd": true
+      },
+      {
+       "kind": "block",
+       "id": "m3l2s01",
+       "intro": "Un carnet ne vaut que s'il se tache en cuisine.\nTrie les pages comme tu trierais tes envies de la semaine.",
+       "introSpeed": 1.35,
+       "kicker": "Ton choix",
+       "title": "Ce que tu cuisines bientôt",
+       "text": "",
+       "bg": {
+        "mode": "dark",
+        "color": "",
+        "image": "",
+        "veil": 45
+       },
+       "deco": "halo",
+       "layout": "center",
+       "card": false,
+       "anim": "rise",
+       "sound": "",
+       "btn": "",
+       "wait": false,
+       "block": {
+        "id": "m3l2b14",
+        "type": "swipesort",
+        "prompt": "Glisse à droite les plats que tu veux cuisiner bientôt, à gauche ceux que tu gardes pour plus tard.",
+        "leftLabel": "Plus tard",
+        "rightLabel": "Bientôt",
+        "cards": [
+         {
+          "id": "m3l2b14i1",
+          "text": "Un som tam pilé au mortier"
+         },
+         {
+          "id": "m3l2b14i2",
+          "text": "Un pad kaphrao avec son œuf étoile"
+         },
+         {
+          "id": "m3l2b14i3",
+          "text": "Un pad thaï au tamarin"
+         },
+         {
+          "id": "m3l2b14i4",
+          "text": "Un tom yum kung un soir de pluie"
+         },
+         {
+          "id": "m3l2b14i5",
+          "text": "Un curry vert à la pâte maison"
+         },
+         {
+          "id": "m3l2b14i6",
+          "text": "Un riz gluant à la mangue"
+         },
+         {
+          "id": "m3l2b14i7",
+          "text": "Un bol de phrik nam pla sur la table"
+         }
+        ]
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraphao_mu_khai_dao.jpg?width=900"
+    },
+    {
+     "id": "m3l3",
+     "title": "Le soir sur le khlong : tom yum et curry vert",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l3b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_yam-suppe_%285622740528%29.jpg?width=1600",
+       "alt": "Un bol de tom yum au bouillon orangé, avec des crevettes, des champignons et des herbes",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Le soir sur le khlong : tom yum et curry vert",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : cyclonebill, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l3b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l3b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 3 · Le souvenir",
+       "body": "<p>Le soir, la maison de Yai sent la citronnelle jusque sur le ponton. Deux marmites chauffent côte à côte. Dans l'une, un bouillon clair qui pique les yeux : le <strong>tom yum kung</strong>. Dans l'autre, une crème vert pâle qui frémit doucement : le <strong>kaeng khiao wan</strong>, le curry vert.</p><p>Le tom yum est né le long des rivières de la plaine centrale, chez des familles bouddhistes qui évitaient de tuer de grands animaux et cuisinaient les crevettes d'eau douce. En 2024, l'UNESCO l'a inscrit au patrimoine culturel immatériel. Yai a appris ce jour-là que sa soupe du mardi soir appartenait au monde entier. Elle a haussé les épaules et ajouté un piment.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s1"
+       ]
+      },
+      {
+       "id": "m3l3b04",
+       "type": "heading",
+       "text": "Le tom yum kung de Yai, pour 4",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#eef4ea",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l3b05",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l3b05i1",
+         "texte": "1 litre d'eau ou de bouillon léger"
+        },
+        {
+         "id": "m3l3b05i2",
+         "texte": "2 tiges de citronnelle"
+        },
+        {
+         "id": "m3l3b05i3",
+         "texte": "5 tranches de galanga"
+        },
+        {
+         "id": "m3l3b05i4",
+         "texte": "5 feuilles de combava"
+        },
+        {
+         "id": "m3l3b05i5",
+         "texte": "3 échalotes écrasées"
+        },
+        {
+         "id": "m3l3b05i6",
+         "texte": "150 g de champignons de paille ou de pleurotes"
+        },
+        {
+         "id": "m3l3b05i7",
+         "texte": "12 grosses crevettes"
+        },
+        {
+         "id": "m3l3b05i8",
+         "texte": "3 cuillères à soupe de nam pla"
+        },
+        {
+         "id": "m3l3b05i9",
+         "texte": "3 à 4 cuillères à soupe de jus de citron vert"
+        },
+        {
+         "id": "m3l3b05i10",
+         "texte": "3 à 6 piments oiseau écrasés"
+        },
+        {
+         "id": "m3l3b05i11",
+         "texte": "Un peu de coriandre"
+        }
+       ]
+      },
+      {
+       "id": "m3l3b06",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l3b06i1",
+         "texte": "Parfumer le bouillon",
+         "detail": "Porte l'eau à frémissement avec la citronnelle écrasée, le galanga, les feuilles de combava froissées et les échalotes. Laisse infuser cinq minutes."
+        },
+        {
+         "id": "m3l3b06i2",
+         "texte": "Les champignons",
+         "detail": "Ajoute les champignons et laisse cuire deux minutes."
+        },
+        {
+         "id": "m3l3b06i3",
+         "texte": "Les crevettes",
+         "detail": "Plonge les crevettes et retire-les du feu dès qu'elles rosissent, en deux minutes environ."
+        },
+        {
+         "id": "m3l3b06i4",
+         "texte": "Assaisonner hors du feu",
+         "detail": "Coupe le feu. Ajoute le nam pla, les piments écrasés, puis le jus de citron vert."
+        },
+        {
+         "id": "m3l3b06i5",
+         "texte": "Goûter",
+         "detail": "Le bouillon doit être d'abord acide et piquant, puis salé. Ajuste, parsème de coriandre, sers brûlant."
+        }
+       ]
+      },
+      {
+       "id": "m3l3b07",
+       "type": "minuteur",
+       "title": "Les crevettes rosissent",
+       "text": "Deux minutes, pas plus. Une crevette trop cuite devient caoutchouc.",
+       "duration": 120,
+       "style": "anneau",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_bol",
+       "ring": "once",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l3b08",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "Le citron vert se presse toujours hors du feu, à la toute fin. S'il bout, il devient amer et perd sa fraîcheur. Yai le verse quand la marmite ne fume presque plus.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#8a1d4f",
+       "coverText": "Le secret de Yai · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l3b09",
+       "type": "cols",
+       "mode": "image-left",
+       "left": "",
+       "right": "<h3>Vert et doux, vraiment ?</h3><p><strong>Kaeng khiao wan</strong> se traduit par « curry vert sucré ». Le mot wan désignerait ici la teinte pâle, adoucie par le lait de coco, plus que le goût. La pâte, elle, est faite d'ingrédients frais : piments verts, citronnelle, galanga, zeste de combava, racines de coriandre, échalotes, ail.</p><p>La plupart des familles thaïes achètent leur pâte toute faite au marché, et il n'y a pas de honte à ça. Yai pile la sienne le dimanche, pour le plaisir et pour l'odeur.</p>",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_green_chicken_curry_and_roti.jpg?width=1000",
+       "alt": "Un bol de curry vert au poulet, avec des aubergines thaïes et des feuilles de combava ciselées",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Takeaway, Wikimedia Commons",
+       "srcRefs": [
+        "s22",
+        "s23",
+        "s30",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l3b10",
+       "type": "heading",
+       "text": "Le curry vert de Yai, pour 4",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l3b11",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l3b11i1",
+         "texte": "3 cuillères à soupe de pâte de curry vert"
+        },
+        {
+         "id": "m3l3b11i2",
+         "texte": "400 ml de lait de coco"
+        },
+        {
+         "id": "m3l3b11i3",
+         "texte": "400 g de haut de cuisse de poulet en lamelles"
+        },
+        {
+         "id": "m3l3b11i4",
+         "texte": "6 aubergines thaïes en quartiers, ou une petite courgette"
+        },
+        {
+         "id": "m3l3b11i5",
+         "texte": "2 cuillères à soupe de nam pla"
+        },
+        {
+         "id": "m3l3b11i6",
+         "texte": "1 cuillère à soupe de sucre de palme"
+        },
+        {
+         "id": "m3l3b11i7",
+         "texte": "4 feuilles de combava"
+        },
+        {
+         "id": "m3l3b11i8",
+         "texte": "1 poignée de basilic thaï"
+        },
+        {
+         "id": "m3l3b11i9",
+         "texte": "1 piment rouge long en lanières"
+        }
+       ]
+      },
+      {
+       "id": "m3l3b12",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l3b12i1",
+         "texte": "Faire craquer la coco",
+         "detail": "Chauffe la crème épaisse du dessus de la boîte, en remuant, jusqu'à ce que de petites perles d'huile apparaissent."
+        },
+        {
+         "id": "m3l3b12i2",
+         "texte": "Frire la pâte",
+         "detail": "Ajoute la pâte de curry et fais-la revenir dans cette huile deux à trois minutes. La cuisine doit embaumer."
+        },
+        {
+         "id": "m3l3b12i3",
+         "texte": "Le poulet",
+         "detail": "Ajoute le poulet et enrobe-le de pâte."
+        },
+        {
+         "id": "m3l3b12i4",
+         "texte": "Mijoter",
+         "detail": "Verse le reste du lait de coco, ajoute les aubergines et les feuilles de combava. Laisse frémir dix minutes."
+        },
+        {
+         "id": "m3l3b12i5",
+         "texte": "Assaisonner et finir",
+         "detail": "Ajoute le nam pla et le sucre de palme. Hors du feu, jette le basilic thaï et le piment rouge. Sers avec du riz hom mali."
+        }
+       ]
+      },
+      {
+       "id": "m3l3b13",
+       "type": "accordion",
+       "cols": 1,
+       "items": [
+        {
+         "id": "m3l3b13i1",
+         "title": "Piler sa pâte",
+         "body": "<p>Au mortier de pierre, pile dans cet ordre : sel, citronnelle et galanga finement émincés, zeste de combava, racines de coriandre, puis échalotes, ail, piments verts, et enfin une petite cuillère de pâte de crevettes. Comptes-en vingt bonnes minutes. Ajoute les graines de coriandre et de cumin grillées et moulues.</p>"
+        },
+        {
+         "id": "m3l3b13i2",
+         "title": "Version végétarienne",
+         "body": "<p>Remplace le poulet par du tofu et des pousses de bambou, et le nam pla par de la sauce soja claire. C'est ainsi qu'on le cuisine pendant le Kin Jay, sans pâte de crevettes ni ail.</p>"
+        },
+        {
+         "id": "m3l3b13i3",
+         "title": "Le tom yum crémeux",
+         "body": "<p>Le tom yum nam khon ajoute un peu de lait concentré ou de lait de coco au bouillon. Il est plus doux et plus orangé que la version claire de Yai.</p>"
+        }
+       ]
+      },
+      {
+       "id": "m3l3b14",
+       "type": "reflect",
+       "prompt": "Ta page : laquelle des deux marmites ouvrirais-tu en premier un soir de pluie ? Qu'est-ce que l'odeur de la citronnelle t'évoque ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Tom_yam-suppe_%285622740528%29.jpg?width=900"
+    },
+    {
+     "id": "m3l4",
+     "title": "Les douceurs : riz gluant à la mangue",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m3l4b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_sticy_rice_%283859549574%29.jpg?width=1600",
+       "alt": "Une assiette de riz gluant nappé de lait de coco, à côté de tranches de mangue jaune",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 50,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Les douceurs : riz gluant à la mangue",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : Dennis Wong, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l4b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m3l4b03",
+       "type": "textgroup",
+       "layout": "h2_body",
+       "h1": "",
+       "h2": "Page 4 · Le souvenir",
+       "body": "<p>En avril, quand la chaleur colle les chemises, la maison de Yai sent la mangue mûre. Sur le marché, les fruits jaunes s'entassent dans les paniers, et les vendeuses en coupent des tranches pour les faire goûter.</p><p>Le <strong>khao niao mamuang</strong>, le riz gluant à la mangue, arrive alors sur toutes les tables. Le riz est tiède, gorgé de lait de coco sucré et un peu salé. La mangue est froide et fondante. Une petite cuillère de crème de coco salée par-dessus, quelques graines croustillantes, et la saison chaude devient supportable.</p>",
+       "align": "left",
+       "color": "",
+       "srcRefs": [
+        "s14"
+       ]
+      },
+      {
+       "id": "m3l4b04",
+       "type": "gallery",
+       "cols": 3,
+       "credit": "Photos : Terence Ong, Ras67 d'après Flickr, Susan Slater, Wikimedia Commons",
+       "items": [
+        {
+         "id": "m3l4b04i1",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_with_glutinous_rice.jpg?width=900",
+         "alt": "Une mangue en tranches et du riz gluant nappé de coco",
+         "caption": "Le riz gluant à la mangue, dessert de la saison chaude"
+        },
+        {
+         "id": "m3l4b04i2",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Mamuang_nam_pla_wan.jpg?width=900",
+         "alt": "Des quartiers de mangue verte à côté d'une sauce sucrée-salée aux piments",
+         "caption": "La mangue verte, trempée dans une sauce sucrée au nam pla"
+        },
+        {
+         "id": "m3l4b04i3",
+         "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai_bamboo_container_with_lid_%28for_serving_sticky_rice%29.jpg?width=900",
+         "alt": "Un petit panier de bambou tressé à couvercle pour le riz gluant",
+         "caption": "Le panier qui garde le riz gluant au chaud"
+        }
+       ],
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m3l4b05",
+       "type": "heading",
+       "text": "Le riz gluant à la mangue de Yai, pour 4",
+       "level": 2,
+       "align": "left",
+       "color": "",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#fbeedd",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l4b06",
+       "type": "verif",
+       "titre": "Dans le panier",
+       "items": [
+        {
+         "id": "m3l4b06i1",
+         "texte": "300 g de riz gluant, trempé au moins 4 heures ou une nuit"
+        },
+        {
+         "id": "m3l4b06i2",
+         "texte": "250 ml de lait de coco pour le riz"
+        },
+        {
+         "id": "m3l4b06i3",
+         "texte": "70 g de sucre et une demi-cuillère à café de sel"
+        },
+        {
+         "id": "m3l4b06i4",
+         "texte": "100 ml de lait de coco, une pincée de sel et une cuillère à café de fécule pour la crème"
+        },
+        {
+         "id": "m3l4b06i5",
+         "texte": "2 mangues bien mûres"
+        },
+        {
+         "id": "m3l4b06i6",
+         "texte": "Graines de sésame grillées ou haricots mungo frits"
+        }
+       ]
+      },
+      {
+       "id": "m3l4b07",
+       "type": "etapes",
+       "titre": "Le geste, pas à pas",
+       "etapes": [
+        {
+         "id": "m3l4b07i1",
+         "texte": "Cuire à la vapeur",
+         "detail": "Égoutte le riz trempé et cuis-le à la vapeur, dans un linge ou un panier, environ 25 minutes, jusqu'à ce qu'il soit translucide."
+        },
+        {
+         "id": "m3l4b07i2",
+         "texte": "Préparer le lait sucré",
+         "detail": "Pendant ce temps, chauffe le lait de coco avec le sucre et le sel, sans faire bouillir."
+        },
+        {
+         "id": "m3l4b07i3",
+         "texte": "Marier",
+         "detail": "Verse le lait chaud sur le riz encore brûlant. Mélange, couvre et laisse boire vingt minutes."
+        },
+        {
+         "id": "m3l4b07i4",
+         "texte": "La crème salée",
+         "detail": "Épaissis le reste du lait de coco avec la fécule et le sel, à feu doux, quelques secondes."
+        },
+        {
+         "id": "m3l4b07i5",
+         "texte": "Dresser",
+         "detail": "Un dôme de riz, des tranches de mangue froide, une cuillère de crème salée, les graines par-dessus."
+        }
+       ]
+      },
+      {
+       "id": "m3l4b08",
+       "type": "minuteur",
+       "title": "Le riz boit",
+       "text": "Vingt minutes à couvert pour que chaque grain absorbe le lait de coco. Profite-en pour couper la mangue.",
+       "duration": 1200,
+       "style": "tuiles",
+       "start": "button",
+       "controls": true,
+       "sound": "fx_bol",
+       "ring": "repeat",
+       "ringMax": 60,
+       "tick": false,
+       "msgEnd": "",
+       "color": "auto",
+       "gate": false,
+       "labelStart": "",
+       "align": "center"
+      },
+      {
+       "id": "m3l4b09",
+       "type": "scratch",
+       "img": "",
+       "alt": "",
+       "text": "Le lait de coco se verse sur le riz brûlant, à la sortie de la vapeur. Refroidi, le grain se ferme et ne boit plus. Et la pincée de sel compte autant que le sucre : sans elle, le dessert est plat.",
+       "imgFit": "auto",
+       "height": 200,
+       "coverImg": "",
+       "coverColor": "#8a1d4f",
+       "coverText": "Le secret de Yai · gratte ici",
+       "brush": 30,
+       "threshold": 50
+      },
+      {
+       "id": "m3l4b10",
+       "type": "cols",
+       "mode": "image-right",
+       "left": "<h3>Le khao chae, l'eau qui rafraîchit</h3><p>Pendant les jours les plus chauds, autour de Songkran, Yai prépare un autre plat de riz, plus rare : le <strong>khao chae</strong>. La veille, elle met des fleurs de jasmin dans une jarre d'eau froide, parfois avec une bougie parfumée qu'on laisse flotter sous un couvercle.</p><p>Le lendemain, elle verse cette eau glacée sur du riz cuit et rincé. À côté, de petits plats salés et sucrés : boulettes de pâte de crevettes, échalotes farcies, navet sucré. Le plat vient du peuple môn et a longtemps été réservé à la cour.</p>",
+       "right": "",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaffir_Lime_%28Citrus_hystrix%29.jpg?width=1000",
+       "alt": "Des combavas verts et bosselés sur leur branche",
+       "imagePos": "left",
+       "ratio": "half",
+       "imgFit": "cover",
+       "imgH": 320,
+       "imgX": 50,
+       "imgY": 50,
+       "imgShape": "",
+       "imgAnim": "none",
+       "credit": "Photo : Mokkie, Wikimedia Commons",
+       "srcRefs": [
+        "s18",
+        "s19",
+        "s28",
+        "s29"
+       ],
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "base",
+        "pageColor": "",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      },
+      {
+       "id": "m3l4b11",
+       "type": "bingo",
+       "title": "La semaine de Yai",
+       "text": "Neuf défis pour faire entrer la cuisine de Yai dans ta semaine. Valide chaque case quand c'est fait. Une ligne complète et c'est bingo !",
+       "style": "pastel",
+       "cols": 3,
+       "goal": "line",
+       "goalN": 3,
+       "celebrate": true,
+       "gate": false,
+       "winTitle": "Aroy mak !",
+       "winText": "Yai serait fière de toi. Garde la grille, et continue au fil des semaines.",
+       "chain": false,
+       "cells": [
+        {
+         "id": "m3l4b11c1",
+         "label": "Piler un som tam",
+         "emoji": "🥗",
+         "color": "",
+         "check": "photo",
+         "desc": "Une photo de ton mortier ou de ton saladier."
+        },
+        {
+         "id": "m3l4b11c2",
+         "label": "Demander « Kin khao reu yang ? »",
+         "emoji": "🍚",
+         "color": "",
+         "check": "tap"
+        },
+        {
+         "id": "m3l4b11c3",
+         "label": "Cuire un riz gluant",
+         "emoji": "🧺",
+         "color": "",
+         "check": "photo",
+         "desc": "Le riz translucide, sorti de la vapeur."
+        },
+        {
+         "id": "m3l4b11c4",
+         "label": "La règle du wok",
+         "emoji": "🌿",
+         "color": "",
+         "check": "choice",
+         "q": "Quand ajoute-t-on le basilic sacré au pad kaphrao ?",
+         "opts": [
+          {
+           "t": "Hors du feu, à la toute fin",
+           "ok": true
+          },
+          {
+           "t": "Au début, avec l'ail",
+           "ok": false
+          },
+          {
+           "t": "La veille, en marinade",
+           "ok": false
+          }
+         ],
+         "fbNo": "Relis les étapes du pad kaphrao, page 2 du carnet."
+        },
+        {
+         "id": "m3l4b11c5",
+         "label": "Finir la page des marmites",
+         "emoji": "🍲",
+         "color": "",
+         "check": "auto",
+         "link": {
+          "kind": "lesson",
+          "id": "m3l3"
+         }
+        },
+        {
+         "id": "m3l4b11c6",
+         "label": "Raconter un repas partagé",
+         "emoji": "✍️",
+         "color": "",
+         "check": "text",
+         "q": "Un repas où tout se partageait au milieu : qui, où, quoi ?",
+         "minChars": 40
+        },
+        {
+         "id": "m3l4b11c7",
+         "label": "Dénicher du nam pla ou du galanga",
+         "emoji": "🛒",
+         "color": "",
+         "check": "photo",
+         "desc": "En épicerie asiatique ou au marché."
+        },
+        {
+         "id": "m3l4b11c8",
+         "label": "Manger à la cuillère et à la fourchette",
+         "emoji": "🥄",
+         "color": "",
+         "check": "tap"
+        },
+        {
+         "id": "m3l4b11c9",
+         "label": "Dire « Aroy mak » à la cuisinière",
+         "emoji": "🙏",
+         "color": "",
+         "check": "voice",
+         "q": "Enregistre-toi en disant « Aroy mak » à la personne qui a cuisiné, ou écris ce que tu lui as dit.",
+         "maxSec": 30,
+         "minSec": 2,
+         "voiceAlt": true
+        }
+       ]
+      },
+      {
+       "id": "m3l4b12",
+       "type": "reflect",
+       "prompt": "Ta page : quelle recette du carnet de Yai vas-tu cuisiner en premier, pour qui, et quand ?",
+       "placeholder": "Écris librement…"
+      }
+     ],
+     "transAfter": {
+      "kind": "cine",
+      "style": "nuit",
+      "title": "",
+      "text": "Les marmites refroidissent sur le feu éteint.\nYai rince les cuillères une à une.\nLa nuit tombe sur le khlong.",
+      "speed": 1.35,
+      "dur": 0,
+      "sound": "",
+      "sfx": ""
+     },
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Mango_sticy_rice_%283859549574%29.jpg?width=900"
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "Les lumières sur le khlong",
+   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Wat_Arun_and_Sunset.jpg?width=900",
+   "lessons": [
+    {
+     "id": "m4l1",
+     "title": "Les lumières sur le khlong",
+     "progression": "free",
+     "blocks": [
+      {
+       "id": "m4l1b01",
+       "type": "spacer",
+       "height": 380,
+       "fill": "image",
+       "color": "#2b1720",
+       "texture": "dots",
+       "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chao_Phraya_river_sunset.jpg?width=1600",
+       "alt": "Le fleuve Chao Phraya à Bangkok après le coucher du soleil, le ciel rose et les lumières de la ville sur l'eau",
+       "imgSize": "cover",
+       "imgX": 50,
+       "imgY": 55,
+       "imgOpacity": 100,
+       "veil": 50,
+       "veilColor": "#2b1720",
+       "veilH": 70,
+       "veilPos": "bottom",
+       "veilFade": true,
+       "text": "Les lumières sur le khlong",
+       "textSize": 44,
+       "textColor": "#ffffff",
+       "textAlign": "left",
+       "textPos": "bottom",
+       "textShadow": true,
+       "credit": "Photo : TomaszSwatowski, Wikimedia Commons",
+       "srcRefs": [
+        "s29"
+       ]
+      },
+      {
+       "id": "m4l1b02",
+       "type": "divider",
+       "shape": "wave",
+       "amplitude": 22,
+       "frequency": 2,
+       "thickness": 0,
+       "colorTop": "",
+       "colorBottom": "",
+       "flip": false,
+       "shiftX": 0,
+       "height": 56,
+       "useNeighborImg": true,
+       "texture": "none",
+       "textureOpacity": 18
+      },
+      {
+       "id": "m4l1b03",
+       "type": "text",
+       "html": "<p>La nuit tombe sur le khlong. Yai a allumé une petite lampe sur le ponton et servi deux verres de thé glacé. « Avant que tu repartes, dis-moi ce que tu as retenu. Je veux savoir à qui je confie mon carnet. »</p><p>Huit questions pour faire le point. Chaque réponse est commentée, même quand tu as juste.</p>"
+      },
+      {
+       "id": "m4l1b04",
+       "type": "qcm",
+       "question": "Une voisine de Yai te lance « Kin khao reu yang ? » en te croisant sur le ponton. Que te demande-t-elle, au fond ?",
+       "options": [
+        {
+         "id": "m4l1b04o1",
+         "text": "Si tu vas bien, à travers la question « as-tu mangé ? »",
+         "correct": true,
+         "fb": "Oui. Littéralement « as-tu mangé du riz ? », la formule sert de bonjour attentionné. On répond kin laew, déjà mangé, ou yang, pas encore."
+        },
+        {
+         "id": "m4l1b04o2",
+         "text": "Si tu veux acheter du riz",
+         "correct": false,
+         "fb": "Non. Personne ne te vend rien. La question prend des nouvelles, comme un « comment vas-tu ? »."
+        },
+        {
+         "id": "m4l1b04o3",
+         "text": "Si tu sais cuisiner le riz",
+         "correct": false,
+         "fb": "Non. Elle ne teste pas tes talents. Elle se soucie de toi, à la manière thaïe."
+        },
+        {
+         "id": "m4l1b04o4",
+         "text": "À quelle heure tu dînes ce soir",
+         "correct": false,
+         "fb": "Pas vraiment. La question porte sur toi, maintenant, pas sur un horaire. Mais si tu réponds yang, elle risque de t'inviter."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b05",
+       "type": "qcm",
+       "question": "Sur la natte de Yai, comment portes-tu le curry et le riz à ta bouche ?",
+       "options": [
+        {
+         "id": "m4l1b05o1",
+         "text": "Avec la cuillère, tenue dans la main droite, en poussant avec la fourchette",
+         "correct": true,
+         "fb": "Exact. La fourchette pousse, la cuillère monte à la bouche. Pas besoin de couteau, tout est coupé en bouchées."
+        },
+        {
+         "id": "m4l1b05o2",
+         "text": "Avec la fourchette, comme en Europe",
+         "correct": false,
+         "fb": "Non. En Thaïlande, la fourchette ne va pas à la bouche. Elle sert à remplir la cuillère."
+        },
+        {
+         "id": "m4l1b05o3",
+         "text": "Avec des baguettes",
+         "correct": false,
+         "fb": "Non. Les baguettes servent surtout aux soupes de nouilles, pas au riz et au curry."
+        },
+        {
+         "id": "m4l1b05o4",
+         "text": "Avec un couteau et une fourchette",
+         "correct": false,
+         "fb": "Non. Il n'y a pas de couteau sur la table de Yai : la cuisine coupe tout à l'avance."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b06",
+       "type": "match",
+       "question": "Associe chaque voix du plat à l'ingrédient qui la porte dans la cuisine de Yai.",
+       "pairs": [
+        {
+         "id": "m4l1b06i1",
+         "left": "Le salé",
+         "right": "Le nam pla, sauce de poisson fermenté"
+        },
+        {
+         "id": "m4l1b06i2",
+         "left": "L'acide",
+         "right": "Le citron vert et la pulpe de tamarin"
+        },
+        {
+         "id": "m4l1b06i3",
+         "left": "Le sucré",
+         "right": "Le sucre de palme"
+        },
+        {
+         "id": "m4l1b06i4",
+         "left": "Le piquant",
+         "right": "Le piment oiseau"
+        }
+       ],
+       "fbOk": "Les quatre voix chantent juste.",
+       "fbNo": "Quelques voix se sont trompées de partition. Relis les onglets de la leçon sur les saveurs.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b07",
+       "type": "multi",
+       "question": "Quelles herbes parfument le bouillon du tom yum kung ? Plusieurs réponses possibles.",
+       "options": [
+        {
+         "id": "m4l1b07o1",
+         "text": "La citronnelle",
+         "correct": true,
+         "fb": "Oui. Écrasée et coupée en tronçons, elle donne au bouillon son parfum de citron."
+        },
+        {
+         "id": "m4l1b07o2",
+         "text": "Le galanga",
+         "correct": true,
+         "fb": "Oui. Cette racine poivrée, cousine du gingembre, infuse dans le bouillon."
+        },
+        {
+         "id": "m4l1b07o3",
+         "text": "Les feuilles de combava",
+         "correct": true,
+         "fb": "Oui. Froissées, elles libèrent leur odeur d'agrume."
+        },
+        {
+         "id": "m4l1b07o4",
+         "text": "Le cumin",
+         "correct": false,
+         "fb": "Non. Le cumin entre dans certaines pâtes de curry, pas dans le bouillon clair du tom yum."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b08",
+       "type": "qcm",
+       "question": "Pourquoi le pad thaï s'est-il imposé dans les années 1930 et 1940 ?",
+       "options": [
+        {
+         "id": "m4l1b08o1",
+         "text": "Le gouvernement de Phibunsongkhram l'a promu pour unir le pays et économiser le riz",
+         "correct": true,
+         "fb": "Oui. Nationalisme et pénurie de riz se sont rejoints : un bol de riz donne deux bols de nouilles de riz."
+        },
+        {
+         "id": "m4l1b08o2",
+         "text": "Un grand chef l'a inventé pour un concours royal au XVIIIe siècle",
+         "correct": false,
+         "fb": "Non. Les nouilles sautées existaient depuis longtemps, mais le pad thaï s'est imposé au XXe siècle."
+        },
+        {
+         "id": "m4l1b08o3",
+         "text": "Il est arrivé avec les touristes dans les années 1980",
+         "correct": false,
+         "fb": "Non. Il était déjà installé bien avant le tourisme de masse."
+        },
+        {
+         "id": "m4l1b08o4",
+         "text": "C'est un plat du nord, venu du khantoke de Chiang Mai",
+         "correct": false,
+         "fb": "Non. Le khantoke est une façon de servir les plats du Nord. Le pad thaï est un plat de rue, popularisé par l'État."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b09",
+       "type": "blank",
+       "instruction": "Complète les mots de Yai.",
+       "text": "Quand on te demande si tu as mangé, tu peux répondre [kin laew|kin laeo|gin laew], déjà mangé. À la fin du repas, pour dire que c'était très bon, tu dis [aroy mak|aroi mak|aroy maak].",
+       "fbOk": "Tu parles déjà la langue de la natte.",
+       "fbNo": "Pas encore. Relis les mots cliquables de la leçon sur le riz partagé.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b10",
+       "type": "timelineorder",
+       "question": "Remets dans l'ordre les gestes du curry vert de Yai.",
+       "dates": "never",
+       "startLabel": "La casserole est froide",
+       "endLabel": "On passe à table",
+       "items": [
+        {
+         "id": "m4l1b10i1",
+         "date": "",
+         "title": "Faire craquer la crème de coco jusqu'aux perles d'huile",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i2",
+         "date": "",
+         "title": "Frire la pâte de curry dans cette huile",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i3",
+         "date": "",
+         "title": "Ajouter le poulet et l'enrober",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i4",
+         "date": "",
+         "title": "Verser le reste du lait de coco et les aubergines",
+         "body": ""
+        },
+        {
+         "id": "m4l1b10i5",
+         "date": "",
+         "title": "Hors du feu, jeter le basilic thaï",
+         "body": ""
+        }
+       ],
+       "fbOk": "Bien vu. La pâte frit d'abord, les herbes fragiles arrivent en dernier.",
+       "fbNo": "Pas tout à fait. Rappelle-toi : d'abord l'huile de coco, ensuite la pâte, et le basilic tout à la fin.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b11",
+       "type": "qcm",
+       "question": "L'oncle Somchai goûte ton som tam et grimace : « Trop salé ! » Que fais-tu ?",
+       "options": [
+        {
+         "id": "m4l1b11o1",
+         "text": "J'ajoute du citron vert et une pincée de sucre de palme",
+         "correct": true,
+         "fb": "Oui. L'acide et le sucré rééquilibrent le salé sans noyer le plat."
+        },
+        {
+         "id": "m4l1b11o2",
+         "text": "J'ajoute de l'eau",
+         "correct": false,
+         "fb": "Non. L'eau dilue tout et rend la papaye molle. On corrige en jouant sur les autres saveurs."
+        },
+        {
+         "id": "m4l1b11o3",
+         "text": "J'ajoute du nam pla",
+         "correct": false,
+         "fb": "Non. Le nam pla est justement ce qui sale. Tu aggraverais le problème."
+        },
+        {
+         "id": "m4l1b11o4",
+         "text": "J'ajoute trois piments",
+         "correct": false,
+         "fb": "Non. Le piment masque un instant mais ne corrige pas l'équilibre. Le salé revient dès que le feu retombe."
+        }
+       ],
+       "fbOk": "Bien vu.",
+       "fbNo": "Pas tout à fait. Relis les retours sous chaque réponse.",
+       "points": 10
+      },
+      {
+       "id": "m4l1b12",
+       "type": "surprise",
+       "title": "Trois krathongs sur le khlong",
+       "text": "Yai pose trois petits radeaux de feuilles de bananier sur l'eau. « Choisis-en un. Il emporte un vœu et te rapporte un cadeau. » C'est un jeu, bien sûr. Un seul s'ouvre, et tous mènent au même cadeau.",
+       "visual": "enveloppe",
+       "method": "clic",
+       "taps": 3,
+       "mode": "one",
+       "showOthers": true,
+       "show": "popup",
+       "confetti": true,
+       "sound": "auto",
+       "size": "m",
+       "gate": false,
+       "align": "center",
+       "items": [
+        {
+         "id": "m4l1b12i1",
+         "label": "Le krathong au jasmin",
+         "code": "",
+         "hint": "",
+         "rTitle": "Un matin sur le ponton",
+         "rText": "Tu vas réveiller quelqu'un avec l'odeur du riz qui cuit. Cette personne te demandera si tu as mangé. Yai te glisse son carnet dans la main.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Yai"
+        },
+        {
+         "id": "m4l1b12i2",
+         "label": "Le krathong au piment",
+         "code": "",
+         "hint": "",
+         "rTitle": "Un midi dans la rue",
+         "rText": "Un wok va crépiter pour toi, et tu sauras quand jeter le basilic. Yai te glisse son carnet dans la main.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Yai"
+        },
+        {
+         "id": "m4l1b12i3",
+         "label": "Le krathong à la mangue",
+         "code": "",
+         "hint": "",
+         "rTitle": "Un soir de grande chaleur",
+         "rText": "Une table entière va se taire devant ton riz gluant à la mangue. Yai te glisse son carnet dans la main.",
+         "rImg": "",
+         "rAlt": "",
+         "badge": "bd4",
+         "rPage": "pg1",
+         "rPageLabel": "Ouvrir le carnet de Yai"
+        }
+       ]
+      },
+      {
+       "id": "m4l1b13",
+       "type": "notesbtn",
+       "label": "Télécharger mes notes de cuisine",
+       "align": "center",
+       "style": "soft",
+       "notes": [],
+       "format": "pdf"
+      },
+      {
+       "id": "m4l1b14",
+       "type": "certificat",
+       "title": "Le diplôme de la natte de Yai",
+       "text": "Tu as vidé le panier, partagé la natte et suivi le carnet. Ton diplôme t'attend, à accrocher près du wok.",
+       "label": "Recevoir mon diplôme",
+       "style": "classique",
+       "needAll": true,
+       "minScore": "",
+       "logo": true,
+       "showDate": true,
+       "showScore": true,
+       "to": "décerné à",
+       "mention": "a été reçu sur la natte de Yai et a suivi le carnet",
+       "org": "",
+       "sign": "Yai Malee",
+       "signRole": "Gardienne du carnet",
+       "signImg": ""
+      },
+      {
+       "id": "m4l1b15",
+       "type": "text",
+       "html": "<p>Yai t'accompagne jusqu'au bout du ponton avec un sachet de feuilles de combava et une mangue enveloppée dans du papier journal. « Reviens quand tu veux. Et quand quelqu'un te demandera si tu as mangé, réponds yang. On trouvera toujours du riz. »</p>",
+       "box": {
+        "bg": "none",
+        "bgColor": "",
+        "bgImage": "",
+        "bgSize": "cover",
+        "radius": "",
+        "pad": false,
+        "pageBg": "color",
+        "pageColor": "#f6ecd9",
+        "pageImage": "",
+        "pageSize": "cover"
+       }
+      }
+     ],
+     "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Chao_Phraya_river_sunset.jpg?width=900"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "pg1",
+   "title": "Le carnet de Yai",
+   "kind": "sheet",
+   "subtitle": "Six recettes thaïes à cuisiner et à transmettre",
+   "blocks": [
+    {
+     "id": "pg1b01",
+     "type": "text",
+     "sheetSpan": true,
+     "html": "<p>Pour toi, de la part de Yai. Garde ce carnet près du wok, tache-le, annote-le. Une recette vit quand on la goûte et qu'on la corrige.</p>"
+    },
+    {
+     "id": "pg1b02",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Som tam Thai (2 personnes)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>200 g de papaye verte râpée, 1 gousse d'ail, 1 à 3 piments oiseau</li><li>1 c. à s. de crevettes séchées, 1 de cacahuètes, 4 haricots kilomètre, 6 tomates cerises</li><li>2 c. à s. de nam pla, 2 de citron vert, 1,5 de sucre de palme</li></ul><p><strong>Gestes</strong></p><ol><li>Piler l'ail et le piment.</li><li>Ajouter sucre, crevettes séchées, cacahuètes.</li><li>Froisser haricots et tomates, assaisonner.</li><li>Tourner la papaye, goûter, servir.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b03",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Pad kaphrao et khai dao (2)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>250 g de porc haché, 3 gousses d'ail, 2 à 5 piments</li><li>Sauce d'huître, sauce soja, nam pla, sucre</li><li>2 poignées de basilic sacré, 2 œufs, riz</li></ul><p><strong>Gestes</strong></p><ol><li>Frire les œufs dans l'huile chaude.</li><li>Sauter la pâte ail-piment, puis la viande.</li><li>Assaisonner, réduire une minute.</li><li>Basilic hors du feu, servir sur le riz, l'œuf par-dessus.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b04",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Pad thaï (2)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>120 g de nouilles de riz plates trempées</li><li>2 c. à s. de tamarin, 2 de nam pla, 2 de sucre de palme</li><li>8 crevettes, tofu, 2 œufs, navet salé, crevettes séchées</li><li>Ciboulette chinoise, pousses de soja, cacahuètes, citron vert</li></ul><p><strong>Gestes</strong></p><ol><li>Fondre la sauce.</li><li>Dorer tofu et crevettes.</li><li>Nouilles et sauce, puis les œufs brouillés.</li><li>Ciboulette et soja, servir avec les garnitures.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b05",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Tom yum kung (4)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>1 l d'eau, 2 tiges de citronnelle, 5 tranches de galanga, 5 feuilles de combava, 3 échalotes</li><li>150 g de champignons, 12 crevettes</li><li>3 c. à s. de nam pla, 3 à 4 de citron vert, piments, coriandre</li></ul><p><strong>Gestes</strong></p><ol><li>Infuser les aromates 5 min.</li><li>Champignons 2 min, crevettes 2 min.</li><li>Hors du feu : nam pla, piments, citron vert.</li><li>Goûter, servir brûlant.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b06",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Kaeng khiao wan (4)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>3 c. à s. de pâte de curry vert, 400 ml de lait de coco</li><li>400 g de poulet, 6 aubergines thaïes</li><li>Nam pla, sucre de palme, combava, basilic thaï, piment rouge</li></ul><p><strong>Gestes</strong></p><ol><li>Faire craquer la crème de coco.</li><li>Frire la pâte 2 à 3 min.</li><li>Poulet, puis lait de coco et aubergines, 10 min.</li><li>Assaisonner, basilic hors du feu.</li></ol>",
+     "align": "left",
+     "color": ""
+    },
+    {
+     "id": "pg1b07",
+     "type": "textgroup",
+     "layout": "h2_body",
+     "h1": "",
+     "h2": "Khao niao mamuang (4)",
+     "body": "<p><strong>Ingrédients</strong></p><ul><li>300 g de riz gluant trempé une nuit</li><li>250 ml de lait de coco, 70 g de sucre, sel</li><li>Crème salée : 100 ml de coco, sel, 1 c. à c. de fécule</li><li>2 mangues mûres, sésame grillé</li></ul><p><strong>Gestes</strong></p><ol><li>Vapeur 25 min.</li><li>Verser le lait sucré chaud sur le riz brûlant, 20 min à couvert.</li><li>Épaissir la crème salée.</li><li>Dresser avec la mangue froide.</li></ol>",
+     "align": "left",
+     "color": ""
+    }
+   ],
+   "unlock": "surprise",
+   "unlockAction": "popup",
+   "unlockTitle": "Le carnet de Yai",
+   "unlockMsg": "Le carnet de recettes t'attend dans le sommaire. Imprime-le, télécharge-le, garde-le près du wok.",
+   "unlockImg": "",
+   "sheet": {
+    "cols": 2,
+    "orient": "portrait",
+    "size": 90,
+    "showCourse": true,
+    "showLogo": true,
+    "edition": "Décembre 2026",
+    "footer": "Aroy mak ! Le carnet de Yai Malee",
+    "endOffer": true,
+    "print": true,
+    "download": true
+   }
+  }
+ ],
+ "badges": [
+  {
+   "id": "bd1",
+   "name": "Gardien du panier",
+   "desc": "Tu reconnais les herbes, les riz et les quatre saveurs de Yai.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m1"
+  },
+  {
+   "id": "bd2",
+   "name": "Invité de la natte",
+   "desc": "Tu sais partager un repas thaï et répondre kin laew.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m2"
+  },
+  {
+   "id": "bd3",
+   "name": "Le pilon de Somchai",
+   "desc": "Tu as parcouru toutes les pages du carnet de recettes.",
+   "img": "",
+   "cond": "module_done",
+   "value": 0,
+   "target": "m3"
+  },
+  {
+   "id": "bd4",
+   "name": "Porteur de krathong",
+   "desc": "Tu as confié un vœu au khlong et reçu le carnet de Yai.",
+   "img": "",
+   "cond": "manual",
+   "value": 0,
+   "target": ""
+  },
+  {
+   "id": "bd5",
+   "name": "Aroy mak !",
+   "desc": "Tu as atteint le score de réussite sur le ponton.",
+   "img": "",
+   "cond": "score_pass",
+   "value": 0,
+   "target": ""
+  }
+ ],
+ "characters": [
+  {
+   "id": "ch1",
+   "name": "Yai Malee",
+   "role": "grand-mère et gardienne du carnet",
+   "desc": "Elle vit dans une maison de bois au bord d'un khlong de Bangkok, cuisine au mortier et garde ses recettes dans un carnet taché de piment. Yai veut dire grand-mère, Malee veut dire jasmin.",
+   "aliases": "Yai, Malee",
+   "color": "primary",
+   "img": ""
+  },
+  {
+   "id": "ch2",
+   "name": "Oncle Somchai",
+   "role": "marchand de som tam",
+   "desc": "Il tient un chariot au coin du soi depuis trente ans, avec un grand mortier de terre et une seule question : combien de piments ?",
+   "aliases": "Somchai",
+   "color": "",
+   "img": ""
+  }
+ ],
+ "glossary": [
+  {
+   "id": "g1",
+   "term": "kin khao",
+   "def": "« Manger du riz », c'est-à-dire manger. La question kin khao reu yang sert de bonjour attentionné."
+  },
+  {
+   "id": "g2",
+   "term": "aroy",
+   "def": "« Bon, délicieux ». Aroy mak veut dire très bon."
+  },
+  {
+   "id": "g3",
+   "term": "nam pla",
+   "def": "Sauce de poisson fermenté, faite d'anchois et de sel laissés de longs mois en jarre. Elle sale la cuisine thaïe."
+  },
+  {
+   "id": "g4",
+   "term": "sucre de palme",
+   "def": "Sucre brun issu de la sève de palmier, vendu en pains ou en pâte, plus doux que le sucre blanc."
+  },
+  {
+   "id": "g5",
+   "term": "tamarin",
+   "def": "Fruit en gousse dont la pulpe brune, délayée dans l'eau, apporte une acidité ronde et fruitée."
+  },
+  {
+   "id": "g6",
+   "term": "citronnelle",
+   "def": "Herbe en longues tiges au parfum de citron, écrasée pour parfumer bouillons et pâtes de curry."
+  },
+  {
+   "id": "g7",
+   "term": "galanga",
+   "def": "Racine de la famille du gingembre, plus dure et plus poivrée, indispensable au tom yum."
+  },
+  {
+   "id": "g8",
+   "term": "combava",
+   "def": "Agrume bosselé dont les feuilles doubles et le zeste parfument soupes et curries."
+  },
+  {
+   "id": "g9",
+   "term": "basilic sacré",
+   "def": "Le kaphrao, basilic poivré aux feuilles un peu velues, qui donne son nom au pad kaphrao."
+  },
+  {
+   "id": "g10",
+   "term": "riz hom mali",
+   "def": "Riz parfumé thaï, dit riz au jasmin, dont le meilleur pousse dans l'Isan."
+  },
+  {
+   "id": "g11",
+   "term": "riz gluant",
+   "def": "Riz très collant, trempé puis cuit à la vapeur, mangé avec les doigts dans le nord et l'Isan."
+  },
+  {
+   "id": "g12",
+   "term": "Isan",
+   "def": "Grand plateau du nord-est de la Thaïlande, pays du riz gluant et du som tam."
+  },
+  {
+   "id": "g13",
+   "term": "krok",
+   "def": "Mortier thaï, en pierre pour les pâtes de curry, en terre cuite pour le som tam."
+  },
+  {
+   "id": "g14",
+   "term": "pâte de curry",
+   "def": "Mélange pilé de piments, d'herbes, de racines et d'épices, base des curries thaïs."
+  },
+  {
+   "id": "g15",
+   "term": "som tam",
+   "def": "Salade de papaye verte pilée au mortier avec citron vert, piment, nam pla et sucre de palme."
+  },
+  {
+   "id": "g16",
+   "term": "pla ra",
+   "def": "Poisson fermenté au goût puissant, utilisé dans la cuisine de l'Isan et du Laos."
+  },
+  {
+   "id": "g17",
+   "term": "pad kaphrao",
+   "def": "Sauté de viande hachée au basilic sacré, ail et piment, servi sur du riz."
+  },
+  {
+   "id": "g18",
+   "term": "khai dao",
+   "def": "« Œuf étoile », œuf frit dans beaucoup d'huile, aux bords croustillants."
+  },
+  {
+   "id": "g19",
+   "term": "pad thaï",
+   "def": "Nouilles de riz sautées au tamarin, popularisées par le gouvernement dans les années 1930 et 1940."
+  },
+  {
+   "id": "g20",
+   "term": "tom yum kung",
+   "def": "Soupe aigre et piquante aux crevettes, inscrite au patrimoine culturel immatériel de l'UNESCO en 2024."
+  },
+  {
+   "id": "g21",
+   "term": "kaeng khiao wan",
+   "def": "Le curry vert, au lait de coco et à la pâte de piments verts."
+  },
+  {
+   "id": "g22",
+   "term": "khao niao mamuang",
+   "def": "Riz gluant au lait de coco servi avec de la mangue mûre, dessert de la saison chaude."
+  },
+  {
+   "id": "g23",
+   "term": "khao chae",
+   "def": "Riz servi dans une eau glacée parfumée au jasmin, plat de la saison chaude et de Songkran."
+  },
+  {
+   "id": "g24",
+   "term": "tak bat",
+   "def": "Aumône du matin : on dépose de la nourriture dans le bol des moines."
+  },
+  {
+   "id": "g25",
+   "term": "khantoke",
+   "def": "Plateau rond et bas du Nord, autour duquel on mange assis par terre."
+  },
+  {
+   "id": "g26",
+   "term": "Songkran",
+   "def": "Nouvel an thaï, du 13 au 15 avril, fêté à grands seaux d'eau."
+  },
+  {
+   "id": "g27",
+   "term": "Kin Jay",
+   "def": "Festival végétarien de neuf jours, au neuvième mois lunaire chinois."
+  },
+  {
+   "id": "g28",
+   "term": "Loy Krathong",
+   "def": "Fête de la pleine lune de novembre, où l'on confie à l'eau de petits radeaux fleuris."
+  },
+  {
+   "id": "g29",
+   "term": "khlong",
+   "def": "Canal de Bangkok et de la plaine centrale, longtemps la rue principale des quartiers."
+  },
+  {
+   "id": "g30",
+   "term": "nam phrik",
+   "def": "Sauce pilée aux piments, servie avec des légumes crus à tremper."
+  }
+ ],
+ "glossaryOn": true,
+ "sources": [
+  {
+   "id": "s1",
+   "label": "UNESCO, Tom yum kung, inscrit en 2024 sur la Liste représentative du patrimoine culturel immatériel (19.COM)",
+   "url": "https://ich.unesco.org/en/RL/tom-yum-kung-01879"
+  },
+  {
+   "id": "s2",
+   "label": "The Nation Thailand, How Thai culture uses food to connect and greet",
+   "url": "https://www.nationthailand.com/life/art-culture/40050932"
+  },
+  {
+   "id": "s3",
+   "label": "Thaizer, Kin Khao Reu Yang?",
+   "url": "https://www.thaizer.com/?p=2883"
+  },
+  {
+   "id": "s4",
+   "label": "Thaiger, Learn how to eat like a local, Thai table manner",
+   "url": "https://thethaiger.com/guides/learn-how-to-eat-like-a-local-thai-table-manner"
+  },
+  {
+   "id": "s5",
+   "label": "TAGTHAi, Table Culture in Thailand, 2025",
+   "url": "https://www.tagthai.com/explore/p/table-culture-in-thailand"
+  },
+  {
+   "id": "s6",
+   "label": "Hot Thai Kitchen, How to eat Thai food with a fork and spoon",
+   "url": "https://hot-thai-kitchen.com/?p=15711"
+  },
+  {
+   "id": "s7",
+   "label": "Smithsonian Magazine, The Surprising History of Pad Thai",
+   "url": "https://www.smithsonianmag.com/travel/the-surprising-history-of-pad-thai-180984625/"
+  },
+  {
+   "id": "s8",
+   "label": "Mental Floss, Pad thai food history",
+   "url": "https://www.mentalfloss.com/article/650530/pad-thai-food-history"
+  },
+  {
+   "id": "s9",
+   "label": "Wikipedia, Pad thai",
+   "url": "https://en.wikipedia.org/wiki/Pad_thai"
+  },
+  {
+   "id": "s10",
+   "label": "Wikipedia, Green papaya salad (som tam)",
+   "url": "https://en.wikipedia.org/wiki/Green_papaya_salad"
+  },
+  {
+   "id": "s11",
+   "label": "Wikipedia, Khantoke",
+   "url": "https://en.wikipedia.org/wiki/Khantoke"
+  },
+  {
+   "id": "s12",
+   "label": "Wikipedia, Phuket Vegetarian Festival (Kin Jay)",
+   "url": "https://en.wikipedia.org/wiki/Phuket_Vegetarian_Festival"
+  },
+  {
+   "id": "s13",
+   "label": "Guide Michelin, Of Food and Faith, 2018 (tak bat)",
+   "url": "https://guide.michelin.com/en/article/features/of-food-and-faith"
+  },
+  {
+   "id": "s14",
+   "label": "Wikipedia, Mango sticky rice",
+   "url": "https://en.wikipedia.org/wiki/Mango_sticky_rice"
+  },
+  {
+   "id": "s15",
+   "label": "Wikipedia, Fish sauce (nam pla)",
+   "url": "https://en.wikipedia.org/wiki/Fish_sauce"
+  },
+  {
+   "id": "s16",
+   "label": "Wikipedia, Jasmine rice (Thai hom mali)",
+   "url": "https://en.wikipedia.org/wiki/Jasmine_rice"
+  },
+  {
+   "id": "s17",
+   "label": "Règlement d'exécution (UE) n° 120/2013, IGP Khao Hom Mali Thung Kula Rong-Hai",
+   "url": "https://eur-lex.europa.eu/eli/reg_impl/2013/120/oj"
+  },
+  {
+   "id": "s18",
+   "label": "Wikipedia, Khao chae",
+   "url": "https://en.wikipedia.org/wiki/Khao_chae"
+  },
+  {
+   "id": "s19",
+   "label": "Guide Michelin, What Is Khao Chae, an Iconic Thai Summer Dish, 2025",
+   "url": "https://guide.michelin.com/th/en/article/features/what-is-khao-chae-songkran"
+  },
+  {
+   "id": "s20",
+   "label": "The Splendid Table, Stir-fried chicken with hot basil (aahaan jaan diaw)",
+   "url": "https://www.splendidtable.org/recipes/stir-fried-chicken-with-hot-basil"
+  },
+  {
+   "id": "s21",
+   "label": "Hot Thai Kitchen, Pad kra pao, holy basil stir fry",
+   "url": "https://hot-thai-kitchen.com/pad-kra-pao-beef"
+  },
+  {
+   "id": "s22",
+   "label": "National Geographic, Thai green curry, revealing the spicy secrets of a culinary classic",
+   "url": "https://www.nationalgeographic.com/travel/article/thai-green-curry-revealing-spicy-secrets-culinary-classic"
+  },
+  {
+   "id": "s23",
+   "label": "The Splendid Table, Cooking lesson: green curry paste with chef Hong Thaimee",
+   "url": "https://www.splendidtable.org/story/cooking-lesson-green-curry-paste-with-chef-hong-thaimee"
+  },
+  {
+   "id": "s24",
+   "label": "Guide Michelin, Recipe: Thai red curry paste (Panee Kanidthanaka)",
+   "url": "https://guide.michelin.com/mo/en/article/dining-in/recipe-thai-red-curry-paste"
+  },
+  {
+   "id": "s25",
+   "label": "Thaiger, Have you eaten rice today? A love language",
+   "url": "https://thethaiger.com/guides/best-of/lifestyle/have-you-eaten-rice-today-is-a-love-language"
+  },
+  {
+   "id": "s26",
+   "label": "Atlas Obscura, Who invented pad thai",
+   "url": "https://www.atlasobscura.com/articles/who-invented-pad-thai"
+  },
+  {
+   "id": "s27",
+   "label": "The Nation Thailand, Rice adventures from sticky to fragrant across Thailand",
+   "url": "https://www.nationthailand.com/the-journey/gastronomy-tourism/40042778"
+  },
+  {
+   "id": "s28",
+   "label": "Bangkok Post, Combat the sweltering heat (khao chae)",
+   "url": "https://www.bangkokpost.com/life/social-and-lifestyle/2773481/combat-the-sweltering-heat"
+  },
+  {
+   "id": "s30",
+   "label": "Hot Thai Kitchen, Green curry paste (Pailin Chongchitnant)",
+   "url": "https://hot-thai-kitchen.com/green-curry-paste"
+  },
+  {
+   "id": "s31",
+   "label": "Saveur, Old-School Pad Gaprao",
+   "url": "https://saveur.com/recipes/old-school-pad-gaprao-recipe"
+  },
+  {
+   "id": "s29",
+   "label": "Wikimedia Commons, photographies citées sous chaque image",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cuisine_of_Thailand"
+  }
+ ],
+ "scenario": {
+  "on": false
+ },
+ "reviews": [
+  {
+   "id": "r01",
+   "bid": "m0l1b02",
+   "lid": "m0l1",
+   "blk": "Image (scène)",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Each morning Thai monks go out and collect food freely donated by boat.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r02",
+   "bid": "m1l1b01",
+   "lid": "m1l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « DFC 6121 Fresh bundles of galangal and kaffir lime leaves at a Thai market in Klet Kaeo Sattahip - essentials for aromatic Southern Thai cooking.jpg » (auteur relevé : contributeur Wikimedia (série DFC)). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r03",
+   "bid": "m1l1b05",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Vatch kaeng phet.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r04",
+   "bid": "m1l1b07",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Growing rice in Kaset Wisai, Isan - panoramio.jpg » (auteur relevé : All Fronts Quiet). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r05",
+   "bid": "m1l1b08",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Kin khao niao.JPG » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r06",
+   "bid": "m1l2b01",
+   "lid": "m1l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Curry pastes Thailand.JPG » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r07",
+   "bid": "m1l2b07",
+   "lid": "m1l2",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai mortar (stone) and pestle.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r08",
+   "bid": "m1l1b06",
+   "lid": "m1l1",
+   "blk": "Cartes flash",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Holy Basil (Ocimum tenuiflorum) 1.jpg » (auteur relevé : Mokkie). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r09",
+   "bid": "m1l1b06",
+   "lid": "m1l1",
+   "blk": "Cartes flash",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « C hystrix kaffir lime leaves.jpg » (auteur relevé : Jpbrigand2). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r10",
+   "bid": "m1l2b04",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thaifishsauce0609.jpg » (auteur relevé : Heinrich Damm). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r11",
+   "bid": "m1l2b04",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Phrik nam pla.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r12",
+   "bid": "m1l2b05",
+   "lid": "m1l2",
+   "blk": "Dézoom révélateur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai green curry paste.jpg » (auteur relevé : Papa November). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r13",
+   "bid": "m2l1b01",
+   "lid": "m2l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Khantok with dishes, served in Chiang Mai (2026).jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r14",
+   "bid": "m2l1b05",
+   "lid": "m2l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai condiment set (fish sauce, sugar, chilli vinegar, chilli powder, etc.).jpg » (auteur relevé : Susan Slater). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r15",
+   "bid": "m2l1b08",
+   "lid": "m2l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Chiang Mai. Benjarong Khantoke. Traditional Thai dance. 2016-10-14 20-33-33.jpg » (auteur relevé : Shesmax). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r16",
+   "bid": "m2l2b01",
+   "lid": "m2l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai people setting their candle-lit krathongs in the Ping river at night during Loy Krathong 2015-10 (22715933524).jpg » (auteur relevé : Flickr, transfert Commons). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r17",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Chiang Khan alms ceremony 1.jpg » (auteur relevé : contributeur Wikimedia). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r18",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mango with glutinous rice.jpg » (auteur relevé : Terence Ong). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r19",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tranplant-rice-tahiland.JPG » (auteur relevé : Yukihiro Torikai, retouche Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r20",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « A hand-made Loi Krathong.jpg » (auteur relevé : contributeur Wikipedia (transfert Kelly)). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r21",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tom yum goong-01.jpg » (auteur relevé : kisocci). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r22",
+   "bid": "m3l1b01",
+   "lid": "m3l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Damnoen Saduak - Marché flottant.jpg » (auteur relevé : PA). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r23",
+   "bid": "m3l1b05",
+   "lid": "m3l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Som tam khao niao kai yang.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r24",
+   "bid": "m3l2b01",
+   "lid": "m3l2",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Kraphao mu khai dao.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r25",
+   "bid": "m3l2b09",
+   "lid": "m3l2",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Pad Thai.JPG » (auteur relevé : Terence Ong). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r26",
+   "bid": "m3l3b01",
+   "lid": "m3l3",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Tom yam-suppe (5622740528).jpg » (auteur relevé : cyclonebill). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r27",
+   "bid": "m3l3b09",
+   "lid": "m3l3",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai green chicken curry and roti.jpg » (auteur relevé : Takeaway). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r28",
+   "bid": "m3l4b01",
+   "lid": "m3l4",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mango sticy rice (3859549574).jpg » (auteur relevé : Dennis Wong). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r29",
+   "bid": "m3l4b10",
+   "lid": "m3l4",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Kaffir Lime (Citrus hystrix).jpg » (auteur relevé : Mokkie). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r30",
+   "bid": "m3l4b04",
+   "lid": "m3l4",
+   "blk": "Galerie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mango with glutinous rice.jpg » (auteur relevé : Terence Ong). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r31",
+   "bid": "m3l4b04",
+   "lid": "m3l4",
+   "blk": "Galerie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Mamuang nam pla wan.jpg » (auteur relevé : Ras67, d'après Flickr). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r32",
+   "bid": "m3l4b04",
+   "lid": "m3l4",
+   "blk": "Galerie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Thai bamboo container with lid (for serving sticky rice).jpg » (auteur relevé : Susan Slater). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r33",
+   "bid": "m4l1b01",
+   "lid": "m4l1",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Chao Phraya river sunset.jpg » (auteur relevé : TomaszSwatowski). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r34",
+   "bid": "m3l1b01",
+   "lid": "m3l1",
+   "blk": "Carte de leçon",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Som Tam green papaya salad, Bangkok, Thailand.jpg » (auteur relevé : Vyacheslav Argenberg). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r35",
+   "bid": "homeb01",
+   "lid": "",
+   "blk": "Espaceur",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Wat Arun and Sunset.jpg » (auteur relevé : Yosemite). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
+   "done": false
+  },
+  {
+   "id": "r36",
+   "bid": "",
+   "lid": "",
+   "blk": "Cours",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : cadrage pris sans validation, à la demande de l'auteur, sur le modèle du cours libanais. Public adulte curieux de cuisine, environ 2 h 30 (estimation de l'outil), tutoiement, ton poétique, fil rouge Yai Malee et l'oncle Somchai (personnages fictifs). Aucune musique : ni ouverture sonore, ni ambiance, ni musique de scène. Seuls les minuteurs gardent un signal de fin, à retirer si besoin (champ sound à none).",
+   "done": false
+  },
+  {
+   "id": "r37",
+   "bid": "",
+   "lid": "",
+   "blk": "Cours",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : parcours noté à 60 % (8 questions finales, dont une à choix multiples), progression libre, arrivée sur la mosaïque, carte « Au fil de l'eau ». À confirmer.",
+   "done": false
+  },
+  {
+   "id": "r38",
+   "bid": "m4l1b14",
+   "lid": "m4l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : le diplôme est signé par le personnage fictif « Yai Malee, Gardienne du carnet », sans organisme. Remplacer par un vrai signataire si le cours sort d'un usage loisir.",
+   "done": false
+  },
+  {
+   "id": "r39",
+   "bid": "m4l1b14",
+   "lid": "m4l1",
+   "blk": "Certificat",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "MÉDIA : le thème n'a pas de logo. En fournir un (PNG transparent, importé dans le thème) pour le diplôme et la navigation.",
+   "done": false
+  },
+  {
+   "id": "r40",
+   "bid": "m2l1b09",
+   "lid": "m2l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "APP : « Le plateau de Yai ». L'apprenant choisit le nombre de convives et pose des plats sur un plateau, Yai commente l'équilibre (riz, plat à la cuillère, plat frais, douceur) et donne un repère de riz. Aussi livrée en fichier autonome annexes/thai-plateau-de-yai.html.",
+   "done": false
+  },
+  {
+   "id": "r41",
+   "bid": "m2l1b09",
+   "lid": "m2l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : la règle « à peu près un plat par convive » et le repère de 75 g de riz cru par personne sont des repères proposés par l'atelier, sans source. À valider par une cuisinière.",
+   "done": false
+  },
+  {
+   "id": "r42",
+   "bid": "m3l1b10",
+   "lid": "m3l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "APP : « La balance de Yai ». L'apprenant dose nam pla, citron vert, sucre de palme et piments pour un som tam Thai ou Lao, Yai et l'oncle Somchai goûtent et proposent une correction. Aussi livrée en fichier autonome annexes/thai-balance-des-saveurs.html.",
+   "done": false
+  },
+  {
+   "id": "r43",
+   "bid": "m3l1b10",
+   "lid": "m3l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : les proportions de référence de l'application (2-2-1,5, de 1 à 4 piments) et les règles de correction sont des repères d'atelier, cohérents avec les recettes publiées mais non sourcés mot pour mot.",
+   "done": false
+  },
+  {
+   "id": "r44",
+   "bid": "m3l1b08",
+   "lid": "m3l1",
+   "blk": "Étapes à suivre",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : les six recettes (som tam, pad kaphrao, pad thaï, tom yum kung, curry vert, riz gluant à la mangue) sont des versions familiales courantes, recoupées avec Hot Thai Kitchen, The Splendid Table, le Guide Michelin et Wikipedia. Elles n'ont pas été testées en cuisine par l'atelier : à faire relire et tester.",
+   "done": false
+  },
+  {
+   "id": "r45",
+   "bid": "m2l1b04",
+   "lid": "m2l1",
+   "blk": "Détail en ligne",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : les formules Kin khao reu yang, kin laew et yang viennent de The Nation et de Thaizer. Aroy mak et im laew relèvent de la culture générale. Faire relire la transcription et les tons par un locuteur.",
+   "done": false
+  },
+  {
+   "id": "r46",
+   "bid": "m1l2b10",
+   "lid": "m1l2",
+   "blk": "Mot de passe",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : la fiche du phrik nam pla de Yai (4 parts de nam pla pour 1 de citron vert) est une proportion d'atelier, pour le jeu. Chaque famille a la sienne.",
+   "done": false
+  },
+  {
+   "id": "r47",
+   "bid": "m2l1b08",
+   "lid": "m2l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : la date de 1906 pour le premier grand dîner khantoke (Kraisi Nimmanhemin, Chiang Mai) vient de Wikipedia. Garder la formulation prudente « on fait remonter ».",
+   "done": false
+  },
+  {
+   "id": "r48",
+   "bid": "m2l2b04",
+   "lid": "m2l2",
+   "blk": "Chronologie",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : date d'inscription du tom yum kung (3 décembre 2024, 19.COM, Asunción) et dates de Songkran (13 au 15 avril). Les dates du Kin Jay et de Loy Krathong changent chaque année selon le calendrier lunaire.",
+   "done": false
+  },
+  {
+   "id": "r49",
+   "bid": "m1l2b04",
+   "lid": "m1l2",
+   "blk": "Onglets",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : proportions et durée de fermentation du nam pla (environ 3 parts de poisson pour 2 de sel, au moins 8 mois). Chiffres relevés dans le Bangkok Post et Wikipedia, à recouper.",
+   "done": false
+  },
+  {
+   "id": "r50",
+   "bid": "m1l1b07",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "VÉRIFIER : l'IGP européenne du riz Khao Hom Mali Thung Kula Rong-Hai (règlement 120/2013). Lien EUR-Lex à contrôler.",
+   "done": false
+  },
+  {
+   "id": "r51",
+   "bid": "m3l3b09",
+   "lid": "m3l3",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : l'idée que la plupart des familles thaïes achètent leur pâte de curry vient de Hot Thai Kitchen (Pailin Chongchitnant), et le sens de wan (teinte pâle) de National Geographic.",
+   "done": false
+  },
+  {
+   "id": "r52",
+   "bid": "m3l2b08",
+   "lid": "m3l2",
+   "blk": "Grattage",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "SOURCE : le conseil de remplacer le basilic sacré par du basilic italien plutôt que thaï vient de Saveur (Old-School Pad Gaprao) et de Hot Thai Kitchen.",
+   "done": false
+  },
+  {
+   "id": "r53",
+   "bid": "m1l1b07",
+   "lid": "m1l1",
+   "blk": "Texte + image",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "IMAGE : plusieurs photos ont été prises hors de Thaïlande (tom yum à Copenhague, pad thaï et riz gluant photographiés ailleurs selon les cas). Les remplacer par des photos thaïlandaises si l'auteur en dispose.",
+   "done": false
+  },
+  {
+   "id": "r54",
+   "bid": "m0l1b03",
+   "lid": "m0l1",
+   "blk": "Déclaration (scène)",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "DÉCISION : la phrase de la scène reprend un trait culturel réel (la question kin khao reu yang comme salutation), mise dans la bouche du personnage. À garder ou à adoucir selon le public.",
+   "done": false
+  }
+ ]
+}

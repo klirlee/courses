@@ -43,6 +43,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/lyon-ville-monde.json | Lyon, ville-monde, projet à importer dans l'outil | nouveau |
 | cours/cuisine-libanaise.html | Sahtein ! Le carnet de cuisine libanaise de Téta : ingrédients, art de la table, fêtes et six recettes (2 h) | nouveau |
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
+| cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
+| cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -76,6 +78,8 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/lyon-dechiffre-les-enseignes.html | cours/lyon-ville-monde.json (application « Déchiffre les enseignes ») | nouveau |
 | annexes/liban-bocal-zaatar.html | cours/cuisine-libanaise.json (application « Le bocal de za'atar ») | nouveau |
 | annexes/liban-table-de-teta.html | cours/cuisine-libanaise.json (application « La table de Téta ») | nouveau |
+| annexes/thai-balance-des-saveurs.html | cours/cuisine-thailandaise.json (application « La balance de Yai ») | nouveau |
+| annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
 
 ## Audio
 
