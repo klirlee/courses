@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le lecteur de diagramme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:16px;background:#fbf7f1">
+<div id="dia-app" class="dia" lang="fr" contenteditable="false">
+<style>
+.dia button{min-width:0;line-height:1.25;text-transform:none;letter-spacing:normal;box-shadow:none}
+.dia{--dia-p:#2f4858;--dia-a:#b4462b;--dia-t:#2a2420;--dia-l:#e6dccb;font-family:"Nunito",system-ui,sans-serif;color:var(--dia-t);background:#fffdf8;border:2px solid var(--dia-l);border-radius:18px;padding:18px;max-width:820px;margin:0 auto;box-sizing:border-box}
+.dia *{box-sizing:border-box}
+.dia-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.dia h3{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;margin:0;color:var(--dia-p)}
+.dia-instr{margin:8px 0 10px;line-height:1.55}
+.dia button{font:inherit;min-height:44px;border-radius:999px;border:2px solid var(--dia-p);background:#fff;color:var(--dia-p);padding:8px 14px;font-weight:700;cursor:pointer}
+.dia button[aria-pressed="true"],.dia .dia-main{background:var(--dia-p);color:#fff}
+.dia button:disabled{opacity:.4;cursor:default}
+.dia button:focus-visible{outline:3px solid var(--dia-a);outline-offset:3px}
+.dia-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.dia-lab{font-weight:700;margin-right:4px}
+.dia-svg{width:100%;height:auto;background:#f7f1e6;border-radius:14px;display:block;touch-action:manipulation}
+.dia-svg .dia-s{cursor:pointer}
+.dia-svg .dia-s:focus{outline:none}
+.dia-svg .dia-s:focus .dia-hl,.dia-svg .dia-s.cur .dia-hl{stroke:#b4462b;stroke-width:3;fill:rgba(180,70,43,.12)}
+.dia-svg .dia-s.done path,.dia-svg .dia-s.done ellipse{opacity:.35}
+.dia-panel{background:#f7f1e6;border-radius:12px;padding:10px 14px;margin-top:10px;line-height:1.55;min-height:4.2em}
+.dia-panel strong{color:var(--dia-p)}
+.dia-q{font-weight:700}
+.dia-score{font-weight:800;color:var(--dia-p)}
+</style>
+<div class="dia-top">
+  <h3 id="dia-title"></h3>
+  <div class="dia-row" role="group" aria-label="Langue / Language">
+    <button type="button" data-l="fr" aria-pressed="true">FR</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+<p class="dia-instr" id="dia-instr"></p>
+<div class="dia-row" role="group" id="dia-cg"><span class="dia-lab" id="dia-cl"></span><button type="button" data-c="rows" aria-pressed="true"></button><button type="button" data-c="round" aria-pressed="false"></button></div>
+<div class="dia-row" role="group" id="dia-mg"><span class="dia-lab" id="dia-ml"></span><button type="button" data-m="explore" aria-pressed="true"></button><button type="button" data-m="follow" aria-pressed="false"></button><button type="button" data-m="quiz" aria-pressed="false"></button></div>
+<div class="dia-row" role="group" id="dia-hg"><span class="dia-lab" id="dia-hl"></span><button type="button" data-h="r" aria-pressed="true"></button><button type="button" data-h="l" aria-pressed="false"></button></div>
+<svg class="dia-svg" id="dia-svg" viewBox="0 80 560 360" role="group" aria-labelledby="dia-sum"><title id="dia-sum"></title></svg>
+<div class="dia-row" id="dia-fctl" hidden><button type="button" id="dia-prev"></button><button type="button" id="dia-next" class="dia-main"></button><button type="button" id="dia-reset"></button></div>
+<div class="dia-panel" id="dia-panel" role="status"></div>
+<div id="dia-quiz" hidden><p class="dia-score" id="dia-score"></p><div class="dia-row" id="dia-ans" role="group"></div><button type="button" id="dia-again" class="dia-main" hidden></button></div>
+<script>
+(function(){
+var root=document.getElementById('dia-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+function q(id){return document.getElementById(id)}
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',chart='rows',mode='explore',hand='r',pos=0;
+var N={ml:{fr:"maille en l'air (ml)",en:"chain (ch)",g:{fr:"Jeté, tire le fil à travers la boucle du crochet.",en:"Yarn over, pull through the loop on the hook."}},mc:{fr:"maille coulée (mc)",en:"slip stitch (sl st)",g:{fr:"Pique, jeté, tire à travers la maille et la boucle d'un coup.",en:"Insert, yarn over, pull through stitch and loop at once."}},ms:{fr:"maille serrée (ms)",en:"single crochet (sc, US)",g:{fr:"Pique, ramène une boucle, jeté à travers les 2 boucles.",en:"Insert, pull up a loop, yarn over and pull through both loops."}},db:{fr:"demi-bride (db)",en:"half double crochet (hdc, US)",g:{fr:"Jeté, pique, ramène une boucle, jeté à travers les 3 boucles.",en:"Yarn over, insert, pull up a loop, yarn over through all 3 loops."}},br:{fr:"bride (br)",en:"double crochet (dc, US)",g:{fr:"Jeté, pique, ramène une boucle, deux fois jeté à travers 2 boucles.",en:"Yarn over, insert, pull up a loop, twice yarn over through 2 loops."}},ring:{fr:"cercle magique",en:"magic ring",g:{fr:"Une boucle réglable : on y crochète le premier tour, puis on tire le fil pour fermer.",en:"An adjustable loop: work the first round into it, then pull the tail to close."}}};
+var U={fr:{title:"Le lecteur de diagramme",instr:"Choisis un diagramme. En mode Explorer, touche un symbole pour savoir ce qu'il veut dire. En mode Suivre, le diagramme se lit maille après maille, dans l'ordre où tu crochètes. En mode Quiz, six questions vérifient ta lecture. Au clavier : Tab pour passer d'un symbole à l'autre, Entrée pour l'ouvrir.",cl:"Diagramme :",rows:"En rangs",round:"En rond",ml:"Mode :",explore:"Explorer",follow:"Suivre",quiz:"Quiz",hl:"Je crochète :",r:"de la main droite",l:"de la main gauche",prev:"Maille précédente",next:"Maille suivante",reset:"Recommencer",start:"Touche un symbole du diagramme.",base:"chaînette de base",row:"Rang",rnd:"Tour",st:"maille",of:"sur",tc:"chaînette de tournage",tcc:"chaînette de tournage, compte comme 1re bride",join:"mc de fermeture du tour",startml:"ml pour monter au niveau du tour",dirR2L:"Ce rang se lit de droite à gauche.",dirL2R:"Ce rang se lit de gauche à droite.",ccw:"Les tours se lisent dans le sens inverse des aiguilles d'une montre.",cw:"Les tours se lisent dans le sens des aiguilles d'une montre.",inc:"Avec sa voisine, elle forme une augmentation : deux mailles dans la même maille.",sumRows:"Diagramme en rangs : chaînette de base de 11 ml, rang 1 en mailles serrées, rang 2 en brides, rang 3 en mailles serrées, rang 4 en demi-brides.",sumRound:"Diagramme en rond : cercle magique, tour 1 de 6 ms, tour 2 de 12 ms, tour 3 de 18 ms, chaque tour fermé par une maille coulée.",
+qCount:function(r,w){return "Combien de mailles compte le "+w+" "+r+" ? (la chaînette de tournage ne compte que si elle remplace une maille)"},qDir:function(r){return "Pour une personne droitière, dans quel sens lit-on le rang "+r+" ?"},qWhat:"Quel est le symbole entouré ?",qTc:function(r){return "Combien de ml fais-tu pour tourner au début du rang "+r+" ?"},qRnd:"Dans quel sens une personne droitière lit-elle les tours ?",dirs:["de droite à gauche","de gauche à droite"],rdirs:["sens inverse des aiguilles d'une montre","sens des aiguilles d'une montre"],ok:"✓ Juste.",no:"✗ Non. La bonne réponse : ",score:function(a,b){return "Score : "+a+" sur "+b},again:"Nouvelle série",end:function(a){return a>=5?"Excellent, tu lis les diagrammes.":"Repasse en mode Suivre, puis retente."}},
+en:{title:"The chart reader",instr:"Pick a chart. In Explore mode, tap a symbol to see what it means. In Follow mode, the chart is read stitch by stitch, in the order you crochet. In Quiz mode, six questions check your reading. Keyboard: Tab moves between symbols, Enter opens one.",cl:"Chart:",rows:"In rows",round:"In the round",ml:"Mode:",explore:"Explore",follow:"Follow",quiz:"Quiz",hl:"I crochet:",r:"right-handed",l:"left-handed",prev:"Previous stitch",next:"Next stitch",reset:"Start over",start:"Tap a symbol on the chart.",base:"foundation chain",row:"Row",rnd:"Round",st:"stitch",of:"of",tc:"turning chain",tcc:"turning chain, counts as first dc",join:"slip stitch to close the round",startml:"chain to reach the round's height",dirR2L:"This row reads right to left.",dirL2R:"This row reads left to right.",ccw:"Rounds read counterclockwise.",cw:"Rounds read clockwise.",inc:"With its neighbour it forms an increase: two stitches in the same stitch.",sumRows:"Chart in rows: foundation of 11 chains, row 1 single crochet, row 2 double crochet, row 3 single crochet, row 4 half double crochet (US terms).",sumRound:"Chart in the round: magic ring, round 1 of 6 sc, round 2 of 12 sc, round 3 of 18 sc, each round closed with a slip stitch (US terms).",
+qCount:function(r,w){return "How many stitches in "+w.toLowerCase()+" "+r+"? (the turning chain only counts when it replaces a stitch)"},qDir:function(r){return "For a right-handed crocheter, which way do you read row "+r+"?"},qWhat:"What is the circled symbol?",qTc:function(r){return "How many chains do you make to turn at the start of row "+r+"?"},qRnd:"Which way does a right-handed crocheter read the rounds?",dirs:["right to left","left to right"],rdirs:["counterclockwise","clockwise"],ok:"✓ Right.",no:"✗ No. The answer: ",score:function(a,b){return "Score: "+a+" out of "+b},again:"New round",end:function(a){return a>=5?"Excellent, you can read charts.":"Go back to Follow mode, then try again."}}};
+function T(){return U[lang]}
+// construction des diagrammes
+function buildRows(){var S=[],x0=90,dx=38,base=400;function X(i){return x0+i*dx}
+ for(var i=0;i<11;i++)S.push({k:'ml',x:X(i),y:base,r:0,row:0,role:'base'});
+ var y=base-34;S.push({k:'ml',x:X(11),y:y+6,r:0,row:1,role:'tc'});for(i=9;i>=0;i--)S.push({k:'ms',x:X(i),y:y,r:0,row:1});
+ y-=40;for(var j=0;j<3;j++)S.push({k:'ml',x:X(0),y:y-j*22,r:0,row:2,role:'tcc',grp:j});for(i=1;i<10;i++)S.push({k:'br',x:X(i),y:y,r:0,row:2});
+ y-=104;S.push({k:'ml',x:X(10),y:y+6,r:0,row:3,role:'tc'});for(i=9;i>=0;i--)S.push({k:'ms',x:X(i),y:y,r:0,row:3});
+ y-=40;S.push({k:'ml',x:X(-1),y:y,r:0,row:4,role:'tc'});S.push({k:'ml',x:X(-1),y:y-22,r:0,row:4,role:'tc'});for(i=0;i<10;i++)S.push({k:'db',x:X(i),y:y,r:0,row:4});
+ return S}
+function buildRound(){var S=[],cx=280,cy=225;S.push({k:'ring',x:cx,y:cy,r:0,row:0,role:'ring'});
+ function P(r,a){return [cx+r*Math.cos(a*Math.PI/180),cy+r*Math.sin(a*Math.PI/180)]}
+ var R=[[6,48],[12,104],[18,165]];
+ R.forEach(function(rr,t){var n=rr[0],rad=rr[1],ring=t+1;var p=P(rad-14,-90);S.push({k:'ml',x:p[0]+10,y:p[1]-6,r:0,row:ring,role:'startml'});
+  for(var i=0;i<n;i++){var a=-90-(i+0.5)*360/n;var p2=P(rad,a);var isInc=(ring===2)||(ring===3&&i%3!==0);var pair=(ring===2)?(i%2):(ring===3?((i%3)===2?1:((i%3)===1?0:-1)):-1);S.push({k:'ms',x:p2[0],y:p2[1],r:a+90,row:ring,inc:isInc,pair:pair})}
+  var pj=P(rad+16,-90);S.push({k:'mc',x:pj[0]-12,y:pj[1],r:0,row:ring,role:'join'})});
+ return S}
+var CH={rows:buildRows(),round:buildRound()};
+function symSvg(k){var s='';if(k==='ml')s='<ellipse cx="0" cy="-8" rx="11" ry="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/>';else if(k==='mc')s='<circle cx="0" cy="-8" r="5" fill="currentColor"/>';else if(k==='ms')s='<path d="M-10 -14H10M0 -24V-4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>';else if(k==='db')s='<path d="M0 0V-56M-10 -56H10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>';else if(k==='br')s='<path d="M0 0V-84M-10 -84H10M-8 -38L8 -46" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>';else if(k==='ring')s='<circle cx="0" cy="0" r="20" fill="none" stroke="currentColor" stroke-width="3"/><path d="M8 0a10 10 0 1 1 -5 8" fill="none" stroke="#b4462b" stroke-width="3"/>';return s}
+function hlBox(k){if(k==='br')return '<rect class="dia-hl" x="-15" y="-92" width="30" height="96" rx="8" fill="transparent" stroke="transparent"/>';if(k==='db')return '<rect class="dia-hl" x="-15" y="-63" width="30" height="67" rx="8" fill="transparent" stroke="transparent"/>';if(k==='ring')return '<circle class="dia-hl" r="28" fill="transparent" stroke="transparent"/>';return '<rect class="dia-hl" x="-16" y="-30" width="32" height="32" rx="8" fill="transparent" stroke="transparent"/>'}
+var COL={0:'#6f655a',1:'#2f4858',2:'#b4462b',3:'#5b8c6a',4:'#8e5a8a'};
+function label(s){var tt=T(),n=N[s.k][lang];var where=s.row===0?(s.role==='ring'?'':tt.base):((chart==='rows'?tt.row:tt.rnd)+' '+s.row);var extra='';if(s.role==='tc')extra=tt.tc;if(s.role==='tcc')extra=tt.tcc;if(s.role==='join')extra=tt.join;if(s.role==='startml')extra=tt.startml;return (where?where+' · ':'')+n+(extra?' · '+extra:'')}
+function draw(){var S=CH[chart],svg=q('dia-svg'),W=560,tt=T();svg.setAttribute('viewBox',chart==='rows'?'0 80 560 360':'0 25 560 410');var h='<title id="dia-sum">'+(chart==='rows'?tt.sumRows:tt.sumRound)+'</title>';
+ if(chart==='rows'){[[1,366],[2,326],[3,222],[4,182]].forEach(function(r){var right=(r[0]%2===1);if(hand==='l')right=!right;var x=right?545:18;h+='<circle cx="'+x+'" cy="'+(r[1]-14)+'" r="14" fill="'+COL[r[0]]+'"/><text x="'+x+'" y="'+(r[1]-9)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">'+r[0]+'</text>'})}
+ else{[[1,48],[2,104],[3,165]].forEach(function(r){h+='<circle cx="280" cy="225" r="'+(r[1]+22)+'" fill="none" stroke="#e6dccb" stroke-dasharray="4 6"/>'})}
+ S.forEach(function(s,i){var x=hand==='l'?W-s.x:s.x,rot=hand==='l'?-s.r:s.r;var c=COL[s.row]||'#2f4858';var cls='dia-s'+(mode==='follow'&&i===pos?' cur':'')+(mode==='follow'&&i<pos?' done':'');h+='<g class="'+cls+'" data-i="'+i+'" tabindex="0" role="button" aria-label="'+label(s).replace(/"/g,'')+'" transform="translate('+x.toFixed(1)+' '+s.y.toFixed(1)+') rotate('+rot.toFixed(1)+')" style="color:'+c+'">'+hlBox(s.k)+symSvg(s.k)+'</g>'});
+ if(quizHL!==null){var s=S[quizHL];var x=hand==='l'?W-s.x:s.x;h+='<circle cx="'+x+'" cy="'+(s.y-(s.k==='br'?40:(s.k==='db'?28:10)))+'" r="'+(s.k==='br'?52:(s.k==='db'?38:24))+'" fill="none" stroke="#d9822b" stroke-width="4"/>'}
+ svg.innerHTML=h;svg.querySelectorAll('.dia-s').forEach(function(g){function act(){var i=+g.dataset.i;if(mode==='explore')explain(i);else if(mode==='follow'){pos=i;draw();explain(i);focusCur()}}g.addEventListener('click',act);g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}})})}
+function focusCur(){var g=q('dia-svg').querySelector('[data-i="'+pos+'"]');if(g)g.focus()}
+function rowStats(r){return CH[chart].filter(function(s){return s.row===r})}
+function countRow(r){var c=0;rowStats(r).forEach(function(s){if(s.k==='ms'||s.k==='db'||s.k==='br')c++;if(s.role==='tcc'&&s.grp===0)c++});return c}
+function explain(i){var S=CH[chart],s=S[i],tt=T(),p=q('dia-panel');var html='<strong>'+label(s)+'</strong><br>'+N[s.k].g[lang];
+ if(s.row>0){var same=S.filter(function(x){return x.row===s.row&&(!x.role||(x.role==='tcc'&&x.grp===0))});var k=same.indexOf(s)+1;html+='<br>'+(k>0?tt.st+' '+k+' '+tt.of+' '+same.length+' · ':'')+(chart==='rows'?tt.row:tt.rnd)+' '+s.row+' : '+countRow(s.row)+' '+(lang==='fr'?'mailles':'stitches');
+  if(chart==='rows'){var r2l=(s.row%2===1);if(hand==='l')r2l=!r2l;html+='<br>'+(r2l?tt.dirR2L:tt.dirL2R)}else html+='<br>'+(hand==='r'?tt.ccw:tt.cw);if(s.inc)html+='<br>'+tt.inc}
+ p.innerHTML=html}
+// quiz
+var Qs=[],qi=0,good=0,quizHL=null;
+function newQuiz(){Qs=[];var tt=T();var pool=[];
+ if(chart==='rows'){[1,2,3,4].forEach(function(r){pool.push({t:'count',r:r})});pool.push({t:'dir',r:2});pool.push({t:'dir',r:3});pool.push({t:'tc',r:4});pool.push({t:'tc',r:1})}
+ else{[1,2,3].forEach(function(r){pool.push({t:'count',r:r})});pool.push({t:'rnd'})}
+ for(var i=0;i<3;i++)pool.push({t:'what'});
+ pool.sort(function(){return Math.random()-.5});Qs=pool.slice(0,6);qi=0;good=0;showQ()}
+function choices(arr){var a=q('dia-ans');a.innerHTML='';arr.forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=c[0];b.addEventListener('click',function(){answer(c[1],arr)});a.appendChild(b)})}
+function showQ(){var tt=T();q('dia-again').hidden=true;q('dia-score').textContent=tt.score(good,Qs.length);quizHL=null;
+ if(qi>=Qs.length){q('dia-panel').textContent=tt.end(good);q('dia-ans').innerHTML='';q('dia-again').hidden=false;draw();q('dia-again').focus();return}
+ var it=Qs[qi],txt='';var w=chart==='rows'?tt.row.toLowerCase():tt.rnd.toLowerCase();
+ if(it.t==='count'){var n=countRow(it.r);txt=tt.qCount(it.r,w);var opts=[n,n+1,n-1,n+2].sort(function(a,b){return a-b});choices(opts.map(function(o){return [String(o),o===n]}))}
+ else if(it.t==='dir'){txt=tt.qDir(it.r);var r2l=it.r%2===1;choices([[tt.dirs[0],r2l],[tt.dirs[1],!r2l]])}
+ else if(it.t==='tc'){txt=tt.qTc(it.r);var n2=rowStats(it.r).filter(function(s){return s.k==='ml'}).length;choices([1,2,3,4].map(function(o){return [String(o),o===n2]}))}
+ else if(it.t==='rnd'){txt=tt.qRnd;choices([[tt.rdirs[0],true],[tt.rdirs[1],false]])}
+ else{var S=CH[chart];var cand=S.map(function(s,i){return i}).filter(function(i){return S[i].k!=='ring'});quizHL=cand[Math.floor(Math.random()*cand.length)];txt=tt.qWhat;var k=S[quizHL].k;var ks=chart==='rows'?['ml','ms','db','br']:['ml','mc','ms','db'];choices(ks.map(function(x){return [N[x][lang],x===k]}))}
+ q('dia-panel').innerHTML='<span class="dia-q">'+(qi+1)+'/'+Qs.length+' · '+txt+'</span>';draw()}
+function answer(ok,arr){var tt=T();q('dia-ans').querySelectorAll('button').forEach(function(b){b.disabled=true});var right=arr.filter(function(c){return c[1]})[0][0];
+ if(ok){good++;q('dia-panel').innerHTML+='<br>'+tt.ok}else q('dia-panel').innerHTML+='<br>'+tt.no+right;q('dia-score').textContent=tt.score(good,Qs.length);
+ setTimeout(function(){qi++;showQ();var f=q('dia-ans').querySelector('button');if(f)f.focus()},1600)}
+q('dia-again').addEventListener('click',newQuiz);
+function setMode(m){mode=m;root.querySelectorAll('[data-m]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.m===m?'true':'false')});q('dia-fctl').hidden=m!=='follow';q('dia-quiz').hidden=m!=='quiz';quizHL=null;pos=0;
+ if(m==='quiz')newQuiz();else{draw();if(m==='follow')explain(0);else q('dia-panel').textContent=T().start}}
+q('dia-prev').addEventListener('click',function(){if(pos>0){pos--;draw();explain(pos);focusCur()}});
+q('dia-next').addEventListener('click',function(){if(pos<CH[chart].length-1){pos++;draw();explain(pos)}});
+q('dia-reset').addEventListener('click',function(){pos=0;draw();explain(0)});
+root.querySelectorAll('[data-c]').forEach(function(b){b.addEventListener('click',function(){chart=b.dataset.c;root.querySelectorAll('[data-c]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});setMode(mode)})});
+root.querySelectorAll('[data-m]').forEach(function(b){b.addEventListener('click',function(){setMode(b.dataset.m)})});
+root.querySelectorAll('[data-h]').forEach(function(b){b.addEventListener('click',function(){hand=b.dataset.h;root.querySelectorAll('[data-h]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});draw();if(mode==='follow')explain(pos)})});
+function setLang(l){lang=l;root.lang=l;var tt=T();root.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+ q('dia-title').textContent=tt.title;q('dia-instr').textContent=tt.instr;q('dia-cl').textContent=tt.cl;q('dia-ml').textContent=tt.ml;q('dia-hl').textContent=tt.hl;q('dia-cg').setAttribute('aria-label',tt.cl);q('dia-mg').setAttribute('aria-label',tt.ml);q('dia-hg').setAttribute('aria-label',tt.hl);
+ root.querySelector('[data-c="rows"]').textContent=tt.rows;root.querySelector('[data-c="round"]').textContent=tt.round;root.querySelector('[data-m="explore"]').textContent=tt.explore;root.querySelector('[data-m="follow"]').textContent=tt.follow;root.querySelector('[data-m="quiz"]').textContent=tt.quiz;root.querySelector('[data-h="r"]').textContent=tt.r;root.querySelector('[data-h="l"]').textContent=tt.l;
+ q('dia-prev').textContent=tt.prev;q('dia-next').textContent=tt.next;q('dia-reset').textContent=tt.reset;q('dia-again').textContent=tt.again;setMode(mode)}
+root.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

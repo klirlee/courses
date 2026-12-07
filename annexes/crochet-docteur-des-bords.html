@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le docteur des bords</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:16px;background:#fbf7f1">
+<div id="doc-app" class="doc" lang="fr" contenteditable="false">
+<style>
+.doc button{min-width:0;line-height:1.25;text-transform:none;letter-spacing:normal;box-shadow:none}
+.doc{--doc-p:#2f4858;--doc-a:#b4462b;--doc-t:#2a2420;--doc-l:#e6dccb;font-family:"Nunito",system-ui,sans-serif;color:var(--doc-t);background:#fffdf8;border:2px solid var(--doc-l);border-radius:18px;padding:18px;max-width:820px;margin:0 auto;box-sizing:border-box}
+.doc *{box-sizing:border-box}
+.doc-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.doc h3{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;margin:0;color:var(--doc-p)}
+.doc h4{font-family:"Fraunces",Georgia,serif;margin:6px 0;color:var(--doc-p)}
+.doc-instr{margin:8px 0 10px;line-height:1.55}
+.doc button{font:inherit;min-height:44px;border-radius:999px;border:2px solid var(--doc-p);background:#fff;color:var(--doc-p);padding:8px 14px;font-weight:700;cursor:pointer;text-align:left}
+.doc button[aria-pressed="true"],.doc .doc-main{background:var(--doc-p);color:#fff}
+.doc button:disabled{opacity:.45;cursor:default}
+.doc button:focus-visible{outline:3px solid var(--doc-a);outline-offset:3px}
+.doc-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.doc-sw{display:flex;flex-direction:column-reverse;gap:4px;margin:10px 0;overflow-x:auto;padding:6px}
+.doc-r{display:flex;align-items:center;gap:8px;border-radius:10px;padding:3px 6px;border:2px solid transparent;background:none;min-height:34px;cursor:pointer;width:max-content}
+.doc-r .doc-n{width:62px;font-weight:800;font-size:.85rem;color:#5a5048;text-align:right}
+.doc-r .doc-cells{display:flex;gap:2px}
+.doc-r .doc-c{width:16px;height:22px;border-radius:5px;background:#5b8c6a;display:inline-block}
+.doc-r .doc-cnt{min-width:3.6em;font-weight:800;color:var(--doc-p)}
+.doc-r.chk{border-color:#cdbfa9;background:#fbf5ea}
+.doc-r.pick{border-color:var(--doc-a)}
+.doc-msg{background:#f7f1e6;border-radius:12px;padding:10px 14px;line-height:1.55;min-height:3em}
+.doc-tabs{display:flex;gap:6px;margin:8px 0 12px;flex-wrap:wrap}
+.doc-sym{display:grid;grid-template-columns:1fr;gap:6px}
+@media(min-width:560px){.doc-sym{grid-template-columns:1fr 1fr}}
+.doc-res{border-left:5px solid var(--doc-a);background:#fbf4ec;padding:12px 14px;border-radius:8px;line-height:1.55;margin-top:10px}
+.doc-res strong{color:var(--doc-a)}
+</style>
+<div class="doc-top"><h3 id="doc-title"></h3><div class="doc-row" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div></div>
+<p class="doc-instr" id="doc-instr"></p>
+<div class="doc-tabs" role="group" id="doc-tg"><button type="button" data-t="game" aria-pressed="true"></button><button type="button" data-t="diag" aria-pressed="false"></button></div>
+<section id="doc-game">
+  <h4 id="doc-gh"></h4>
+  <p id="doc-gi"></p>
+  <div class="doc-sw" id="doc-sw" role="group"></div>
+  <div class="doc-row"><button type="button" id="doc-mode" aria-pressed="false"></button><button type="button" id="doc-new" class="doc-main"></button></div>
+  <div class="doc-msg" id="doc-msg" role="status"></div>
+</section>
+<section id="doc-diag" hidden>
+  <h4 id="doc-dh"></h4>
+  <div class="doc-sym" id="doc-sym" role="group"></div>
+  <div id="doc-follow"></div>
+  <div class="doc-res" id="doc-res" role="status" hidden></div>
+</section>
+<script>
+(function(){
+var root=document.getElementById('doc-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+function q(id){return document.getElementById(id)}
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr';
+var U={fr:{title:"Le docteur des bords",instr:"Deux outils. « Trouve l'erreur » : un échantillon de 14 rangs a mal tourné, trouve le premier rang où le compte a changé en comptant le moins de rangs possible. « Diagnostic » : décris ce que tu vois sur ton ouvrage, le docteur t'indique la cause probable et le remède.",game:"Trouve l'erreur",diag:"Diagnostic",gh:"Trouve le rang fautif",gi:"Le patron demande 12 mailles à chaque rang. Touche un rang pour le compter. Quand tu penses avoir trouvé le premier rang faux, active « Désigner le rang fautif », puis touche-le.",rowl:"Rang",count:"Compter",mode:"Désigner le rang fautif",cancel:"Revenir au comptage",newg:"Nouvel échantillon",counted:function(r,n){return "Rang "+r+" : "+n+" mailles."},mt:function(c){return c+" comptage(s) utilisé(s)."},win:function(r,c,kind){return "Bien trouvé : le rang "+r+" est le premier faux ("+kind+"). Tu as compté "+c+" rangs. "+(c<=4?"Belle méthode : en comptant au milieu, puis au milieu de la moitié fautive, on trouve vite.":"Astuce : compte d'abord un rang au milieu, puis au milieu de la moitié fautive. On trouve en 4 comptages au plus.")+" Tu défais jusqu'au rang "+(r-1)+" et tu reprends."},lose:function(r){return "Pas encore : le rang "+r+" n'est pas le premier rang faux. Compte encore un peu."},gained:"une maille gagnée",lost:"une maille perdue",
+dh:"Qu'est-ce que tu vois ?",back:"Autre symptôme",
+S:[
+{t:"Mon ouvrage s'élargit, les bords partent en trapèze",f:"Le compte de mailles augmente-t-il d'un rang à l'autre ?",o:[["Oui, je gagne des mailles",{c:"Tu piques une maille de trop au bord : souvent dans la maille au pied de la chaînette de tournage alors qu'elle compte déjà comme 1re maille, ou deux fois dans la dernière.",r:"Marque la 1re et la dernière maille de chaque rang avec un marqueur. Recompte tous les deux ou trois rangs. Le patron dit si la chaînette compte ou pas : suis cette règle."}],["Non, le compte est bon",{c:"Ta tension se relâche au fil des rangs, les mailles grandissent.",r:"Garde le fil enroulé de la même façon tout du long, et fais une pause quand ta main se crispe ou se détend trop. Si l'écart est fort, change pour un crochet un demi-millimètre plus petit."}]]},
+{t:"Mon ouvrage rétrécit, les bords rentrent",f:"Tu perds des mailles ?",o:[["Oui, il en manque",{c:"Tu oublies la dernière maille du rang, souvent cachée dans la chaînette de tournage du rang précédent.",r:"À la fin du rang, cherche la dernière maille : pour les brides, c'est le haut des 3 ml. Mets un marqueur dedans dès que tu la crées."}],["Non, mais ça se resserre",{c:"Tension qui se resserre : la main se crispe quand on se concentre.",r:"Pose ton ouvrage, détends tes épaules, et fais glisser chaque boucle jusqu'au corps du crochet, pas sur sa gorge."}]]},
+{t:"J'ai des trous ou des boucles lâches au bord",f:"Où sont-ils ?",o:[["Au début des rangs de brides",{c:"Les 3 ml de tournage sont plus lâches qu'une vraie bride et laissent un jour.",r:"Fais 2 ml au lieu de 3, ou remplace la chaînette par une « bride debout » ou une ms allongée. Serre un peu la chaînette."}],["À la fin des rangs",{c:"La dernière maille est piquée dans un espace, pas dans la maille.",r:"Pique sous les deux brins du V de la dernière maille, ou dans le haut de la chaînette si elle compte."}]]},
+{t:"Ma chaînette de base fronce le bas",f:"Le reste de l'ouvrage est-il plus large que la chaînette ?",o:[["Oui",{c:"Chaînette trop serrée : les ml sont naturellement plus étroites que les autres mailles.",r:"Monte la chaînette avec un crochet une ou deux tailles plus gros, puis reprends ton crochet normal. Ou démarre par des mailles « sans chaînette » (ms ou br de base)."}],["Non, c'est la chaînette qui vrille",{c:"La chaînette s'est tordue avant le 1er rang.",r:"Garde les V de la chaînette tournés vers toi en piquant le 1er rang. Si elle a vrillé, défais le 1er rang : la chaînette se remet à plat."}]]},
+{t:"Mon rond ondule ou se creuse",f:"Qu'est-ce qu'il fait ?",o:[["Il ondule comme une collerette",{c:"Trop de mailles pour son rayon : augmentations en trop, ou tension lâche.",r:"Recompte chaque tour. Défais jusqu'au dernier tour à plat, retire une augmentation par tour ou fais un tour sans augmentation. Avec un crochet plus petit, ça aide aussi."}],["Il se creuse comme un bol",{c:"Pas assez de mailles : augmentations oubliées, ou tension serrée.",r:"Reviens à la règle : ajoute à chaque tour autant de mailles qu'au tour 1. Si ton compte est juste, prends un crochet plus gros."}]]},
+{t:"Mon ouvrage n'a pas la bonne taille",f:"As-tu fait un échantillon de 10 cm ?",o:[["Non",{c:"Ta tension n'est pas celle du modèle. Chacun crochète un peu plus serré ou plus lâche.",r:"Crochète un carré de 12 cm environ avec le point du modèle, mesure 10 cm au centre et compte. Trop de mailles : crochet plus gros. Pas assez : crochet plus petit."}],["Oui et il était juste",{c:"La tension a changé en cours de route, ou le fil n'est pas le même que celui de l'échantillon.",r:"Recompte quelques rangs. Vérifie la référence et le bain sur l'étiquette. Un nouveau bain peut changer couleur et grosseur."}]]},
+{t:"Mon ouvrage en rond penche, les augmentations vrillent",f:"Tu travailles en spirale ?",o:[["Oui",{c:"C'est normal en spirale : chaque maille se pose un peu à côté de celle du dessous, la colonne d'augmentations tourne.",r:"Décale tes augmentations d'un tour à l'autre, ou passe aux tours fermés par une mc si tu veux une couture droite."}],["Non, en tours fermés",{c:"La jonction (mc + ml) glisse d'une maille à chaque tour.",r:"Ferme le tour dans la toute 1re maille (pas dans la ml), et commence le tour suivant dans la même maille que la mc."}]]}
+]},
+en:{title:"The edge doctor",instr:"Two tools. “Find the mistake”: a 14-row swatch went wrong, find the first row where the count changed while counting as few rows as possible. “Diagnosis”: describe what you see on your work, the doctor gives the likely cause and the fix.",game:"Find the mistake",diag:"Diagnosis",gh:"Find the faulty row",gi:"The pattern asks for 12 stitches per row. Tap a row to count it. When you think you found the first wrong row, turn on “Point at the faulty row”, then tap it.",rowl:"Row",count:"Count",mode:"Point at the faulty row",cancel:"Back to counting",newg:"New swatch",counted:function(r,n){return "Row "+r+": "+n+" stitches."},mt:function(c){return c+" count(s) used."},win:function(r,c,kind){return "Well found: row "+r+" is the first wrong one ("+kind+"). You counted "+c+" rows. "+(c<=4?"Nice method: count in the middle, then in the middle of the faulty half.":"Tip: count a middle row first, then the middle of the faulty half. You find it in 4 counts at most.")+" Frog back to row "+(r-1)+" and start again."},lose:function(r){return "Not yet: row "+r+" is not the first wrong row. Count a bit more."},gained:"one stitch gained",lost:"one stitch lost",dh:"What do you see?",back:"Another symptom",S:null}};
+U.en.S=[
+{t:"My work gets wider, edges slant outward",f:"Does the stitch count grow from row to row?",o:[["Yes, I gain stitches",{c:"You work one stitch too many at an edge: often into the stitch at the base of the turning chain when it already counts as the first stitch, or twice into the last one.",r:"Mark the first and last stitch of each row. Count again every two or three rows. The pattern says whether the turning chain counts: follow that rule."}],["No, the count is right",{c:"Your tension loosens over the rows, so stitches get bigger.",r:"Keep the yarn wrapped the same way all along, and take a break when your hand tightens or relaxes too much. If it's a lot, go down half a millimetre."}]]},
+{t:"My work shrinks, edges slant inward",f:"Are you losing stitches?",o:[["Yes, some are missing",{c:"You skip the last stitch of the row, often hidden in the previous turning chain.",r:"At the end of the row, look for the last stitch: for dc it is the top of the 3 chains. Put a marker in it as soon as you make it."}],["No, but it tightens",{c:"Tension tightening: the hand clenches when you concentrate.",r:"Put the work down, relax your shoulders, and slide each loop onto the shaft of the hook, not the throat."}]]},
+{t:"I have holes or loose loops at the edge",f:"Where are they?",o:[["At the start of dc rows",{c:"A 3-chain turning chain is looser than a real dc and leaves a gap.",r:"Chain 2 instead of 3, or replace the chain with a standing dc or a stacked sc. Keep the chain a bit tighter."}],["At the end of rows",{c:"The last stitch goes into a space instead of a stitch.",r:"Insert under both loops of the last V, or into the top of the turning chain when it counts."}]]},
+{t:"My foundation chain puckers the bottom",f:"Is the rest of the work wider than the chain?",o:[["Yes",{c:"Foundation chain too tight: chains are narrower than other stitches.",r:"Make the chain with a hook one or two sizes bigger, then switch back. Or start with chainless foundation stitches."}],["No, the chain twists",{c:"The chain twisted before row 1.",r:"Keep the Vs of the chain facing you as you work row 1. If it twisted, frog row 1: the chain will lie flat again."}]]},
+{t:"My circle ruffles or cups",f:"What does it do?",o:[["It ruffles like a collar",{c:"Too many stitches for the radius: extra increases, or loose tension.",r:"Count every round. Frog back to the last flat round, remove one increase per round or add a round without increases. A smaller hook helps too."}],["It cups like a bowl",{c:"Not enough stitches: missed increases, or tight tension.",r:"Back to the rule: add as many stitches each round as in round 1. If your count is right, use a bigger hook."}]]},
+{t:"My project is the wrong size",f:"Did you make a 10 cm swatch?",o:[["No",{c:"Your tension is not the designer's. Everyone crochets a bit tighter or looser.",r:"Crochet a 12 cm square in the pattern stitch, measure 10 cm in the middle and count. Too many stitches: bigger hook. Too few: smaller hook."}],["Yes and it matched",{c:"Tension changed along the way, or the yarn differs from the swatch yarn.",r:"Count a few rows again. Check the reference and dye lot on the label. A new dye lot can change colour and thickness."}]]},
+{t:"My round work leans, increases twist",f:"Are you working in a spiral?",o:[["Yes",{c:"Normal in a spiral: each stitch sits slightly beside the one below, so the increase column turns.",r:"Stagger your increases from round to round, or switch to joined rounds if you want a straight seam."}],["No, joined rounds",{c:"The join (sl st + ch) slides by one stitch each round.",r:"Close into the very first stitch (not the chain), and start the next round in the same stitch as the sl st."}]]}];
+function T(){return U[lang]}
+// ---- jeu
+var G=null,counts=0,pickMode=false;
+function newGame(){var bad=3+Math.floor(Math.random()*10);var gain=Math.random()<.5;var rows=[];var n=12;for(var r=1;r<=14;r++){if(r===bad)n+=gain?1:-1;else if(r>bad&&Math.random()<.35)n+=gain?1:-1;rows.push(n)}G={bad:bad,gain:gain,rows:rows,seen:{}};counts=0;pickMode=false;renderGame();q('doc-msg').textContent=''}
+function renderGame(){var tt=T(),sw=q('doc-sw');sw.innerHTML='';sw.setAttribute('aria-label',tt.gh);
+ G.rows.forEach(function(n,i){var r=i+1;var b=document.createElement('button');b.type='button';b.className='doc-r'+(G.seen[r]?' chk':'');var cells='';for(var k=0;k<n;k++)cells+='<span class="doc-c" style="opacity:'+(0.65+((k*7+r*3)%5)/14)+'"></span>';var off=(r%2)?'':'';
+  b.innerHTML='<span class="doc-n">'+tt.rowl+' '+r+'</span><span class="doc-cells" aria-hidden="true">'+cells+'</span><span class="doc-cnt">'+(G.seen[r]?n:'?')+'</span>';
+  b.setAttribute('aria-label',tt.rowl+' '+r+(G.seen[r]?' : '+n:'')+(pickMode?' : '+tt.mode:' : '+tt.count));
+  b.addEventListener('click',function(){if(pickMode){if(r===G.bad){q('doc-msg').textContent='✓ '+tt.win(r,counts,G.gain?tt.gained:tt.lost);b.classList.add('pick')}else{q('doc-msg').textContent='✗ '+tt.lose(r)}}else{if(!G.seen[r]){G.seen[r]=1;counts++}renderGame();q('doc-msg').textContent=tt.counted(r,n)+' '+tt.mt(counts);var nb=q('doc-sw').querySelectorAll('.doc-r')[i];if(nb)nb.focus()}});sw.appendChild(b)});
+ q('doc-mode').textContent=pickMode?tt.cancel:tt.mode;q('doc-mode').setAttribute('aria-pressed',pickMode?'true':'false')}
+q('doc-mode').addEventListener('click',function(){pickMode=!pickMode;renderGame()});
+q('doc-new').addEventListener('click',newGame);
+// ---- diagnostic
+var curS=null;
+function renderDiag(){var tt=T(),box=q('doc-sym');box.innerHTML='';q('doc-follow').innerHTML='';q('doc-res').hidden=true;
+ tt.S.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.textContent=s.t;b.setAttribute('aria-pressed',curS===i?'true':'false');b.addEventListener('click',function(){curS=i;renderDiag();follow(i)});box.appendChild(b)});
+ if(curS!==null)follow(curS,true)}
+function follow(i,silent){var tt=T(),s=tt.S[i],f=q('doc-follow');f.innerHTML='<h4>'+s.f+'</h4>';var row=document.createElement('div');row.className='doc-row';row.setAttribute('role','group');row.setAttribute('aria-label',s.f);
+ s.o.forEach(function(o){var b=document.createElement('button');b.type='button';b.textContent=o[0];b.addEventListener('click',function(){row.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});var r=q('doc-res');r.hidden=false;r.innerHTML='<strong>'+(lang==='fr'?'Cause probable':'Likely cause')+'</strong><br>'+o[1].c+'<br><br><strong>'+(lang==='fr'?'Remède':'Fix')+'</strong><br>'+o[1].r;r.focus&&r.setAttribute('tabindex','-1');r.focus()});row.appendChild(b)});
+ f.appendChild(row);if(!silent){var fb=row.querySelector('button');if(fb)fb.focus()}}
+function tab(t){root.querySelectorAll('[data-t]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t?'true':'false')});q('doc-game').hidden=t!=='game';q('doc-diag').hidden=t!=='diag'}
+root.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(){tab(b.dataset.t)})});
+function setLang(l){lang=l;root.lang=l;var tt=T();root.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+ q('doc-title').textContent=tt.title;q('doc-instr').textContent=tt.instr;root.querySelector('[data-t="game"]').textContent=tt.game;root.querySelector('[data-t="diag"]').textContent=tt.diag;q('doc-tg').setAttribute('aria-label',lang==='fr'?'Outil':'Tool');q('doc-gh').textContent=tt.gh;q('doc-gi').textContent=tt.gi;q('doc-new').textContent=tt.newg;q('doc-dh').textContent=tt.dh;
+ renderGame();renderDiag()}
+root.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+newGame();setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

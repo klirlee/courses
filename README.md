@@ -47,6 +47,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
 | cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et trente recettes, une par leçon, chacune avec sa photo (4 h 30) | mis à jour |
 | cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne de Rūta, projet à importer dans l'outil | nouveau |
+| cours/crochet-carnet-de-jeanne.html | Le carnet de Jeanne : les mailles du crochet, des abréviations FR, US et UK aux diagrammes, ronds, textures et problèmes courants, en neuf carrés pour un coussin (8 h) | nouveau |
+| cours/crochet-carnet-de-jeanne.json | Le carnet de Jeanne, cours de crochet, projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -84,6 +86,11 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
 | annexes/lituanie-pate-de-ruta.html | cours/cuisine-lituanienne.json (application « La pâte de Rūta ») | nouveau |
 | annexes/lituanie-table-des-douze.html | cours/cuisine-lituanienne.json (application « La table des douze ») | nouveau |
+| annexes/crochet-echelle-des-mailles.html | cours/crochet-carnet-de-jeanne.json (application « L'échelle des mailles ») | nouveau |
+| annexes/crochet-traducteur-de-patron.html | cours/crochet-carnet-de-jeanne.json (application « Le traducteur de patron ») | nouveau |
+| annexes/crochet-lecteur-de-diagramme.html | cours/crochet-carnet-de-jeanne.json (application « Le lecteur de diagramme ») | nouveau |
+| annexes/crochet-cercle-plat.html | cours/crochet-carnet-de-jeanne.json (application « Le cercle qui reste plat ») | nouveau |
+| annexes/crochet-docteur-des-bords.html | cours/crochet-carnet-de-jeanne.json (application « Le docteur des bords ») | nouveau |
 
 ## Audio
 

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le cercle qui reste plat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:16px;background:#fbf7f1">
+<div id="crc-app" class="crc" lang="fr" contenteditable="false">
+<style>
+.crc button{min-width:0;line-height:1.25;text-transform:none;letter-spacing:normal;box-shadow:none}
+.crc{--crc-p:#2f4858;--crc-a:#b4462b;--crc-t:#2a2420;--crc-l:#e6dccb;font-family:"Nunito",system-ui,sans-serif;color:var(--crc-t);background:#fffdf8;border:2px solid var(--crc-l);border-radius:18px;padding:18px;max-width:820px;margin:0 auto;box-sizing:border-box}
+.crc *{box-sizing:border-box}
+.crc-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.crc h3{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;margin:0;color:var(--crc-p)}
+.crc-instr{margin:8px 0 10px;line-height:1.55}
+.crc button{font:inherit;min-height:44px;border-radius:999px;border:2px solid var(--crc-p);background:#fff;color:var(--crc-p);padding:8px 14px;font-weight:700;cursor:pointer}
+.crc button[aria-pressed="true"]{background:var(--crc-p);color:#fff}
+.crc button:focus-visible,.crc input:focus-visible{outline:3px solid var(--crc-a);outline-offset:3px}
+.crc-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.crc-lab{font-weight:700;margin-right:4px}
+.crc-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:8px}
+@media(min-width:660px){.crc-grid{grid-template-columns:1fr 1fr}}
+.crc-svg{width:100%;height:auto;background:#f7f1e6;border-radius:14px;display:block}
+.crc-sl{margin:8px 0}
+.crc-sl label{display:flex;justify-content:space-between;font-weight:700}
+.crc-sl input{width:100%;height:40px;accent-color:var(--crc-p)}
+.crc-diag{border-left:5px solid var(--crc-p);background:#eef3f5;padding:10px 14px;border-radius:8px;line-height:1.5;margin:8px 0}
+.crc-diag.bad{border-color:var(--crc-a);background:#fbefe9}
+.crc-list{margin:0;padding-left:1.2em;line-height:1.6;max-height:300px;overflow:auto;border:1px solid var(--crc-l);border-radius:10px;padding:8px 8px 8px 2em;background:#fff}
+.crc-list li{margin:3px 0}
+.crc-small{font-size:.9rem}
+</style>
+<div class="crc-top">
+  <h3 id="crc-title"></h3>
+  <div class="crc-row" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+</div>
+<p class="crc-instr" id="crc-instr"></p>
+<div class="crc-row" role="group" id="crc-sg"><span class="crc-lab" id="crc-sl"></span><button type="button" data-s="ms" aria-pressed="true"></button><button type="button" data-s="db" aria-pressed="false"></button><button type="button" data-s="br" aria-pressed="false"></button></div>
+<div class="crc-row" role="group" id="crc-og"><span class="crc-lab" id="crc-ol"></span><button type="button" data-o="spiral" aria-pressed="true"></button><button type="button" data-o="joined" aria-pressed="false"></button><button type="button" id="crc-stag" aria-pressed="false"></button></div>
+<div class="crc-grid">
+  <div>
+    <svg class="crc-svg" id="crc-svg" viewBox="0 0 360 320" role="img" aria-labelledby="crc-desc"><desc id="crc-desc"></desc></svg>
+    <div class="crc-diag" id="crc-diag" role="status"></div>
+  </div>
+  <div>
+    <div class="crc-sl"><label for="crc-n"><span id="crc-nl"></span><span id="crc-nv"></span></label><input type="range" id="crc-n" min="2" max="12" value="6"></div>
+    <div class="crc-sl"><label for="crc-d"><span id="crc-dl"></span><span id="crc-dv"></span></label><input type="range" id="crc-d" min="-3" max="3" value="0"></div>
+    <div class="crc-sl"><label for="crc-h"><span id="crc-hl"></span><span id="crc-hv"></span></label><input type="range" id="crc-h" min="3" max="15" value="5"></div>
+    <p class="crc-small" id="crc-size"></p>
+    <ol class="crc-list" id="crc-list"></ol>
+  </div>
+</div>
+<script>
+(function(){
+var root=document.getElementById('crc-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+function q(id){return document.getElementById(id)}
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',st='ms',close='spiral',stag=false;
+var B={ms:{n:6,fr:'ms',us:'sc',h:1},db:{n:8,fr:'db',us:'hdc',h:1.6},br:{n:12,fr:'br',us:'dc',h:2.3}};
+var U={fr:{title:"Le cercle qui reste plat",instr:"Choisis la maille et la façon de fermer les tours. Le calculateur écrit le patron tour par tour. Fais ensuite glisser le curseur « écart » pour voir ce qui arrive quand on met trop ou trop peu d'augmentations. Les curseurs se règlent aussi aux flèches du clavier.",sl:"Maille :",ms:"mailles serrées",db:"demi-brides",br:"brides",ol:"Tours :",spiral:"en spirale",joined:"fermés",stag:"augmentations décalées",nl:"Nombre de tours",dl:"Écart d'augmentations par tour",hl:"Hauteur d'un tour, en mm",size:function(d){return "Diamètre estimé : environ "+d+" cm. C'est une estimation, ton échantillon fait foi."},
+r1:function(b){return b.n+" "+b.fr+" dans le cercle magique"},rk:function(n,b,m){return (n>0?"*"+n+" "+b.fr+", 1 aug* ":"*1 aug* ")+"répéter "+m+" fois"},rs:function(h,n,b,m){return (h>0?h+" "+b.fr+", ":"")+"1 aug, *"+n+" "+b.fr+", 1 aug* répéter "+(m-1)+" fois"+(n-h>0?", "+(n-h)+" "+b.fr:"")},rnd:"Tour",tot:"mailles",join:" Fermer par 1 mc dans la 1re maille, puis "+"MONTER.",mount:{ms:"1 ml",db:"2 ml",br:"3 ml"},marker:" Place un marqueur dans la 1re maille du tour.",
+ok:"À plat. Tu ajoutes exactement le bon nombre de mailles à chaque tour, le bord grandit au même rythme que le rayon.",ruf:function(p){return "Ça ondule : ton bord a environ "+p+" % de mailles en trop. Il n'a pas la place de rester à plat, alors il fait des vagues. Retire des augmentations, ou ajoute un tour sans augmentation."},cup:function(p){return "Ça se creuse : il te manque environ "+p+" % de mailles. Le bord tire vers le centre et le rond devient un bol. C'est voulu pour un bonnet ou un amigurumi, pas pour un dessous de verre."},
+desc:function(n,d){return "Schéma du rond, "+n+" tours, écart de "+d+" augmentation(s) par tour."},dlab:function(d){return d===0?"0 (la règle)":(d>0?"+"+d:d)}},
+en:{title:"The circle that stays flat",instr:"Pick the stitch and how rounds are closed. The calculator writes the pattern round by round. Then slide “offset” to see what happens with too many or too few increases. Sliders also work with the arrow keys.",sl:"Stitch:",ms:"single crochet",db:"half double crochet",br:"double crochet",ol:"Rounds:",spiral:"spiral",joined:"joined",stag:"staggered increases",nl:"Number of rounds",dl:"Increase offset per round",hl:"Height of one round, in mm",size:function(d){return "Estimated diameter: about "+d+" cm. An estimate only, your swatch decides."},
+r1:function(b){return b.n+" "+b.us+" in the magic ring"},rk:function(n,b,m){return (n>0?"*"+n+" "+b.us+", inc* ":"*inc* ")+"repeat "+m+" times"},rs:function(h,n,b,m){return (h>0?h+" "+b.us+", ":"")+"inc, *"+n+" "+b.us+", inc* repeat "+(m-1)+" times"+(n-h>0?", "+(n-h)+" "+b.us:"")},rnd:"Rnd",tot:"sts",join:" Join with sl st to the first stitch, then MOUNT.",mount:{ms:"ch 1",db:"ch 2",br:"ch 3"},marker:" Place a marker in the first stitch of the round.",
+ok:"Flat. You add exactly the right number of stitches each round, so the edge grows at the same pace as the radius.",ruf:function(p){return "It ruffles: your edge has about "+p+"% too many stitches. It has no room to lie flat, so it waves. Remove increases, or add a round without increases."},cup:function(p){return "It cups: you are about "+p+"% short. The edge pulls toward the centre and the circle turns into a bowl. Fine for a hat or an amigurumi, not for a coaster."},
+desc:function(n,d){return "Diagram of the circle, "+n+" rounds, offset of "+d+" increase(s) per round."},dlab:function(d){return d===0?"0 (the rule)":(d>0?"+"+d:d)}}};
+function T(){return U[lang]}
+function compute(){var b=B[st],n=+q('crc-n').value,d=+q('crc-d').value,tt=T();var list=[],counts=[],ideal=[];var cur=b.n;counts.push(cur);ideal.push(b.n);
+ list.push(tt.rnd+" 1 : "+tt.r1(b)+" ("+cur+" "+tt.tot+")."+(close==='joined'?tt.join.replace('MOUNT',tt.mount[st]):(n>1?tt.marker:'')));
+ for(var k=2;k<=n;k++){var m=Math.max(1,b.n+d);var between=k-2;var prev=cur;cur=prev+m;ideal.push(b.n*k);counts.push(cur);
+  var txt;if(d===0){if(stag&&k>=3){var half=Math.floor(between/2);txt=tt.rs(half,between,b,m)}else txt=tt.rk(between,b,m)}
+  else{var base=Math.floor((prev-m)/m);txt=(lang==='fr'?"augmenter "+m+" fois, réparties sur le tour":"increase "+m+" times, spread around")+" ("+(lang==='fr'?"environ 1 aug toutes les ":"about 1 inc every ")+(base+1)+(lang==='fr'?" mailles":" sts")+")"}
+  list.push(tt.rnd+" "+k+" : "+txt+" ("+cur+" "+tt.tot+")."+(close==='joined'?tt.join.replace('MOUNT',tt.mount[st]):''))}
+ return {list:list,counts:counts,ideal:ideal,n:n,d:d}}
+function render(){var r=compute(),tt=T(),b=B[st];q('crc-nv').textContent=r.n;q('crc-dv').textContent=tt.dlab(r.d);var hmm=+q('crc-h').value;q('crc-hv').textContent=hmm;
+ q('crc-n').setAttribute('aria-valuetext',r.n);q('crc-d').setAttribute('aria-valuetext',tt.dlab(r.d));q('crc-h').setAttribute('aria-valuetext',hmm+' mm');
+ var ol=q('crc-list');ol.innerHTML='';r.list.forEach(function(t){var li=document.createElement('li');li.textContent=t;ol.appendChild(li)});
+ var diam=((2*r.n*hmm*b.h)/10).toFixed(1).replace('.',lang==='fr'?',':'.');q('crc-size').textContent=tt.size(diam);
+ var ratio=r.counts[r.n-1]/r.ideal[r.n-1],pct=Math.round(Math.abs(ratio-1)*100);var dg=q('crc-diag');
+ if(Math.abs(ratio-1)<.04){dg.textContent=tt.ok;dg.className='crc-diag'}else if(ratio>1){dg.textContent=tt.ruf(pct);dg.className='crc-diag bad'}else{dg.textContent=tt.cup(pct);dg.className='crc-diag bad'}
+ // dessin
+ var svg=q('crc-svg'),cx=180,cy=165,R=140,g='<desc id="crc-desc">'+tt.desc(r.n,r.d)+'</desc>';var step=R/r.n;var cupF=ratio<1?(1-ratio):0;var rufA=ratio>1?Math.min(14,(ratio-1)*60):0;
+ if(cupF>0){var hgt=Math.min(110,cupF*260);g+='<path d="M'+(cx-R*.95)+' '+(cy+20)+' Q'+cx+' '+(cy+20-hgt*2.2)+' '+(cx+R*.95)+' '+(cy+20)+'" fill="#efe8f4" stroke="#8e5a8a" stroke-width="3"/><ellipse cx="'+cx+'" cy="'+(cy+20)+'" rx="'+(R*.95)+'" ry="'+(R*.3)+'" fill="#e9e1f0" stroke="#8e5a8a" stroke-width="3"/>';
+  for(var k=1;k<=r.n;k++){g+='<ellipse cx="'+cx+'" cy="'+(cy+20-(1-k/r.n)*hgt)+'" rx="'+(k*step*.95)+'" ry="'+(k*step*.3)+'" fill="none" stroke="#8e5a8a" stroke-width="1" opacity=".5"/>'}}
+ else{for(var k2=r.n;k2>=1;k2--){var rr=k2*step,pts=[],m=r.counts[k2-1],wav=(k2===r.n?rufA:rufA*k2/r.n);for(var a=0;a<=360;a+=3){var ra=rr+wav*Math.sin(a*Math.PI/180*Math.max(5,Math.round(m/6)));pts.push((cx+ra*Math.cos(a*Math.PI/180)).toFixed(1)+','+(cy+ra*Math.sin(a*Math.PI/180)).toFixed(1))}
+   g+='<polygon points="'+pts.join(' ')+'" fill="'+(k2%2?'#e8efe8':'#f3ebdd')+'" stroke="'+(rufA>0?'#b4462b':'#5b8c6a')+'" stroke-width="1.5"/>';
+   var mInc=k2===1?0:Math.max(1,b.n+r.d);var off=(stag&&k2%2===1)?(180/Math.max(mInc,1)):0;for(var j=0;j<mInc;j++){var aa=(-90+off+j*360/mInc)*Math.PI/180;g+='<circle cx="'+(cx+(rr-step/2)*Math.cos(aa)).toFixed(1)+'" cy="'+(cy+(rr-step/2)*Math.sin(aa)).toFixed(1)+'" r="3" fill="#b4462b"/>'}}
+  g+='<circle cx="'+cx+'" cy="'+cy+'" r="4" fill="#2f4858"/>'}
+ g+='<text x="180" y="312" text-anchor="middle" font-size="12" fill="#5a5048">'+(lang==='fr'?'points rouille : augmentations':'rust dots: increases')+'</text>';
+ svg.innerHTML=g}
+['crc-n','crc-d','crc-h'].forEach(function(id){q(id).addEventListener('input',render)});
+root.querySelectorAll('[data-s]').forEach(function(b){b.addEventListener('click',function(){st=b.dataset.s;root.querySelectorAll('[data-s]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()})});
+root.querySelectorAll('[data-o]').forEach(function(b){b.addEventListener('click',function(){close=b.dataset.o;root.querySelectorAll('[data-o]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()})});
+q('crc-stag').addEventListener('click',function(){stag=!stag;this.setAttribute('aria-pressed',stag?'true':'false');render()});
+function setLang(l){lang=l;root.lang=l;var tt=T();root.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+ q('crc-title').textContent=tt.title;q('crc-instr').textContent=tt.instr;q('crc-sl').textContent=tt.sl;q('crc-ol').textContent=tt.ol;q('crc-sg').setAttribute('aria-label',tt.sl);q('crc-og').setAttribute('aria-label',tt.ol);
+ ['ms','db','br'].forEach(function(k){root.querySelector('[data-s="'+k+'"]').textContent=tt[k]});root.querySelector('[data-o="spiral"]').textContent=tt.spiral;root.querySelector('[data-o="joined"]').textContent=tt.joined;q('crc-stag').textContent=tt.stag;q('crc-nl').textContent=tt.nl;q('crc-dl').textContent=tt.dl;q('crc-hl').textContent=tt.hl;render()}
+root.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

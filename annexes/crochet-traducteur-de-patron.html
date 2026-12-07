@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le traducteur de patron</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+<body style="margin:0;padding:16px;background:#fbf7f1">
+<div id="trd-app" class="trd" lang="fr" contenteditable="false">
+<style>
+.trd button{min-width:0;line-height:1.25;text-transform:none;letter-spacing:normal;box-shadow:none}
+.trd{--trd-p:#2f4858;--trd-a:#b4462b;--trd-t:#2a2420;--trd-l:#e6dccb;font-family:"Nunito",system-ui,sans-serif;color:var(--trd-t);background:#fffdf8;border:2px solid var(--trd-l);border-radius:18px;padding:18px;max-width:800px;margin:0 auto;box-sizing:border-box}
+.trd *{box-sizing:border-box}
+.trd-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.trd h3{font-family:"Fraunces",Georgia,serif;font-size:1.4rem;margin:0;color:var(--trd-p)}
+.trd-instr{margin:8px 0 12px;line-height:1.55}
+.trd button,.trd select{font:inherit;min-height:44px;border-radius:999px;border:2px solid var(--trd-p);background:#fff;color:var(--trd-p);padding:8px 14px;font-weight:700;cursor:pointer}
+.trd select{border-radius:12px;max-width:100%}
+.trd button[aria-pressed="true"],.trd .trd-main{background:var(--trd-p);color:#fff}
+.trd button:focus-visible,.trd select:focus-visible,.trd textarea:focus-visible{outline:3px solid var(--trd-a);outline-offset:3px}
+.trd-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.trd label{font-weight:700}
+.trd textarea{width:100%;min-height:110px;font:inherit;font-size:1rem;line-height:1.5;padding:10px 12px;border:2px solid var(--trd-l);border-radius:12px;background:#fff;color:var(--trd-t)}
+.trd-verdict{background:#f7f1e6;border-radius:12px;padding:10px 14px;margin:10px 0;line-height:1.5}
+.trd-verdict strong{color:var(--trd-p)}
+.trd-out{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.trd-out{grid-template-columns:1fr 1fr}}
+.trd-col{border:1px solid var(--trd-l);border-radius:12px;padding:10px 12px;background:#fff}
+.trd-col h4{margin:0 0 6px;font-family:"Fraunces",Georgia,serif;color:var(--trd-p)}
+.trd-txt{line-height:2;margin:0}
+.trd .trd-tok{font:inherit;min-height:30px!important;min-width:0!important;height:auto!important;line-height:1.3!important;padding:1px 7px!important;margin:0 1px;border-radius:8px!important;border:1.5px solid var(--trd-p);background:#eef3f5;color:var(--trd-p);font-weight:800;cursor:pointer}
+.trd .trd-tok.trap{border-color:var(--trd-a);background:#fbe9e3;color:#8f3018}
+.trd-info{margin-top:10px;border-left:5px solid var(--trd-a);background:#fbf4ec;padding:10px 14px;border-radius:8px;min-height:3em;line-height:1.5}
+.trd-legend{font-size:.9rem;margin-top:6px}
+</style>
+<div class="trd-top">
+  <h3 id="trd-title"></h3>
+  <div class="trd-row" role="group" aria-label="Langue / Language">
+    <button type="button" data-l="fr" aria-pressed="true">FR</button>
+    <button type="button" data-l="en" aria-pressed="false">EN</button>
+  </div>
+</div>
+<p class="trd-instr" id="trd-instr"></p>
+<div class="trd-row"><label for="trd-preset" id="trd-pl"></label><select id="trd-preset"></select></div>
+<label for="trd-in" id="trd-il"></label>
+<textarea id="trd-in" spellcheck="false"></textarea>
+<div class="trd-row" role="group" id="trd-srcg">
+  <span id="trd-sl" style="font-weight:700"></span>
+  <button type="button" data-s="auto" aria-pressed="true"></button>
+  <button type="button" data-s="fr" aria-pressed="false">FR</button>
+  <button type="button" data-s="us" aria-pressed="false">US</button>
+  <button type="button" data-s="uk" aria-pressed="false">UK</button>
+  <button type="button" id="trd-go" class="trd-main"></button>
+</div>
+<div class="trd-verdict" id="trd-verdict" role="status"></div>
+<div class="trd-out" id="trd-out"></div>
+<p class="trd-legend" id="trd-legend"></p>
+<div class="trd-info" id="trd-info" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('trd-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+function q(id){return document.getElementById(id)}
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',src='auto';
+var U={fr:{title:"Le traducteur de patron",instr:"Choisis une page du carnet de Jeanne ou colle une ligne de patron. L'outil devine si elle est écrite en français, en anglais américain ou en anglais britannique, puis la traduit mot à mot dans les deux autres. Clique sur une abréviation pour savoir ce qu'elle veut dire.",pl:"Exemple",il:"Ligne de patron",sl:"Écrite en :",auto:"Deviner",go:"Traduire",legend:"Les abréviations encadrées de rouille changent de sens entre l'anglais américain et l'anglais britannique.",infoStart:"Clique sur une abréviation traduite pour voir sa définition.",cols:{fr:"En français",us:"En anglais US",uk:"En anglais UK"},verdict:{fr:"Écrit en <strong>français</strong>",us:"Écrit en <strong>anglais américain</strong>",uk:"Écrit en <strong>anglais britannique</strong>",unk:"Je n'arrive pas à trancher. Choisis toi-même la langue de départ."},because:"Indices :",forced:"Langue de départ choisie à la main.",amb:"Attention : sans indice US ou UK, « dc » et « tr » restent ambigus. J'ai supposé l'anglais américain, vérifie avec la photo du modèle.",
+clue:{sc:"« sc » n'existe qu'en américain",hdc:"« hdc » est américain",htr:"« htr » est britannique",ss:"« ss » est britannique",miss:"« miss » est britannique",skip:"« sk/skip » est américain",yoh:"« yoh/yrh » est britannique",tension:"« tension » est britannique",gauge:"« gauge » est américain",ttr:"« ttr » est britannique",fr:"abréviations françaises (ms, ml, br, mc…)"},
+presets:[["Jeanne, page 1 (le carré serré)","Ch 18. Row 1: sc in 2nd ch from hook and in each ch across, turn. (17 sc) Rows 2-20: ch 1, sc in each st across, turn."],["Jeanne, page 3 (le point de riz)","Ch 22. Row 1: sc in 4th ch from hook, *ch 1, sk next ch, sc in next ch*, rep across, turn. (10 sc) Row 2: ch 2, sc in first ch-1 sp, *ch 1, sk next sc, sc in next ch-1 sp*, rep across, ch 1, sc in turning ch-sp, turn."],["Magazine anglais (britannique)","Ch 17. Row 1: tr in 4th ch from hook and each ch to end, turn. Row 2: ch 3 (counts as tr), miss first st, 1 tr in each st to end, 1 tr in top of ch-3, turn. Tension: 14 sts and 8 rows to 10cm."],["Rond américain","Make a magic ring. Rnd 1: 6 sc in ring. Rnd 2: 2 sc in each st around. (12 sc) Rnd 3: *sc in next st, 2 sc in next st*, rep around. (18 sc)"],["Grille française","Monter 15 ml. Rg 1 : 1 br dans la 4e ml à partir du crochet, 1 br dans chaque ml jusqu'à la fin. Rg 2 : 3 ml, *1 br dans la br suivante* jusqu'à la fin, tourner."],["Ma ligne à moi",""]]},
+en:{title:"The pattern translator",instr:"Pick a page from Jeanne's notebook or paste a pattern line. The tool guesses whether it is written in French, US English or UK English, then translates it word by word into the other two. Click an abbreviation to see what it means.",pl:"Example",il:"Pattern line",sl:"Written in:",auto:"Guess",go:"Translate",legend:"Abbreviations framed in rust change meaning between US and UK English.",infoStart:"Click a translated abbreviation to see its definition.",cols:{fr:"In French",us:"In US English",uk:"In UK English"},verdict:{fr:"Written in <strong>French</strong>",us:"Written in <strong>US English</strong>",uk:"Written in <strong>UK English</strong>",unk:"I can't decide. Pick the source language yourself."},because:"Clues:",forced:"Source language picked by hand.",amb:"Careful: without a US or UK clue, “dc” and “tr” stay ambiguous. I assumed US English, check against the photo of the project.",
+clue:{sc:"“sc” only exists in US English",hdc:"“hdc” is American",htr:"“htr” is British",ss:"“ss” is British",miss:"“miss” is British",skip:"“sk/skip” is American",yoh:"“yoh/yrh” is British",tension:"“tension” is British",gauge:"“gauge” is American",ttr:"“ttr” is British",fr:"French abbreviations (ms, ml, br, mc…)"},
+presets:null}};
+U.en.presets=U.fr.presets.map(function(p,i){return [["Jeanne, page 1 (tight square)","Jeanne, page 3 (moss stitch)","British magazine","American round","French chart","My own line"][i],p[1]]});
+// dictionnaire : identifiant canonique -> noms
+var D={CH:{fr:"ml",us:"ch",uk:"ch",d:{fr:"maille en l'air (chaînette)",en:"chain"}},SL:{fr:"mc",us:"sl st",uk:"ss",d:{fr:"maille coulée",en:"slip stitch"}},SC:{fr:"ms",us:"sc",uk:"dc",d:{fr:"maille serrée : piquer, ramener une boucle, jeté à travers les 2 boucles",en:"single crochet (US), double crochet (UK)"},trap:1},HDC:{fr:"db",us:"hdc",uk:"htr",d:{fr:"demi-bride : un jeté, piquer, ramener, jeté à travers les 3 boucles",en:"half double crochet (US), half treble (UK)"}},DC:{fr:"br",us:"dc",uk:"tr",d:{fr:"bride : un jeté, piquer, ramener, deux fois à travers 2 boucles",en:"double crochet (US), treble (UK)"},trap:1},TR:{fr:"dbr",us:"tr",uk:"dtr",d:{fr:"double bride : deux jetés, puis trois fois à travers 2 boucles",en:"treble (US), double treble (UK)"},trap:1},DTR:{fr:"tbr",us:"dtr",uk:"ttr",d:{fr:"triple bride : trois jetés, puis quatre fois à travers 2 boucles",en:"double treble (US), triple treble (UK)"},trap:1},INC:{fr:"aug",us:"inc",uk:"inc",d:{fr:"augmentation : deux mailles dans la même maille",en:"increase: two stitches in one stitch"}},DEC:{fr:"dim",us:"dec",uk:"dec",d:{fr:"diminution : deux mailles fermées ensemble",en:"decrease: two stitches worked together"}},SC2:{fr:"2 ms ens",us:"sc2tog",uk:"dc2tog",d:{fr:"diminution en mailles serrées : 2 ms crochetées ensemble",en:"single crochet two together (US)"},trap:1},DC2:{fr:"2 br ens",us:"dc2tog",uk:"tr2tog",d:{fr:"2 brides crochetées ensemble",en:"double crochet two together (US)"},trap:1},SK:{fr:"sauter",us:"sk",uk:"miss",d:{fr:"sauter une maille, ne rien y faire",en:"skip a stitch"}},YO:{fr:"jeté",us:"yo",uk:"yoh",d:{fr:"jeté : enrouler le fil sur le crochet",en:"yarn over"}},ST:{fr:"m",us:"st",uk:"st",d:{fr:"maille",en:"stitch"}},STS:{fr:"m",us:"sts",uk:"sts",d:{fr:"mailles",en:"stitches"}},SP:{fr:"esp",us:"sp",uk:"sp",d:{fr:"espace (le trou laissé par une ou plusieurs ml)",en:"space"}},RND:{fr:"tour",us:"rnd",uk:"rnd",d:{fr:"tour, quand on travaille en rond",en:"round"}},ROW:{fr:"rg",us:"row",uk:"row",d:{fr:"rang, quand on travaille à plat",en:"row"}},BLO:{fr:"brin arr.",us:"BLO",uk:"BLO",d:{fr:"piquer dans le brin arrière seulement",en:"back loop only"}},FLO:{fr:"brin av.",us:"FLO",uk:"FLO",d:{fr:"piquer dans le brin avant seulement",en:"front loop only"}},FPDC:{fr:"br relief av.",us:"FPdc",uk:"rtrf",d:{fr:"bride en relief avant, autour de la jambe",en:"front post double crochet (US), raised treble front (UK)"}},BPDC:{fr:"br relief arr.",us:"BPdc",uk:"rtrb",d:{fr:"bride en relief arrière, autour de la jambe",en:"back post double crochet (US), raised treble back (UK)"}},MR:{fr:"cercle magique",us:"magic ring",uk:"magic ring",d:{fr:"anneau réglable pour démarrer en rond sans trou",en:"adjustable ring"}},GAUGE:{fr:"échantillon",us:"gauge",uk:"tension",d:{fr:"nombre de mailles et de rangs pour 10 cm",en:"stitches and rows to 10 cm"}},REP:{fr:"répéter",us:"rep",uk:"rep",d:{fr:"répéter les instructions indiquées",en:"repeat"}},TURN:{fr:"tourner",us:"turn",uk:"turn",d:{fr:"retourner l'ouvrage pour commencer le rang suivant",en:"turn the work"}},TOG:{fr:"ens",us:"tog",uk:"tog",d:{fr:"ensemble",en:"together"}}};
+var LEX={
+ us:{"ch":"CH","chain":"CH","sl st":"SL","slst":"SL","sc":"SC","hdc":"HDC","dc":"DC","tr":"TR","dtr":"DTR","inc":"INC","dec":"DEC","sc2tog":"SC2","dc2tog":"DC2","sk":"SK","skip":"SK","yo":"YO","st":"ST","sts":"STS","sp":"SP","rnd":"RND","rnds":"RND","round":"RND","row":"ROW","rows":"ROW","blo":"BLO","flo":"FLO","fpdc":"FPDC","bpdc":"BPDC","magic ring":"MR","gauge":"GAUGE","rep":"REP","repeat":"REP","turn":"TURN","tog":"TOG"},
+ uk:{"ch":"CH","chain":"CH","ss":"SL","sl st":"SL","dc":"SC","htr":"HDC","tr":"DC","dtr":"TR","ttr":"DTR","inc":"INC","dec":"DEC","dc2tog":"SC2","tr2tog":"DC2","miss":"SK","yoh":"YO","yrh":"YO","st":"ST","sts":"STS","sp":"SP","rnd":"RND","round":"RND","row":"ROW","rows":"ROW","blo":"BLO","flo":"FLO","rtrf":"FPDC","rtrb":"BPDC","magic ring":"MR","tension":"GAUGE","rep":"REP","repeat":"REP","turn":"TURN","tog":"TOG"},
+ fr:{"ml":"CH","mc":"SL","ms":"SC","db":"HDC","br":"DC","dbr":"TR","tbr":"DTR","aug":"INC","dim":"DEC","sauter":"SK","jeté":"YO","m":"ST","esp":"SP","tour":"RND","tr":"RND","rg":"ROW","rang":"ROW","cercle magique":"MR","échantillon":"GAUGE","répéter":"REP","tourner":"TURN","ens":"TOG"}};
+var WORDS={en2fr:{"in":"dans","into":"dans","each":"chaque","next":"suivante","across":"jusqu'au bout","around":"tout autour","from":"à partir de","hook":"crochet","and":"et","to":"jusqu'à","end":"la fin","first":"première","last":"dernière","top":"le haut","of":"de","same":"même","make":"faire","a":"un","times":"fois","counts":"compte","as":"comme","with":"avec","more":"de plus","for":"pour","join":"joindre","ring":"anneau","stitch":"maille","stitches":"mailles","work":"travailler"},fr2en:{"dans":"in","chaque":"each","suivante":"next","jusqu'à":"to","la":"the","fin":"end","à":"","partir":"from","du":"the","crochet":"hook","et":"and","de":"of","monter":"chain","premier":"first","première":"first","dernière":"last","même":"same","fois":"times","maille":"st","mailles":"sts","le":"the","haut":"top","des":"of the"}};
+function norm(s){return s.toLowerCase()}
+function tokenize(text){var re=/(magic ring|cercle magique|sl st|[A-Za-zÀ-ÿ'0-9]+|[^A-Za-zÀ-ÿ'0-9]+)/g;return text.match(re)||[]}
+function detect(text){var low=' '+text.toLowerCase().replace(/[^a-zà-ÿ0-9 ]/g,' ')+' ';var c={us:[],uk:[],fr:[]};
+ if(/ sc /.test(low)||/ sc2tog /.test(low))c.us.push('sc');if(/ hdc /.test(low))c.us.push('hdc');if(/ sk | skip /.test(low))c.us.push('skip');if(/ gauge /.test(low))c.us.push('gauge');
+ if(/ htr /.test(low))c.uk.push('htr');if(/ ss /.test(low))c.uk.push('ss');if(/ miss /.test(low))c.uk.push('miss');if(/ yoh | yrh /.test(low))c.uk.push('yoh');if(/ tension /.test(low))c.uk.push('tension');if(/ ttr /.test(low))c.uk.push('ttr');
+ var fr=(low.match(/ (ms|ml|br|mc|db|dbr|aug|dim|rg|jeté|maille|mailles|dans) /g)||[]).length;if(fr>=2)c.fr.push('fr');
+ var best='unk';if(c.fr.length&&fr>=c.us.length+c.uk.length)best='fr';else if(c.us.length>c.uk.length)best='us';else if(c.uk.length>c.us.length)best='uk';else if(/ (dc|tr|ch) /.test(low))best='amb';
+ return {lang:best,clues:c}}
+function translate(text,from,to){var toks=tokenize(text),out=[];var lex=LEX[from];
+ toks.forEach(function(tk){var k=norm(tk);if(lex[k]){var id=lex[k];var e=D[id];out.push({tok:e[to],id:id,trap:!!e.trap&&(to!=='fr')})}
+  else if(/^[A-Za-zÀ-ÿ']+$/.test(tk)&&from!=='fr'&&to==='fr'&&WORDS.en2fr[k]!==undefined){out.push({txt:WORDS.en2fr[k]})}
+  else if(/^[A-Za-zÀ-ÿ']+$/.test(tk)&&from==='fr'&&to!=='fr'&&WORDS.fr2en[k]!==undefined){out.push({txt:WORDS.fr2en[k]})}
+  else{var m=tk.match(/^(\d+)(st|nd|rd|th|e)$/i);if(m){out.push({txt:m[1]+(to==='fr'?'e':(['th','st','nd','rd'][(m[1]%10<4&&Math.floor(m[1]/10)!==1)?m[1]%10:0]))})}else out.push({txt:tk})}});
+ return out}
+var T=function(){return U[lang]};
+function render(){var text=q('trd-in').value.trim(),tt=T();var v=q('trd-verdict'),o=q('trd-out');o.innerHTML='';
+ if(!text){v.textContent='';return}
+ var from=src,det=detect(text),msg='';
+ if(src==='auto'){from=det.lang==='amb'?'us':det.lang;
+  if(det.lang==='unk'){v.innerHTML=tt.verdict.unk;return}
+  var cl=[].concat(det.clues[from==='fr'?'fr':from]).map(function(k){return tt.clue[k]});
+  msg=tt.verdict[from]+(cl.length?'. '+tt.because+' '+cl.join(', ')+'.':'')+(det.lang==='amb'?' '+tt.amb:'')}
+ else msg=tt.verdict[from]+'. '+tt.forced;
+ v.innerHTML=msg;
+ ['fr','us','uk'].filter(function(x){return x!==from}).forEach(function(to){var col=document.createElement('div');col.className='trd-col';col.innerHTML='<h4>'+tt.cols[to]+'</h4>';var p=document.createElement('p');p.className='trd-txt';
+  translate(text,from,to).forEach(function(x){if(x.id){var b=document.createElement('button');b.type='button';b.className='trd-tok'+(x.trap?' trap':'');b.textContent=x.tok;b.setAttribute('aria-label',x.tok+' : '+D[x.id].d[lang]);b.addEventListener('click',function(){info(x.id,to)});p.appendChild(b)}else p.appendChild(document.createTextNode(x.txt))});
+  col.appendChild(p);o.appendChild(col)})}
+function info(id,to){var e=D[id],tt=T();var s='<strong>'+e[to]+'</strong> : '+e.d[lang]+'<br>FR '+e.fr+' · US '+e.us+' · UK '+e.uk;if(e.trap)s+='<br>⚠ '+(lang==='fr'?'Même lettres, autre maille selon le pays.':'Same letters, different stitch depending on the country.');q('trd-info').innerHTML=s}
+function presets(){var s=q('trd-preset'),cur=s.value||'0';s.innerHTML='';T().presets.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p[0];s.appendChild(o)});s.value=cur}
+q('trd-preset').addEventListener('change',function(){var p=U.fr.presets[+this.value];q('trd-in').value=p[1];render();if(!p[1])q('trd-in').focus()});
+q('trd-go').addEventListener('click',render);
+q('trd-in').addEventListener('input',function(){clearTimeout(this._t);var self=this;this._t=setTimeout(render,400)});
+root.querySelectorAll('[data-s]').forEach(function(b){b.addEventListener('click',function(){src=b.dataset.s;root.querySelectorAll('[data-s]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render()})});
+function setLang(l){lang=l;root.lang=l;var tt=T();root.querySelectorAll('[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});
+ q('trd-title').textContent=tt.title;q('trd-instr').textContent=tt.instr;q('trd-pl').textContent=tt.pl;q('trd-il').textContent=tt.il;q('trd-sl').textContent=tt.sl;root.querySelector('[data-s="auto"]').textContent=tt.auto;q('trd-go').textContent=tt.go;q('trd-legend').textContent=tt.legend;q('trd-info').textContent=tt.infoStart;q('trd-srcg').setAttribute('aria-label',tt.sl);presets();render()}
+root.querySelectorAll('[data-l]').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+q('trd-in').value=U.fr.presets[0][1];
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>
