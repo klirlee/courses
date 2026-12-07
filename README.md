@@ -45,6 +45,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
 | cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
+| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et quinze recettes (3 h) | nouveau |
+| cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne de Rūta, projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -80,6 +82,8 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/liban-table-de-teta.html | cours/cuisine-libanaise.json (application « La table de Téta ») | nouveau |
 | annexes/thai-balance-des-saveurs.html | cours/cuisine-thailandaise.json (application « La balance de Yai ») | nouveau |
 | annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
+| annexes/lituanie-pate-de-ruta.html | cours/cuisine-lituanienne.json (application « La pâte de Rūta ») | nouveau |
+| annexes/lituanie-table-des-douze.html | cours/cuisine-lituanienne.json (application « La table des douze ») | nouveau |
 
 ## Audio
 

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La table des douze · Skanaus !</title>
+<style>body{margin:0;padding:24px 12px;background:#faf6ee}</style>
+</head>
+<body>
+<div id="tkd-app" class="tkd" lang="fr">
+<style>
+.tkd{--tkd-p:#2e5a3c;--tkd-a:#8a4f0a;--tkd-t:#22201b;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tkd-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.tkd *{box-sizing:border-box}
+.tkd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.tkd h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tkd-p)}
+.tkd-lang{display:flex;gap:6px}
+.tkd-lang button,.tkd-btn,.tkd-dish{font:inherit;border:2px solid var(--tkd-p);background:#fff;color:var(--tkd-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.tkd-lang button[aria-pressed="true"],.tkd-btn.tkd-main{background:var(--tkd-p);color:#fff}
+.tkd-dish{border-radius:12px;text-align:left;font-weight:500;color:var(--tkd-t);border-color:#d6c9a8}
+.tkd-dish[aria-pressed="true"]{background:#e9f1e6;border-color:var(--tkd-p);font-weight:700}
+.tkd-dish[aria-pressed="true"]::before{content:"✓ ";color:var(--tkd-p)}
+.tkd button:focus-visible,.tkd input:focus-visible{outline:3px solid var(--tkd-a);outline-offset:3px}
+.tkd-instr{margin:10px 0 12px;line-height:1.5}
+.tkd-list{display:flex;flex-wrap:wrap;gap:8px}
+.tkd-count{margin:12px 0 0;font-weight:700;font-variant-numeric:tabular-nums}
+.tkd-cloth{margin-top:10px;min-height:80px;border-radius:14px;background:#fbf8f0;border:2px dashed #cdbf9c;padding:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;background-image:repeating-linear-gradient(45deg,rgba(214,198,160,.18) 0 6px,transparent 6px 14px)}
+.tkd-plate{background:#fff;border-radius:999px;padding:6px 10px;font-size:.82rem;border:1px solid #e0d5bb}
+.tkd-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;margin-top:8px}
+.tkd-check input{width:24px;height:24px;accent-color:var(--tkd-p)}
+.tkd-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tkd-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tkd-p);line-height:1.5;min-height:3em}
+.tkd-out strong{color:var(--tkd-p)}
+</style>
+<div class="tkd-top">
+<h3 id="tkd-title"></h3>
+<div class="tkd-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="tkd-instr" id="tkd-instr"></p>
+<div class="tkd-list" role="group" aria-labelledby="tkd-title" id="tkd-list"></div>
+<p class="tkd-count" id="tkd-count" aria-live="polite"></p>
+<div class="tkd-cloth" id="tkd-cloth" role="img"></div>
+<label class="tkd-check"><input type="checkbox" id="tkd-empty"><span id="tkd-emptylbl"></span></label>
+<div class="tkd-actions">
+<button type="button" class="tkd-btn tkd-main" id="tkd-check"></button>
+<button type="button" class="tkd-btn" id="tkd-reset"></button>
+</div>
+<div class="tkd-out" id="tkd-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('tkd-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var D=[
+{id:'bread',fr:'Pain de seigle',en:'Rye bread',k:'ok'},
+{id:'kuc',fr:'Kūčiukai et lait de pavot',en:'Kūčiukai and poppy milk',k:'ok'},
+{id:'her1',fr:'Hareng aux carottes',en:'Herring with carrots',k:'fish'},
+{id:'her2',fr:'Hareng aux champignons',en:'Herring with mushrooms',k:'fish'},
+{id:'pike',fr:'Poisson en gelée',en:'Fish in aspic',k:'fish'},
+{id:'mush',fr:'Champignons marinés',en:'Pickled mushrooms',k:'ok'},
+{id:'kraut',fr:'Choucroute sans viande',en:'Meatless sauerkraut',k:'ok'},
+{id:'pot',fr:'Pommes de terre en robe des champs',en:'Potatoes boiled in their skins',k:'ok'},
+{id:'beet',fr:'Salade de betteraves',en:'Beetroot salad',k:'ok'},
+{id:'kis',fr:'Kisielius de canneberges',en:'Cranberry kisielius',k:'ok'},
+{id:'comp',fr:'Compote de fruits secs',en:'Dried fruit compote',k:'ok'},
+{id:'nuts',fr:'Noix et pommes',en:'Nuts and apples',k:'ok'},
+{id:'cep',fr:'Cepelinai à la viande',en:'Meat cepelinai',k:'meat'},
+{id:'ski',fr:'Skilandis fumé',en:'Smoked skilandis',k:'meat'},
+{id:'kib',fr:'Kibinai au mouton',en:'Mutton kibinai',k:'meat'},
+{id:'sour',fr:'Bol de crème aigre',en:'Bowl of sour cream',k:'dairy'},
+{id:'curd',fr:'Fromage frais',en:'Fresh curd cheese',k:'dairy'}];
+var T={fr:{title:"La table des douze",instr:"Le 24 décembre, Rūta dresse la table de Kūčios sur une nappe blanche, avec un peu de foin glissé dessous. Choisis les plats en touchant chaque bouton (au clavier : Tab, puis Entrée). Quand la table te semble prête, demande-lui de vérifier.",count:function(n){return n+" plat"+(n>1?"s":"")+" sur la nappe"},empty:"La nappe est encore vide.",clothLbl:"Sur la nappe : ",emptylbl:"Je laisse une place vide pour un proche absent",check:"Demander à Rūta",reset:"Débarrasser",
+v:{meat:"Rūta retire un plat sans un mot : ce soir, pas de viande. Avec de la viande, ce ne serait plus Kūčios, juste un dîner ordinaire.",dairy:"« Chez nous, pas de laitage ce soir-là. » Dans la tradition, le repas de Kūčios se passe aussi de lait et de crème.",few:function(n){return "Il manque des plats : "+n+" seulement. La tradition en compte douze."},many:function(n){return n+" plats, c'est trop. Douze suffisent, et chacun doit goûter à tous."},nokuc:"Où sont les kūčiukai ? Les petits biscuits trempés dans le lait de pavot sont le cœur de la soirée.",herring:"Rūta glisse : « Pas de hareng ? Il a presque toujours sa place. » Ce n'est pas une faute, juste une habitude qui manque.",thirteen:"Treize plats : dans certaines régions, c'est la règle. Rūta sourit, elle en sert douze, mais elle ne te contredira pas.",place:"Tu as laissé une place vide. Rūta pose une assiette devant, comme sa mère le faisait.",noplace:"Personne ne manque cette année ? Si un proche est absent ou parti, on lui laisse une place à table.",ok:"Rūta fait le tour de la nappe des yeux, puis coupe le pain. « Douze plats, pas de viande, les kūčiukai. Assieds-toi, la première étoile est levée. »"}},
+en:{title:"The table of twelve",instr:"On 24 December, Rūta sets the Kūčios table on a white cloth, with a little hay slipped underneath. Choose the dishes by pressing each button (keyboard: Tab, then Enter). When the table looks ready, ask her to check.",count:function(n){return n+" dish"+(n>1?"es":"")+" on the cloth"},empty:"The cloth is still empty.",clothLbl:"On the cloth: ",emptylbl:"I leave an empty place for an absent loved one",check:"Ask Rūta",reset:"Clear the table",
+v:{meat:"Rūta removes a dish without a word: no meat tonight. With meat it would not be Kūčios any more, just an ordinary dinner.",dairy:"\"Not dairy, not tonight.\" By tradition, the Kūčios meal also goes without milk and cream.",few:function(n){return "Dishes are missing: only "+n+". Tradition counts twelve."},many:function(n){return n+" dishes is too many. Twelve is enough, and everyone must taste them all."},nokuc:"Where are the kūčiukai? The little biscuits dipped in poppy milk are the heart of the evening.",herring:"Rūta whispers: \"No herring? It almost always has its place.\" Not a mistake, just a missing habit.",thirteen:"Thirteen dishes: in some regions that is the rule. Rūta smiles, she serves twelve, but she won't argue.",place:"You left an empty place. Rūta sets a plate in front of it, as her mother used to.",noplace:"Nobody missing this year? If a loved one is absent or gone, a place is kept for them at the table.",ok:"Rūta looks over the cloth, then cuts the bread. \"Twelve dishes, no meat, the kūčiukai. Sit down, the first star is up.\""}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={};
+function q(id){return document.getElementById(id)}
+var list=q('tkd-list');
+D.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='tkd-dish';b.id='tkd-d-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');paint()});list.appendChild(b)});
+function chosen(){return D.filter(function(d){return sel[d.id]})}
+function paint(){var L=T[lang],c=chosen(),cl=q('tkd-cloth');q('tkd-count').textContent=L.count(c.length);cl.innerHTML='';
+if(!c.length){cl.textContent=L.empty;cl.setAttribute('aria-label',L.empty);return}
+c.forEach(function(d){var s=document.createElement('span');s.className='tkd-plate';s.textContent=d[lang];cl.appendChild(s)});cl.setAttribute('aria-label',L.clothLbl+c.map(function(d){return d[lang]}).join(', '))}
+function verdict(){var L=T[lang].v,c=chosen(),n=c.length,o=q('tkd-out'),m=[],notes=[];
+if(c.some(function(d){return d.k==='meat'}))m.push(L.meat);
+if(c.some(function(d){return d.k==='dairy'}))m.push(L.dairy);
+if(n<12)m.push(L.few(n));else if(n>13)m.push(L.many(n));else if(n===13)notes.push(L.thirteen);
+if(!sel.kuc)m.push(L.nokuc);
+if(!sel.her1&&!sel.her2)notes.push(L.herring);
+notes.push(q('tkd-empty').checked?L.place:L.noplace);
+o.innerHTML=(m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok)+'<br>'+notes.join(' ')}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tkd-title').textContent=L.title;q('tkd-instr').textContent=L.instr;q('tkd-emptylbl').textContent=L.emptylbl;
+D.forEach(function(d){q('tkd-d-'+d.id).textContent=d[l]});q('tkd-check').textContent=L.check;q('tkd-reset').textContent=L.reset;
+root.querySelectorAll('.tkd-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tkd-out').textContent='';paint()}
+q('tkd-check').addEventListener('click',verdict);
+q('tkd-reset').addEventListener('click',function(){sel={};D.forEach(function(d){q('tkd-d-'+d.id).setAttribute('aria-pressed','false')});q('tkd-empty').checked=false;q('tkd-out').textContent='';paint()});
+root.querySelectorAll('.tkd-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>

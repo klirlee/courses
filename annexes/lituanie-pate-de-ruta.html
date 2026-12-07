@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La pâte de Rūta · Skanaus !</title>
+<style>body{margin:0;padding:24px 12px;background:#faf6ee}</style>
+</head>
+<body>
+<div id="tcp-app" class="tcp" lang="fr">
+<style>
+.tcp{--tcp-p:#2e5a3c;--tcp-a:#8a4f0a;--tcp-t:#22201b;font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--tcp-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}
+.tcp *{box-sizing:border-box}
+.tcp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.tcp h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tcp-p)}
+.tcp-lang,.tcp-var{display:flex;gap:6px;flex-wrap:wrap}
+.tcp-lang button,.tcp-var button,.tcp-btn{font:inherit;border:2px solid var(--tcp-p);background:#fff;color:var(--tcp-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}
+.tcp-lang button[aria-pressed="true"],.tcp-var button[aria-pressed="true"],.tcp-btn.tcp-main{background:var(--tcp-p);color:#fff}
+.tcp button:focus-visible,.tcp input:focus-visible{outline:3px solid var(--tcp-a);outline-offset:3px}
+.tcp-instr{margin:10px 0 12px;line-height:1.5}
+.tcp-lbl{font-weight:700;margin:6px 0}
+.tcp-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:10px}
+@media(min-width:560px){.tcp-grid{grid-template-columns:1fr 200px}}
+.tcp-row{margin-bottom:10px}
+.tcp-row label{display:flex;justify-content:space-between;gap:8px;font-weight:600}
+.tcp-row input[type=range]{width:100%;height:44px;accent-color:var(--tcp-p)}
+.tcp-val{font-variant-numeric:tabular-nums;color:var(--tcp-a);font-weight:700}
+.tcp-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}
+.tcp-check input{width:24px;height:24px;accent-color:var(--tcp-p)}
+.tcp-fig{text-align:center}
+.tcp-fig svg{width:100%;max-width:200px;height:auto}
+.tcp-ratio{font-size:.92rem;margin-top:6px}
+.tcp-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tcp-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tcp-p);line-height:1.5;min-height:3em}
+.tcp-out strong{color:var(--tcp-p)}
+</style>
+<div class="tcp-top">
+<h3 id="tcp-title"></h3>
+<div class="tcp-lang" role="group" aria-label="Langue / Language">
+<button type="button" data-l="fr" aria-pressed="true">FR</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+<p class="tcp-instr" id="tcp-instr"></p>
+<p class="tcp-lbl" id="tcp-varlbl"></p>
+<div class="tcp-var" role="group" aria-labelledby="tcp-varlbl">
+<button type="button" id="tcp-v0" data-v="old" aria-pressed="true"></button>
+<button type="button" id="tcp-v1" data-v="new" aria-pressed="false"></button>
+</div>
+<div class="tcp-grid">
+<div>
+<div class="tcp-row"><label for="tcp-r0"><span data-k="raw"></span><span class="tcp-val" id="tcp-o0"></span></label><input type="range" id="tcp-r0" min="1" max="4" step="0.5" value="2"></div>
+<div class="tcp-row"><label for="tcp-r1"><span data-k="cooked"></span><span class="tcp-val" id="tcp-o1"></span></label><input type="range" id="tcp-r1" min="0" max="2" step="0.25" value="1"></div>
+<div class="tcp-row"><label for="tcp-r2"><span data-k="squeeze"></span><span class="tcp-val" id="tcp-o2"></span></label><input type="range" id="tcp-r2" min="0" max="2" step="1" value="1"></div>
+<label class="tcp-check"><input type="checkbox" id="tcp-starch"><span data-k="starch"></span></label>
+</div>
+<div class="tcp-fig">
+<svg viewBox="0 0 200 120" role="img" aria-labelledby="tcp-figdesc"><ellipse id="tcp-shape" cx="100" cy="62" rx="82" ry="34" fill="#efe6d2" stroke="#8a7a5c" stroke-width="3"/><g id="tcp-cracks" stroke="#7a5a3a" stroke-width="3" fill="none" style="display:none"><path d="M70 40 l8 14 l-6 10"/><path d="M128 44 l-6 12 l8 12"/></g><g id="tcp-drops" fill="#9fb8c8" style="display:none"><circle cx="40" cy="98" r="5"/><circle cx="160" cy="100" r="4"/><circle cx="100" cy="108" r="4"/></g></svg>
+<p class="tcp-ratio" id="tcp-figdesc"></p>
+</div>
+</div>
+<div class="tcp-actions">
+<button type="button" class="tcp-btn tcp-main" id="tcp-try"></button>
+<button type="button" class="tcp-btn" id="tcp-reset"></button>
+</div>
+<div class="tcp-out" id="tcp-out" role="status" aria-live="polite"></div>
+<script>
+(function(){
+var root=document.getElementById('tcp-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var T={fr:{title:"La pâte de Rūta",instr:"Avant de façonner les cepelinai, Rūta prépare la pâte. Choisis tes pommes de terre, règle les quantités et l'essorage avec les curseurs (au clavier : Tab, puis les flèches), décide si tu remets la fécule, puis plonge un premier zeppelin dans l'eau frémissante.",varlbl:"Tes pommes de terre",old:"Farineuses, de garde",nw:"Nouvelles, fermes",raw:"Râpées crues",cooked:"Cuites et écrasées",squeeze:"Essorage dans le linge",sq:["léger","moyen","à fond"],starch:"Je remets la fécule déposée au fond du bol",kg:" kg",try:"Plonger un cepelinas",reset:"Recommencer",
+fig:function(r,c,n){return "Pâte : "+r+" kg crues et "+c+" kg cuites"+(c>0?", soit environ 1 part de cuite pour "+n+" de crue.":", sans pomme de terre cuite.")},
+v:{variety:"Le cepelinas s'ouvre dans l'eau. « Ces pommes de terre-là ne tiennent pas », dit Rūta. Il faut des variétés farineuses et tardives, riches en amidon.",wet:"La pâte rend de l'eau entre tes doigts et le cepelinas se délite en cuisant. Essore la râpée à fond dans un linge solide.",starch:"Il manque la colle. Laisse reposer l'eau d'essorage quelques minutes, jette le liquide et remets dans la pâte la fécule blanche déposée au fond.",dry:"La pâte se fendille quand tu la façonnes. Ajoute un peu de pomme de terre cuite écrasée, elle lie la râpée.",soft:"Trop de purée : la pâte colle aux mains et le cepelinas devient mou, presque sans goût de pomme de terre crue. Réduis la part cuite.",ok:"Le cepelinas remonte doucement à la surface après une vingtaine de minutes, lisse et brillant. Rūta le pique d'une fourchette : « Voilà un vrai zeppelin. » Ton équilibre est proche du repère de la maison : environ 1 part de cuite pour 3 à 4 parts de crue, bien essorée, avec sa fécule."}},
+en:{title:"Rūta's dough",instr:"Before shaping the cepelinai, Rūta makes the dough. Pick your potatoes, set the amounts and the squeezing with the sliders (keyboard: Tab, then the arrow keys), decide whether to put the starch back, then drop a first zeppelin into simmering water.",varlbl:"Your potatoes",old:"Floury, late-season",nw:"New, waxy",raw:"Grated raw",cooked:"Boiled and mashed",squeeze:"Squeezing in the cloth",sq:["light","medium","hard"],starch:"I put back the starch settled at the bottom of the bowl",kg:" kg",try:"Drop a cepelinas",reset:"Start again",
+fig:function(r,c,n){return "Dough: "+r+" kg raw and "+c+" kg cooked"+(c>0?", about 1 part cooked for "+n+" parts raw.":", with no cooked potato.")},
+v:{variety:"The cepelinas splits open in the water. \"These potatoes won't hold,\" says Rūta. You need floury, late varieties, rich in starch.",wet:"The dough leaks water between your fingers and the cepelinas falls apart while cooking. Squeeze the grated potato hard in a strong cloth.",starch:"The glue is missing. Let the squeezed water rest a few minutes, pour off the liquid and put the white starch from the bottom back into the dough.",dry:"The dough cracks when you shape it. Add a little mashed cooked potato, it binds the grated potato.",soft:"Too much mash: the dough sticks to your hands and the cepelinas turns soft, with hardly any taste of raw potato. Reduce the cooked share.",ok:"After about twenty minutes the cepelinas rises gently to the surface, smooth and glossy. Rūta pricks it with a fork: \"Now that is a real zeppelin.\" Your balance is close to the house rule: about 1 part cooked for 3 to 4 parts raw, well squeezed, with its starch."}}};
+var lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',variety='old';
+function q(id){return document.getElementById(id)}
+var r=[0,1,2].map(function(i){return q('tcp-r'+i)});
+function fmt(x){return lang==='fr'?String(x).replace('.',','):String(x)}
+function vals(){return {raw:+r[0].value,cooked:+r[1].value,sq:+r[2].value,st:q('tcp-starch').checked}}
+function paint(){var L=T[lang],v=vals();q('tcp-o0').textContent=fmt(v.raw)+L.kg;q('tcp-o1').textContent=fmt(v.cooked)+L.kg;q('tcp-o2').textContent=L.sq[v.sq];
+r[0].setAttribute('aria-valuetext',fmt(v.raw)+L.kg);r[1].setAttribute('aria-valuetext',fmt(v.cooked)+L.kg);r[2].setAttribute('aria-valuetext',L.sq[v.sq]);
+var n=v.cooked>0?Math.round(v.raw/v.cooked*10)/10:0;q('tcp-figdesc').textContent=L.fig(fmt(v.raw),fmt(v.cooked),fmt(n))}
+function shape(state){q('tcp-cracks').style.display=state==='crack'?'':'none';q('tcp-drops').style.display=state==='wet'?'':'none';q('tcp-shape').setAttribute('fill',state==='ok'?'#f3e9cf':(state==='soft'?'#f6f1e4':'#e6dcc4'))}
+function verdict(){var L=T[lang].v,v=vals(),o=q('tcp-out'),m=[],st='ok';var ratio=v.raw?v.cooked/v.raw:0;
+if(variety==='new'){m.push(L.variety);st='crack'}
+if(v.sq<2){m.push(L.wet);st='wet'}
+if(!v.st){m.push(L.starch);if(st==='ok')st='crack'}
+if(ratio<0.2){m.push(L.dry);if(st==='ok')st='crack'}else if(ratio>0.4){m.push(L.soft);if(st==='ok')st='soft'}
+shape(st);o.innerHTML=m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok}
+function setVar(x){variety=x;root.querySelectorAll('.tcp-var button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===x?'true':'false')});q('tcp-out').textContent=''}
+function setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tcp-title').textContent=L.title;q('tcp-instr').textContent=L.instr;q('tcp-varlbl').textContent=L.varlbl;q('tcp-v0').textContent=L.old;q('tcp-v1').textContent=L.nw;
+root.querySelectorAll('[data-k]').forEach(function(e){e.textContent=L[e.dataset.k]});q('tcp-try').textContent=L.try;q('tcp-reset').textContent=L.reset;
+root.querySelectorAll('.tcp-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tcp-out').textContent='';paint()}
+r.forEach(function(x){x.addEventListener('input',paint)});
+root.querySelectorAll('.tcp-var button').forEach(function(b){b.addEventListener('click',function(){setVar(b.dataset.v)})});
+q('tcp-try').addEventListener('click',verdict);
+q('tcp-reset').addEventListener('click',function(){r[0].value=2;r[1].value=1;r[2].value=1;q('tcp-starch').checked=false;setVar('old');shape('ok');paint()});
+root.querySelectorAll('.tcp-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});
+setLang(lang);
+})();
+</script>
+</div>
+
+</body>
+</html>
