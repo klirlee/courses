@@ -45,7 +45,7 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
 | cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
-| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et quinze recettes (3 h) | nouveau |
+| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et trente recettes, une par leçon, chacune avec sa photo (4 h 30) | mis à jour |
 | cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne de Rūta, projet à importer dans l'outil | nouveau |
 
 ## Tests
