@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My affirmation jar · You Vibe Daily</title><style>body{margin:0;padding:16px;background:#fffcfa;font-family:Nunito,system-ui,sans-serif;color:#2e2540}</style></head><body>
+<div id="afj-root" class="afj" lang="en">
+<style>
+.afj{--afj-p:#6d3fc0;--afj-a:#0e7c6f;--afj-t:#2e2540;font-family:inherit;color:var(--afj-t);background:linear-gradient(135deg,#efe4fb,#dff6f1);border-radius:22px;padding:18px;max-width:680px;margin:0 auto;box-sizing:border-box}
+.afj *{box-sizing:border-box}
+.afj-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.afj h3{margin:0;color:var(--afj-p);font-size:1.25rem}
+.afj-ins{margin:.4rem 0 1rem;line-height:1.5;font-size:.95rem}
+.afj button{font:inherit;border-radius:999px;border:2px solid var(--afj-p);background:#fff;color:var(--afj-p);padding:.45rem .9rem;cursor:pointer;min-height:44px}
+.afj button.afj-main{background:var(--afj-p);color:#fff}
+.afj button[aria-pressed="true"]{background:var(--afj-p);color:#fff}
+.afj button:focus-visible,.afj textarea:focus-visible{outline:3px solid var(--afj-a);outline-offset:2px}
+.afj-grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:560px){.afj-grid{grid-template-columns:1fr 200px}}
+.afj-card{background:#fffcfa;border-radius:18px;padding:14px}
+.afj label{font-weight:700;display:block;margin-bottom:6px}
+.afj textarea{width:100%;min-height:70px;border-radius:12px;border:2px solid #b9a7e6;padding:8px;font:inherit;color:var(--afj-t)}
+.afj-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.afj-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.afj-chips button{font-size:.85rem;min-height:36px;padding:.3rem .7rem;border-width:1px}
+.afj-jar{display:flex;flex-direction:column;align-items:center;gap:8px}
+.afj-jar svg{width:150px;height:auto}
+.afj-shake{animation:afj-sh .6s ease-in-out}
+@keyframes afj-sh{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+@media (prefers-reduced-motion:reduce){.afj-shake{animation:none}}
+.afj-drawn{margin-top:12px;background:#fff;border-left:6px solid var(--afj-a);border-radius:12px;padding:12px;font-size:1.1rem;min-height:1.5em}
+.afj-drawn:empty{display:none}
+.afj-list{list-style:none;padding:0;margin:10px 0 0;max-height:220px;overflow:auto}
+.afj-list li{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-bottom:1px dashed #c9b8ee}
+.afj-list li button{min-height:36px;padding:.2rem .6rem;font-size:.8rem}
+.afj-n{font-size:.9rem}
+</style>
+<div class="afj-top">
+  <h3 id="afj-title">My affirmation jar</h3>
+  <div role="group" aria-label="Language" style="display:flex;gap:4px">
+    <button type="button" id="afj-en" aria-pressed="true">EN</button>
+    <button type="button" id="afj-fr" aria-pressed="false">FR</button>
+  </div>
+</div>
+<p class="afj-ins" id="afj-ins"></p>
+<div class="afj-grid">
+  <div class="afj-card">
+    <label for="afj-in" id="afj-inL">Write a kind message to yourself</label>
+    <textarea id="afj-in" maxlength="160"></textarea>
+    <div class="afj-row">
+      <button type="button" class="afj-main" id="afj-add">Add to my jar</button>
+    </div>
+    <p id="afj-sugL" style="margin:.8rem 0 0;font-size:.9rem">Need a spark? Pick one and make it yours:</p>
+    <div class="afj-chips" id="afj-chips"></div>
+  </div>
+  <div class="afj-card afj-jar">
+    <svg id="afj-svg" viewBox="0 0 120 160" role="img" aria-labelledby="afj-svgt"><title id="afj-svgt">Jar</title>
+      <rect x="38" y="6" width="44" height="14" rx="4" fill="#0e7c6f"/>
+      <path d="M30 24 h60 q8 0 8 10 v104 q0 16 -16 16 h-44 q-16 0 -16 -16 v-104 q0 -10 8 -10z" fill="#ffffff" fill-opacity=".7" stroke="#6d3fc0" stroke-width="3"/>
+      <g id="afj-notes"></g>
+    </svg>
+    <div class="afj-n" id="afj-n" aria-live="polite"></div>
+    <button type="button" class="afj-main" id="afj-draw">Draw a note</button>
+  </div>
+</div>
+<div class="afj-drawn" id="afj-drawn" aria-live="polite"></div>
+<details style="margin-top:12px"><summary id="afj-allL" style="cursor:pointer;font-weight:700">All my notes</summary>
+  <ul class="afj-list" id="afj-list"></ul>
+  <div class="afj-row"><button type="button" id="afj-copy">Copy all notes</button></div>
+</details>
+<script>
+(function(){
+var R=document.getElementById('afj-root');if(!R||R.dataset.ready)return;R.dataset.ready='1';
+var $=function(i){return document.getElementById(i);};
+var TX={en:{title:'My affirmation jar',ins:'Write 10 to 20 short, gentle messages to yourself, one at a time, and add them to the jar. Then, on any day, press Draw a note and read what comes out slowly, twice. Your notes stay in this browser only. Copy them if you want to write them on real paper too.',inL:'Write a kind message to yourself',add:'Add to my jar',sug:'Need a spark? Pick one and make it yours:',draw:'Draw a note',all:'All my notes',copy:'Copy all notes',copied:'Copied.',del:'Remove',n:function(k){return k===0?'Your jar is empty for now.':k+(k===1?' note':' notes')+' in your jar'+(k<10?'. Aim for at least 10.':'.');},empty:'Add a first note before drawing.',jar:function(k){return 'Jar holding '+k+' notes';},
+chips:['I am allowed to go slowly.','My body knows the way home.','Today, one breath is enough.','I can feel this and stay with myself.','I do not need to earn rest.','I am exactly where I need to be.','Small steps count.','I choose gentleness with myself.']},
+fr:{title:'Mon bocal d’affirmations',ins:'Écris 10 à 20 messages courts et doux pour toi, un à la fois, et ajoute-les au bocal. Puis, n’importe quel jour, appuie sur Tirer un billet et lis lentement ce qui sort, deux fois. Tes billets restent seulement dans ce navigateur. Copie-les si tu veux aussi les écrire sur du vrai papier.',inL:'Écris un message bienveillant pour toi',add:'Ajouter au bocal',sug:'Besoin d’une étincelle ? Choisis-en un et fais-le tien :',draw:'Tirer un billet',all:'Tous mes billets',copy:'Copier tous les billets',copied:'Copié.',del:'Retirer',n:function(k){return k===0?'Ton bocal est vide pour l’instant.':k+(k===1?' billet':' billets')+' dans ton bocal'+(k<10?'. Vise au moins 10.':'.');},empty:'Ajoute un premier billet avant de tirer.',jar:function(k){return 'Bocal contenant '+k+' billets';},
+chips:['J’ai le droit d’aller lentement.','Mon corps connaît le chemin du retour.','Aujourd’hui, une respiration suffit.','Je peux ressentir cela et rester avec moi.','Je n’ai pas à mériter le repos.','Je suis exactement là où j’ai besoin d’être.','Les petits pas comptent.','Je choisis la douceur avec moi.']}};
+var L='en',notes=[],K='afj_notes_ahtm',COL=['#b58cf2','#62cdb9','#9aa6ef','#f0c6ef','#7b4fd6'];
+try{notes=JSON.parse(localStorage.getItem(K)||'[]')||[];}catch(e){notes=[];}
+function save(){try{localStorage.setItem(K,JSON.stringify(notes));}catch(e){}}
+function tx(){return TX[L];}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function jar(){var g='',k=Math.min(notes.length,24);for(var i=0;i<k;i++){var x=38+(i%4)*12+(i%3),y=138-Math.floor(i/4)*16;g+='<rect x="'+x+'" y="'+y+'" width="14" height="9" rx="2" fill="'+COL[i%5]+'" transform="rotate('+((i*37)%30-15)+' '+(x+7)+' '+(y+4)+')"/>';}
+$('afj-notes').innerHTML=g;$('afj-svgt').textContent=tx().jar(notes.length);$('afj-n').textContent=tx().n(notes.length);}
+function list(){var x=tx();$('afj-list').innerHTML=notes.map(function(n,i){return '<li><span>'+esc(n)+'</span><button type="button" data-i="'+i+'" aria-label="'+x.del+': '+esc(n)+'">'+x.del+'</button></li>';}).join('');
+$('afj-list').querySelectorAll('button').forEach(function(b){b.onclick=function(){notes.splice(+b.dataset.i,1);save();list();jar();};});}
+function paint(){var x=tx();R.lang=L;$('afj-title').textContent=x.title;$('afj-ins').textContent=x.ins;$('afj-inL').textContent=x.inL;$('afj-add').textContent=x.add;$('afj-sugL').textContent=x.sug;$('afj-draw').textContent=x.draw;$('afj-allL').textContent=x.all;$('afj-copy').textContent=x.copy;
+$('afj-chips').innerHTML=x.chips.map(function(c){return '<button type="button">'+esc(c)+'</button>';}).join('');
+$('afj-chips').querySelectorAll('button').forEach(function(b){b.onclick=function(){$('afj-in').value=b.textContent;$('afj-in').focus();};});
+$('afj-en').setAttribute('aria-pressed',L==='en');$('afj-fr').setAttribute('aria-pressed',L==='fr');jar();list();}
+$('afj-add').onclick=function(){var v=$('afj-in').value.trim();if(!v)return;notes.push(v);save();$('afj-in').value='';jar();list();$('afj-in').focus();};
+$('afj-in').onkeydown=function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('afj-add').click();}};
+var last=-1;
+$('afj-draw').onclick=function(){if(!notes.length){$('afj-drawn').textContent=tx().empty;return;}
+var i=Math.floor(Math.random()*notes.length);if(notes.length>1&&i===last)i=(i+1)%notes.length;last=i;
+var s=$('afj-svg');s.classList.remove('afj-shake');void s.getBoundingClientRect();s.classList.add('afj-shake');
+setTimeout(function(){$('afj-drawn').textContent=notes[i];},400);};
+$('afj-copy').onclick=function(){var t=notes.join('\n');var done=function(){$('afj-copy').textContent=tx().copied;setTimeout(function(){$('afj-copy').textContent=tx().copy;},1600);};
+try{navigator.clipboard.writeText(t).then(done,function(){});}catch(e){}};
+$('afj-en').onclick=function(){L='en';paint();};$('afj-fr').onclick=function(){L='fr';paint();};
+try{if((document.documentElement.lang||'').slice(0,2)==='fr')L='fr';}catch(e){}
+paint();
+})();
+</script>
+</div>
+</body></html>

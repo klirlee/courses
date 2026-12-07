@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My inner seasons compass · You Vibe Daily</title><style>body{margin:0;padding:16px;background:#fffcfa;font-family:Nunito,system-ui,sans-serif;color:#2e2540}</style></head><body>
+<div id="isc-root" class="isc" lang="en">
+<style>
+.isc{--isc-p:#6d3fc0;--isc-a:#0e7c6f;--isc-t:#2e2540;font-family:inherit;color:var(--isc-t);background:linear-gradient(160deg,#f3ecfd,#e3f6f1);border-radius:22px;padding:18px;max-width:700px;margin:0 auto;box-sizing:border-box}
+.isc *{box-sizing:border-box}
+.isc-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.isc h3{margin:0;color:var(--isc-p);font-size:1.25rem}
+.isc-ins{margin:.4rem 0 1rem;line-height:1.5;font-size:.95rem}
+.isc button{font:inherit;border-radius:999px;border:2px solid var(--isc-p);background:#fff;color:var(--isc-p);padding:.45rem .9rem;cursor:pointer;min-height:44px}
+.isc button[aria-pressed="true"]{background:var(--isc-p);color:#fff}
+.isc button:focus-visible,.isc input:focus-visible{outline:3px solid var(--isc-a);outline-offset:2px}
+.isc-wrap{display:grid;grid-template-columns:1fr;gap:14px;align-items:start}
+@media(min-width:600px){.isc-wrap{grid-template-columns:230px 1fr}}
+.isc-wheel{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#fffcfa;border-radius:50%;padding:22px;aspect-ratio:1/1;max-width:230px;margin:0 auto;position:relative}
+.isc-wheel button{border-radius:16px;min-height:70px;padding:.3rem;font-size:.9rem;line-height:1.2;border-width:2px}
+.isc-wheel button span{display:block;font-size:1.4rem}
+.isc-mid{position:absolute;inset:0;margin:auto;width:30px;height:30px;border-radius:50%;background:#efe4fb;border:2px solid var(--isc-p);pointer-events:none}
+.isc-panel{background:#fffcfa;border-radius:18px;padding:14px;min-height:240px}
+.isc-panel h4{margin:0 0 4px;color:var(--isc-p);font-size:1.1rem}
+.isc-tag{font-size:.85rem;color:#4a3f60;margin:0 0 8px}
+.isc-panel ul{margin:.3rem 0 .6rem;padding-left:1.2rem}
+.isc-q{background:#efe4fb;border-radius:12px;padding:8px 10px;font-style:italic}
+.isc-opts{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}
+.isc-opts label{display:flex;gap:6px;align-items:center;font-size:.92rem}
+.isc-en{margin-top:10px}
+.isc-en input{width:100%}
+.isc-tip{margin-top:8px;font-weight:600;color:#0b6157}
+.isc-note{font-size:.8rem;margin-top:12px;color:#4a3f60}
+</style>
+<div class="isc-top">
+  <h3 id="isc-title">My inner seasons compass</h3>
+  <div role="group" aria-label="Language" style="display:flex;gap:4px">
+    <button type="button" id="isc-en" aria-pressed="true">EN</button>
+    <button type="button" id="isc-fr" aria-pressed="false">FR</button>
+  </div>
+</div>
+<p class="isc-ins" id="isc-ins"></p>
+<div class="isc-opts" role="radiogroup" aria-labelledby="isc-trackL">
+  <span id="isc-trackL" style="font-weight:700"></span>
+  <label><input type="radio" name="isc-tr" value="cycle" checked> <span id="isc-trC"></span></label>
+  <label><input type="radio" name="isc-tr" value="moon"> <span id="isc-trM"></span></label>
+</div>
+<div class="isc-wrap">
+  <div class="isc-wheel" role="group" id="isc-wheel" aria-label="Seasons">
+    <div class="isc-mid" aria-hidden="true"></div>
+  </div>
+  <div class="isc-panel" id="isc-panel" aria-live="polite" tabindex="-1"></div>
+</div>
+<div class="isc-en">
+  <label for="isc-lvl" id="isc-lvlL" style="font-weight:700"></label>
+  <input type="range" id="isc-lvl" min="1" max="5" value="3">
+  <div class="isc-tip" id="isc-tip" aria-live="polite"></div>
+</div>
+<p class="isc-note" id="isc-note"></p>
+<script>
+(function(){
+var R=document.getElementById('isc-root');if(!R||R.dataset.ready)return;R.dataset.ready='1';
+var $=function(i){return document.getElementById(i);};
+var ICON=['🌱','☀️','🍂','❄️'];
+var TX={en:{title:'My inner seasons compass',ins:'Choose the season that feels closest to where you are today. Read the movement ideas, then move the energy slider to get one suggestion sized for today. If you do not have a cycle, follow the moon or the season outside your window instead.',track:'I follow:',trC:'my menstrual cycle',trM:'the moon or the outer seasons',lvl:'My energy today (1 = very low, 5 = very high)',
+S:[{n:'Inner spring',c:'After menstruation',m:'Waxing moon, spring',e:'Energy is coming back. Ideas, enthusiasm, curiosity.',mv:['Expansive movement: open your arms wide, reach and stretch in every direction','Dance to music that makes you smile','Try something new: a step, a flow, a walk on a different path'],q:'What wants to begin in me this week?'},
+{n:'Inner summer',c:'Around ovulation',m:'Full moon, summer',e:'Strength, confidence and focus are at their highest.',mv:['Active movement and stronger training','Dynamic yoga, faster rhythms, dancing with your whole body','Moving with others, outside, with more fire'],q:'Where can I let my power show today?'},
+{n:'Inner autumn',c:'Before menstruation',m:'Waning moon, autumn',e:'Introspection, creativity, sensitivity. Less patience for what is not true.',mv:['Gentle yoga and slow dance','Shaking to release tension','Circular, rocking movements close to the ground'],q:'What is asking to be let go?'},
+{n:'Inner winter',c:'During menstruation',m:'New moon, winter',e:'Withdrawal, rest, reset. The body asks for less.',mv:['Slow stretching, lying down if you like','Conscious breathing','Movement meditation: tiny, slow, inward'],q:'What does rest look like for me today?'}],
+tip:['Today, choose the smallest option above and do it for three minutes. Rest counts.','Pick the gentlest idea above and give it five minutes.','Try one idea above for ten minutes and notice how you feel after.','Give yourself fifteen minutes with the idea that calls you most.','Go for the fullest version today, then close with a minute of stillness.'],
+note:'The inner seasons are a map, not a rule. Every body is different, and no cycle is perfect. Hormonal contraception, perimenopause and health conditions change the picture. Listen to your body first, and talk to a doctor about anything that worries you.'},
+fr:{title:'Ma boussole des saisons intérieures',ins:'Choisis la saison qui ressemble le plus à là où tu en es aujourd’hui. Lis les idées de mouvement, puis déplace le curseur d’énergie pour recevoir une proposition adaptée à aujourd’hui. Si tu n’as pas de cycle, suis la lune ou la saison derrière ta fenêtre.',track:'Je suis :',trC:'mon cycle menstruel',trM:'la lune ou les saisons extérieures',lvl:'Mon énergie aujourd’hui (1 = très basse, 5 = très haute)',
+S:[{n:'Printemps intérieur',c:'Après les règles',m:'Lune croissante, printemps',e:'L’énergie revient. Idées, enthousiasme, curiosité.',mv:['Mouvement expansif : ouvre grand les bras, étire-toi dans toutes les directions','Danse sur une musique qui te fait sourire','Essaie quelque chose de nouveau : un pas, un enchaînement, un autre chemin'],q:'Qu’est-ce qui veut commencer en moi cette semaine ?'},
+{n:'Été intérieur',c:'Autour de l’ovulation',m:'Pleine lune, été',e:'Force, confiance et concentration sont au plus haut.',mv:['Mouvement actif et entraînement plus soutenu','Yoga dynamique, rythmes rapides, danser avec tout le corps','Bouger avec d’autres, dehors, avec plus de feu'],q:'Où puis-je laisser ma force se montrer aujourd’hui ?'},
+{n:'Automne intérieur',c:'Avant les règles',m:'Lune décroissante, automne',e:'Introspection, créativité, sensibilité. Moins de patience pour ce qui sonne faux.',mv:['Yoga doux et danse lente','Se secouer pour relâcher les tensions','Mouvements circulaires et bercés, près du sol'],q:'Qu’est-ce qui demande à être lâché ?'},
+{n:'Hiver intérieur',c:'Pendant les règles',m:'Nouvelle lune, hiver',e:'Retrait, repos, remise à zéro. Le corps demande moins.',mv:['Étirements lents, allongée si tu veux','Respiration consciente','Méditation en mouvement : petite, lente, tournée vers l’intérieur'],q:'À quoi ressemble le repos pour moi aujourd’hui ?'}],
+tip:['Aujourd’hui, choisis la plus petite option ci-dessus et fais-la trois minutes. Le repos compte.','Prends l’idée la plus douce ci-dessus et donne-lui cinq minutes.','Essaie une idée ci-dessus pendant dix minutes et observe ce que tu ressens après.','Offre-toi quinze minutes avec l’idée qui t’appelle le plus.','Vas-y pleinement aujourd’hui, puis termine par une minute d’immobilité.'],
+note:'Les saisons intérieures sont une carte, pas une règle. Chaque corps est différent et aucun cycle n’est parfait. La contraception hormonale, la périménopause et certains problèmes de santé changent la donne. Écoute d’abord ton corps, et parle à un médecin de tout ce qui t’inquiète.'}};
+var L='en',cur=0;
+function tx(){return TX[L];}
+function track(){var r=R.querySelector('input[name=isc-tr]:checked');return r?r.value:'cycle';}
+function wheel(){var x=tx(),h='<div class="isc-mid" aria-hidden="true"></div>';x.S.forEach(function(s,i){h+='<button type="button" data-i="'+i+'" aria-pressed="'+(i===cur)+'"><span aria-hidden="true">'+ICON[i]+'</span>'+s.n+'</button>';});
+$('isc-wheel').innerHTML=h;$('isc-wheel').setAttribute('aria-label',L==='fr'?'Saisons':'Seasons');
+$('isc-wheel').querySelectorAll('button').forEach(function(b){b.onclick=function(){cur=+b.dataset.i;wheel();panel();};
+b.onkeydown=function(e){var k=e.key,n=null;if(k==='ArrowRight'||k==='ArrowDown')n=(cur+1)%4;if(k==='ArrowLeft'||k==='ArrowUp')n=(cur+3)%4;if(n!==null){e.preventDefault();cur=n;wheel();panel();$('isc-wheel').querySelector('[data-i="'+n+'"]').focus();}};});}
+function panel(){var s=tx().S[cur];$('isc-panel').innerHTML='<h4>'+ICON[cur]+' '+s.n+'</h4><p class="isc-tag">'+(track()==='cycle'?s.c:s.m)+'</p><p>'+s.e+'</p><ul>'+s.mv.map(function(m){return '<li>'+m+'</li>';}).join('')+'</ul><p class="isc-q">'+s.q+'</p>';tip();}
+function tip(){$('isc-tip').textContent=tx().tip[+$('isc-lvl').value-1];}
+function paint(){var x=tx();R.lang=L;$('isc-title').textContent=x.title;$('isc-ins').textContent=x.ins;$('isc-trackL').textContent=x.track;$('isc-trC').textContent=x.trC;$('isc-trM').textContent=x.trM;$('isc-lvlL').textContent=x.lvl;$('isc-note').textContent=x.note;
+$('isc-en').setAttribute('aria-pressed',L==='en');$('isc-fr').setAttribute('aria-pressed',L==='fr');wheel();panel();}
+R.querySelectorAll('input[name=isc-tr]').forEach(function(r){r.onchange=panel;});
+$('isc-lvl').oninput=tip;
+$('isc-en').onclick=function(){L='en';paint();};$('isc-fr').onclick=function(){L='fr';paint();};
+try{if((document.documentElement.lang||'').slice(0,2)==='fr')L='fr';}catch(e){}
+paint();
+})();
+</script>
+</div>
+</body></html>

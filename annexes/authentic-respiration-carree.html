@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Square breath companion · You Vibe Daily</title><style>body{margin:0;padding:16px;background:#fffcfa;font-family:Nunito,system-ui,sans-serif;color:#2e2540}</style></head><body>
+<div id="sqb-root" class="sqb" lang="en">
+<style>
+.sqb{--sqb-p:#6d3fc0;--sqb-a:#0e7c6f;--sqb-bg:#fffcfa;--sqb-t:#2e2540;--sqb-l:#efe4fb;--sqb-m:#dff6f1;font-family:inherit;color:var(--sqb-t);background:linear-gradient(135deg,#f3ecfd,#e6f7f3);border-radius:22px;padding:18px;max-width:640px;margin:0 auto;box-sizing:border-box}
+.sqb *{box-sizing:border-box}
+.sqb-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.sqb h3{margin:0;font-size:1.25rem;color:var(--sqb-p)}
+.sqb-ins{margin:.4rem 0 1rem;font-size:.95rem;line-height:1.5}
+.sqb-lang{display:flex;gap:4px}
+.sqb button,.sqb select{font:inherit;border-radius:999px;border:2px solid var(--sqb-p);background:#fff;color:var(--sqb-p);padding:.45rem .9rem;cursor:pointer;min-height:44px}
+.sqb button.sqb-main{background:var(--sqb-p);color:#fff}
+.sqb button[aria-pressed="true"]{background:var(--sqb-p);color:#fff}
+.sqb button:focus-visible,.sqb select:focus-visible,.sqb input:focus-visible{outline:3px solid var(--sqb-a);outline-offset:2px}
+.sqb-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.sqb-ctl label{font-size:.9rem;display:flex;align-items:center;gap:6px}
+.sqb-stage{display:flex;flex-direction:column;align-items:center;gap:8px;background:#fffcfa;border-radius:18px;padding:14px}
+.sqb-svg{width:min(260px,100%);height:auto}
+.sqb-phase{font-size:1.6rem;font-weight:700;color:var(--sqb-p);min-height:2.2rem;text-align:center}
+.sqb-count{font-size:1rem}
+.sqb-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+.sqb-after{margin-top:12px;background:#fff;border-radius:16px;padding:12px;display:none}
+.sqb-after.on{display:block}
+.sqb-after fieldset{border:0;padding:0;margin:0}
+.sqb-after legend{font-weight:700;margin-bottom:6px}
+.sqb-after label{display:block;padding:4px 0}
+.sqb-msg{margin-top:8px;font-style:italic}
+.sqb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.sqb-dot{transition:none!important}}
+</style>
+<div class="sqb-top">
+  <h3 id="sqb-title">Square breath companion</h3>
+  <div class="sqb-lang" role="group" aria-label="Language">
+    <button type="button" id="sqb-en" aria-pressed="true">EN</button>
+    <button type="button" id="sqb-fr" aria-pressed="false">FR</button>
+  </div>
+</div>
+<p class="sqb-ins" id="sqb-ins"></p>
+<div class="sqb-ctl">
+  <label><span id="sqb-modeL">Pattern</span>
+    <select id="sqb-mode"></select></label>
+  <label><span id="sqb-secL">Seconds per side</span>
+    <select id="sqb-sec"><option>3</option><option selected>4</option><option>5</option></select></label>
+  <label><span id="sqb-rndL">Rounds</span>
+    <select id="sqb-rnd"><option>4</option><option selected>6</option><option>10</option></select></label>
+  <label><input type="checkbox" id="sqb-say" checked> <span id="sqb-sayL">Announce each phase</span></label>
+</div>
+<div class="sqb-stage">
+  <svg class="sqb-svg" viewBox="0 0 220 220" aria-hidden="true">
+    <rect x="30" y="30" width="160" height="160" rx="18" fill="#efe4fb" stroke="#6d3fc0" stroke-width="4" id="sqb-sq"/>
+    <circle id="sqb-circ" cx="110" cy="110" r="80" style="display:none;transform-box:fill-box;transform-origin:center;transform:scale(.5)" fill="#dff6f1" stroke="#0e7c6f" stroke-width="4"/>
+    <circle class="sqb-dot" id="sqb-dot" cx="0" cy="0" r="12" fill="#0e7c6f" style="transform:translate(30px,190px)"/>
+  </svg>
+  <div class="sqb-phase" id="sqb-phase" aria-hidden="true"></div>
+  <div class="sqb-count" id="sqb-count"></div>
+  <div class="sqb-btns">
+    <button type="button" class="sqb-main" id="sqb-go">Start</button>
+    <button type="button" id="sqb-reset">Reset</button>
+  </div>
+</div>
+<div class="sqb-sr" aria-live="polite" id="sqb-live"></div>
+<div class="sqb-after" id="sqb-after">
+  <fieldset><legend id="sqb-q">How does your body feel now?</legend>
+    <label><input type="radio" name="sqb-f" value="0"> <span></span></label>
+    <label><input type="radio" name="sqb-f" value="1"> <span></span></label>
+    <label><input type="radio" name="sqb-f" value="2"> <span></span></label>
+  </fieldset>
+  <p class="sqb-msg" id="sqb-msg" aria-live="polite"></p>
+</div>
+<script>
+(function(){
+var R=document.getElementById('sqb-root');if(!R||R.dataset.ready)return;R.dataset.ready='1';
+var $=function(i){return document.getElementById(i);};
+var TX={en:{title:'Square breath companion',ins:'Sit comfortably and let your eyes rest on the dot. Choose a pattern, press Start and breathe with the words. Square breath: in, hold, out, hold, all the same length. Long exhale: a full breath in, a small top-up breath, then a slow exhale. Try both on different days and notice which one settles you more. Stop at any time if you feel dizzy.',mode:'Pattern',sec:'Seconds per side',rnd:'Rounds',say:'Announce each phase',sq:'Square breath (4-4-4-4)',si:'Long exhale (sigh)',start:'Start',pause:'Pause',resume:'Resume',reset:'Reset',ph:['Breathe in','Hold','Breathe out','Hold'],ps:['Breathe in','A little more in','Long breath out'],round:'Round',of:'of',ready:'Ready when you are',done:'Done. Stay still for a few breaths.',q:'How does your body feel now?',opts:['Calmer than before','About the same','More restless'],msg:['Good. Write in your journal which pattern you used and one word for how you feel.','That is useful information too. Tomorrow, try the other pattern and compare.','Thank you for noticing. Shorter counts or the long exhale may suit you better. Shaking or a short walk can also help first.']},
+fr:{title:'Compagnon de respiration carrée',ins:'Installe-toi confortablement et pose ton regard sur le point. Choisis un rythme, appuie sur Démarrer et respire avec les mots. Respiration carrée : inspire, retiens, expire, retiens, tous de la même durée. Expiration longue : une inspiration pleine, une petite inspiration en plus, puis une expiration lente. Essaie les deux sur des jours différents et observe lequel t’apaise le plus. Arrête dès que tu ressens un vertige.',mode:'Rythme',sec:'Secondes par côté',rnd:'Tours',say:'Annoncer chaque phase',sq:'Respiration carrée (4-4-4-4)',si:'Expiration longue (soupir)',start:'Démarrer',pause:'Pause',resume:'Reprendre',reset:'Recommencer',ph:['Inspire','Retiens','Expire','Retiens'],ps:['Inspire','Encore un peu','Longue expiration'],round:'Tour',of:'sur',ready:'Quand tu veux',done:'Terminé. Reste immobile quelques respirations.',q:'Comment ton corps se sent-il maintenant ?',opts:['Plus calme qu’avant','À peu près pareil','Plus agité'],msg:['Bien. Note dans ton journal le rythme utilisé et un mot pour ce que tu ressens.','C’est une information utile aussi. Demain, essaie l’autre rythme et compare.','Merci de l’avoir remarqué. Des temps plus courts ou l’expiration longue te conviendront peut-être mieux. Te secouer ou marcher un peu peut aussi aider avant.']}};
+var L='en',run=false,paused=false,t=null,step=0,round=1,left=0;
+var RM=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var C=[[30,190],[30,30],[190,30],[190,190]];
+function tx(){return TX[L];}
+function paint(){var x=tx();R.lang=L;$('sqb-title').textContent=x.title;$('sqb-ins').textContent=x.ins;$('sqb-modeL').textContent=x.mode;$('sqb-secL').textContent=x.sec;$('sqb-rndL').textContent=x.rnd;$('sqb-sayL').textContent=x.say;
+var m=$('sqb-mode'),v=m.value||'sq';m.innerHTML='<option value="sq">'+x.sq+'</option><option value="si">'+x.si+'</option>';m.value=v;
+$('sqb-go').textContent=run?(paused?x.resume:x.pause):x.start;$('sqb-reset').textContent=x.reset;$('sqb-q').textContent=x.q;
+var sp=R.querySelectorAll('.sqb-after label span');for(var i=0;i<3;i++)sp[i].textContent=x.opts[i];
+$('sqb-en').setAttribute('aria-pressed',L==='en');$('sqb-fr').setAttribute('aria-pressed',L==='fr');
+if(!run){$('sqb-phase').textContent=x.ready;count();}shape();}
+function mode(){return $('sqb-mode').value;}
+function shape(){var si=mode()==='si';$('sqb-sq').style.display=si?'none':'';$('sqb-dot').style.display=si?'none':'';$('sqb-circ').style.display=si?'':'none';$('sqb-sec').disabled=si;}
+function seq(){var s=+$('sqb-sec').value;return mode()==='si'?[2,1,6]:[s,s,s,s];}
+function label(i){var x=tx();return mode()==='si'?x.ps[i]:x.ph[i];}
+function count(){var x=tx();$('sqb-count').textContent=x.round+' '+round+' '+x.of+' '+$('sqb-rnd').value;}
+function moveTo(i,dur){var d=$('sqb-dot');if(mode()==='si'){var c=$('sqb-circ');c.style.transition=RM?'none':'transform '+dur+'s ease-in-out';c.style.transform='scale('+(i===2?.5:(i===0?.88:1))+')';return;}
+var p=C[(i+1)%4];d.style.transition=RM?'none':'transform '+dur+'s linear';d.style.transform='translate('+p[0]+'px,'+p[1]+'px)';}
+function phase(){var q=seq();if(step>=q.length){step=0;round++;if(round>+$('sqb-rnd').value){finish();return;}}
+count();var dur=q[step];$('sqb-phase').textContent=label(step);if($('sqb-say').checked)$('sqb-live').textContent=label(step);moveTo(step,dur);left=dur*1000;tick();}
+function tick(){var st=Date.now();t=setTimeout(function(){step++;phase();},left);t.st=st;}
+function finish(){run=false;clearTimeout(t);var x=tx();$('sqb-phase').textContent=x.done;$('sqb-live').textContent=x.done;$('sqb-go').textContent=x.start;$('sqb-after').classList.add('on');round=+$('sqb-rnd').value;count();}
+function reset(){clearTimeout(t);run=false;paused=false;step=0;round=1;var d=$('sqb-dot');d.style.transition='none';d.style.transform='translate(30px,190px)';$('sqb-circ').style.transition='none';$('sqb-circ').style.transform='scale(.5)';$('sqb-after').classList.remove('on');paint();}
+$('sqb-go').onclick=function(){var x=tx();if(!run){reset();run=true;$('sqb-go').textContent=x.pause;phase();return;}
+if(!paused){paused=true;clearTimeout(t);left=Math.max(0,left-(Date.now()-t.st));$('sqb-go').textContent=x.resume;$('sqb-live').textContent=x.pause;}else{paused=false;$('sqb-go').textContent=x.pause;tick();}};
+$('sqb-reset').onclick=reset;$('sqb-mode').onchange=reset;$('sqb-sec').onchange=reset;$('sqb-rnd').onchange=reset;
+$('sqb-en').onclick=function(){L='en';paint();};$('sqb-fr').onclick=function(){L='fr';paint();};
+R.querySelectorAll('input[name=sqb-f]').forEach(function(r){r.onchange=function(){$('sqb-msg').textContent=tx().msg[+r.value];};});
+try{var dl=(document.documentElement.lang||'').slice(0,2);if(dl==='fr')L='fr';}catch(e){}
+paint();
+})();
+</script>
+</div>
+</body></html>
