@@ -45,8 +45,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
 | cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
-| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et trente recettes, une par leçon, chacune avec sa photo (4 h 30) | mis à jour |
-| cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne de Rūta, projet à importer dans l'outil | nouveau |
+| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne de Rūta : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes publiées et notées sur LaMaistas.lt (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
+| cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne de Rūta, projet à importer dans l'outil | mis à jour |
 | cours/crochet-carnet-de-jeanne.html | Le carnet de Jeanne : les mailles du crochet, des abréviations FR, US et UK aux diagrammes, ronds, textures et problèmes courants, en neuf carrés pour un coussin (8 h) | nouveau |
 | cours/crochet-carnet-de-jeanne.json | Le carnet de Jeanne, cours de crochet, projet à importer dans l'outil | nouveau |
 
