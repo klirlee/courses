@@ -43,8 +43,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/lyon-ville-monde.json | Lyon, ville-monde, projet à importer dans l'outil | nouveau |
 | cours/cuisine-libanaise.html | Sahtein ! Le carnet de cuisine libanaise : ingrédients, art de la table, fêtes et vingt recettes, une par leçon, des mezzé aux douceurs | mis à jour |
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise, projet à importer dans l'outil | mis à jour |
-| cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
-| cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
+| cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe : herbes, riz, quatre saveurs, art de la table, fêtes et treize recettes, une par leçon | mis à jour |
+| cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe, projet à importer dans l'outil | mis à jour |
 | cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
 | cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne, projet à importer dans l'outil | mis à jour |
 | cours/cuisine-medievale.html | À la table des manuscrits : lire le Viandier, le Ménagier de Paris et la Forme of Cury, la table et le calendrier du Moyen Âge, et trente recettes d'archives avec texte d'origine, traduction et version d'aujourd'hui (5 h 30) | nouveau |
@@ -84,10 +84,10 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/authentic-bocal-affirmations.html | cours/authentic-habits.json (application « My affirmation jar », semaine 4) | nouveau |
 | annexes/authentic-saisons-interieures.html | cours/authentic-habits.json (application « My inner seasons compass », semaine 5) | nouveau |
 | annexes/lyon-dechiffre-les-enseignes.html | cours/lyon-ville-monde.json (application « Déchiffre les enseignes ») | nouveau |
-| annexes/liban-bocal-zaatar.html | cours/cuisine-libanaise.json (application « Le bocal de za'atar ») | nouveau |
+| annexes/liban-bocal-zaatar.html | cours/cuisine-libanaise.json (application « Le bocal de za'atar ») | mis à jour |
 | annexes/liban-table-des-mezze.html | cours/cuisine-libanaise.json (application « La table des mezzé ») | mis à jour |
-| annexes/thai-balance-des-saveurs.html | cours/cuisine-thailandaise.json (application « La balance de Yai ») | nouveau |
-| annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
+| annexes/thai-balance-des-saveurs.html | cours/cuisine-thailandaise.json (application « La balance du som tam ») | mis à jour |
+| annexes/thai-plateau-partage.html | cours/cuisine-thailandaise.json (application « Le plateau partagé ») | mis à jour |
 | annexes/lituanie-pate-de-ruta.html | cours/cuisine-lituanienne.json (application « La pâte à cepelinai ») | nouveau |
 | annexes/lituanie-table-des-douze.html | cours/cuisine-lituanienne.json (application « La table des douze ») | nouveau |
 | annexes/moyen-age-mortier.html | cours/cuisine-medievale.json (application « Le mortier ») | mis à jour |
