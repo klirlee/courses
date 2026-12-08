@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask Counter · Thumb Out Europe</title>
+<style>body{margin:0;padding:16px;background:#F7F3EC;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="tco-root" class="tco" lang="en">
+<style>
+.tco{--tco-ink:#1C1B19;--tco-bg:#FFFFFF;--tco-soft:#F7F3EC;--tco-line:#D9D2C5;--tco-dark:#1E2A32;--tco-acc:#A8441A;--tco-yes:#3F6B4B;--tco-no:#8A3A17;--tco-blue:#2F6283;font-family:inherit;color:var(--tco-ink);background:var(--tco-bg);border:1px solid var(--tco-line);border-radius:14px;padding:18px;max-width:640px;margin:0 auto;box-sizing:border-box}
+.tco *{box-sizing:border-box}
+.tco-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.tco-h{margin:0;font-size:1.25rem;line-height:1.3;color:var(--tco-dark)}
+.tco-instr{margin:8px 0 14px;font-size:.95rem;line-height:1.5}
+.tco-lang{display:flex;gap:4px}
+.tco-lang button{min-width:44px;min-height:36px;border:1px solid var(--tco-dark);background:var(--tco-bg);color:var(--tco-dark);border-radius:8px;font:inherit;font-size:.85rem;cursor:pointer}
+.tco-lang button[aria-pressed="true"]{background:var(--tco-dark);color:#fff}
+.tco-guess{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--tco-soft);border-radius:10px;padding:10px 12px;margin-bottom:14px}
+.tco-guess label{font-weight:600}
+.tco-guess input{width:72px;min-height:44px;font:inherit;font-size:1.1rem;text-align:center;border:2px solid var(--tco-dark);border-radius:8px;padding:4px}
+.tco-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tco-big{min-height:76px;border:none;border-radius:12px;font:inherit;font-size:1.3rem;font-weight:700;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tco-big small{font-size:.8rem;font-weight:500}
+.tco-y{background:var(--tco-yes)}.tco-n{background:var(--tco-no)}
+.tco-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.tco-sm{min-height:44px;padding:0 14px;border:1px solid var(--tco-dark);background:var(--tco-bg);color:var(--tco-dark);border-radius:8px;font:inherit;cursor:pointer}
+.tco button:focus-visible,.tco input:focus-visible{outline:3px solid var(--tco-blue);outline-offset:2px}
+.tco-stats{margin:16px 0 6px;font-size:1rem;font-weight:600}
+.tco-bars{display:grid;gap:10px;margin-top:8px}
+.tco-bar{display:grid;grid-template-columns:minmax(90px,30%) 1fr;gap:8px;align-items:center;font-size:.92rem}
+.tco-track{height:22px;background:var(--tco-soft);border:1px solid var(--tco-line);border-radius:11px;overflow:hidden}
+.tco-fill{height:100%;width:0;transition:width .3s}
+.tco-fg{background:repeating-linear-gradient(45deg,var(--tco-dark) 0 6px,#3a4a55 6px 12px)}
+.tco-fr{background:var(--tco-acc)}
+.tco-msg{margin-top:14px;padding:10px 12px;border-left:4px solid var(--tco-acc);background:var(--tco-soft);border-radius:6px;font-size:.95rem;line-height:1.5;min-height:1.5em}
+@media (prefers-reduced-motion:reduce){.tco-fill{transition:none}}
+@media (max-width:360px){.tco{padding:12px}.tco-big{font-size:1.1rem;min-height:68px}}
+</style>
+<div class="tco-top">
+<h3 class="tco-h" id="tco-title"></h3>
+<div class="tco-lang" role="group" aria-label="Language / Langue">
+<button type="button" id="tco-en" aria-pressed="true">EN</button>
+<button type="button" id="tco-fr" aria-pressed="false">FR</button>
+</div>
+</div>
+<p class="tco-instr" id="tco-instr"></p>
+<div class="tco-guess">
+<label for="tco-g" id="tco-glab"></label>
+<input id="tco-g" type="number" inputmode="numeric" min="0" max="10" step="1" value="3">
+<span id="tco-gof"></span>
+</div>
+<div class="tco-btns">
+<button type="button" class="tco-big tco-y" id="tco-yes"><span id="tco-yl"></span><small id="tco-yc">0</small></button>
+<button type="button" class="tco-big tco-n" id="tco-no"><span id="tco-nl"></span><small id="tco-nc">0</small></button>
+</div>
+<div class="tco-row">
+<button type="button" class="tco-sm" id="tco-undo"></button>
+<button type="button" class="tco-sm" id="tco-reset"></button>
+</div>
+<p class="tco-stats" id="tco-stats"></p>
+<div class="tco-bars" aria-hidden="true">
+<div class="tco-bar"><span id="tco-bgl"></span><div class="tco-track"><div class="tco-fill tco-fg" id="tco-bg"></div></div></div>
+<div class="tco-bar"><span id="tco-brl"></span><div class="tco-track"><div class="tco-fill tco-fr" id="tco-br"></div></div></div>
+</div>
+<p class="tco-msg" id="tco-msg" role="status" aria-live="polite"></p>
+<script>
+(function(){
+var root=document.getElementById('tco-root');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var K='tco-ask-counter-v1';
+var T={en:{title:'Ask Counter',instr:'Before your first ask, enter your guess: out of 10 drivers, how many will say yes? Then, after each ask, the Observer taps Yes or No. Keyboard: Tab to a button, Enter to press.',glab:'My guess:',gof:'yes out of 10 asks',yes:'Yes',no:'No',undo:'Undo last',reset:'Start again',confirm:'Clear the count and start again?',stats:function(n,y,z){return 'Asks: '+n+' · Yes: '+y+' · No: '+z;},bg:'Your guess',br:'Reality so far',
+msg:function(g,n,y){if(!n)return 'No asks yet. Your guess: '+g+' yes out of 10.';var p=Math.round(100*y/n);var gp=g*10;var s='So far '+y+' yes out of '+n+' asks ('+p+'%). You guessed '+gp+'%.';if(n<10)return s+' Keep going until you reach 10 asks.';if(p>gp)return s+' Reality beat your guess. Tonight, think about why you expected less.';if(p<gp)return s+' Fewer yes than you guessed. Look at the spot, the time and your ask before you look at yourself.';return s+' Spot on. Tonight, compare with your partner.';}},
+fr:{title:'Compteur de demandes',instr:'Avant la première demande, entrez votre pari : sur 10 conducteurs, combien diront oui ? Puis, après chaque demande, l’Observateur appuie sur Oui ou Non. Au clavier : Tab jusqu’au bouton, Entrée pour appuyer.',glab:'Mon pari :',gof:'oui sur 10 demandes',yes:'Oui',no:'Non',undo:'Annuler la dernière',reset:'Recommencer',confirm:'Effacer le compte et recommencer ?',stats:function(n,y,z){return 'Demandes : '+n+' · Oui : '+y+' · Non : '+z;},bg:'Votre pari',br:'La réalité',
+msg:function(g,n,y){if(!n)return 'Aucune demande pour l’instant. Votre pari : '+g+' oui sur 10.';var p=Math.round(100*y/n);var gp=g*10;var s='Pour l’instant '+y+' oui sur '+n+' demandes ('+p+' %). Vous aviez parié '+gp+' %.';if(n<10)return s+' Continuez jusqu’à 10 demandes.';if(p>gp)return s+' La réalité dépasse votre pari. Ce soir, demandez-vous pourquoi vous attendiez moins.';if(p<gp)return s+' Moins de oui que prévu. Regardez l’endroit, l’heure et votre demande avant de vous juger.';return s+' Pari exact. Ce soir, comparez avec votre partenaire.';}}};
+var st={lang:(document.documentElement.lang||'en').slice(0,2)==='fr'?'fr':'en',g:3,log:[]};
+try{var sv=JSON.parse(localStorage.getItem(K)||'null');if(sv&&Array.isArray(sv.log)){st.g=sv.g;st.log=sv.log;if(sv.lang)st.lang=sv.lang;}}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}
+function $(i){return document.getElementById(i);}
+function render(){var t=T[st.lang];root.setAttribute('lang',st.lang);
+$('tco-title').textContent=t.title;$('tco-instr').textContent=t.instr;$('tco-glab').textContent=t.glab;$('tco-gof').textContent=t.gof;
+$('tco-yl').textContent=t.yes;$('tco-nl').textContent=t.no;$('tco-undo').textContent=t.undo;$('tco-reset').textContent=t.reset;
+$('tco-bgl').textContent=t.bg;$('tco-brl').textContent=t.br;
+$('tco-en').setAttribute('aria-pressed',st.lang==='en');$('tco-fr').setAttribute('aria-pressed',st.lang==='fr');
+var y=st.log.filter(function(x){return x===1;}).length,n=st.log.length,z=n-y;
+$('tco-yc').textContent=y;$('tco-nc').textContent=z;
+$('tco-yes').setAttribute('aria-label',t.yes+', '+y);$('tco-no').setAttribute('aria-label',t.no+', '+z);
+$('tco-stats').textContent=t.stats(n,y,z);$('tco-g').value=st.g;
+$('tco-bg').style.width=(st.g*10)+'%';$('tco-br').style.width=(n?Math.round(100*y/n):0)+'%';
+$('tco-msg').textContent=t.msg(st.g,n,y);}
+function add(v){st.log.push(v);save();render();}
+$('tco-yes').addEventListener('click',function(){add(1);});
+$('tco-no').addEventListener('click',function(){add(0);});
+$('tco-undo').addEventListener('click',function(){st.log.pop();save();render();});
+$('tco-reset').addEventListener('click',function(){if(window.confirm(T[st.lang].confirm)){st.log=[];save();render();}});
+$('tco-g').addEventListener('change',function(){var v=parseInt(this.value,10);if(isNaN(v))v=0;st.g=Math.max(0,Math.min(10,v));save();render();});
+$('tco-en').addEventListener('click',function(){st.lang='en';save();render();});
+$('tco-fr').addEventListener('click',function(){st.lang='fr';save();render();});
+render();
+})();
+</script>
+</div>
+
+</body>
+</html>

@@ -51,6 +51,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-medievale.json | À la table des manuscrits, projet à importer dans l'outil | nouveau |
 | cours/crochet-carnet-de-jeanne.html | Le carnet de Jeanne : les mailles du crochet, des abréviations FR, US et UK aux diagrammes, ronds, textures et problèmes courants, en neuf carrés pour un coussin (8 h) | nouveau |
 | cours/crochet-carnet-de-jeanne.json | Le carnet de Jeanne, cours de crochet, projet à importer dans l'outil | nouveau |
+| cours/thumb-out-europe.html | Thumb Out Europe, Paris to Istanbul : défi de 15 jours en autostop et en binôme, une compétence par jour et une visio Jitsi chaque soir à 19 h | nouveau |
+| cours/thumb-out-europe.json | Thumb Out Europe, Paris to Istanbul, projet à importer dans l'outil | nouveau |
 
 ## Tests
 
@@ -95,6 +97,9 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/crochet-lecteur-de-diagramme.html | cours/crochet-carnet-de-jeanne.json (application « Le lecteur de diagramme ») | nouveau |
 | annexes/crochet-cercle-plat.html | cours/crochet-carnet-de-jeanne.json (application « Le cercle qui reste plat ») | nouveau |
 | annexes/crochet-docteur-des-bords.html | cours/crochet-carnet-de-jeanne.json (application « Le docteur des bords ») | nouveau |
+| annexes/europe-phrase-pocket.html | cours/thumb-out-europe.json (application « Phrase Pocket », jour 0) | nouveau |
+| annexes/europe-road-bingo.html | cours/thumb-out-europe.json (application « Road Bingo », jour 0) | nouveau |
+| annexes/europe-ask-counter.html | cours/thumb-out-europe.json (application « Ask Counter », jour 1) | nouveau |
 
 ## Audio
 
