@@ -48,7 +48,7 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
 | cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne, projet à importer dans l'outil | mis à jour |
 | cours/cuisine-medievale.html | À la table des manuscrits : lire le Viandier, le Ménagier de Paris et la Forme of Cury, la table et le calendrier du Moyen Âge, et trente recettes d'archives avec texte d'origine, traduction et version d'aujourd'hui (5 h 30) | nouveau |
-| cours/cuisine-medievale.json | À la table des manuscrits, projet à importer dans l'outil | nouveau |
+| cours/cuisine-medievale.json | À la table des manuscrits, projet à importer dans l'outil | mis à jour |
 | cours/crochet-carnet-de-jeanne.html | Le carnet de Jeanne : les mailles du crochet, des abréviations FR, US et UK aux diagrammes, ronds, textures et problèmes courants, en neuf carrés pour un coussin (8 h) | nouveau |
 | cours/crochet-carnet-de-jeanne.json | Le carnet de Jeanne, cours de crochet, projet à importer dans l'outil | nouveau |
 | cours/thumb-out-europe.html | Thumb Out Europe, Paris to Istanbul : défi de 15 jours en autostop et en binôme, une compétence par jour et une visio Jitsi chaque soir à 19 h | nouveau |
@@ -90,7 +90,7 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
 | annexes/lituanie-pate-de-ruta.html | cours/cuisine-lituanienne.json (application « La pâte à cepelinai ») | nouveau |
 | annexes/lituanie-table-des-douze.html | cours/cuisine-lituanienne.json (application « La table des douze ») | nouveau |
-| annexes/moyen-age-mortier-d-aude.html | cours/cuisine-medievale.json (application « Le mortier d'Aude ») | nouveau |
+| annexes/moyen-age-mortier.html | cours/cuisine-medievale.json (application « Le mortier ») | mis à jour |
 | annexes/moyen-age-jour-gras-jour-maigre.html | cours/cuisine-medievale.json (application « Jour gras, jour maigre ») | nouveau |
 | annexes/crochet-echelle-des-mailles.html | cours/crochet-carnet-de-jeanne.json (application « L'échelle des mailles ») | nouveau |
 | annexes/crochet-traducteur-de-patron.html | cours/crochet-carnet-de-jeanne.json (application « Le traducteur de patron ») | nouveau |
