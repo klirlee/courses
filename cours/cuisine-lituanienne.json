@@ -1,8 +1,8 @@
 {
  "meta": {
-  "title": "Skanaus ! Le carnet de cuisine lituanienne de Rūta",
+  "title": "Skanaus ! Le carnet de cuisine lituanienne",
   "author": "Pensa Studeo",
-  "description": "Seigle, pommes de terre, forêt, lait et miel, art de la table, fêtes et trente-six recettes lituaniennes publiées et notées sur LaMaistas.lt, racontés par une grand-mère de Dzūkija et son carnet taché de betterave.",
+  "description": "Seigle, pommes de terre, forêt, lait et miel, art de la table, fêtes et trente-six recettes lituaniennes publiées et notées sur LaMaistas.lt, à cuisiner chez soi.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Trakai_Island_Castle%2C_Lithuania_-_Diliff.jpg?width=1600",
   "imageAlt": "Le château de Trakai sur son île"
  },
@@ -65,15 +65,11 @@
   "mapPick": true,
   "mapBetween": false,
   "intro": {
-   "on": true,
+   "on": false,
    "style": "automne",
    "title": "Skanaus !",
-   "sub": "Le carnet de cuisine lituanienne de Rūta",
-   "lines": [
-    "Une maison de bois au bout d'un chemin de sable.",
-    "Du pain noir qu'on tranche lentement, un panier de cèpes.",
-    "Une grand-mère t'ouvre son carnet."
-   ],
+   "sub": "Le carnet de cuisine lituanienne",
+   "lines": [],
    "num": "",
    "numLabel": "",
    "img": "",
@@ -155,7 +151,7 @@
     "veilH": 75,
     "veilPos": "bottom",
     "veilFade": true,
-    "text": "Skanaus ! Le carnet de Rūta",
+    "text": "Skanaus ! La cuisine lituanienne",
     "textSize": 52,
     "textColor": "#ffffff",
     "textAlign": "left",
@@ -185,7 +181,7 @@
    {
     "id": "homeb03",
     "type": "text",
-    "html": "<p>Dans un village de Dzūkija, entre les pins et les champs de seigle, une grand-mère garde un carnet aux pages tachées de betterave et de pavot. Elle s'appelle Rūta, comme la petite herbe de son jardin, et ses petits-enfants l'appellent Močiutė.</p><p>Ce parcours t'ouvre sa maison. Tu fouilles le grenier et la cave, tu t'assois à sa table un dimanche, tu suis son année du carnaval à la veillée de Noël. Puis elle te confie son carnet : trente-six recettes, une par page, de l'hiver aux douceurs de la fin d'été. Chacune a été publiée par un cuisinier lituanien sur LaMaistas.lt et notée par des centaines de lecteurs.</p>"
+    "html": "<p>Entre les forêts de pins et les champs de seigle, la Lituanie cuisine ce que la terre veut bien donner : pommes de terre, betterave, champignons, baies, fromage frais, miel. Une cuisine franche, généreuse, et bien plus raffinée qu'on ne le croit.</p><p>Ce parcours t'ouvre la porte. Tu fouilles le grenier et la cave, tu t'assois à table un dimanche, tu suis l'année du carnaval à la veillée de Noël. Puis tu passes aux fourneaux : trente-six recettes, une par page, de l'hiver aux douceurs de la fin d'été. Chacune a été publiée par un cuisinier lituanien sur LaMaistas.lt et notée par des centaines de lecteurs.</p>"
    },
    {
     "id": "homeb04",
@@ -232,164 +228,8 @@
  },
  "modules": [
   {
-   "id": "m0",
-   "title": "Skanaus !",
-   "kind": "scenes",
-   "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/Juoda_duona.JPG?width=900",
-   "lessons": [
-    {
-     "id": "m0l1",
-     "title": "Skanaus !",
-     "kind": "seq",
-     "progression": "free",
-     "blocks": [],
-     "screens": [
-      {
-       "kind": "cine",
-       "style": "brume",
-       "title": "",
-       "text": "Dzūkija, une fin de septembre.\nLa brume traîne entre les pins.\nUne maison de bois fume au bout du chemin de sable.",
-       "speed": 1.35,
-       "dur": 0,
-       "sound": "",
-       "sfx": "",
-       "noEnd": true
-      },
-      {
-       "kind": "block",
-       "id": "m0l1s01",
-       "intro": "Sur le seuil, une femme aux mains farinées t'attend.\nElle s'appelle Rūta, comme la petite herbe qui pousse au jardin.\nElle a déjà coupé une tranche de pain noir pour toi.",
-       "introSpeed": 1.35,
-       "kicker": "Avant d'entrer",
-       "title": "Qu'apportes-tu à la table ?",
-       "text": "Trois à cinq mots qui te viennent quand on dit « cuisine lituanienne ». Tu les retrouveras dans tes notes.",
-       "bg": {
-        "mode": "dark",
-        "color": "",
-        "image": "",
-        "veil": 45
-       },
-       "deco": "particles",
-       "layout": "center",
-       "card": false,
-       "anim": "rise",
-       "sound": "",
-       "btn": "",
-       "wait": true,
-       "block": {
-        "id": "m0l1b01",
-        "type": "motscles",
-        "consigne": "Écris tes mots un par un, puis Entrée.",
-        "placeholder": "Un mot, puis Entrée",
-        "suggestions": [
-         {
-          "id": "m0l1b01i1",
-          "texte": "pomme de terre"
-         },
-         {
-          "id": "m0l1b01i2",
-          "texte": "seigle"
-         },
-         {
-          "id": "m0l1b01i3",
-          "texte": "aneth"
-         },
-         {
-          "id": "m0l1b01i4",
-          "texte": "forêt"
-         },
-         {
-          "id": "m0l1b01i5",
-          "texte": "betterave"
-         },
-         {
-          "id": "m0l1b01i6",
-          "texte": "miel"
-         }
-        ],
-        "max": 5,
-        "labelAdd": "",
-        "labelSugg": ""
-       }
-      },
-      {
-       "kind": "block",
-       "id": "m0l1s02",
-       "intro": "Sur la table, avant les assiettes, il y a le pain.\nRūta le pose au centre, le tranche lentement.\nPersonne ne commence avant elle.",
-       "introSpeed": 1.35,
-       "kicker": "Regarde",
-       "title": "",
-       "text": "",
-       "bg": {
-        "mode": "dark",
-        "color": "",
-        "image": "",
-        "veil": 45
-       },
-       "deco": "none",
-       "layout": "full",
-       "card": false,
-       "anim": "rise",
-       "sound": "",
-       "btn": "",
-       "wait": false,
-       "block": {
-        "id": "m0l1b02",
-        "type": "image",
-        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Juoda_duona.JPG?width=1600",
-        "caption": "Le pain noir de seigle, semé de graines de carvi, ouvre chaque repas chez Rūta.",
-        "alt": "Une miche de pain noir de seigle tranchée, la mie sombre parsemée de graines de carvi",
-        "size": "full",
-        "credit": "Photo : Šarūnas Šimkus, Wikimedia Commons"
-       }
-      },
-      {
-       "kind": "block",
-       "id": "m0l1s03",
-       "intro": "",
-       "introSpeed": 1.35,
-       "kicker": "La règle de la maison",
-       "title": "",
-       "text": "",
-       "bg": {
-        "mode": "solid",
-        "color": "#2e5a3c",
-        "image": "",
-        "veil": 0,
-        "texture": "plus"
-       },
-       "deco": "none",
-       "layout": "center",
-       "card": false,
-       "anim": "zoom",
-       "sound": "",
-       "btn": "",
-       "wait": false,
-       "block": {
-        "id": "m0l1b03",
-        "type": "statement",
-        "text": "Chez Rūta, une tranche de pain tombée se ramasse, et on l'embrasse.",
-        "variant": "d",
-        "color": "#d39a2c"
-       }
-      },
-      {
-       "kind": "cine",
-       "style": "aurore",
-       "title": "",
-       "text": "Skanaus.\nBon appétit, en lituanien.\nOuvrons le grenier.",
-       "speed": 1.35,
-       "dur": 0,
-       "sound": "",
-       "sfx": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "m1",
-   "title": "Le grenier de Rūta",
+   "title": "Le grenier lituanien",
    "cardImg": "https://commons.wikimedia.org/wiki/Special:FilePath/%C5%AAla001.JPG?width=900",
    "lessons": [
     {
@@ -447,8 +287,8 @@
        "type": "textgroup",
        "layout": "h2_body",
        "h1": "",
-       "h2": "Le grenier de Rūta",
-       "body": "<p>La maison de Rūta se trouve près de Varėna, dans la <strong>Dzūkija</strong>, la région des forêts de pins et des sols de sable du sud de la Lituanie. Sous le toit, il y a un grenier qui sent la farine et la pomme sèche. Des sacs de seigle, des tresses d'oignons, des chapelets de cèpes séchés au-dessus du poêle.</p><p>« Ici, on mange ce que la terre veut bien donner », dit-elle. Un climat frais et humide, des étés courts. Le seigle, la pomme de terre, la betterave, les baies et les champignons s'y plaisent. Le lait aussi, qui devient fromage frais et crème aigre.</p><p>Dans cette leçon, tu ouvres les sacs avec elle, puis tu pars en forêt.</p>",
+       "h2": "Le grenier lituanien",
+       "body": "<p>Monte au grenier d'une maison de campagne de la <strong>Dzūkija</strong>, la région des forêts de pins et des sols de sable du sud de la Lituanie. Ça sent la farine et la pomme sèche. Des sacs de seigle, des tresses d'oignons, des chapelets de cèpes qui sèchent au-dessus du poêle.</p><p>Ici, on mange ce que la terre veut bien donner. Un climat frais et humide, des étés courts : le seigle, la pomme de terre, la betterave, les baies et les champignons s'y plaisent. Le lait aussi, qui devient fromage frais et crème aigre.</p><p>Dans cette leçon, tu fais l'inventaire du garde-manger, puis tu pars en forêt. Prévois de bonnes chaussures.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -510,7 +350,7 @@
        "id": "m1l1b07",
        "type": "cols",
        "mode": "image-right",
-       "left": "<h3>La forêt nourricière</h3><p>En septembre, la Dzūkija part aux champignons. Les familles gardent leurs coins secrets et ne les transmettent qu'à ceux qui respectent la forêt. À Varėna, un festival du champignon ouvre chaque automne par un championnat de cueillette dans les bois.</p><p>Rūta cueille des cèpes, des girolles, des bolets. Elle en sèche une partie au-dessus du poêle, en marine une autre pour la table de Noël. Les myrtilles et les canneberges suivent le même chemin vers les bocaux.</p>",
+       "left": "<h3>La forêt nourricière</h3><p>En septembre, la Dzūkija part aux champignons. Les familles gardent leurs coins secrets et ne les transmettent qu'à ceux qui respectent la forêt. À Varėna, un festival du champignon ouvre chaque automne par un championnat de cueillette dans les bois.</p><p>On y cueille des cèpes, des girolles, des bolets. Une partie sèche au-dessus du poêle, une autre part en bocaux pour la table de Noël. Les myrtilles et les canneberges suivent le même chemin.</p>",
        "right": "",
        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Boletus_edulis1.jpg?width=1000",
        "alt": "Un cèpe au chapeau brun dans la mousse d'une forêt lituanienne",
@@ -546,7 +386,7 @@
        "id": "m1l1b08",
        "type": "note",
        "title": "Une règle qui ne se discute pas",
-       "text": "<p>Rūta ne ramasse que les champignons qu'elle connaît depuis l'enfance. Au moindre doute, le champignon reste dans la forêt. Si tu débutes, pars avec quelqu'un d'expérimenté ou montre ta cueillette à un pharmacien ou à une association de mycologie.</p>",
+       "text": "<p>On ne ramasse que les champignons qu'on connaît parfaitement. Au moindre doute, le champignon reste dans la forêt. Si tu débutes, pars avec quelqu'un d'expérimenté ou montre ta cueillette à un pharmacien ou à une association de mycologie.</p>",
        "tone": "warn",
        "bg": ""
       },
@@ -560,7 +400,7 @@
         {
          "id": "m1l1b09i1",
          "front": "Aneth",
-         "back": "Les krapai. Rūta en met sur les pommes de terre, dans la soupe rose, sur les concombres. Une botte entière n'effraie personne.",
+         "back": "Les krapai. On en met sur les pommes de terre, dans la soupe rose, sur les concombres. Une botte entière n'effraie personne.",
          "img": "",
          "alt": ""
         },
@@ -609,7 +449,7 @@
       {
        "id": "m1l1b10",
        "type": "sortcat",
-       "prompt": "Aide Rūta à ranger sa récolte. D'où vient chaque produit ?",
+       "prompt": "Range la récolte. D'où vient chaque produit ?",
        "shuffle": true,
        "showFb": true,
        "cats": [
@@ -712,7 +552,7 @@
       {
        "id": "m1l1b12",
        "type": "reflect",
-       "prompt": "Ouvre ton propre placard. Qu'as-tu déjà de la cuisine de Rūta ? Où trouverais-tu près de chez toi du pain de seigle dense, de la crème aigre ou de l'aneth frais ?",
+       "prompt": "Ouvre ton propre placard. Qu'as-tu déjà de la cuisine lituanienne ? Où trouverais-tu près de chez toi du pain de seigle dense, de la crème aigre ou de l'aneth frais ?",
        "placeholder": "Écris librement…"
       }
      ],
@@ -721,7 +561,7 @@
        "kind": "cine",
        "style": "papier",
        "title": "",
-       "text": "Juillet. Le seigle ondule derrière la grange.\nRūta étale les cèpes sur des journaux, au grenier.\nL'odeur monte jusqu'au toit.",
+       "text": "Juillet. Le seigle ondule derrière les granges.\nAu grenier, les cèpes sèchent sur des journaux.\nL'odeur monte jusqu'au toit.",
        "speed": 1.35,
        "dur": 0,
        "sound": "",
@@ -815,7 +655,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La cave fraîche",
-       "body": "<p>Sous la maison, Rūta descend quelques marches de pierre jusqu'à la cave. Il y fait frais même en juillet. Des pots de crème aigre, un linge noué qui goutte au-dessus d'une bassine, un saucisson fumé qui pend d'une poutre, des rayons de miel posés sur une assiette.</p><p>« Le lait se garde mal, alors on le transforme », dit-elle. Le lait caille et devient fromage frais. La crème s'épaissit. Le miel vient des ruches de son voisin, l'oncle <strong>Jonas</strong>, qui parle à ses abeilles chaque matin.</p><p>Dans cette leçon, tu goûtes ce que la cave garde, puis tu passes au jardin, où pousse l'herbe qui a donné son prénom à Rūta.</p>",
+       "body": "<p>Descends quelques marches de pierre : voici la cave. Il y fait frais même en juillet. Des pots de crème aigre, un linge noué qui goutte au-dessus d'une bassine, un saucisson fumé pendu à une poutre, des rayons de miel posés sur une assiette.</p><p>Le lait se garde mal, alors on le transforme. Il caille et devient fromage frais, la crème s'épaissit, le kéfir fermente. La viande se fume. Le miel, lui, se garde presque indéfiniment, et se boit même.</p><p>Dans cette leçon, tu goûtes ce que la cave garde, puis tu passes au jardin, où pousse une herbe que les Lituaniens chantent depuis des siècles.</p>",
        "align": "left",
        "color": ""
       },
@@ -836,7 +676,7 @@
         {
          "id": "m1l2b04i1",
          "title": "Varškė",
-         "body": "<p>Le fromage frais caillé est l'un des trésors de la cuisine lituanienne, riche en produits laitiers. Rūta laisse cailler le lait près du poêle, puis l'égoutte dans un linge. Elle en fait des crêpes, des beignets, un fromage pressé au carvi pour la Saint-Jean. Pressé et séché, il devient varškės sūris : celui de Lituanie bénéficie d'une indication géographique européenne.</p>",
+         "body": "<p>Le fromage frais caillé est l'un des trésors de la cuisine lituanienne, riche en produits laitiers. On laisse cailler le lait près du poêle, puis on l'égoutte dans un linge. On en fait des crêpes, des beignets, un fromage pressé au carvi pour la Saint-Jean. Pressé et séché, il devient varškės sūris : celui de Lituanie bénéficie d'une indication géographique européenne.</p>",
          "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaimi%C5%A1ka_var%C5%A1k%C4%97.JPG?width=900",
          "alt": "Un fromage frais de ferme blanc et granuleux"
         },
@@ -868,7 +708,7 @@
        "type": "cols",
        "mode": "image-left",
        "left": "",
-       "right": "<h3>Le jardin de rue</h3><p>Devant chaque maison, Rūta dit qu'il y avait autrefois un petit jardin de fleurs, et au milieu, de la <strong>rūta</strong>, la rue. C'est l'herbe la plus chantée des chansons populaires lituaniennes. Les jeunes filles en tressaient des couronnes, les mariées en portaient une le jour des noces.</p><p>On ne la cuisine pas : son goût est très amer et elle peut irriter la peau. Elle reste au jardin, avec ses fleurs jaunes et ses feuilles gris-bleu. Le prénom Rūta, lui, est resté très courant.</p>",
+       "right": "<h3>Le jardin de rue</h3><p>Devant les maisons de village, il y avait autrefois un petit jardin de fleurs, et au milieu, de la <strong>rūta</strong>, la rue. C'est l'herbe la plus chantée des chansons populaires lituaniennes. Les jeunes filles en tressaient des couronnes, les mariées en portaient une le jour des noces.</p><p>On ne la cuisine pas : son goût est très amer et elle peut irriter la peau. Elle reste au jardin, avec ses fleurs jaunes et ses feuilles gris-bleu. Le prénom Rūta, lui, est resté très courant.</p>",
        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ruta_graveolens_003.JPG?width=1000",
        "alt": "Une fleur de rue, petite et jaune, au milieu de feuilles bleutées",
        "imagePos": "left",
@@ -975,7 +815,7 @@
        ],
        "pass": "6-jaune-M",
        "autoOpen": false,
-       "prompt": "Rūta range ses recettes dans un coffret de bois. Trois indices dorment dans cette leçon : le nombre de produits lituaniens que la Commission européenne avait reconnus en 2014, la couleur des fleurs de la rue, l'initiale de l'hydromel des Baltes.",
+       "prompt": "Les recettes de la maison dorment dans un coffret de bois. Trois indices se cachent dans cette leçon : le nombre de produits lituaniens que la Commission européenne avait reconnus en 2014, la couleur des fleurs de la rue, l'initiale de l'hydromel des Baltes.",
        "label": "Ouvrir le coffret",
        "hint": "Le chiffre est dans la note sous les onglets, la couleur dans le jardin de rue, la lettre dans l'onglet sur le miel.",
        "success": "Le couvercle s'ouvre.",
@@ -983,25 +823,25 @@
        "align": "center",
        "gate": false,
        "onOk": "popup",
-       "okTitle": "La tisane de Rūta",
-       "okText": "<p>Dans le coffret, une fiche jaunie : « Pour les soirs de novembre, une cuillère de miel de Jonas dans une tasse de tilleul séché en juillet. On ne fait pas bouillir le miel : il se verse quand l'eau a un peu tiédi. »</p>",
+       "okTitle": "La tisane de novembre",
+       "okText": "<p>Dans le coffret, une fiche jaunie : « Pour les soirs de novembre, une cuillère de miel dans une tasse de tilleul séché en juillet. On ne fait pas bouillir le miel : il se verse quand l'eau a un peu tiédi. »</p>",
        "okImg": "",
        "okAlt": "",
-       "okLabel": "Relire la fiche de Rūta"
+       "okLabel": "Relire la fiche"
       },
       {
        "id": "m1l2b09",
        "type": "retenir",
        "genre": "retenir",
        "titre": "",
-       "corps": "<p>La cave de Rūta transforme pour garder : le lait devient fromage frais, crème aigre et kéfir, la viande se fume, le miel se garde et se boit. Au jardin, la rue ne se mange pas, elle se chante.</p>"
+       "corps": "<p>La cave transforme pour garder : le lait devient fromage frais, crème aigre et kéfir, la viande se fume, le miel se garde et se boit. Au jardin, la rue ne se mange pas, elle se chante.</p>"
       }
      ],
      "transAfter": {
       "kind": "cine",
       "style": "encre",
       "title": "",
-      "text": "Le grenier est rangé, la cave est pleine.\nLa famille arrive dimanche.\nRūta met la nappe de lin.",
+      "text": "Le grenier est rangé, la cave est pleine.\nDimanche, la famille vient déjeuner.\nOn sort la nappe de lin.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -1071,8 +911,8 @@
        "type": "textgroup",
        "layout": "h2_body",
        "h1": "",
-       "h2": "Un dimanche chez Rūta",
-       "body": "<p>Le dimanche, la famille revient de Vilnius et de Kaunas. Les petits-enfants courent jusqu'à la grange, le fils apporte un pot de miel de l'oncle Jonas. Rūta a mis une nappe de lin tissée par sa mère.</p><p>Au centre, le pain noir. Dans beaucoup de familles, c'est le père ou l'aîné qui le tranche, et chacun reçoit sa tranche de sa main. Le pain a une place d'honneur : on ne le jette pas, on ne le pose pas à l'envers, et s'il tombe, on le ramasse et on l'embrasse.</p><p>Puis viennent les plats, la crème aigre, l'aneth. Et le premier mot du repas : « Skanaus ! »</p>",
+       "h2": "Un dimanche à table",
+       "body": "<p>Imagine un dimanche à la campagne, près de Varėna. La famille revient de Vilnius et de Kaunas, quelqu'un apporte un pot de miel, la nappe de lin a été tissée par une arrière-grand-mère.</p><p>Au centre, le pain noir. Dans beaucoup de familles, c'est le père ou l'aîné qui le tranche, et chacun reçoit sa tranche de sa main. Le pain a une place d'honneur : on ne le jette pas, on ne le pose pas à l'envers, et s'il tombe, on le ramasse et on l'embrasse.</p><p>Puis viennent les plats, la crème aigre, l'aneth. Et le premier mot du repas : « Skanaus ! »</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -1084,7 +924,7 @@
       {
        "id": "m2l1b04",
        "type": "inlineexpand",
-       "intro": "À table, quelques mots reviennent toujours. Clique sur chacun pour l'entendre de la bouche de Rūta :",
+       "intro": "À table, quelques mots reviennent toujours. Clique sur chacun pour le découvrir :",
        "items": [
         {
          "id": "m2l1b04i1",
@@ -1099,20 +939,20 @@
         {
          "id": "m2l1b04i3",
          "title": "Ačiū",
-         "body": "« Merci. » Ačiū labai, merci beaucoup. Rūta le dit même à son pain quand il sort bien du four."
+         "body": "« Merci. » Ačiū labai, merci beaucoup. Certains le disent même au pain quand il sort bien du four."
         },
         {
          "id": "m2l1b04i4",
          "title": "Labai skanu",
-         "body": "« C'est très bon. » Le compliment qu'on fait à la cuisinière. Rūta répond qu'il en reste."
+         "body": "« C'est très bon. » Le compliment qu'on fait à la cuisinière ou au cuisinier. Attends-toi à être resservi."
         }
        ]
       },
       {
        "id": "m2l1b05",
        "type": "dodont",
-       "titreOui": "Chez Rūta, ça se fait",
-       "titreNon": "Chez Rūta, ça froisse",
+       "titreOui": "À table, ça se fait",
+       "titreNon": "À table, ça froisse",
        "srcRefs": [
         "s17",
         "s38"
@@ -1124,7 +964,7 @@
         },
         {
          "id": "m2l1b05i2",
-         "texte": "Ramasser une tranche tombée, et l'embrasser si tu veux faire sourire Rūta."
+         "texte": "Ramasser une tranche tombée, et l'embrasser si tu veux faire sourire tes hôtes."
         },
         {
          "id": "m2l1b05i3",
@@ -1153,12 +993,12 @@
        "srcRefs": [
         "s17"
        ],
-       "intro": "Léa, une amie de la petite-fille de Rūta, déjeune pour la première fois à la ferme. En passant la corbeille, elle fait tomber une tranche de pain noir. Elle la pousse du pied sous la table et en prend une autre.",
+       "intro": "Léa déjeune pour la première fois chez des amis, dans une ferme près de Varėna. En passant la corbeille, elle fait tomber une tranche de pain noir. Elle la pousse du pied sous la table et en prend une autre.",
        "paliers": [
         {
          "id": "m2l1b06i1",
          "titre": "Ce qui se passe",
-         "corps": "Rūta se lève sans rien dire, ramasse la tranche, l'essuie, la porte à ses lèvres et la pose sur le bord de son assiette. Léa rougit."
+         "corps": "La maîtresse de maison se lève sans rien dire, ramasse la tranche, l'essuie, la porte à ses lèvres et la pose sur le bord de son assiette. Léa rougit."
         },
         {
          "id": "m2l1b06i2",
@@ -1168,7 +1008,7 @@
         {
          "id": "m2l1b06i3",
          "titre": "Ce qu'elle aurait pu faire",
-         "corps": "Ramasser la tranche et la garder pour elle, ou la mettre de côté pour la poêle : le pain rassis devient kepta duona. Rūta lui a appris ce geste le soir même, avec de l'ail."
+         "corps": "Ramasser la tranche et la garder pour elle, ou la mettre de côté pour la poêle : le pain rassis devient kepta duona. On lui a appris ce geste le soir même, avec de l'ail."
         }
        ],
        "labelPrev": "",
@@ -1178,7 +1018,7 @@
        "id": "m2l1b07",
        "type": "cols",
        "mode": "image-right",
-       "left": "<h3>Les tables voisines</h3><p>La table lituanienne a toujours eu des voisins. À Trakai, entre deux châteaux, le grand-duc installa à la fin du XIVe siècle plusieurs centaines de familles <strong>karaïmes</strong>, un peuple turcique. Leurs maisons de bois ont trois fenêtres sur rue. Leur chausson à la viande de mouton, le kibinas, est devenu l'en-cas préféré du pays.</p><p>Les cuisines allemande, juive, polonaise ou biélorusse ont aussi laissé leur trace : le kugelis, les cepelinai, le gâteau à la broche. Rūta en rit : « Chez nous, même les plats voyagent. »</p>",
+       "left": "<h3>Les tables voisines</h3><p>La table lituanienne a toujours eu des voisins. À Trakai, entre deux châteaux, le grand-duc installa à la fin du XIVe siècle plusieurs centaines de familles <strong>karaïmes</strong>, un peuple turcique. Leurs maisons de bois ont trois fenêtres sur rue. Leur chausson à la viande de mouton, le kibinas, est devenu l'en-cas préféré du pays.</p><p>Les cuisines allemande, juive, polonaise ou biélorusse ont aussi laissé leur trace : le kugelis, les cepelinai, le gâteau à la broche. Preuve qu'en Lituanie, même les plats voyagent.</p>",
        "right": "",
        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Karaim-house-42.jpg?width=1000",
        "alt": "Une maison karaïme de Trakai, en bois peint, avec trois fenêtres sur rue",
@@ -1216,7 +1056,7 @@
        "type": "question",
        "question": "Tu es invité chez des amis lituaniens. Au début du repas, le pain circule. À la fin, ton hôte te ressert une troisième fois. Que fais-tu, et que dis-tu ?",
        "placeholder": "Décris tes gestes et tes mots…",
-       "labelReponse": "Voir ce que ferait Rūta",
+       "labelReponse": "Voir une réponse possible",
        "reponse": "Attends que le pain ait circulé, prends ta tranche et garde-la jusqu'au bout du repas. Quand on te ressert, accepte un peu si tu peux, puis dis : « Labai skanu, ačiū. » C'est très bon, merci. Si tu lèves un verre, regarde ton hôte et dis « Į sveikatą ! ».",
        "minimum": 0,
        "titreReponse": "",
@@ -1366,7 +1206,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "L'année dans l'assiette",
-       "body": "<p>Rūta n'a pas besoin de calendrier. Les crêpes disent que l'hiver va céder. La première soupe rose dit que l'été commence. Les paniers de cèpes annoncent l'automne, et le foin glissé sous la nappe, la veille de Noël.</p><p>Chaque fête a son plat, et souvent son rituel : un mannequin qu'on brûle, une couronne qu'on confie à la rivière, une place qu'on laisse vide. Suis l'année de Rūta sur la frise, du carnaval à la veillée de Noël.</p>",
+       "body": "<p>En Lituanie, l'assiette tient lieu de calendrier. Les crêpes disent que l'hiver va céder. La première soupe rose annonce l'été. Les paniers de cèpes annoncent l'automne, et le foin glissé sous la nappe, la veille de Noël.</p><p>Chaque fête a son plat, et souvent son rituel : un mannequin qu'on brûle, une couronne qu'on confie à la rivière, une place qu'on laisse vide. Suis l'année sur la frise, du carnaval à la veillée de Noël.</p>",
        "align": "left",
        "color": ""
       },
@@ -1448,7 +1288,7 @@
        "srcRefs": [
         "s6"
        ],
-       "corps": "<p>Selon l'ethnologue Libertas Klimka, les Lituaniens servaient autrefois neuf plats, car ils comptaient volontiers par neuf ou par dix. Le passage à douze serait venu plus tard, quand la vie des paysans s'est améliorée après l'abolition du servage en 1861.</p><p>On y voit aujourd'hui les douze mois de l'année ou les douze apôtres. Dans certaines régions, on en sert même treize. Rūta s'en tient à douze, et chacun doit goûter à tous.</p>"
+       "corps": "<p>Selon l'ethnologue Libertas Klimka, les Lituaniens servaient autrefois neuf plats, car ils comptaient volontiers par neuf ou par dix. Le passage à douze serait venu plus tard, quand la vie des paysans s'est améliorée après l'abolition du servage en 1861.</p><p>On y voit aujourd'hui les douze mois de l'année ou les douze apôtres. Dans certaines régions, on en sert même treize. La règle la plus suivie reste douze, et chacun doit goûter à tous.</p>"
       },
       {
        "id": "m2l2b06",
@@ -1510,7 +1350,7 @@
        "type": "retenir",
        "genre": "retenir",
        "titre": "À retenir",
-       "corps": "<p>Chez Rūta, chaque saison a sa table : les crêpes d'Užgavėnės, la soupe rose de fin mai, le fromage frais de la Saint-Jean, les champignons de septembre, le šakotis des noces et les douze plats de Kūčios.</p>",
+       "corps": "<p>Chaque saison a sa table : les crêpes d'Užgavėnės, la soupe rose de fin mai, le fromage frais de la Saint-Jean, les champignons de septembre, le šakotis des noces et les douze plats de Kūčios.</p>",
        "box": {
         "bg": "none",
         "bgColor": "",
@@ -1529,7 +1369,7 @@
       "kind": "cine",
       "style": "neige",
       "title": "",
-      "text": "Dehors, la neige couvre les pins.\nDedans, le poêle ronronne.\nRūta essuie ses mains et ouvre son carnet.",
+      "text": "Dehors, la neige couvre les pins.\nDedans, le poêle ronronne.\nLe carnet s'ouvre à la première page.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -1600,7 +1440,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le bruit de la râpe",
-       "body": "<p>En novembre, quand la nuit tombe à quatre heures, la cuisine de Rūta résonne du bruit de la râpe. Un seau de pommes de terre à ses pieds, un linge propre sur la chaise, la grande marmite qui chauffe. « Les farineuses de l'arrière-saison, pas les nouvelles », répète-t-elle.</p><p>La première page du carnet est la plus usée. Rūta y a recopié la recette de cepelinai la plus suivie du grand site de cuisine lituanien, celle que des centaines de familles ont notée : douze pommes de terre crues, trois cuites, une farce de viande, une sauce aux grattons.</p>",
+       "body": "<p>En novembre, quand la nuit tombe à quatre heures, les cuisines lituaniennes résonnent du bruit de la râpe. Un seau de pommes de terre, un linge propre, une grande marmite qui chauffe : le décor est planté. Choisis des farineuses de l'arrière-saison, jamais des nouvelles.</p><p>Voici les <strong>cepelinai</strong>, le plat national, dans la version la plus suivie du grand site de cuisine lituanien, notée par des centaines de familles : douze pommes de terre crues, trois cuites, une farce de viande, une sauce aux grattons. Prévois une heure, un tablier et un solide appétit.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -1613,7 +1453,7 @@
        "id": "m3l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Cepelinai su mėsa », de Sandra, sur <a href=\"https://www.lamaistas.lt/receptas/cepelinai-su-mesa-15014\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 565 votes de lecteurs et 47 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Cepelinai su mėsa », de Sandra, sur <a href=\"https://www.lamaistas.lt/receptas/cepelinai-su-mesa-15014\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 565 votes de lecteurs et 47 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -1746,7 +1586,7 @@
       {
        "id": "m3l1b08",
        "type": "html",
-       "code": "<div id=\"tcp-app\" class=\"tcp\" lang=\"fr\">\n<style>\n.tcp{--tcp-p:#2e5a3c;--tcp-a:#8a4f0a;--tcp-t:#22201b;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tcp-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tcp *{box-sizing:border-box}\n.tcp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tcp h3{font-family:\"Fraunces\",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tcp-p)}\n.tcp-lang,.tcp-var{display:flex;gap:6px;flex-wrap:wrap}\n.tcp-lang button,.tcp-var button,.tcp-btn{font:inherit;border:2px solid var(--tcp-p);background:#fff;color:var(--tcp-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tcp-lang button[aria-pressed=\"true\"],.tcp-var button[aria-pressed=\"true\"],.tcp-btn.tcp-main{background:var(--tcp-p);color:#fff}\n.tcp button:focus-visible,.tcp input:focus-visible{outline:3px solid var(--tcp-a);outline-offset:3px}\n.tcp-instr{margin:10px 0 12px;line-height:1.5}\n.tcp-lbl{font-weight:700;margin:6px 0}\n.tcp-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:10px}\n@media(min-width:560px){.tcp-grid{grid-template-columns:1fr 200px}}\n.tcp-row{margin-bottom:10px}\n.tcp-row label{display:flex;justify-content:space-between;gap:8px;font-weight:600}\n.tcp-row input[type=range]{width:100%;height:44px;accent-color:var(--tcp-p)}\n.tcp-val{font-variant-numeric:tabular-nums;color:var(--tcp-a);font-weight:700}\n.tcp-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}\n.tcp-check input{width:24px;height:24px;accent-color:var(--tcp-p)}\n.tcp-fig{text-align:center}\n.tcp-fig svg{width:100%;max-width:200px;height:auto}\n.tcp-ratio{font-size:.92rem;margin-top:6px}\n.tcp-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}\n.tcp-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tcp-p);line-height:1.5;min-height:3em}\n.tcp-out strong{color:var(--tcp-p)}\n</style>\n<div class=\"tcp-top\">\n<h3 id=\"tcp-title\"></h3>\n<div class=\"tcp-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tcp-instr\" id=\"tcp-instr\"></p>\n<p class=\"tcp-lbl\" id=\"tcp-varlbl\"></p>\n<div class=\"tcp-var\" role=\"group\" aria-labelledby=\"tcp-varlbl\">\n<button type=\"button\" id=\"tcp-v0\" data-v=\"old\" aria-pressed=\"true\"></button>\n<button type=\"button\" id=\"tcp-v1\" data-v=\"new\" aria-pressed=\"false\"></button>\n</div>\n<div class=\"tcp-grid\">\n<div>\n<div class=\"tcp-row\"><label for=\"tcp-r0\"><span data-k=\"raw\"></span><span class=\"tcp-val\" id=\"tcp-o0\"></span></label><input type=\"range\" id=\"tcp-r0\" min=\"1\" max=\"4\" step=\"0.5\" value=\"2\"></div>\n<div class=\"tcp-row\"><label for=\"tcp-r1\"><span data-k=\"cooked\"></span><span class=\"tcp-val\" id=\"tcp-o1\"></span></label><input type=\"range\" id=\"tcp-r1\" min=\"0\" max=\"2\" step=\"0.25\" value=\"1\"></div>\n<div class=\"tcp-row\"><label for=\"tcp-r2\"><span data-k=\"squeeze\"></span><span class=\"tcp-val\" id=\"tcp-o2\"></span></label><input type=\"range\" id=\"tcp-r2\" min=\"0\" max=\"2\" step=\"1\" value=\"1\"></div>\n<label class=\"tcp-check\"><input type=\"checkbox\" id=\"tcp-starch\"><span data-k=\"starch\"></span></label>\n</div>\n<div class=\"tcp-fig\">\n<svg viewBox=\"0 0 200 120\" role=\"img\" aria-labelledby=\"tcp-figdesc\"><ellipse id=\"tcp-shape\" cx=\"100\" cy=\"62\" rx=\"82\" ry=\"34\" fill=\"#efe6d2\" stroke=\"#8a7a5c\" stroke-width=\"3\"/><g id=\"tcp-cracks\" stroke=\"#7a5a3a\" stroke-width=\"3\" fill=\"none\" style=\"display:none\"><path d=\"M70 40 l8 14 l-6 10\"/><path d=\"M128 44 l-6 12 l8 12\"/></g><g id=\"tcp-drops\" fill=\"#9fb8c8\" style=\"display:none\"><circle cx=\"40\" cy=\"98\" r=\"5\"/><circle cx=\"160\" cy=\"100\" r=\"4\"/><circle cx=\"100\" cy=\"108\" r=\"4\"/></g></svg>\n<p class=\"tcp-ratio\" id=\"tcp-figdesc\"></p>\n</div>\n</div>\n<div class=\"tcp-actions\">\n<button type=\"button\" class=\"tcp-btn tcp-main\" id=\"tcp-try\"></button>\n<button type=\"button\" class=\"tcp-btn\" id=\"tcp-reset\"></button>\n</div>\n<div class=\"tcp-out\" id=\"tcp-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tcp-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar T={fr:{title:\"La pâte de Rūta\",instr:\"Avant de façonner les cepelinai, Rūta prépare la pâte. Choisis tes pommes de terre, règle les quantités et l'essorage avec les curseurs (au clavier : Tab, puis les flèches), décide si tu remets la fécule, puis plonge un premier zeppelin dans l'eau frémissante.\",varlbl:\"Tes pommes de terre\",old:\"Farineuses, de garde\",nw:\"Nouvelles, fermes\",raw:\"Râpées crues\",cooked:\"Cuites et écrasées\",squeeze:\"Essorage dans le linge\",sq:[\"léger\",\"moyen\",\"à fond\"],starch:\"Je remets la fécule déposée au fond du bol\",kg:\" kg\",try:\"Plonger un cepelinas\",reset:\"Recommencer\",\nfig:function(r,c,n){return \"Pâte : \"+r+\" kg crues et \"+c+\" kg cuites\"+(c>0?\", soit environ 1 part de cuite pour \"+n+\" de crue.\":\", sans pomme de terre cuite.\")},\nv:{variety:\"Le cepelinas s'ouvre dans l'eau. « Ces pommes de terre-là ne tiennent pas », dit Rūta. Il faut des variétés farineuses et tardives, riches en amidon.\",wet:\"La pâte rend de l'eau entre tes doigts et le cepelinas se délite en cuisant. Essore la râpée à fond dans un linge solide.\",starch:\"Il manque la colle. Laisse reposer l'eau d'essorage quelques minutes, jette le liquide et remets dans la pâte la fécule blanche déposée au fond.\",dry:\"La pâte se fendille quand tu la façonnes. Ajoute un peu de pomme de terre cuite écrasée, elle lie la râpée.\",soft:\"Trop de purée : la pâte colle aux mains et le cepelinas devient mou, presque sans goût de pomme de terre crue. Réduis la part cuite.\",ok:\"Le cepelinas remonte doucement à la surface après une vingtaine de minutes, lisse et brillant. Rūta le pique d'une fourchette : « Voilà un vrai zeppelin. » Ton équilibre est proche du repère de la maison : environ 1 part de cuite pour 3 à 4 parts de crue, bien essorée, avec sa fécule.\"}},\nen:{title:\"Rūta's dough\",instr:\"Before shaping the cepelinai, Rūta makes the dough. Pick your potatoes, set the amounts and the squeezing with the sliders (keyboard: Tab, then the arrow keys), decide whether to put the starch back, then drop a first zeppelin into simmering water.\",varlbl:\"Your potatoes\",old:\"Floury, late-season\",nw:\"New, waxy\",raw:\"Grated raw\",cooked:\"Boiled and mashed\",squeeze:\"Squeezing in the cloth\",sq:[\"light\",\"medium\",\"hard\"],starch:\"I put back the starch settled at the bottom of the bowl\",kg:\" kg\",try:\"Drop a cepelinas\",reset:\"Start again\",\nfig:function(r,c,n){return \"Dough: \"+r+\" kg raw and \"+c+\" kg cooked\"+(c>0?\", about 1 part cooked for \"+n+\" parts raw.\":\", with no cooked potato.\")},\nv:{variety:\"The cepelinas splits open in the water. \\\"These potatoes won't hold,\\\" says Rūta. You need floury, late varieties, rich in starch.\",wet:\"The dough leaks water between your fingers and the cepelinas falls apart while cooking. Squeeze the grated potato hard in a strong cloth.\",starch:\"The glue is missing. Let the squeezed water rest a few minutes, pour off the liquid and put the white starch from the bottom back into the dough.\",dry:\"The dough cracks when you shape it. Add a little mashed cooked potato, it binds the grated potato.\",soft:\"Too much mash: the dough sticks to your hands and the cepelinas turns soft, with hardly any taste of raw potato. Reduce the cooked share.\",ok:\"After about twenty minutes the cepelinas rises gently to the surface, smooth and glossy. Rūta pricks it with a fork: \\\"Now that is a real zeppelin.\\\" Your balance is close to the house rule: about 1 part cooked for 3 to 4 parts raw, well squeezed, with its starch.\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',variety='old';\nfunction q(id){return document.getElementById(id)}\nvar r=[0,1,2].map(function(i){return q('tcp-r'+i)});\nfunction fmt(x){return lang==='fr'?String(x).replace('.',','):String(x)}\nfunction vals(){return {raw:+r[0].value,cooked:+r[1].value,sq:+r[2].value,st:q('tcp-starch').checked}}\nfunction paint(){var L=T[lang],v=vals();q('tcp-o0').textContent=fmt(v.raw)+L.kg;q('tcp-o1').textContent=fmt(v.cooked)+L.kg;q('tcp-o2').textContent=L.sq[v.sq];\nr[0].setAttribute('aria-valuetext',fmt(v.raw)+L.kg);r[1].setAttribute('aria-valuetext',fmt(v.cooked)+L.kg);r[2].setAttribute('aria-valuetext',L.sq[v.sq]);\nvar n=v.cooked>0?Math.round(v.raw/v.cooked*10)/10:0;q('tcp-figdesc').textContent=L.fig(fmt(v.raw),fmt(v.cooked),fmt(n))}\nfunction shape(state){q('tcp-cracks').style.display=state==='crack'?'':'none';q('tcp-drops').style.display=state==='wet'?'':'none';q('tcp-shape').setAttribute('fill',state==='ok'?'#f3e9cf':(state==='soft'?'#f6f1e4':'#e6dcc4'))}\nfunction verdict(){var L=T[lang].v,v=vals(),o=q('tcp-out'),m=[],st='ok';var ratio=v.raw?v.cooked/v.raw:0;\nif(variety==='new'){m.push(L.variety);st='crack'}\nif(v.sq<2){m.push(L.wet);st='wet'}\nif(!v.st){m.push(L.starch);if(st==='ok')st='crack'}\nif(ratio<0.2){m.push(L.dry);if(st==='ok')st='crack'}else if(ratio>0.4){m.push(L.soft);if(st==='ok')st='soft'}\nshape(st);o.innerHTML=m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok}\nfunction setVar(x){variety=x;root.querySelectorAll('.tcp-var button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===x?'true':'false')});q('tcp-out').textContent=''}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tcp-title').textContent=L.title;q('tcp-instr').textContent=L.instr;q('tcp-varlbl').textContent=L.varlbl;q('tcp-v0').textContent=L.old;q('tcp-v1').textContent=L.nw;\nroot.querySelectorAll('[data-k]').forEach(function(e){e.textContent=L[e.dataset.k]});q('tcp-try').textContent=L.try;q('tcp-reset').textContent=L.reset;\nroot.querySelectorAll('.tcp-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tcp-out').textContent='';paint()}\nr.forEach(function(x){x.addEventListener('input',paint)});\nroot.querySelectorAll('.tcp-var button').forEach(function(b){b.addEventListener('click',function(){setVar(b.dataset.v)})});\nq('tcp-try').addEventListener('click',verdict);\nq('tcp-reset').addEventListener('click',function(){r[0].value=2;r[1].value=1;r[2].value=1;q('tcp-starch').checked=false;setVar('old');shape('ok');paint()});\nroot.querySelectorAll('.tcp-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
+       "code": "<div id=\"tcp-app\" class=\"tcp\" lang=\"fr\">\n<style>\n.tcp{--tcp-p:#2e5a3c;--tcp-a:#8a4f0a;--tcp-t:#22201b;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tcp-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tcp *{box-sizing:border-box}\n.tcp-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tcp h3{font-family:\"Fraunces\",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tcp-p)}\n.tcp-lang,.tcp-var{display:flex;gap:6px;flex-wrap:wrap}\n.tcp-lang button,.tcp-var button,.tcp-btn{font:inherit;border:2px solid var(--tcp-p);background:#fff;color:var(--tcp-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tcp-lang button[aria-pressed=\"true\"],.tcp-var button[aria-pressed=\"true\"],.tcp-btn.tcp-main{background:var(--tcp-p);color:#fff}\n.tcp button:focus-visible,.tcp input:focus-visible{outline:3px solid var(--tcp-a);outline-offset:3px}\n.tcp-instr{margin:10px 0 12px;line-height:1.5}\n.tcp-lbl{font-weight:700;margin:6px 0}\n.tcp-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:10px}\n@media(min-width:560px){.tcp-grid{grid-template-columns:1fr 200px}}\n.tcp-row{margin-bottom:10px}\n.tcp-row label{display:flex;justify-content:space-between;gap:8px;font-weight:600}\n.tcp-row input[type=range]{width:100%;height:44px;accent-color:var(--tcp-p)}\n.tcp-val{font-variant-numeric:tabular-nums;color:var(--tcp-a);font-weight:700}\n.tcp-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600}\n.tcp-check input{width:24px;height:24px;accent-color:var(--tcp-p)}\n.tcp-fig{text-align:center}\n.tcp-fig svg{width:100%;max-width:200px;height:auto}\n.tcp-ratio{font-size:.92rem;margin-top:6px}\n.tcp-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}\n.tcp-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tcp-p);line-height:1.5;min-height:3em}\n.tcp-out strong{color:var(--tcp-p)}\n</style>\n<div class=\"tcp-top\">\n<h3 id=\"tcp-title\"></h3>\n<div class=\"tcp-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tcp-instr\" id=\"tcp-instr\"></p>\n<p class=\"tcp-lbl\" id=\"tcp-varlbl\"></p>\n<div class=\"tcp-var\" role=\"group\" aria-labelledby=\"tcp-varlbl\">\n<button type=\"button\" id=\"tcp-v0\" data-v=\"old\" aria-pressed=\"true\"></button>\n<button type=\"button\" id=\"tcp-v1\" data-v=\"new\" aria-pressed=\"false\"></button>\n</div>\n<div class=\"tcp-grid\">\n<div>\n<div class=\"tcp-row\"><label for=\"tcp-r0\"><span data-k=\"raw\"></span><span class=\"tcp-val\" id=\"tcp-o0\"></span></label><input type=\"range\" id=\"tcp-r0\" min=\"1\" max=\"4\" step=\"0.5\" value=\"2\"></div>\n<div class=\"tcp-row\"><label for=\"tcp-r1\"><span data-k=\"cooked\"></span><span class=\"tcp-val\" id=\"tcp-o1\"></span></label><input type=\"range\" id=\"tcp-r1\" min=\"0\" max=\"2\" step=\"0.25\" value=\"1\"></div>\n<div class=\"tcp-row\"><label for=\"tcp-r2\"><span data-k=\"squeeze\"></span><span class=\"tcp-val\" id=\"tcp-o2\"></span></label><input type=\"range\" id=\"tcp-r2\" min=\"0\" max=\"2\" step=\"1\" value=\"1\"></div>\n<label class=\"tcp-check\"><input type=\"checkbox\" id=\"tcp-starch\"><span data-k=\"starch\"></span></label>\n</div>\n<div class=\"tcp-fig\">\n<svg viewBox=\"0 0 200 120\" role=\"img\" aria-labelledby=\"tcp-figdesc\"><ellipse id=\"tcp-shape\" cx=\"100\" cy=\"62\" rx=\"82\" ry=\"34\" fill=\"#efe6d2\" stroke=\"#8a7a5c\" stroke-width=\"3\"/><g id=\"tcp-cracks\" stroke=\"#7a5a3a\" stroke-width=\"3\" fill=\"none\" style=\"display:none\"><path d=\"M70 40 l8 14 l-6 10\"/><path d=\"M128 44 l-6 12 l8 12\"/></g><g id=\"tcp-drops\" fill=\"#9fb8c8\" style=\"display:none\"><circle cx=\"40\" cy=\"98\" r=\"5\"/><circle cx=\"160\" cy=\"100\" r=\"4\"/><circle cx=\"100\" cy=\"108\" r=\"4\"/></g></svg>\n<p class=\"tcp-ratio\" id=\"tcp-figdesc\"></p>\n</div>\n</div>\n<div class=\"tcp-actions\">\n<button type=\"button\" class=\"tcp-btn tcp-main\" id=\"tcp-try\"></button>\n<button type=\"button\" class=\"tcp-btn\" id=\"tcp-reset\"></button>\n</div>\n<div class=\"tcp-out\" id=\"tcp-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tcp-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar T={fr:{title:\"La pâte à cepelinai\",instr:\"Avant de façonner les cepelinai, prépare la pâte. Choisis tes pommes de terre, règle les quantités et l'essorage avec les curseurs (au clavier : Tab, puis les flèches), décide si tu remets la fécule, puis plonge un premier zeppelin dans l'eau frémissante.\",varlbl:\"Tes pommes de terre\",old:\"Farineuses, de garde\",nw:\"Nouvelles, fermes\",raw:\"Râpées crues\",cooked:\"Cuites et écrasées\",squeeze:\"Essorage dans le linge\",sq:[\"léger\",\"moyen\",\"à fond\"],starch:\"Je remets la fécule déposée au fond du bol\",kg:\" kg\",try:\"Plonger un cepelinas\",reset:\"Recommencer\",\nfig:function(r,c,n){return \"Pâte : \"+r+\" kg crues et \"+c+\" kg cuites\"+(c>0?\", soit environ 1 part de cuite pour \"+n+\" de crue.\":\", sans pomme de terre cuite.\")},\nv:{variety:\"Le cepelinas s'ouvre dans l'eau. Ces pommes de terre-là ne tiennent pas. Il faut des variétés farineuses et tardives, riches en amidon.\",wet:\"La pâte rend de l'eau entre tes doigts et le cepelinas se délite en cuisant. Essore la râpée à fond dans un linge solide.\",starch:\"Il manque la colle. Laisse reposer l'eau d'essorage quelques minutes, jette le liquide et remets dans la pâte la fécule blanche déposée au fond.\",dry:\"La pâte se fendille quand tu la façonnes. Ajoute un peu de pomme de terre cuite écrasée, elle lie la râpée.\",soft:\"Trop de purée : la pâte colle aux mains et le cepelinas devient mou, presque sans goût de pomme de terre crue. Réduis la part cuite.\",ok:\"Le cepelinas remonte doucement à la surface après une vingtaine de minutes, lisse et brillant. Pique-le d'une fourchette : voilà un vrai zeppelin. Ton équilibre est proche du repère de la maison : environ 1 part de cuite pour 3 à 4 parts de crue, bien essorée, avec sa fécule.\"}},\nen:{title:\"Cepelinai dough\",instr:\"Before shaping the cepelinai, make the dough. Pick your potatoes, set the amounts and the squeezing with the sliders (keyboard: Tab, then the arrow keys), decide whether to put the starch back, then drop a first zeppelin into simmering water.\",varlbl:\"Your potatoes\",old:\"Floury, late-season\",nw:\"New, waxy\",raw:\"Grated raw\",cooked:\"Boiled and mashed\",squeeze:\"Squeezing in the cloth\",sq:[\"light\",\"medium\",\"hard\"],starch:\"I put back the starch settled at the bottom of the bowl\",kg:\" kg\",try:\"Drop a cepelinas\",reset:\"Start again\",\nfig:function(r,c,n){return \"Dough: \"+r+\" kg raw and \"+c+\" kg cooked\"+(c>0?\", about 1 part cooked for \"+n+\" parts raw.\":\", with no cooked potato.\")},\nv:{variety:\"The cepelinas splits open in the water. These potatoes won't hold. You need floury, late varieties, rich in starch.\",wet:\"The dough leaks water between your fingers and the cepelinas falls apart while cooking. Squeeze the grated potato hard in a strong cloth.\",starch:\"The glue is missing. Let the squeezed water rest a few minutes, pour off the liquid and put the white starch from the bottom back into the dough.\",dry:\"The dough cracks when you shape it. Add a little mashed cooked potato, it binds the grated potato.\",soft:\"Too much mash: the dough sticks to your hands and the cepelinas turns soft, with hardly any taste of raw potato. Reduce the cooked share.\",ok:\"After about twenty minutes the cepelinas rises gently to the surface, smooth and glossy. Prick it with a fork: now that is a real zeppelin. Your balance is close to the house rule: about 1 part cooked for 3 to 4 parts raw, well squeezed, with its starch.\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',variety='old';\nfunction q(id){return document.getElementById(id)}\nvar r=[0,1,2].map(function(i){return q('tcp-r'+i)});\nfunction fmt(x){return lang==='fr'?String(x).replace('.',','):String(x)}\nfunction vals(){return {raw:+r[0].value,cooked:+r[1].value,sq:+r[2].value,st:q('tcp-starch').checked}}\nfunction paint(){var L=T[lang],v=vals();q('tcp-o0').textContent=fmt(v.raw)+L.kg;q('tcp-o1').textContent=fmt(v.cooked)+L.kg;q('tcp-o2').textContent=L.sq[v.sq];\nr[0].setAttribute('aria-valuetext',fmt(v.raw)+L.kg);r[1].setAttribute('aria-valuetext',fmt(v.cooked)+L.kg);r[2].setAttribute('aria-valuetext',L.sq[v.sq]);\nvar n=v.cooked>0?Math.round(v.raw/v.cooked*10)/10:0;q('tcp-figdesc').textContent=L.fig(fmt(v.raw),fmt(v.cooked),fmt(n))}\nfunction shape(state){q('tcp-cracks').style.display=state==='crack'?'':'none';q('tcp-drops').style.display=state==='wet'?'':'none';q('tcp-shape').setAttribute('fill',state==='ok'?'#f3e9cf':(state==='soft'?'#f6f1e4':'#e6dcc4'))}\nfunction verdict(){var L=T[lang].v,v=vals(),o=q('tcp-out'),m=[],st='ok';var ratio=v.raw?v.cooked/v.raw:0;\nif(variety==='new'){m.push(L.variety);st='crack'}\nif(v.sq<2){m.push(L.wet);st='wet'}\nif(!v.st){m.push(L.starch);if(st==='ok')st='crack'}\nif(ratio<0.2){m.push(L.dry);if(st==='ok')st='crack'}else if(ratio>0.4){m.push(L.soft);if(st==='ok')st='soft'}\nshape(st);o.innerHTML=m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok}\nfunction setVar(x){variety=x;root.querySelectorAll('.tcp-var button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===x?'true':'false')});q('tcp-out').textContent=''}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tcp-title').textContent=L.title;q('tcp-instr').textContent=L.instr;q('tcp-varlbl').textContent=L.varlbl;q('tcp-v0').textContent=L.old;q('tcp-v1').textContent=L.nw;\nroot.querySelectorAll('[data-k]').forEach(function(e){e.textContent=L[e.dataset.k]});q('tcp-try').textContent=L.try;q('tcp-reset').textContent=L.reset;\nroot.querySelectorAll('.tcp-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tcp-out').textContent='';paint()}\nr.forEach(function(x){x.addEventListener('input',paint)});\nroot.querySelectorAll('.tcp-var button').forEach(function(b){b.addEventListener('click',function(){setVar(b.dataset.v)})});\nq('tcp-try').addEventListener('click',verdict);\nq('tcp-reset').addEventListener('click',function(){r[0].value=2;r[1].value=1;r[2].value=1;q('tcp-starch').checked=false;setVar('old');shape('ok');paint()});\nroot.querySelectorAll('.tcp-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
        "box": {
         "bg": "none",
         "bgColor": "",
@@ -1766,7 +1606,7 @@
        "style": "bullet",
        "altFor": "m3l1b08",
        "items": [
-        "La pâte de Rūta, version texte : il faut des pommes de terre farineuses et tardives, riches en amidon. Les nouvelles, trop fermes, se délitent.",
+        "La pâte à cepelinai, version texte : il faut des pommes de terre farineuses et tardives, riches en amidon. Les nouvelles, trop fermes, se délitent.",
         "La râpée crue doit être essorée à fond. Trop humide, le cepelinas se défait dans l'eau.",
         "La fécule déposée au fond de l'eau d'essorage se remet dans la pâte : c'est la colle.",
         "Repère de la recette : 3 pommes de terre cuites pour 12 crues, soit environ 1 part de cuite pour 4 de crue."
@@ -1867,7 +1707,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le plat du samedi pour le dimanche",
-       "body": "<p>Le samedi après-midi, la maison sent l'oignon et la marjolaine. Rūta enfourne le grand plat graissé au saindoux et ne l'ouvre plus pendant une heure. « Le kugelis se fait la veille. Réchauffé, il est meilleur. »</p><p>Le <strong>kugelis</strong>, qu'on appelle aussi bulvių plokštainis, est arrivé avec les traditions allemandes. La recette de Regina, très suivie, est d'une simplicité de grand-mère : des pommes de terre râpées avec un oignon, un œuf, un peu de crème aigre et de farine, une pincée de marjolaine. On le mange avec des grattons bien chauds.</p>",
+       "body": "<p>Le samedi après-midi, la maison sent l'oignon et la marjolaine. Le grand plat graissé au saindoux file au four pour une heure, et on ne l'ouvre plus. Un conseil de connaisseur : fais-le la veille, il est encore meilleur réchauffé.</p><p>Le <strong>kugelis</strong>, qu'on appelle aussi bulvių plokštainis, est arrivé avec les traditions allemandes. La recette de Regina, très suivie, a une simplicité désarmante : des pommes de terre râpées avec un oignon, un œuf, un peu de crème aigre et de farine, une pincée de marjolaine. Sers-le avec des grattons bien chauds.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -1878,7 +1718,7 @@
        "id": "m3l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Kugelis », de Regina R., sur <a href=\"https://www.lamaistas.lt/receptas/kugelis-17103\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 106 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Kugelis », de Regina R., sur <a href=\"https://www.lamaistas.lt/receptas/kugelis-17103\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 106 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -1986,12 +1826,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "La recette publiée ne donne pas la température du four. Rūta règle le sien vers 180 °C et attend que la croûte soit bien brune. La crème aigre, mêlée tout de suite à la râpée, l'aide à garder sa couleur.",
+       "text": "La recette publiée ne donne pas la température du four. Compte environ 180 °C et attends que la croûte soit bien brune. La crème aigre, mêlée tout de suite à la râpée, l'aide à garder sa couleur.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -2073,7 +1913,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les galettes du dimanche soir",
-       "body": "<p>Le dimanche soir, il reste toujours des pommes de terre dans le seau. Rūta sort la poêle en fonte, la plus lourde, celle qui ne refroidit pas quand on y pose la pâte. Les petits-enfants comptent les galettes à voix haute et elle fait semblant de se tromper.</p><p>Les <strong>bulviniai blynai</strong> se font avec des pommes de terre crues, râpées fin avec un oignon. La recette la plus votée du site n'y met qu'un œuf, une cuillerée de farine et du sel. Le reste tient à l'huile bien chaude et à la patience.</p>",
+       "body": "<p>Le dimanche soir, il reste toujours des pommes de terre dans le seau. Sors ta poêle la plus lourde, celle qui ne refroidit pas quand la pâte la touche. Et prépare-toi à compter : les galettes disparaissent plus vite qu'elles ne cuisent.</p><p>Les <strong>bulviniai blynai</strong> se font avec des pommes de terre crues, râpées fin avec un oignon. La recette la plus votée du site n'y ajoute qu'un œuf, une cuillerée de farine et du sel. Tout le reste tient à l'huile bien chaude et à ta patience.</p>",
        "align": "left",
        "color": ""
       },
@@ -2081,7 +1921,7 @@
        "id": "m3l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Tradiciniai bulviniai blynai », de Lina, sur <a href=\"https://www.lamaistas.lt/receptas/tradiciniai-bulviniai-blynai-45750\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 256 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Tradiciniai bulviniai blynai », de Lina, sur <a href=\"https://www.lamaistas.lt/receptas/tradiciniai-bulviniai-blynai-45750\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 256 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -2185,7 +2025,7 @@
        "id": "m3l3b07",
        "type": "minuteur",
        "title": "Une face, puis l'autre",
-       "text": "La recette ne compte pas les minutes. Rūta retourne la galette quand le bord est doré et se détache seul, au bout de trois à quatre minutes.",
+       "text": "La recette ne compte pas les minutes. Retourne la galette quand le bord est doré et se détache seul, au bout de trois à quatre minutes.",
        "duration": 210,
        "style": "anneau",
        "start": "button",
@@ -2259,7 +2099,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La galette de Samogitie",
-       "body": "<p>Rūta tient cette page de Danutė, une voisine née près de Telšiai, à l'ouest, dans la Samogitie. Les deux femmes se disputent depuis trente ans sur la bonne épaisseur. Pour une fois, elles sont d'accord sur une recette trouvée en ligne, celle de Jolita, qui finit les galettes au four.</p><p>Les <strong>žemaičių blynai</strong> se font avec des pommes de terre cuites dans leur peau, écrasées, puis refermées sur une farce de viande. On les sert avec de la crème aigre, ou, comme chez les grands-mères, avec du beurre fondu mêlé de crème aigre.</p>",
+       "body": "<p>Direction l'ouest du pays, la Samogitie, autour de Telšiai. Là-bas, on ne plaisante pas avec l'épaisseur des galettes, et chaque famille défend la sienne. La recette de Jolita a un atout : elle finit les galettes au four, et ça change tout.</p><p>Les <strong>žemaičių blynai</strong> se font avec des pommes de terre cuites dans leur peau, écrasées, puis refermées sur une farce de viande. On les sert avec de la crème aigre, ou à l'ancienne, avec du beurre fondu mêlé de crème aigre.</p>",
        "align": "left",
        "color": ""
       },
@@ -2267,7 +2107,7 @@
        "id": "m3l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Žemaičių blynai orkaitėje », de Jolita, sur <a href=\"https://www.lamaistas.lt/receptas/zemaiciu-blynai-orkaiteje-taip-daug-greiciau-ir-labai-skanu-57444\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 109 votes de lecteurs et 15 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Žemaičių blynai orkaitėje », de Jolita, sur <a href=\"https://www.lamaistas.lt/receptas/zemaiciu-blynai-orkaiteje-taip-daug-greiciau-ir-labai-skanu-57444\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 109 votes de lecteurs et 15 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -2414,7 +2254,7 @@
       "kind": "cine",
       "style": "neige",
       "title": "",
-      "text": "Dehors, la neige couvre les pins.\nDedans, le poêle ronronne.\nRūta essuie ses mains et tourne la page.",
+      "text": "Dehors, la neige couvre les pins.\nDedans, le poêle ronronne.\nOn tourne la page.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -2477,7 +2317,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le jour du cochon",
-       "body": "<p>Dans la jeunesse de Rūta, le jour où l'on tuait le cochon, avant les grands froids, tout le village venait aider. Rien ne se perdait. Les boyaux, lavés à l'eau froide dans la cour, servaient à faire les <strong>vėdarai</strong>, des saucisses de pommes de terre râpées et de lard.</p><p>Aujourd'hui, Rūta suit la recette de Dalia, écrite pour ceux qui n'en ont jamais fait. Des boyaux du commerce, trempés deux ou trois heures, une râpée ébouillantée au lait, du lard fumé. On les mange brûlants, avec de la crème aigre, et chez Rūta avec de la choucroute, comme sur la photo.</p>",
+       "body": "<p>Autrefois, le jour où l'on tuait le cochon, avant les grands froids, tout le village venait aider. Rien ne se perdait. Les boyaux, lavés à l'eau froide dans la cour, servaient à faire les <strong>vėdarai</strong>, des saucisses de pommes de terre râpées et de lard.</p><p>Rassure-toi, la recette de Dalia est écrite pour ceux qui n'en ont jamais fait. Des boyaux du commerce trempés deux ou trois heures, une râpée ébouillantée au lait, du lard fumé. On les mange brûlants, avec de la crème aigre, et volontiers avec de la choucroute, comme sur la photo.</p>",
        "align": "left",
        "color": ""
       },
@@ -2485,7 +2325,7 @@
        "id": "m3l5b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Tradiciniai bulviniai vėdarai », de Dalia, Gera virtuvė, sur <a href=\"https://www.lamaistas.lt/receptas/tradiciniai-bulviniai-vedarai-pavyks-net-pradededantiems-58702\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 79 votes de lecteurs et 23 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Tradiciniai bulviniai vėdarai », de Dalia, Gera virtuvė, sur <a href=\"https://www.lamaistas.lt/receptas/tradiciniai-bulviniai-vedarai-pavyks-net-pradededantiems-58702\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 79 votes de lecteurs et 23 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -2689,7 +2529,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les petits pigeons du chou",
-       "body": "<p><strong>Balandėliai</strong> veut dire « petits pigeons ». Personne dans la famille ne sait pourquoi, et Rūta aime laisser la question en suspens. Peut-être pour leur forme ronde, serrée comme un oiseau dans la main.</p><p>La recette de Vida est celle des dimanches : un chou frais blanchi entier, une farce de porc et de riz à peine cuit, des rouleaux dorés à la poêle puis mijotés dans un bouillon au laurier et à la tomate, lié à la crème aigre. La photo montre une version sans viande, que Rūta fait les jours maigres avec des champignons.</p>",
+       "body": "<p><strong>Balandėliai</strong> veut dire « petits pigeons ». Personne ne sait vraiment pourquoi. Peut-être pour leur forme ronde, serrée comme un oiseau dans la main. Le mystère fait partie du charme.</p><p>La recette de Vida est celle des dimanches : un chou frais blanchi entier, une farce de porc et de riz à peine cuit, des rouleaux dorés à la poêle puis mijotés dans un bouillon au laurier et à la tomate, lié à la crème aigre. La photo montre une version sans viande, aux champignons, parfaite pour les jours maigres.</p>",
        "align": "left",
        "color": ""
       },
@@ -2697,7 +2537,7 @@
        "id": "m3l6b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Balandėliai su tradiciniu padažu », de Vida, sur <a href=\"https://www.lamaistas.lt/receptas/balandeliai-su-tradiciniu-padazu-45323\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 32 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Balandėliai su tradiciniu padažu », de Vida, sur <a href=\"https://www.lamaistas.lt/receptas/balandeliai-su-tradiciniu-padazu-45323\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 32 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -2892,7 +2732,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La pâte coupée au couteau",
-       "body": "<p>Quand la mère de Rūta n'avait plus que de la farine, un œuf et un bol de crème, elle faisait des <strong>skryliai</strong>. Une pâte simple, étalée sur la table, coupée en losanges au couteau, jetée dans l'eau bouillante.</p><p>La recette de Justina reprend ce geste à l'identique, avec une sauce à la poitrine fumée, à l'aneth et aux fanes d'oignon. Son astuce plaît à Rūta : une louche d'eau de cuisson dans la sauce pour la lier. Un plat de rien du tout, dit-elle, et les assiettes reviennent toujours vides.</p>",
+       "body": "<p>Il reste de la farine, un œuf, un bol de crème, et rien d'autre ? C'est l'heure des <strong>skryliai</strong>. Une pâte simple, étalée sur la table, coupée en losanges au couteau, jetée dans l'eau bouillante.</p><p>La recette de Justina reprend ce geste à l'identique, avec une sauce à la poitrine fumée, à l'aneth et aux fanes d'oignon. Son astuce vaut de l'or : une louche d'eau de cuisson dans la sauce pour la lier. Un plat de trois fois rien, et les assiettes reviennent toujours vides.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -2903,7 +2743,7 @@
        "id": "m3l7b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Skryliai su šoninės padažiuku », de Justina Šakėnaitė, sur <a href=\"https://www.lamaistas.lt/receptas/skryliai-su-sonines-padaziuku-taupu-ir-skanu-57760\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 26 votes de lecteurs et 4 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Skryliai su šoninės padažiuku », de Justina Šakėnaitė, sur <a href=\"https://www.lamaistas.lt/receptas/skryliai-su-sonines-padaziuku-taupu-ir-skanu-57760\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 26 votes de lecteurs et 4 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -3094,7 +2934,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le repas des champs",
-       "body": "<p>Au temps des foins, le père de Rūta emportait dans un torchon des pommes de terre encore tièdes, un morceau de <strong>lašiniai</strong> et deux cornichons. Il mangeait assis contre la meule, avec son couteau de poche.</p><p>Cette page réunit deux recettes publiées. Celle de Mindaugas pour le lard salé à l'ancienne, écrite pour quinze kilos, comme au jour du cochon. Et celle d'Andželika pour des cornichons prêts en une journée. Il ne reste qu'à faire cuire les pommes de terre et à couper de fines tranches.</p>",
+       "body": "<p>Au temps des foins, les faucheurs emportaient dans un torchon des pommes de terre encore tièdes, un morceau de <strong>lašiniai</strong> et deux cornichons. Un couteau de poche, l'ombre d'une meule, et le déjeuner était servi.</p><p>Cette page réunit deux recettes publiées. Celle de Mindaugas pour le lard salé à l'ancienne, écrite pour quinze kilos, comme au jour du cochon. Et celle d'Andželika pour des cornichons prêts en une journée. À toi de faire cuire les pommes de terre et de couper de fines tranches.</p>",
        "align": "left",
        "color": ""
       },
@@ -3102,7 +2942,7 @@
        "id": "m3l8b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Senoviški naminiai sūdyti lašiniai », de Mindaugas, sur <a href=\"https://www.lamaistas.lt/receptas/senoviski-lasiniai-81884\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 21 votes de lecteurs et 1 commentaires. Et « Traškūs šviežiai rauginti agurkėliai per dieną », de Andželika, sur <a href=\"https://www.lamaistas.lt/receptas/traskus-svieziai-rauginti-agurkeliai-per-diena-60291\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 90 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Senoviški naminiai sūdyti lašiniai », de Mindaugas, sur <a href=\"https://www.lamaistas.lt/receptas/senoviski-lasiniai-81884\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 21 votes de lecteurs et 1 commentaires. Et « Traškūs šviežiai rauginti agurkėliai per dieną », de Andželika, sur <a href=\"https://www.lamaistas.lt/receptas/traskus-svieziai-rauginti-agurkeliai-per-diena-60291\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 90 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -3198,12 +3038,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "Rūta ne sale pas quinze kilos. Pour un morceau d'un kilo, elle divise tout par quinze : 100 g de gros sel, deux gousses d'ail, une pincée de sucre, une cuillère à café de poivre, une pincée de laurier.",
+       "text": "Inutile de saler quinze kilos. Pour un morceau d'un kilo, divise tout par quinze : 100 g de gros sel, deux gousses d'ail, une pincée de sucre, une cuillère à café de poivre, une pincée de laurier.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -3363,7 +3203,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La première étoile",
-       "body": "<p>Le 24 décembre, toute la famille rentre, même de loin. La maison est lavée, les draps changés, chacun s'habille de propre. Rūta glisse une poignée de foin sous la nappe blanche, en souvenir de l'étable. On attend la première étoile.</p><p>Au milieu de la table, les <strong>kūčiukai</strong>, de minuscules biscuits de pâte levée qu'on trempe dans l'<strong>aguonų pienas</strong>, le lait de pavot. La recette de Dovilė est l'une des plus suivies du site, avec plus de six cents votes. Elle est peu sucrée, et c'est voulu.</p>",
+       "body": "<p>Le 24 décembre, toute la famille rentre, même de loin. La maison est lavée, les draps changés, chacun s'habille de propre. Une poignée de foin glisse sous la nappe blanche, en souvenir de l'étable. Et l'on attend la première étoile pour s'asseoir.</p><p>Au milieu de la table, les <strong>kūčiukai</strong>, de minuscules biscuits de pâte levée qu'on trempe dans l'<strong>aguonų pienas</strong>, le lait de pavot. La recette de Dovilė est l'une des plus suivies du site, avec plus de six cents votes. Elle est peu sucrée, et c'est voulu.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -3375,7 +3215,7 @@
        "id": "m4l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Naminiai kūčiukai », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/naminiai-kuciukai-11530\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 605 votes de lecteurs et 75 commentaires. Et « Aguonų pienas », de Laura, sur <a href=\"https://www.lamaistas.lt/receptas/aguonu-pienas-11399\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 97 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Naminiai kūčiukai », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/naminiai-kuciukai-11530\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 605 votes de lecteurs et 75 commentaires. Et « Aguonų pienas », de Laura, sur <a href=\"https://www.lamaistas.lt/receptas/aguonu-pienas-11399\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 97 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -3388,7 +3228,7 @@
        "type": "cols",
        "mode": "image-left",
        "left": "",
-       "right": "<h3>Douze plats sur la nappe blanche</h3><p>La tradition de <strong>Kūčios</strong> compte douze plats, parfois treize selon les régions. Ni viande ni laitage : du poisson, des champignons, des légumes, des baies, du pain. Le pavot est partout, signe d'abondance.</p><p>Si un proche est absent ou parti dans l'année, on lui laisse une place à table. Rūta pose une assiette, une cuillère et une bougie.</p>",
+       "right": "<h3>Douze plats sur la nappe blanche</h3><p>La tradition de <strong>Kūčios</strong> compte douze plats, parfois treize selon les régions. Ni viande ni laitage : du poisson, des champignons, des légumes, des baies, du pain. Le pavot est partout, signe d'abondance.</p><p>Si un proche est absent ou parti dans l'année, on lui laisse une place à table. Une assiette, une cuillère, parfois une bougie.</p>",
        "img": "https://commons.wikimedia.org/wiki/Special:FilePath/K%C5%AB%C4%8Dios.JPG?width=1000",
        "alt": "Une table de veillée de Noël lituanienne dressée de nombreux petits plats, sans viande",
        "imagePos": "left",
@@ -3410,7 +3250,7 @@
       {
        "id": "m4l1b06",
        "type": "html",
-       "code": "<div id=\"tkd-app\" class=\"tkd\" lang=\"fr\">\n<style>\n.tkd{--tkd-p:#2e5a3c;--tkd-a:#8a4f0a;--tkd-t:#22201b;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tkd-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tkd *{box-sizing:border-box}\n.tkd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tkd h3{font-family:\"Fraunces\",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tkd-p)}\n.tkd-lang{display:flex;gap:6px}\n.tkd-lang button,.tkd-btn,.tkd-dish{font:inherit;border:2px solid var(--tkd-p);background:#fff;color:var(--tkd-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tkd-lang button[aria-pressed=\"true\"],.tkd-btn.tkd-main{background:var(--tkd-p);color:#fff}\n.tkd-dish{border-radius:12px;text-align:left;font-weight:500;color:var(--tkd-t);border-color:#d6c9a8}\n.tkd-dish[aria-pressed=\"true\"]{background:#e9f1e6;border-color:var(--tkd-p);font-weight:700}\n.tkd-dish[aria-pressed=\"true\"]::before{content:\"✓ \";color:var(--tkd-p)}\n.tkd button:focus-visible,.tkd input:focus-visible{outline:3px solid var(--tkd-a);outline-offset:3px}\n.tkd-instr{margin:10px 0 12px;line-height:1.5}\n.tkd-list{display:flex;flex-wrap:wrap;gap:8px}\n.tkd-count{margin:12px 0 0;font-weight:700;font-variant-numeric:tabular-nums}\n.tkd-cloth{margin-top:10px;min-height:80px;border-radius:14px;background:#fbf8f0;border:2px dashed #cdbf9c;padding:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;background-image:repeating-linear-gradient(45deg,rgba(214,198,160,.18) 0 6px,transparent 6px 14px)}\n.tkd-plate{background:#fff;border-radius:999px;padding:6px 10px;font-size:.82rem;border:1px solid #e0d5bb}\n.tkd-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;margin-top:8px}\n.tkd-check input{width:24px;height:24px;accent-color:var(--tkd-p)}\n.tkd-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}\n.tkd-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tkd-p);line-height:1.5;min-height:3em}\n.tkd-out strong{color:var(--tkd-p)}\n</style>\n<div class=\"tkd-top\">\n<h3 id=\"tkd-title\"></h3>\n<div class=\"tkd-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tkd-instr\" id=\"tkd-instr\"></p>\n<div class=\"tkd-list\" role=\"group\" aria-labelledby=\"tkd-title\" id=\"tkd-list\"></div>\n<p class=\"tkd-count\" id=\"tkd-count\" aria-live=\"polite\"></p>\n<div class=\"tkd-cloth\" id=\"tkd-cloth\" role=\"img\"></div>\n<label class=\"tkd-check\"><input type=\"checkbox\" id=\"tkd-empty\"><span id=\"tkd-emptylbl\"></span></label>\n<div class=\"tkd-actions\">\n<button type=\"button\" class=\"tkd-btn tkd-main\" id=\"tkd-check\"></button>\n<button type=\"button\" class=\"tkd-btn\" id=\"tkd-reset\"></button>\n</div>\n<div class=\"tkd-out\" id=\"tkd-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tkd-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar D=[\n{id:'bread',fr:'Pain de seigle',en:'Rye bread',k:'ok'},\n{id:'kuc',fr:'Kūčiukai et lait de pavot',en:'Kūčiukai and poppy milk',k:'ok'},\n{id:'her1',fr:'Hareng aux carottes',en:'Herring with carrots',k:'fish'},\n{id:'her2',fr:'Hareng aux champignons',en:'Herring with mushrooms',k:'fish'},\n{id:'pike',fr:'Poisson en gelée',en:'Fish in aspic',k:'fish'},\n{id:'mush',fr:'Champignons marinés',en:'Pickled mushrooms',k:'ok'},\n{id:'kraut',fr:'Choucroute sans viande',en:'Meatless sauerkraut',k:'ok'},\n{id:'pot',fr:'Pommes de terre en robe des champs',en:'Potatoes boiled in their skins',k:'ok'},\n{id:'beet',fr:'Salade de betteraves',en:'Beetroot salad',k:'ok'},\n{id:'kis',fr:'Kisielius de canneberges',en:'Cranberry kisielius',k:'ok'},\n{id:'comp',fr:'Compote de fruits secs',en:'Dried fruit compote',k:'ok'},\n{id:'nuts',fr:'Noix et pommes',en:'Nuts and apples',k:'ok'},\n{id:'cep',fr:'Cepelinai à la viande',en:'Meat cepelinai',k:'meat'},\n{id:'ski',fr:'Skilandis fumé',en:'Smoked skilandis',k:'meat'},\n{id:'kib',fr:'Kibinai au mouton',en:'Mutton kibinai',k:'meat'},\n{id:'sour',fr:'Bol de crème aigre',en:'Bowl of sour cream',k:'dairy'},\n{id:'curd',fr:'Fromage frais',en:'Fresh curd cheese',k:'dairy'}];\nvar T={fr:{title:\"La table des douze\",instr:\"Le 24 décembre, Rūta dresse la table de Kūčios sur une nappe blanche, avec un peu de foin glissé dessous. Choisis les plats en touchant chaque bouton (au clavier : Tab, puis Entrée). Quand la table te semble prête, demande-lui de vérifier.\",count:function(n){return n+\" plat\"+(n>1?\"s\":\"\")+\" sur la nappe\"},empty:\"La nappe est encore vide.\",clothLbl:\"Sur la nappe : \",emptylbl:\"Je laisse une place vide pour un proche absent\",check:\"Demander à Rūta\",reset:\"Débarrasser\",\nv:{meat:\"Rūta retire un plat sans un mot : ce soir, pas de viande. Avec de la viande, ce ne serait plus Kūčios, juste un dîner ordinaire.\",dairy:\"« Chez nous, pas de laitage ce soir-là. » Dans la tradition, le repas de Kūčios se passe aussi de lait et de crème.\",few:function(n){return \"Il manque des plats : \"+n+\" seulement. La tradition en compte douze.\"},many:function(n){return n+\" plats, c'est trop. Douze suffisent, et chacun doit goûter à tous.\"},nokuc:\"Où sont les kūčiukai ? Les petits biscuits trempés dans le lait de pavot sont le cœur de la soirée.\",herring:\"Rūta glisse : « Pas de hareng ? Il a presque toujours sa place. » Ce n'est pas une faute, juste une habitude qui manque.\",thirteen:\"Treize plats : dans certaines régions, c'est la règle. Rūta sourit, elle en sert douze, mais elle ne te contredira pas.\",place:\"Tu as laissé une place vide. Rūta pose une assiette devant, comme sa mère le faisait.\",noplace:\"Personne ne manque cette année ? Si un proche est absent ou parti, on lui laisse une place à table.\",ok:\"Rūta fait le tour de la nappe des yeux, puis coupe le pain. « Douze plats, pas de viande, les kūčiukai. Assieds-toi, la première étoile est levée. »\"}},\nen:{title:\"The table of twelve\",instr:\"On 24 December, Rūta sets the Kūčios table on a white cloth, with a little hay slipped underneath. Choose the dishes by pressing each button (keyboard: Tab, then Enter). When the table looks ready, ask her to check.\",count:function(n){return n+\" dish\"+(n>1?\"es\":\"\")+\" on the cloth\"},empty:\"The cloth is still empty.\",clothLbl:\"On the cloth: \",emptylbl:\"I leave an empty place for an absent loved one\",check:\"Ask Rūta\",reset:\"Clear the table\",\nv:{meat:\"Rūta removes a dish without a word: no meat tonight. With meat it would not be Kūčios any more, just an ordinary dinner.\",dairy:\"\\\"Not dairy, not tonight.\\\" By tradition, the Kūčios meal also goes without milk and cream.\",few:function(n){return \"Dishes are missing: only \"+n+\". Tradition counts twelve.\"},many:function(n){return n+\" dishes is too many. Twelve is enough, and everyone must taste them all.\"},nokuc:\"Where are the kūčiukai? The little biscuits dipped in poppy milk are the heart of the evening.\",herring:\"Rūta whispers: \\\"No herring? It almost always has its place.\\\" Not a mistake, just a missing habit.\",thirteen:\"Thirteen dishes: in some regions that is the rule. Rūta smiles, she serves twelve, but she won't argue.\",place:\"You left an empty place. Rūta sets a plate in front of it, as her mother used to.\",noplace:\"Nobody missing this year? If a loved one is absent or gone, a place is kept for them at the table.\",ok:\"Rūta looks over the cloth, then cuts the bread. \\\"Twelve dishes, no meat, the kūčiukai. Sit down, the first star is up.\\\"\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={};\nfunction q(id){return document.getElementById(id)}\nvar list=q('tkd-list');\nD.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='tkd-dish';b.id='tkd-d-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');paint()});list.appendChild(b)});\nfunction chosen(){return D.filter(function(d){return sel[d.id]})}\nfunction paint(){var L=T[lang],c=chosen(),cl=q('tkd-cloth');q('tkd-count').textContent=L.count(c.length);cl.innerHTML='';\nif(!c.length){cl.textContent=L.empty;cl.setAttribute('aria-label',L.empty);return}\nc.forEach(function(d){var s=document.createElement('span');s.className='tkd-plate';s.textContent=d[lang];cl.appendChild(s)});cl.setAttribute('aria-label',L.clothLbl+c.map(function(d){return d[lang]}).join(', '))}\nfunction verdict(){var L=T[lang].v,c=chosen(),n=c.length,o=q('tkd-out'),m=[],notes=[];\nif(c.some(function(d){return d.k==='meat'}))m.push(L.meat);\nif(c.some(function(d){return d.k==='dairy'}))m.push(L.dairy);\nif(n<12)m.push(L.few(n));else if(n>13)m.push(L.many(n));else if(n===13)notes.push(L.thirteen);\nif(!sel.kuc)m.push(L.nokuc);\nif(!sel.her1&&!sel.her2)notes.push(L.herring);\nnotes.push(q('tkd-empty').checked?L.place:L.noplace);\no.innerHTML=(m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok)+'<br>'+notes.join(' ')}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tkd-title').textContent=L.title;q('tkd-instr').textContent=L.instr;q('tkd-emptylbl').textContent=L.emptylbl;\nD.forEach(function(d){q('tkd-d-'+d.id).textContent=d[l]});q('tkd-check').textContent=L.check;q('tkd-reset').textContent=L.reset;\nroot.querySelectorAll('.tkd-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tkd-out').textContent='';paint()}\nq('tkd-check').addEventListener('click',verdict);\nq('tkd-reset').addEventListener('click',function(){sel={};D.forEach(function(d){q('tkd-d-'+d.id).setAttribute('aria-pressed','false')});q('tkd-empty').checked=false;q('tkd-out').textContent='';paint()});\nroot.querySelectorAll('.tkd-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
+       "code": "<div id=\"tkd-app\" class=\"tkd\" lang=\"fr\">\n<style>\n.tkd{--tkd-p:#2e5a3c;--tkd-a:#8a4f0a;--tkd-t:#22201b;font-family:\"Hanken Grotesk\",system-ui,sans-serif;color:var(--tkd-t);background:#fffdf7;border:2px solid #e6dcc4;border-radius:18px;padding:18px;max-width:760px;margin:0 auto;box-sizing:border-box}\n.tkd *{box-sizing:border-box}\n.tkd-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}\n.tkd h3{font-family:\"Fraunces\",Georgia,serif;font-weight:600;font-size:1.45rem;margin:0;color:var(--tkd-p)}\n.tkd-lang{display:flex;gap:6px}\n.tkd-lang button,.tkd-btn,.tkd-dish{font:inherit;border:2px solid var(--tkd-p);background:#fff;color:var(--tkd-p);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-weight:600}\n.tkd-lang button[aria-pressed=\"true\"],.tkd-btn.tkd-main{background:var(--tkd-p);color:#fff}\n.tkd-dish{border-radius:12px;text-align:left;font-weight:500;color:var(--tkd-t);border-color:#d6c9a8}\n.tkd-dish[aria-pressed=\"true\"]{background:#e9f1e6;border-color:var(--tkd-p);font-weight:700}\n.tkd-dish[aria-pressed=\"true\"]::before{content:\"✓ \";color:var(--tkd-p)}\n.tkd button:focus-visible,.tkd input:focus-visible{outline:3px solid var(--tkd-a);outline-offset:3px}\n.tkd-instr{margin:10px 0 12px;line-height:1.5}\n.tkd-list{display:flex;flex-wrap:wrap;gap:8px}\n.tkd-count{margin:12px 0 0;font-weight:700;font-variant-numeric:tabular-nums}\n.tkd-cloth{margin-top:10px;min-height:80px;border-radius:14px;background:#fbf8f0;border:2px dashed #cdbf9c;padding:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;background-image:repeating-linear-gradient(45deg,rgba(214,198,160,.18) 0 6px,transparent 6px 14px)}\n.tkd-plate{background:#fff;border-radius:999px;padding:6px 10px;font-size:.82rem;border:1px solid #e0d5bb}\n.tkd-check{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;margin-top:8px}\n.tkd-check input{width:24px;height:24px;accent-color:var(--tkd-p)}\n.tkd-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}\n.tkd-out{margin-top:14px;padding:14px;border-radius:12px;background:#fff;border-left:6px solid var(--tkd-p);line-height:1.5;min-height:3em}\n.tkd-out strong{color:var(--tkd-p)}\n</style>\n<div class=\"tkd-top\">\n<h3 id=\"tkd-title\"></h3>\n<div class=\"tkd-lang\" role=\"group\" aria-label=\"Langue / Language\">\n<button type=\"button\" data-l=\"fr\" aria-pressed=\"true\">FR</button>\n<button type=\"button\" data-l=\"en\" aria-pressed=\"false\">EN</button>\n</div>\n</div>\n<p class=\"tkd-instr\" id=\"tkd-instr\"></p>\n<div class=\"tkd-list\" role=\"group\" aria-labelledby=\"tkd-title\" id=\"tkd-list\"></div>\n<p class=\"tkd-count\" id=\"tkd-count\" aria-live=\"polite\"></p>\n<div class=\"tkd-cloth\" id=\"tkd-cloth\" role=\"img\"></div>\n<label class=\"tkd-check\"><input type=\"checkbox\" id=\"tkd-empty\"><span id=\"tkd-emptylbl\"></span></label>\n<div class=\"tkd-actions\">\n<button type=\"button\" class=\"tkd-btn tkd-main\" id=\"tkd-check\"></button>\n<button type=\"button\" class=\"tkd-btn\" id=\"tkd-reset\"></button>\n</div>\n<div class=\"tkd-out\" id=\"tkd-out\" role=\"status\" aria-live=\"polite\"></div>\n<script>\n(function(){\nvar root=document.getElementById('tkd-app');if(!root||root.dataset.ready)return;root.dataset.ready='1';\nvar D=[\n{id:'bread',fr:'Pain de seigle',en:'Rye bread',k:'ok'},\n{id:'kuc',fr:'Kūčiukai et lait de pavot',en:'Kūčiukai and poppy milk',k:'ok'},\n{id:'her1',fr:'Hareng aux carottes',en:'Herring with carrots',k:'fish'},\n{id:'her2',fr:'Hareng aux champignons',en:'Herring with mushrooms',k:'fish'},\n{id:'pike',fr:'Poisson en gelée',en:'Fish in aspic',k:'fish'},\n{id:'mush',fr:'Champignons marinés',en:'Pickled mushrooms',k:'ok'},\n{id:'kraut',fr:'Choucroute sans viande',en:'Meatless sauerkraut',k:'ok'},\n{id:'pot',fr:'Pommes de terre en robe des champs',en:'Potatoes boiled in their skins',k:'ok'},\n{id:'beet',fr:'Salade de betteraves',en:'Beetroot salad',k:'ok'},\n{id:'kis',fr:'Kisielius de canneberges',en:'Cranberry kisielius',k:'ok'},\n{id:'comp',fr:'Compote de fruits secs',en:'Dried fruit compote',k:'ok'},\n{id:'nuts',fr:'Noix et pommes',en:'Nuts and apples',k:'ok'},\n{id:'cep',fr:'Cepelinai à la viande',en:'Meat cepelinai',k:'meat'},\n{id:'ski',fr:'Skilandis fumé',en:'Smoked skilandis',k:'meat'},\n{id:'kib',fr:'Kibinai au mouton',en:'Mutton kibinai',k:'meat'},\n{id:'sour',fr:'Bol de crème aigre',en:'Bowl of sour cream',k:'dairy'},\n{id:'curd',fr:'Fromage frais',en:'Fresh curd cheese',k:'dairy'}];\nvar T={fr:{title:\"La table des douze\",instr:\"Le 24 décembre, la table de Kūčios se dresse sur une nappe blanche, avec un peu de foin glissé dessous. Choisis les plats en touchant chaque bouton (au clavier : Tab, puis Entrée). Quand la table te semble prête, fais-la vérifier.\",count:function(n){return n+\" plat\"+(n>1?\"s\":\"\")+\" sur la nappe\"},empty:\"La nappe est encore vide.\",clothLbl:\"Sur la nappe : \",emptylbl:\"Je laisse une place vide pour un proche absent\",check:\"Vérifier la table\",reset:\"Débarrasser\",\nv:{meat:\"Un plat doit quitter la nappe : ce soir, pas de viande. Le repas de Kūčios n'en sert jamais.\",dairy:\"« Chez nous, pas de laitage ce soir-là. » Dans la tradition, le repas de Kūčios se passe aussi de lait et de crème.\",few:function(n){return \"Il manque des plats : \"+n+\" seulement. La tradition en compte douze.\"},many:function(n){return n+\" plats, c'est trop. Douze suffisent, et chacun doit goûter à tous.\"},nokuc:\"Où sont les kūčiukai ? Les petits biscuits trempés dans le lait de pavot sont le cœur de la soirée.\",herring:\"Pas de hareng ? Il a presque toujours sa place ce soir-là. Aucune faute, juste une habitude qui manque.\",thirteen:\"Treize plats : dans certaines régions, c'est la règle. La plupart des familles en servent douze, mais personne ne te contredira.\",place:\"Tu as laissé une place vide, avec son assiette. Un beau geste, fidèle à la tradition.\",noplace:\"Personne ne manque cette année ? Si un proche est absent ou parti, on lui laisse une place à table.\",ok:\"La table est parfaite : douze plats, pas de viande, les kūčiukai. Assieds-toi, la première étoile est levée.\"}},\nen:{title:\"The table of twelve\",instr:\"On 24 December, the Kūčios table is set on a white cloth, with a little hay slipped underneath. Choose the dishes by pressing each button (keyboard: Tab, then Enter). When the table looks ready, have it checked.\",count:function(n){return n+\" dish\"+(n>1?\"es\":\"\")+\" on the cloth\"},empty:\"The cloth is still empty.\",clothLbl:\"On the cloth: \",emptylbl:\"I leave an empty place for an absent loved one\",check:\"Check the table\",reset:\"Clear the table\",\nv:{meat:\"One dish has to leave the cloth: no meat tonight. The Kūčios meal never serves any.\",dairy:\"\\\"Not dairy, not tonight.\\\" By tradition, the Kūčios meal also goes without milk and cream.\",few:function(n){return \"Dishes are missing: only \"+n+\". Tradition counts twelve.\"},many:function(n){return n+\" dishes is too many. Twelve is enough, and everyone must taste them all.\"},nokuc:\"Where are the kūčiukai? The little biscuits dipped in poppy milk are the heart of the evening.\",herring:\"No herring? It almost always has its place that night. Not a mistake, just a missing habit.\",thirteen:\"Thirteen dishes: in some regions that is the rule. Most families serve twelve, but nobody will argue.\",place:\"You left an empty place, with its plate. A fine gesture, true to tradition.\",noplace:\"Nobody missing this year? If a loved one is absent or gone, a place is kept for them at the table.\",ok:\"The table is perfect: twelve dishes, no meat, the kūčiukai. Sit down, the first star is up.\"}}};\nvar lang=(document.documentElement.lang||'fr').slice(0,2)==='en'?'en':'fr',sel={};\nfunction q(id){return document.getElementById(id)}\nvar list=q('tkd-list');\nD.forEach(function(d){var b=document.createElement('button');b.type='button';b.className='tkd-dish';b.id='tkd-d-'+d.id;b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){sel[d.id]=!sel[d.id];b.setAttribute('aria-pressed',sel[d.id]?'true':'false');paint()});list.appendChild(b)});\nfunction chosen(){return D.filter(function(d){return sel[d.id]})}\nfunction paint(){var L=T[lang],c=chosen(),cl=q('tkd-cloth');q('tkd-count').textContent=L.count(c.length);cl.innerHTML='';\nif(!c.length){cl.textContent=L.empty;cl.setAttribute('aria-label',L.empty);return}\nc.forEach(function(d){var s=document.createElement('span');s.className='tkd-plate';s.textContent=d[lang];cl.appendChild(s)});cl.setAttribute('aria-label',L.clothLbl+c.map(function(d){return d[lang]}).join(', '))}\nfunction verdict(){var L=T[lang].v,c=chosen(),n=c.length,o=q('tkd-out'),m=[],notes=[];\nif(c.some(function(d){return d.k==='meat'}))m.push(L.meat);\nif(c.some(function(d){return d.k==='dairy'}))m.push(L.dairy);\nif(n<12)m.push(L.few(n));else if(n>13)m.push(L.many(n));else if(n===13)notes.push(L.thirteen);\nif(!sel.kuc)m.push(L.nokuc);\nif(!sel.her1&&!sel.her2)notes.push(L.herring);\nnotes.push(q('tkd-empty').checked?L.place:L.noplace);\no.innerHTML=(m.length?'<strong>✗ </strong>'+m.join(' '):'<strong>✓ </strong>'+L.ok)+'<br>'+notes.join(' ')}\nfunction setLang(l){lang=l;var L=T[l];root.setAttribute('lang',l);q('tkd-title').textContent=L.title;q('tkd-instr').textContent=L.instr;q('tkd-emptylbl').textContent=L.emptylbl;\nD.forEach(function(d){q('tkd-d-'+d.id).textContent=d[l]});q('tkd-check').textContent=L.check;q('tkd-reset').textContent=L.reset;\nroot.querySelectorAll('.tkd-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false')});q('tkd-out').textContent='';paint()}\nq('tkd-check').addEventListener('click',verdict);\nq('tkd-reset').addEventListener('click',function(){sel={};D.forEach(function(d){q('tkd-d-'+d.id).setAttribute('aria-pressed','false')});q('tkd-empty').checked=false;q('tkd-out').textContent='';paint()});\nroot.querySelectorAll('.tkd-lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.l)})});\nsetLang(lang);\n})();\n</script>\n</div>\n",
        "box": {
         "bg": "none",
         "bgColor": "",
@@ -3612,7 +3452,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le hareng sous la couette",
-       "body": "<p>Le hareng a sa place sur presque toutes les tables de Kūčios. La version la plus fêtée s'appelle <strong>silkė pataluose</strong>, le hareng dans ses couvertures : le poisson dort sous des couches de betterave, d'œuf et de carotte, comme un enfant sous l'édredon.</p><p>Raimonda, qui l'a publiée, y pense aussi pour la veillée. Ce soir-là, écrit-elle, elle retire les œufs et remplace la mayonnaise par une mayonnaise végétale. Rūta trouve l'idée excellente et ne change plus rien.</p>",
+       "body": "<p>Le hareng a sa place sur presque toutes les tables de Kūčios. La version la plus fêtée s'appelle <strong>silkė pataluose</strong>, le hareng dans ses couvertures : le poisson dort sous des couches de betterave, d'œuf et de carotte, comme un enfant sous l'édredon.</p><p>Raimonda, qui l'a publiée, y pense aussi pour la veillée. Ce soir-là, écrit-elle, elle retire les œufs et remplace la mayonnaise par une mayonnaise végétale. Une idée simple, et le plat devient parfaitement de saison.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -3623,7 +3463,7 @@
        "id": "m4l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Gražuolė silkė pataluose », de Raimonda, sur <a href=\"https://www.lamaistas.lt/receptas/grazuole-silke-pataluose-58949\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 57 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Gražuolė silkė pataluose », de Raimonda, sur <a href=\"https://www.lamaistas.lt/receptas/grazuole-silke-pataluose-58949\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 57 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -3746,7 +3586,7 @@
         {
          "id": "m4l2b08i2",
          "title": "Le hareng aux carottes",
-         "body": "<p>La version que Rūta sert aussi ce soir-là : carottes et oignons fondus à l'huile, un peu de concentré de tomate, montés en couches avec le hareng dessalé.</p>"
+         "body": "<p>Une autre version souvent servie ce soir-là : carottes et oignons fondus à l'huile, un peu de concentré de tomate, montés en couches avec le hareng dessalé.</p>"
         }
        ]
       }
@@ -3809,7 +3649,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les pois de la veillée",
-       "body": "<p>Dans la maison de Rūta, il y a toujours une écuelle de pois sur la table de la veillée. Les graines, les pois, les fèves, le pavot, disaient les anciens, promettent une année pleine.</p><p>La <strong>žirnių košė</strong> publiée par Karolina est la recette de tous les jours : des pois secs trempés et cuits longtemps, liés d'une cuillerée de farine, garnis de lardons ou de crème. Autrefois, dit la page, on la mangeait au petit-déjeuner, avec du babeurre. Pour Kūčios, Rūta remplace le lard et la crème par de l'oignon doré à l'huile.</p>",
+       "body": "<p>Sur bien des tables de veillée, il y a une écuelle de pois. Graines, pois, fèves, pavot : tout ce qui se multiplie promet, dit-on, une année pleine.</p><p>La <strong>žirnių košė</strong> publiée par Karolina est pourtant une recette de tous les jours : des pois secs trempés et cuits longtemps, liés d'une cuillerée de farine, garnis de lardons ou de crème. Autrefois, précise la page, on la mangeait au petit-déjeuner, avec du babeurre. Pour Kūčios, remplace le lard et la crème par de l'oignon doré à l'huile.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -3820,7 +3660,7 @@
        "id": "m4l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Žirnių košė », de Karolina, sur <a href=\"https://www.lamaistas.lt/receptas/zirniu-kose-3322\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 51 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Žirnių košė », de Karolina, sur <a href=\"https://www.lamaistas.lt/receptas/zirniu-kose-3322\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 51 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -3917,12 +3757,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "Pour la veillée, Rūta ne met ni lard ni crème. Elle fait dorer deux oignons dans l'huile et les verse sur la bouillie chaude. Les autres jours, elle suit la recette à la lettre.",
+       "text": "Pour la veillée, ni lard ni crème. Fais dorer deux oignons dans l'huile et verse-les sur la bouillie chaude. Les autres jours, suis la recette à la lettre.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -4002,7 +3842,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le rouge des marais",
-       "body": "<p>À une heure de marche de chez Rūta commencent les grands marais de Čepkeliai. En octobre, quand les premières gelées ont adouci les baies, elle part avec un seau et des bottes en caoutchouc. Les canneberges brillent dans la mousse comme des perles de verre.</p><p>Elle en fait le <strong>kisielius</strong>, une boisson épaisse liée à la fécule, qu'on boit à la fin du repas de Kūčios. La recette de Karina en remplit un grand pichet : trois litres pour toute la famille, et les enfants le mangent à la cuillère.</p>",
+       "body": "<p>Au sud du pays s'étendent les grands marais de Čepkeliai. En octobre, quand les premières gelées ont adouci les baies, on y part avec un seau et des bottes en caoutchouc. Les canneberges brillent dans la mousse comme des perles de verre.</p><p>Elles finissent en <strong>kisielius</strong>, une boisson épaisse liée à la fécule, qu'on boit à la fin du repas de Kūčios. La recette de Karina remplit un grand pichet de trois litres, de quoi servir toute la tablée. Les enfants, eux, le mangent à la cuillère.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -4014,7 +3854,7 @@
        "id": "m4l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Spanguolių kisielius », de Karina, sur <a href=\"https://www.lamaistas.lt/receptas/spanguoliu-kisielius-17591\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 108 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Spanguolių kisielius », de Karina, sur <a href=\"https://www.lamaistas.lt/receptas/spanguoliu-kisielius-17591\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 108 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -4116,7 +3956,7 @@
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -4202,7 +4042,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le panier de septembre",
-       "body": "<p>En Dzūkija, on part aux champignons comme d'autres vont à la messe : tôt, en silence, et chacun avec son coin secret. En juillet, ce sont les girolles. En septembre, les cèpes. Le festival des champignons de Varėna attire alors toute la région.</p><p>La <strong>grybų sriuba</strong> de Milda est la soupe de semaine, bonne avec des champignons de couche comme avec ceux des bois. Les lecteurs le disent : avec des cèpes, le bouillon devient inutile, ils ont assez de goût. Rūta approuve.</p>",
+       "body": "<p>En Dzūkija, on part aux champignons comme d'autres vont à la messe : tôt, en silence, et chacun avec son coin secret. En juillet, ce sont les girolles. En septembre, les cèpes. Le festival des champignons de Varėna attire alors toute la région.</p><p>La <strong>grybų sriuba</strong> de Milda est la soupe de semaine, bonne avec des champignons de couche comme avec ceux des bois. Les lecteurs le disent : avec des cèpes, le bouillon devient inutile, ils ont assez de goût. On ne saurait mieux dire.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -4214,7 +4054,7 @@
        "id": "m5l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Grybų sriuba », de Milda, sur <a href=\"https://www.lamaistas.lt/receptas/grybu-sriuba-40564\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 140 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Grybų sriuba », de Milda, sur <a href=\"https://www.lamaistas.lt/receptas/grybu-sriuba-40564\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 140 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -4393,7 +4233,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le pain qui renaît",
-       "body": "<p>Chez Rūta, on ne jette pas le pain. Quand une miche de seigle a trop attendu sur la planche, elle devient de la <strong>kepta duona</strong> : des lanières frites jusqu'à croustiller, salées, servies avec une sauce au fromage chaude et à l'ail.</p><p>Les petits-enfants la réclament à chaque visite. L'oncle Jonas la mange avec un kvas. La recette de Viktorija se fait en cinq minutes, et ses lecteurs en discutent beaucoup : quatorze commentaires, surtout sur la sauce.</p>",
+       "body": "<p>En Lituanie, on ne jette pas le pain. Quand une miche de seigle a trop attendu sur la planche, elle devient de la <strong>kepta duona</strong> : des lanières frites jusqu'à croustiller, salées, servies avec une sauce au fromage chaude et à l'ail.</p><p>Les enfants la réclament, les bars la servent avec la bière, et tu vas vite comprendre pourquoi. La recette de Viktorija se fait en cinq minutes, et ses lecteurs en discutent beaucoup : quatorze commentaires, surtout sur la sauce.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -4404,7 +4244,7 @@
        "id": "m5l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Kepta duona su sūrio ir majonezo padažu », de Viktorija, sur <a href=\"https://www.lamaistas.lt/receptas/kepta-duona-su-surio-ir-majonezo-padazu-79950\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 22 votes de lecteurs et 14 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Kepta duona su sūrio ir majonezo padažu », de Viktorija, sur <a href=\"https://www.lamaistas.lt/receptas/kepta-duona-su-surio-ir-majonezo-padazu-79950\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 22 votes de lecteurs et 14 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -4598,7 +4438,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La route de Trakai",
-       "body": "<p>En octobre, Rūta prend la route de Trakai avec un panier de cèpes séchés pour sa cousine. Sur le chemin, une halte au bord du lac et un kibinas brûlant acheté rue des Karaïmes. Elle le mange debout, en se brûlant les doigts.</p><p>À la maison, elle suit la recette de Rima, intitulée « vrais kibinai karaïmes », très suivie et très commentée. Les lecteurs se disputent d'ailleurs sur l'authenticité du titre. Rūta s'en amuse : la viande coupée au couteau et l'oignon sont bien là, et le beurre de la farce rend le jus qu'on attend.</p>",
+       "body": "<p>Prends la route de Trakai, tout près de Vilnius. Un château de briques sur une île, des lacs partout, et rue des Karaïmes, des kibinai brûlants qu'on mange debout en se brûlant les doigts. Un passage presque obligé.</p><p>Pour la maison, voici la recette de Rima, intitulée « vrais kibinai karaïmes », très suivie et très commentée. Les lecteurs se disputent d'ailleurs sur l'authenticité du titre. Laisse-les débattre : la viande coupée au couteau et l'oignon sont bien là, et le beurre de la farce rend le jus qu'on attend.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -4610,7 +4450,7 @@
        "id": "m5l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Tikri Karaimų kibinai », de Rima, sur <a href=\"https://www.lamaistas.lt/receptas/tikri-karaimu-kibinai-10270\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 247 votes de lecteurs et 28 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Tikri Karaimų kibinai », de Rima, sur <a href=\"https://www.lamaistas.lt/receptas/tikri-karaimu-kibinai-10270\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 247 votes de lecteurs et 28 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -4816,7 +4656,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Cent petits chaussons",
-       "body": "<p>Un soir de pluie, Rūta et sa sœur Aldona s'installent à la table de la cuisine avec la radio, une planche et un verre retourné pour découper les ronds. En deux heures, elles en ferment cent. Personne ne compte vraiment, sauf Aldona.</p><p>Les <strong>koldūnai</strong> sont de petits raviolis de pâte fine farcis de viande crue. Dovilė fait sa pâte au lait bouillant : elle reste souple, ne colle pas, et se laisse étaler très fin. On les poche à peine frémissants, puis on les sert au beurre et à la crème aigre.</p>",
+       "body": "<p>Un soir de pluie, une planche, un rouleau, un verre retourné pour découper les ronds, et la radio en fond. À deux, on en ferme cent en deux heures. Seul, prévois un bon podcast.</p><p>Les <strong>koldūnai</strong> sont de petits raviolis de pâte fine farcis de viande crue. Dovilė fait sa pâte au lait bouillant : elle reste souple, ne colle pas, et se laisse étaler très fin. On les poche à peine frémissants, puis on les sert au beurre et à la crème aigre.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -4827,7 +4667,7 @@
        "id": "m5l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Plikytos tešlos koldūnai su mėsa », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/mano-skaniausi-plikytos-teslos-koldunai-su-mesa-65324\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 44 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Plikytos tešlos koldūnai su mėsa », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/mano-skaniausi-plikytos-teslos-koldunai-su-mesa-65324\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 44 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5011,7 +4851,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La fumée de Nida",
-       "body": "<p>Une fois par été, Rūta prend le ferry pour la presqu'île de Courlande. Des dunes blanches, des pins tordus, des maisons de pêcheurs peintes, et à Nida, l'odeur des fumoirs. Les restaurants et les pensions y fument leur propre poisson.</p><p>Elle rapporte une brème dorée enveloppée dans du papier journal. La recette d'Ingrida raconte justement trois grosses brèmes fumées en famille : une nuit en saumure, des épices et de l'ail, puis une heure sur la grille du fumoir, au bois humide. Elle a encore peu de votes, mais Rūta la trouve juste.</p>",
+       "body": "<p>Prends le ferry pour la presqu'île de Courlande. Des dunes blanches, des pins tordus, des maisons de pêcheurs peintes, et à Nida, l'odeur des fumoirs. Les restaurants et les pensions y fument leur propre poisson.</p><p>Pour le faire chez toi, voici la recette d'Ingrida : trois grosses brèmes fumées en famille, une nuit en saumure, des épices et de l'ail, puis une heure sur la grille du fumoir, au bois humide. Elle a encore peu de votes, mais elle est claire et juste.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -5022,7 +4862,7 @@
        "id": "m5l5b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Rūkyta žuvis », de Ingrida, Kviečiu į virtuvę, sur <a href=\"https://www.lamaistas.lt/receptas/rukyta-zuvis-64472\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 9 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Rūkyta žuvis », de Ingrida, Kviečiu į virtuvę, sur <a href=\"https://www.lamaistas.lt/receptas/rukyta-zuvis-64472\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 9 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5156,7 +4996,7 @@
       "kind": "cine",
       "style": "vagues",
       "title": "",
-      "text": "Le ferry quitte la lagune.\nSur le quai, une fillette agite un fanion de pêcheur.\nRūta serre son paquet de poisson.\nL'été arrive.",
+      "text": "Le ferry quitte la lagune.\nSur le quai, une fillette agite un fanion de pêcheur.\nUn paquet de poisson fumé sous le bras, tu rentres.\nL'été arrive.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -5226,7 +5066,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Une soupe couleur bonbon",
-       "body": "<p>Fin juin, le soleil ne se couche presque plus. Rūta met le kéfir au frais dès le matin, coupe l'aneth à grands coups de ciseaux. À midi, la soupe est d'un rose si vif que les petits-enfants la prennent pour un dessert.</p><p>La recette de Janina est la plus votée du site pour la <strong>šaltibarščiai</strong>. Elle prend des betteraves marinées avec leur jus et le kéfir spécial vendu pour cette soupe. Rūta sert toujours les pommes de terre chaudes à côté.</p>",
+       "body": "<p>Fin juin, le soleil ne se couche presque plus et le kéfir attend au frais dès le matin. À midi, la soupe est d'un rose si vif que les enfants la prennent pour un dessert. Les adultes, eux, en reprennent deux fois.</p><p>La recette de Janina est la plus votée du site pour la <strong>šaltibarščiai</strong>. Elle prend des betteraves marinées avec leur jus et le kéfir spécial vendu pour cette soupe. Sers les pommes de terre chaudes à côté, c'est la règle.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -5238,7 +5078,7 @@
        "id": "m6l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Šaltibarščiai », de Janina, sur <a href=\"https://www.lamaistas.lt/receptas/saltibarsciai-11127\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 449 votes de lecteurs et 32 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Šaltibarščiai », de Janina, sur <a href=\"https://www.lamaistas.lt/receptas/saltibarsciai-11127\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 449 votes de lecteurs et 32 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5370,12 +5210,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "Le chaud et le froid font la soupe. Rūta sert les pommes de terre brûlantes à côté de la šaltibarščiai glacée, jamais dedans, pour qu'on les mélange bouchée après bouchée.",
+       "text": "Le chaud et le froid font la soupe. Sers les pommes de terre brûlantes à côté de la šaltibarščiai glacée, jamais dedans, et mélange bouchée après bouchée.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -5392,7 +5232,7 @@
         {
          "id": "m6l1b09i2",
          "title": "Les concombres au miel",
-         "body": "<p>Le dessert d'été de Rūta : des concombres du jardin en quartiers, à tremper dans le miel de l'oncle Jonas.</p>"
+         "body": "<p>Un dessert d'été de campagne : des concombres du jardin en quartiers, à tremper dans le miel.</p>"
         }
        ]
       }
@@ -5468,7 +5308,7 @@
        "id": "m6l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Naminis saldaus pieno sūris su kmynais », de Dalia, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-saldaus-pieno-suris-su-kmynais-57734\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 52 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Naminis saldaus pieno sūris su kmynais », de Dalia, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-saldaus-pieno-suris-su-kmynais-57734\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 52 votes de lecteurs et 1 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5637,7 +5477,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les crêpes roulées",
-       "body": "<p>Les <strong>lietiniai</strong> tirent leur nom de la pâte qu'on verse, liquide, dans la poêle. Rūta en fait une pile haute comme une main, qu'elle garde au chaud sous un torchon.</p><p>Puis elle les garnit, les plie en petits paquets et les repasse au beurre. La recette des « Rasos virtuvės užrašai » a un secret que Rūta a adopté : la viande est d'abord cuite une heure et demie, hachée, puis liée à son propre bouillon. La farce reste juteuse et ne s'émiette pas.</p>",
+       "body": "<p>Les <strong>lietiniai</strong> tirent leur nom de la pâte qu'on verse, liquide, dans la poêle. On en fait une pile haute comme une main, gardée au chaud sous un torchon, puis on les garnit, on les plie en petits paquets et on les repasse au beurre.</p><p>La recette des « Rasos virtuvės užrašai » a un secret à retenir : la viande est d'abord cuite une heure et demie, hachée, puis liée à son propre bouillon. La farce reste juteuse et ne s'émiette pas.</p>",
        "align": "left",
        "color": ""
       },
@@ -5645,7 +5485,7 @@
        "id": "m6l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Lietiniai blynai su sultingu virtos mėsos įdaru », de Rasos virtuvės užrašai, sur <a href=\"https://www.lamaistas.lt/receptas/lietiniai-blynai-su-sultingu-virtos-mesos-idaru-63460\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 31 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Lietiniai blynai su sultingu virtos mėsos įdaru », de Rasos virtuvės užrašai, sur <a href=\"https://www.lamaistas.lt/receptas/lietiniai-blynai-su-sultingu-virtos-mesos-idaru-63460\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 31 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5805,7 +5645,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les doigts bleus",
-       "body": "<p>En juillet, les forêts de pins de Dzūkija se couvrent de myrtilles. Les petits-enfants partent avec des bidons de lait vides et reviennent les doigts bleus, la langue bleue, et le bidon à moitié plein seulement.</p><p>Avec ce qui reste, Rūta fait des <strong>šaltanosiai</strong>. Autrefois, ce nom désignait des raviolis aux farces variées, aujourd'hui on l'associe aux myrtilles. La recette de Giedrė a le goût de son enfance, dit-elle, et les lecteurs qui l'ont faite approuvent.</p>",
+       "body": "<p>En juillet, les forêts de pins de Dzūkija se couvrent de myrtilles. Les enfants partent avec des bidons de lait vides et reviennent les doigts bleus, la langue bleue, et le bidon à moitié plein seulement. Grand classique.</p><p>Avec ce qui reste, on fait des <strong>šaltanosiai</strong>. Autrefois, ce nom désignait des raviolis aux farces variées, aujourd'hui on l'associe aux myrtilles. La recette de Giedrė a, dit-elle, le goût de son enfance, et les lecteurs qui l'ont faite approuvent.</p>",
        "align": "left",
        "color": ""
       },
@@ -5813,7 +5653,7 @@
        "id": "m6l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Nostalgiškieji šaltanosiai », de Giedrė, sur <a href=\"https://www.lamaistas.lt/receptas/nostalgiskieji-saltanosiai-virtinukai-su-melynemis-57759\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 26 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Nostalgiškieji šaltanosiai », de Giedrė, sur <a href=\"https://www.lamaistas.lt/receptas/nostalgiskieji-saltanosiai-virtinukai-su-melynemis-57759\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 26 votes de lecteurs et 3 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -5986,7 +5826,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le gratin du goûter",
-       "body": "<p>En juin, la vache de la voisine donne tant de lait que Rūta ne sait plus où ranger le fromage frais. Les étagères du réfrigérateur débordent de linges noués. Alors elle fait un <strong>varškės apkepas</strong>, un gratin de fromage frais cuit au four.</p><p>La recette de Laura est la plus votée de cette page : tout se mélange dans un saladier, sans battre les blancs, et file au four quarante minutes. Rūta y ajoute sa touche d'été, des baies du jardin semées sur le dessus.</p>",
+       "body": "<p>En juin, les vaches donnent tant de lait que le fromage frais déborde des réfrigérateurs, noué dans des linges. Solution élégante : le <strong>varškės apkepas</strong>, un gratin de fromage frais cuit au four.</p><p>La recette de Laura est la plus votée de cette page : tout se mélange dans un saladier, sans battre les blancs, et file au four quarante minutes. Ajoute ta touche d'été, une poignée de baies sur le dessus.</p>",
        "align": "left",
        "color": ""
       },
@@ -5994,7 +5834,7 @@
        "id": "m6l5b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Greitas varškės apkepas », de Laura, sur <a href=\"https://www.lamaistas.lt/receptas/greitas-varskes-apkepas-10480\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 382 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Greitas varškės apkepas », de Laura, sur <a href=\"https://www.lamaistas.lt/receptas/greitas-varskes-apkepas-10480\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 382 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -6108,12 +5948,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "La recette n'a pas de fruits. Rūta sème une poignée de groseilles et de framboises sur le dessus avant d'enfourner, comme sur la photo.",
+       "text": "La recette n'a pas de fruits. Sème une poignée de groseilles et de framboises sur le dessus avant d'enfourner, comme sur la photo.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -6129,7 +5969,7 @@
       "kind": "cine",
       "style": "soleil",
       "title": "",
-      "text": "Fin d'été. Le carnaval paraît loin, mais Rūta sort quand même la grande poêle.\nCe soir, on fait des crêpes et des galettes farcies.",
+      "text": "Fin d'été. Le carnaval paraît loin, mais la grande poêle sort quand même.\nCe soir, crêpes et galettes farcies.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -6199,7 +6039,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La galette qui cache son cœur",
-       "body": "<p>Quand les petits-enfants ont faim de tout, Rūta fait les deux plats préférés en un seul : une galette de pommes de terre crues, et au milieu une fine couche de viande hachée. On ne voit rien de l'extérieur. On découvre la farce à la première bouchée.</p><p>Les <strong>bulviniai blynai su faršu</strong> de Roberta comptent parmi les recettes de galettes les plus votées du site. La technique est simple : une cuillerée de râpée, une palette de viande aplatie, une autre cuillerée par-dessus, et un feu doux pour que tout cuise.</p>",
+       "body": "<p>Tu hésites entre une galette de pommes de terre et une boulette de viande ? Prends les deux. Une galette de pommes de terre crues, et au milieu, une fine couche de viande hachée. On ne voit rien de l'extérieur, la surprise est à la première bouchée.</p><p>Les <strong>bulviniai blynai su faršu</strong> de Roberta comptent parmi les recettes de galettes les plus votées du site. La technique est simple : une cuillerée de râpée, une palette de viande aplatie, une autre cuillerée par-dessus, et un feu doux pour que tout cuise.</p>",
        "align": "left",
        "color": ""
       },
@@ -6207,7 +6047,7 @@
        "id": "m7l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Bulviniai blynai su faršu », de Roberta, sur <a href=\"https://www.lamaistas.lt/receptas/bulviniai-blynai-su-farsu-6290\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 163 votes de lecteurs et 10 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Bulviniai blynai su faršu », de Roberta, sur <a href=\"https://www.lamaistas.lt/receptas/bulviniai-blynai-su-farsu-6290\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 163 votes de lecteurs et 10 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -6300,12 +6140,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "Le feu doux est tout le secret. La recette ne donne pas de minutes : Rūta attend que la première face soit bien dorée avant de retourner, pour que la viande ait le temps de cuire au centre.",
+       "text": "Le feu doux est tout le secret. La recette ne donne pas de minutes : attends que la première face soit bien dorée avant de retourner, pour que la viande ait le temps de cuire au centre.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       }
@@ -6368,7 +6208,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le couvercle et dix minutes",
-       "body": "<p>On les appelle galettes de Kėdainiai, du nom d'une ville du centre du pays, et Rūta n'a jamais su pourquoi. Elles ressemblent aux précédentes, avec deux différences qui comptent : de la marjolaine et du laurier moulu dans la viande, et une cuisson finie sous un couvercle.</p><p>Ieva, qui a publié ces <strong>Kėdainių blynai</strong>, compte deux minutes par face, puis dix minutes à couvert. Un lecteur s'inquiétait que la viande ne cuise pas, un autre lui a répondu que le couvercle fait le travail.</p>",
+       "body": "<p>On les appelle galettes de Kėdainiai, du nom d'une ville du centre du pays, sans que personne sache trop pourquoi. Elles ressemblent aux précédentes, avec deux différences qui comptent : de la marjolaine et du laurier moulu dans la viande, et une cuisson finie sous un couvercle.</p><p>Ieva, qui a publié ces <strong>Kėdainių blynai</strong>, compte deux minutes par face, puis dix minutes à couvert. Un lecteur s'inquiétait que la viande ne cuise pas, un autre lui a répondu que le couvercle fait le travail.</p>",
        "align": "left",
        "color": ""
       },
@@ -6376,7 +6216,7 @@
        "id": "m7l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Bulviniai Kėdainių blynai su faršu », de Ieva, Skanūs kąsneliai, sur <a href=\"https://www.lamaistas.lt/receptas/bulviniai-kedainiu-blynai-su-farso-idaru-58115\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 47 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Bulviniai Kėdainių blynai su faršu », de Ieva, Skanūs kąsneliai, sur <a href=\"https://www.lamaistas.lt/receptas/bulviniai-kedainiu-blynai-su-farso-idaru-58115\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 47 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -6550,7 +6390,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La version des jours maigres",
-       "body": "<p>Les jours sans viande, Rūta farcit ses galettes samogitiennes de fromage frais. Renata, qui a publié cette version, prévient qu'elle s'écarte de la recette classique. Elle la trouve simple et rapide, et Rūta aussi.</p><p>La pâte de pommes de terre cuites se tient avec un peu de semoule et de fécule. Le fromage frais est relevé de crème aigre et de basilic séché. Les galettes passent dans la chapelure avant la poêle, et leur croûte croque.</p>",
+       "body": "<p>Les jours sans viande, les galettes samogitiennes se farcissent de fromage frais. Renata, qui a publié cette version, prévient qu'elle s'écarte de la recette classique. Elle la trouve simple et rapide, et c'est exactement ce qu'on lui demande.</p><p>La pâte de pommes de terre cuites se tient avec un peu de semoule et de fécule. Le fromage frais est relevé de crème aigre et de basilic séché. Les galettes passent dans la chapelure avant la poêle, et leur croûte croque.</p>",
        "align": "left",
        "color": ""
       },
@@ -6558,7 +6398,7 @@
        "id": "m7l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Žemaičių blynai su varške », de Renata Nargelaitė-Tamašauskienė, sur <a href=\"https://www.lamaistas.lt/receptas/zemaiciu-blynai-su-varske-62180\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 23 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Žemaičių blynai su varške », de Renata Nargelaitė-Tamašauskienė, sur <a href=\"https://www.lamaistas.lt/receptas/zemaiciu-blynai-su-varske-62180\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 23 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -6724,7 +6564,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Des crêpes qui finissent au four",
-       "body": "<p>Le dimanche des Rameaux, Rūta fait des crêpes fines, les garnit de fromage frais sucré aux raisins secs, les plie et les range serrées dans un plat. Elles finissent au four, arrosées d'un filet d'huile.</p><p>Regina, qui a publié la recette, prévient : au sortir du four, elles ressemblent plus à de petits gâteaux qu'à des crêpes. Rūta trouve que c'est justement ce qui plaît aux enfants.</p>",
+       "body": "<p>Des crêpes fines, garnies de fromage frais sucré aux raisins secs, pliées, rangées serrées dans un plat et finies au four sous un filet d'huile. Un dessert du dimanche qui ne demande qu'un peu d'organisation.</p><p>Regina, qui a publié la recette, prévient : au sortir du four, elles ressemblent plus à de petits gâteaux qu'à des crêpes. C'est justement ce qui plaît aux enfants, et aux grands qui ont gardé leur âme d'enfant.</p>",
        "align": "left",
        "color": ""
       },
@@ -6732,7 +6572,7 @@
        "id": "m7l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Orkaitėje kepti blynai su varške », de Regina, sur <a href=\"https://www.lamaistas.lt/receptas/orkaiteje-kepti-blynai-su-varske-18019\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 42 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Orkaitėje kepti blynai su varške », de Regina, sur <a href=\"https://www.lamaistas.lt/receptas/orkaiteje-kepti-blynai-su-varske-18019\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 42 votes de lecteurs et 5 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -6845,12 +6685,12 @@
        "type": "scratch",
        "img": "",
        "alt": "",
-       "text": "La recette ne donne ni la température ni la durée du four. Rūta enfourne à 180 °C et sort le plat quand le dessus est doré, au bout de quinze à vingt minutes.",
+       "text": "La recette ne donne ni la température ni la durée du four. Compte 180 °C et sors le plat quand le dessus est doré, au bout de quinze à vingt minutes.",
        "imgFit": "auto",
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       },
@@ -6867,7 +6707,7 @@
         {
          "id": "m7l4b08i2",
          "title": "Un ou deux œufs ?",
-         "body": "<p>La liste compte deux œufs, la méthode n'en cite qu'un pour la pâte. Rūta met le second dans la farce.</p>"
+         "body": "<p>La liste compte deux œufs, la méthode n'en cite qu'un pour la pâte. Mets le second dans la farce.</p>"
         }
        ]
       }
@@ -6930,7 +6770,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les crêpes du carnaval",
-       "body": "<p>Pour Užgavėnės, le carnaval qui chasse l'hiver, on mange des crêpes jusqu'à n'en plus pouvoir. Chez Rūta, ce sont des <strong>mieliniai blynai</strong>, des crêpes épaisses à la levure, gonflées comme des oreillers.</p><p>La recette d'Odeta est la plus votée de cette page, avec plus de trois cents votes et soixante et onze commentaires. La pâte lève une heure au chaud, on y mêle le beurre fondu au dernier moment, et on les cuit à la cuillère, à feu doux.</p>",
+       "body": "<p>Pour Užgavėnės, le carnaval qui chasse l'hiver, on mange des crêpes jusqu'à n'en plus pouvoir. Une obligation dont personne ne se plaint. Les plus aimées sont les <strong>mieliniai blynai</strong>, des crêpes épaisses à la levure, gonflées comme des oreillers.</p><p>La recette d'Odeta est la plus votée de cette page, avec plus de trois cents votes et soixante et onze commentaires. La pâte lève une heure au chaud, on y mêle le beurre fondu au dernier moment, et on les cuit à la cuillère, à feu doux.</p>",
        "align": "left",
        "color": ""
       },
@@ -6938,7 +6778,7 @@
        "id": "m7l5b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Tobulai purūs mieliniai blynai », de Odeta Morozienė, sur <a href=\"https://www.lamaistas.lt/receptas/tobulai-purus-mieliniai-blynai-61959\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 301 votes de lecteurs et 71 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Tobulai purūs mieliniai blynai », de Odeta Morozienė, sur <a href=\"https://www.lamaistas.lt/receptas/tobulai-purus-mieliniai-blynai-61959\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 301 votes de lecteurs et 71 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -7145,7 +6985,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les pommes qui tombent",
-       "body": "<p>Fin août, les pommes tombent dans l'herbe plus vite qu'on ne les ramasse. Le soir, Rūta en râpe une dans une pâte au kéfir et fait des <strong>blyneliai</strong>, de petites crêpes épaisses qu'on mange tièdes avec un peu de sucre ou de crème aigre.</p><p>La recette est de Regina R., la même qui a publié le kugelis de la deuxième page. Elle tient en huit lignes : un verre de kéfir, deux œufs, une pomme. La pâte doit être plus épaisse que celle des crêpes fines.</p>",
+       "body": "<p>Fin août, les pommes tombent dans l'herbe plus vite qu'on ne les ramasse. Le soir venu, il suffit d'en râper une dans une pâte au kéfir pour faire des <strong>blyneliai</strong>, de petites crêpes épaisses qu'on mange tièdes avec un peu de sucre ou de crème aigre.</p><p>La recette est de Regina R., la même qui a publié le kugelis de la deuxième page. Elle tient en huit lignes : un verre de kéfir, deux œufs, une pomme. La pâte doit être plus épaisse que celle des crêpes fines.</p>",
        "align": "left",
        "color": ""
       },
@@ -7153,7 +6993,7 @@
        "id": "m7l6b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Blyneliai su kefyru ir obuoliais », de Regina R., sur <a href=\"https://www.lamaistas.lt/receptas/blyneliai-su-kefyru-ir-obuoliais-13790\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 63 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Blyneliai su kefyru ir obuoliais », de Regina R., sur <a href=\"https://www.lamaistas.lt/receptas/blyneliai-su-kefyru-ir-obuoliais-13790\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 63 votes de lecteurs. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -7268,7 +7108,7 @@
       "kind": "cine",
       "style": "lanternes",
       "title": "",
-      "text": "Les crêpes sont mangées, la poêle refroidit.\nRūta ouvre la boîte en fer bleue.\nIl est temps de sortir le sucre.",
+      "text": "Les crêpes sont mangées, la poêle refroidit.\nLa boîte en fer bleue s'ouvre.\nIl est temps de sortir le sucre.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -7338,7 +7178,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le gâteau des paresseux",
-       "body": "<p><strong>Tinginys</strong> veut dire « le paresseux ». Ce gâteau ne passe pas au four : des biscuits cassés, du cacao, du beurre et du lait concentré, pressés et laissés au frais.</p><p>Pour les mariages, la famille commande un <strong>šakotis</strong> à la boulangerie, ce grand gâteau cuit à la broche, couche après couche. À la maison, Rūta préfère le paresseux. La recette de Dovilė est la plus votée de tout le carnet, près de deux mille votes et plus de deux cents commentaires. Rūta n'a jamais vu ça.</p>",
+       "body": "<p><strong>Tinginys</strong> veut dire « le paresseux ». Ce gâteau ne passe pas au four : des biscuits cassés, du cacao, du beurre et du lait concentré, pressés et laissés au frais. Un nom honnête, au moins.</p><p>Pour les mariages, on commande un <strong>šakotis</strong> à la boulangerie, ce grand gâteau cuit à la broche, couche après couche. À la maison, le paresseux règne. La recette de Dovilė est la plus votée de tout le carnet, près de deux mille votes et plus de deux cents commentaires. Un record.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -7351,7 +7191,7 @@
        "id": "m8l1b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Naminis tinginys », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-tinginys-11161\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 1984 votes de lecteurs et 208 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Naminis tinginys », de Dovilė, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-tinginys-11161\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 1984 votes de lecteurs et 208 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -7524,7 +7364,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le petit-déjeuner des vacances",
-       "body": "<p>Pendant les vacances, les petits-enfants descendent en pyjama et trouvent la table mise : un plat de <strong>varškėtukai</strong> encore chauds et un bol de crème aigre. On les appelle aussi varškėčiai, selon les familles.</p><p>La recette d'Alma tient en cinq ingrédients. Son conseil, que Rūta a souligné deux fois : ne mets que la farine nécessaire pour façonner. Trop de farine, et les galettes durcissent.</p>",
+       "body": "<p>Les matins de vacances ont une odeur, celle des <strong>varškėtukai</strong> encore chauds, posés à côté d'un bol de crème aigre. On les appelle aussi varškėčiai, selon les familles et les régions.</p><p>La recette d'Alma tient en cinq ingrédients. Son conseil, à souligner deux fois : ne mets que la farine nécessaire pour façonner. Trop de farine, et les galettes durcissent.</p>",
        "align": "left",
        "color": ""
       },
@@ -7532,7 +7372,7 @@
        "id": "m8l2b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Minkštučiai kepti varškėtukai », de Alma, sur <a href=\"https://www.lamaistas.lt/receptas/kepti-varsketukai-42542\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 23 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Minkštučiai kepti varškėtukai », de Alma, sur <a href=\"https://www.lamaistas.lt/receptas/kepti-varsketukai-42542\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 23 votes de lecteurs et 2 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -7632,7 +7472,7 @@
        "height": 200,
        "coverImg": "",
        "coverColor": "#2e5a3c",
-       "coverText": "Le secret de Rūta · gratte ici",
+       "coverText": "Le tour de main · gratte ici",
        "brush": 30,
        "threshold": 50
       }
@@ -7695,7 +7535,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La fourmilière",
-       "body": "<p><strong>Skruzdėlynas</strong> veut dire « la fourmilière ». Le gâteau en a la forme : un monticule de petits morceaux de pâte frite, ces <strong>žagarėliai</strong> qu'on sert aussi poudrés de sucre glace, collés au sirop de miel et semés de graines de pavot noires comme des fourmis.</p><p>La recette de Monika a soixante-quinze commentaires. Les lecteurs y discutent de tout : l'épaisseur de la pâte, la cuisson du sirop, la crème dans la pâte ou dans le sirop. Rūta les a tous lus, et suit la recette.</p>",
+       "body": "<p><strong>Skruzdėlynas</strong> veut dire « la fourmilière ». Le gâteau en a la forme : un monticule de petits morceaux de pâte frite, ces <strong>žagarėliai</strong> qu'on sert aussi poudrés de sucre glace, collés au sirop de miel et semés de graines de pavot noires comme des fourmis.</p><p>La recette de Monika a soixante-quinze commentaires. Les lecteurs y discutent de tout : l'épaisseur de la pâte, la cuisson du sirop, la crème dans la pâte ou dans le sirop. Un vrai forum de cuisine, et une mine de conseils.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -7707,7 +7547,7 @@
        "id": "m8l3b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Skruzdėlynas », de Monika, sur <a href=\"https://www.lamaistas.lt/receptas/skruzdelynas-17901\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 129 votes de lecteurs et 75 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Skruzdėlynas », de Monika, sur <a href=\"https://www.lamaistas.lt/receptas/skruzdelynas-17901\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 129 votes de lecteurs et 75 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -7817,7 +7657,7 @@
         {
          "id": "m8l3b07i3",
          "title": "L'huile",
-         "body": "<p>Rūta teste son huile avec une chute de pâte : si elle remonte aussitôt en grésillant, c'est le bon moment.</p>"
+         "body": "<p>Teste ton huile avec une chute de pâte : si elle remonte aussitôt en grésillant, c'est le bon moment.</p>"
         }
        ]
       }
@@ -7879,8 +7719,8 @@
        "type": "textgroup",
        "layout": "h2_body",
        "h1": "",
-       "h2": "Les couches de Jonas",
-       "body": "<p>Chaque automne, l'oncle Jonas dépose sur la table de Rūta un pot de miel de sarrasin, sombre et presque amer. Elle le garde pour le <strong>medaus tortas</strong>, le gâteau au miel.</p><p>Elle suit la recette « légère » de Vilija, très votée et très commentée : pas de pâte à étaler au rouleau, juste quelques cuillerées de pâte versées dans un petit moule, galette après galette. Elle les tartine de crème aigre sucrée et citronnée, et attend le lendemain.</p>",
+       "h2": "Le gâteau aux mille couches",
+       "body": "<p>Le <strong>medaus tortas</strong>, le gâteau au miel, demande un miel qui a du caractère. Prends un miel de sarrasin, sombre et presque amer, ou un miel de forêt. Tes couches auront un goût de pain d'épices.</p><p>La recette « légère » de Vilija, très votée et très commentée, simplifie tout : pas de pâte à étaler au rouleau, juste quelques cuillerées versées dans un petit moule, galette après galette. On les tartine de crème aigre sucrée et citronnée, puis on attend le lendemain. Le plus dur, c'est d'attendre.</p>",
        "align": "left",
        "color": "",
        "srcRefs": [
@@ -7891,7 +7731,7 @@
        "id": "m8l4b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Lengvas medaus tortas su puikiu grietinės kremu », de Vilija, sur <a href=\"https://www.lamaistas.lt/receptas/lengvas-medaus-tortas-su-puikiu-grietines-kremu-9952\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 459 votes de lecteurs et 58 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Lengvas medaus tortas su puikiu grietinės kremu », de Vilija, sur <a href=\"https://www.lamaistas.lt/receptas/lengvas-medaus-tortas-su-puikiu-grietines-kremu-9952\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 459 votes de lecteurs et 58 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -8075,7 +7915,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Les beignets du marché",
-       "body": "<p>Le samedi, au marché de Varėna, une vieille dame vend des beignets au fromage frais dans un sac en papier qui devient transparent de gras. Rūta en achète six, en mange un sur place et rapporte les autres tièdes à la maison.</p><p>À la maison, elle suit la recette de Rasa, « éprouvée par le temps », dit son titre. Vingt-neuf commentaires la confirment. Mains mouillées pour former les boules, feu doux pour qu'elles cuisent à cœur.</p>",
+       "body": "<p>Sur les marchés lituaniens, on vend des beignets au fromage frais dans des sacs en papier qui deviennent transparents de gras. On en mange un sur place, on rapporte les autres tièdes. En théorie.</p><p>À la maison, voici la recette de Rasa, « éprouvée par le temps », dit son titre. Vingt-neuf commentaires la confirment. Mains mouillées pour former les boules, feu doux pour qu'elles cuisent à cœur.</p>",
        "align": "left",
        "color": ""
       },
@@ -8083,7 +7923,7 @@
        "id": "m8l5b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Nuodėmingai skanios varškės spurgytės », de Rasa Lekavičienė, sur <a href=\"https://www.lamaistas.lt/receptas/nuodemingai-skanios-varskes-spurgytes-laiko-patikrintas-receptas-57890\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 104 votes de lecteurs et 29 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Nuodėmingai skanios varškės spurgytės », de Rasa Lekavičienė, sur <a href=\"https://www.lamaistas.lt/receptas/nuodemingai-skanios-varskes-spurgytes-laiko-patikrintas-receptas-57890\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 104 votes de lecteurs et 29 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -8271,7 +8111,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "Le fromage sans lait",
-       "body": "<p>Fin août, les pommiers du verger de Rūta plient sous les fruits. Alors elle fait de l'<strong>obuolių sūris</strong>, le fromage de pommes. Il n'y a pas une goutte de lait dedans : cinq kilos de pommes, un kilo de sucre, deux heures de cuisson et beaucoup de patience.</p><p>Ieva, qui a publié la recette, conseille une grande casserole large et des gants en caoutchouc, parce que la pâte épaisse bouillonne et éclabousse. On la coule en couches d'un centimètre, puis elle sèche près du poêle. Plus elle attend, meilleure elle devient.</p>",
+       "body": "<p>Fin août, les pommiers plient sous les fruits. C'est le moment de l'<strong>obuolių sūris</strong>, le fromage de pommes. Pas une goutte de lait dedans : cinq kilos de pommes, un kilo de sucre, deux heures de cuisson et beaucoup de patience.</p><p>Ieva, qui a publié la recette, conseille une grande casserole large et des gants en caoutchouc, parce que la pâte épaisse bouillonne et éclabousse. On la coule en couches d'un centimètre, puis elle sèche près du poêle. Plus elle attend, meilleure elle devient.</p>",
        "align": "left",
        "color": ""
       },
@@ -8279,7 +8119,7 @@
        "id": "m8l6b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Naminis obuolių sūris », de Ieva, Skanūs kąsneliai, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-obuoliu-suris-58192\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 69 votes de lecteurs et 10 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Naminis obuolių sūris », de Ieva, Skanūs kąsneliai, sur <a href=\"https://www.lamaistas.lt/receptas/naminis-obuoliu-suris-58192\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 69 votes de lecteurs et 10 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -8442,7 +8282,7 @@
        "layout": "h2_body",
        "h1": "",
        "h2": "La boîte en fer",
-       "body": "<p>Sur l'étagère, à côté du poêle, il y a une boîte en fer bleue qui ne reste jamais vide longtemps. Dedans, les <strong>avižiniai sausainiai</strong>, les biscuits à l'avoine. Rūta en donne au facteur, aux enfants des voisins, à l'oncle Jonas quand il vient réparer la clôture.</p><p>La recette de Jurgita sent la cannelle et le clou de girofle. Les lecteurs la trouvent très sucrée, et Rūta est d'accord : elle met un peu moins de sucre, et elle l'écrit au crayon dans la marge.</p>",
+       "body": "<p>Dans bien des cuisines lituaniennes, une boîte en fer ne reste jamais vide longtemps. Dedans, les <strong>avižiniai sausainiai</strong>, les biscuits à l'avoine, qu'on offre au facteur, aux enfants des voisins, à qui passe.</p><p>La recette de Jurgita sent la cannelle et le clou de girofle. Les lecteurs la trouvent très sucrée, et ils n'ont pas tort : n'hésite pas à baisser un peu le sucre, et note-le au crayon dans la marge.</p>",
        "align": "left",
        "color": ""
       },
@@ -8450,7 +8290,7 @@
        "id": "m8l7b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Avižiniai sausainukai », de Jurgita, sur <a href=\"https://www.lamaistas.lt/receptas/aviziniai-sausainukai-31494\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 29 votes de lecteurs et 4 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Avižiniai sausainukai », de Jurgita, sur <a href=\"https://www.lamaistas.lt/receptas/aviziniai-sausainukai-31494\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 29 votes de lecteurs et 4 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -8619,8 +8459,8 @@
        "type": "textgroup",
        "layout": "h2_body",
        "h1": "",
-       "h2": "Le cake de la fête de Rūta",
-       "body": "<p>En Lituanie, on fête son prénom au moins autant que son anniversaire. Le jour de la fête de Rūta, les voisines passent sans prévenir, avec des fleurs du jardin. Sur la table, il y a toujours le <strong>keksas</strong>, un cake aux raisins secs cuit le matin même.</p><p>C'est la dernière page du carnet. Rūta l'a écrite pour sa petite-fille, d'après la recette de Gražina, avec les raisins trempés dans du thé fort. En bas, une phrase soulignée deux fois : « Et maintenant, à toi d'écrire la suite. »</p>",
+       "h2": "Le cake des fêtes de prénom",
+       "body": "<p>En Lituanie, on fête son prénom au moins autant que son anniversaire. Ce jour-là, les voisins passent sans prévenir, avec des fleurs du jardin. Sur la table, il y a souvent un <strong>keksas</strong>, un cake aux raisins secs cuit le matin même.</p><p>C'est la dernière page du carnet. La recette de Gražina trempe les raisins dans du thé fort, une jolie idée qui les rend tendres et parfumés. Et maintenant, à toi d'écrire la suite.</p>",
        "align": "left",
        "color": ""
       },
@@ -8628,7 +8468,7 @@
        "id": "m8l8b04",
        "type": "note",
        "title": "Une recette lituanienne publiée",
-       "text": "<p>La recette publiée : « Keksas su razinomis », de Gražina, sur <a href=\"https://www.lamaistas.lt/receptas/keksas-su-razinomis-46163\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 78 votes de lecteurs et 23 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et ce que Rūta ajoute de son côté est signalé.</p>",
+       "text": "<p>La recette publiée : « Keksas su razinomis », de Gražina, sur <a href=\"https://www.lamaistas.lt/receptas/keksas-su-razinomis-46163\" target=\"_blank\" rel=\"noopener\">LaMaistas.lt</a>, 78 votes de lecteurs et 23 commentaires. Relevé du 7 décembre 2026. Les quantités sont celles de l'auteur. Les gestes sont redits avec nos mots, et nos petits ajouts sont signalés.</p>",
        "tone": "info",
        "bg": "",
        "srcRefs": [
@@ -8758,8 +8598,8 @@
       {
        "id": "m8l8b08",
        "type": "bingo",
-       "title": "La semaine de Rūta",
-       "text": "Neuf défis pour faire entrer la cuisine de Rūta dans ta semaine. Valide chaque case quand c'est fait. Une ligne complète et c'est bingo !",
+       "title": "La semaine lituanienne",
+       "text": "Neuf défis pour faire entrer la cuisine lituanienne dans ta semaine. Valide chaque case quand c'est fait. Une ligne complète et c'est bingo !",
        "style": "pastel",
        "cols": 3,
        "goal": "line",
@@ -8767,7 +8607,7 @@
        "celebrate": true,
        "gate": false,
        "winTitle": "Skanaus !",
-       "winText": "Rūta serait fière de toi. Garde la grille, et continue au fil des saisons.",
+       "winText": "Tu cuisines désormais à la lituanienne. Garde la grille, et continue au fil des saisons.",
        "chain": false,
        "cells": [
         {
@@ -8867,7 +8707,7 @@
       {
        "id": "m8l8b09",
        "type": "reflect",
-       "prompt": "Ta page : quelle recette du carnet de Rūta vas-tu cuisiner en premier, pour qui, et quand ?",
+       "prompt": "Ta page : quelle recette du carnet vas-tu cuisiner en premier, pour qui, et quand ?",
        "placeholder": "Écris librement…"
       }
      ],
@@ -8876,7 +8716,7 @@
       "kind": "cine",
       "style": "lanternes",
       "title": "",
-      "text": "Le feu de la Saint-Jean éclaire le lac.\nDes couronnes de fleurs dérivent sur l'eau.\nRūta t'attend sur le banc.",
+      "text": "Le feu de la Saint-Jean éclaire le lac.\nDes couronnes de fleurs dérivent sur l'eau.\nLa fête t'attend.",
       "speed": 1.35,
       "dur": 0,
       "sound": "",
@@ -8943,12 +8783,12 @@
       {
        "id": "m9l1b03",
        "type": "text",
-       "html": "<p>C'est la nuit de la Saint-Jean. Le feu crépite au bord du lac, les petits-enfants tressent des couronnes de fleurs des champs. Rūta s'assoit sur un banc, une tasse de tilleul à la main. « Avant de partir, dis-moi ce que tu emportes de ma cuisine. Je veux savoir à qui je confie mon carnet. »</p><p>Huit questions pour faire le point. Chaque réponse est commentée, même quand tu as juste.</p>"
+       "html": "<p>C'est la nuit de la Saint-Jean. Le feu crépite au bord du lac, on tresse des couronnes de fleurs des champs, les plus hardis sautent par-dessus les flammes. Avant de rejoindre la fête, fais le point sur ce que tu emportes de la cuisine lituanienne.</p><p>Huit questions. Chaque réponse est commentée, même quand tu as juste.</p>"
       },
       {
        "id": "m9l1b04",
        "type": "qcm",
-       "question": "Pendant le déjeuner chez Rūta, une tranche de pain noir tombe par terre. Quel geste fait plaisir à la maison ?",
+       "question": "Pendant un déjeuner lituanien, une tranche de pain noir tombe par terre. Quel geste fait plaisir à tes hôtes ?",
        "options": [
         {
          "id": "m9l1b04o1",
@@ -8994,7 +8834,7 @@
          "id": "m9l1b05o2",
          "text": "Aucun plat de viande",
          "correct": true,
-         "fb": "Oui. Avec de la viande, le repas ne serait plus Kūčios, juste un dîner ordinaire."
+         "fb": "Oui. Le repas de Kūčios ne sert jamais de viande."
         },
         {
          "id": "m9l1b05o3",
@@ -9016,7 +8856,7 @@
       {
        "id": "m9l1b06",
        "type": "match",
-       "question": "Associe chaque fête au plat qui l'annonce chez Rūta.",
+       "question": "Associe chaque fête au plat qui l'annonce.",
        "pairs": [
         {
          "id": "m9l1b06i1",
@@ -9039,7 +8879,7 @@
          "right": "Les kūčiukai et le lait de pavot"
         }
        ],
-       "fbOk": "Tu lis le calendrier comme Rūta.",
+       "fbOk": "Tu lis le calendrier comme un Lituanien.",
        "fbNo": "Quelques fêtes se sont trompées d'assiette. La frise du calendrier des tables t'aidera.",
        "points": 10
       },
@@ -9114,7 +8954,7 @@
       {
        "id": "m9l1b09",
        "type": "blank",
-       "instruction": "Complète les mots de la table de Rūta.",
+       "instruction": "Complète les mots de la table lituanienne.",
        "text": "Au début du repas, on se souhaite [Skanaus|skanaus], bon appétit. Pour lever un verre, on dit [Į sveikatą|į sveikatą|I sveikata], à ta santé.",
        "fbOk": "Tu parles déjà la langue de la table.",
        "fbNo": "Pas encore. Relis les mots cliquables de la leçon sur le pain.",
@@ -9123,7 +8963,7 @@
       {
        "id": "m9l1b10",
        "type": "timelineorder",
-       "question": "Remets dans l'ordre les gestes des cepelinai de Rūta.",
+       "question": "Remets dans l'ordre les gestes des cepelinai.",
        "dates": "never",
        "startLabel": "Le seau de pommes de terre",
        "endLabel": "À table",
@@ -9201,7 +9041,7 @@
        "id": "m9l1b12",
        "type": "surprise",
        "title": "Trois couronnes sur le lac",
-       "text": "Rūta te tend trois couronnes de fleurs. « Choisis-en une et pose-la sur l'eau. Elle emporte un vœu et te rapporte un cadeau. » C'est un jeu, bien sûr. Une seule couronne s'ouvre, et toutes mènent au même cadeau.",
+       "text": "Trois couronnes de fleurs t'attendent au bord de l'eau. Choisis-en une et pose-la sur le lac : elle emporte un vœu et te rapporte un cadeau. C'est un jeu, bien sûr. Une seule couronne s'ouvre, et toutes mènent au même cadeau.",
        "visual": "enveloppe",
        "method": "clic",
        "taps": 3,
@@ -9220,12 +9060,12 @@
          "code": "",
          "hint": "",
          "rTitle": "Un dimanche de novembre",
-         "rText": "Tu vas râper un seau de pommes de terre et nourrir toute une tablée. Rūta glisse son carnet dans ton panier.",
+         "rText": "Tu vas râper un seau de pommes de terre et nourrir toute une tablée. Le carnet de recettes glisse dans ton panier.",
          "rImg": "",
          "rAlt": "",
          "badge": "bd4",
          "rPage": "pg1",
-         "rPageLabel": "Ouvrir le carnet de Rūta"
+         "rPageLabel": "Ouvrir le carnet de recettes"
         },
         {
          "id": "m9l1b12i2",
@@ -9233,12 +9073,12 @@
          "code": "",
          "hint": "",
          "rTitle": "Une nuit de décembre",
-         "rText": "Une étoile se lèvera, et tu poseras douze plats sur une nappe blanche. Rūta glisse son carnet dans ton panier.",
+         "rText": "Une étoile se lèvera, et tu poseras douze plats sur une nappe blanche. Le carnet de recettes glisse dans ton panier.",
          "rImg": "",
          "rAlt": "",
          "badge": "bd4",
          "rPage": "pg1",
-         "rPageLabel": "Ouvrir le carnet de Rūta"
+         "rPageLabel": "Ouvrir le carnet de recettes"
         },
         {
          "id": "m9l1b12i3",
@@ -9246,12 +9086,12 @@
          "code": "",
          "hint": "",
          "rTitle": "Un midi de juin",
-         "rText": "Une soupe rose fera rire des enfants, et quelqu'un te demandera la recette. Rūta glisse son carnet dans ton panier.",
+         "rText": "Une soupe rose fera rire des enfants, et quelqu'un te demandera la recette. Le carnet de recettes glisse dans ton panier.",
          "rImg": "",
          "rAlt": "",
          "badge": "bd4",
          "rPage": "pg1",
-         "rPageLabel": "Ouvrir le carnet de Rūta"
+         "rPageLabel": "Ouvrir le carnet de recettes"
         }
        ]
       },
@@ -9267,7 +9107,7 @@
       {
        "id": "m9l1b14",
        "type": "certificat",
-       "title": "Le diplôme de la table de Rūta",
+       "title": "Le diplôme de la table lituanienne",
        "text": "Tu as ouvert le grenier, partagé le pain et suivi les trente-six pages du carnet. Ton diplôme t'attend, à accrocher près du poêle.",
        "label": "Recevoir mon diplôme",
        "style": "classique",
@@ -9277,16 +9117,16 @@
        "showDate": true,
        "showScore": true,
        "to": "décerné à",
-       "mention": "a été reçu à la table de Rūta et a suivi les trente-six pages du carnet",
+       "mention": "a suivi les trente-six pages du carnet de cuisine lituanienne",
        "org": "",
-       "sign": "Močiutė Rūta",
-       "signRole": "Gardienne du carnet",
+       "sign": "Pensa Studeo",
+       "signRole": "Atelier de cuisine",
        "signImg": ""
       },
       {
        "id": "m9l1b15",
        "type": "text",
-       "html": "<p>Rūta t'accompagne jusqu'au chemin de sable avec une miche de pain noir dans un torchon et un bocal de miel de l'oncle Jonas. « Reviens quand tu veux. Et si ton pain tombe, tu sais ce qu'il faut faire. »</p>",
+       "html": "<p>La fête continue au bord du lac. Emporte une miche de pain noir dans un torchon, et souviens-toi : si ton pain tombe, tu sais ce qu'il faut faire. Skanaus !</p>",
        "box": {
         "bg": "none",
         "bgColor": "",
@@ -9309,7 +9149,7 @@
  "pages": [
   {
    "id": "pg1",
-   "title": "Le carnet de Rūta",
+   "title": "Le carnet de recettes lituaniennes",
    "kind": "sheet",
    "subtitle": "Trente-six recettes lituaniennes à cuisiner et à transmettre",
    "blocks": [
@@ -9317,7 +9157,7 @@
      "id": "pg1b01",
      "type": "text",
      "sheetSpan": true,
-     "html": "<p>Pour toi, de la part de Rūta. Trente-six pages, des pommes de terre de l'hiver aux douceurs de la fin d'été, toutes publiées par des cuisiniers lituaniens. Garde ce carnet près du poêle, tache-le, annote-le.</p>"
+     "html": "<p>Trente-six pages, des pommes de terre de l'hiver aux douceurs de la fin d'été, toutes publiées par des cuisiniers lituaniens. Garde ce carnet près du fourneau, tache-le, annote-le.</p>"
     },
     {
      "id": "pg1b02",
@@ -9682,7 +9522,7 @@
    ],
    "unlock": "surprise",
    "unlockAction": "popup",
-   "unlockTitle": "Le carnet de Rūta",
+   "unlockTitle": "Le carnet de recettes lituaniennes",
    "unlockMsg": "Le carnet de trente-six recettes t'attend dans le sommaire. Imprime-le, télécharge-le, garde-le près du poêle.",
    "unlockImg": "",
    "sheet": {
@@ -9692,7 +9532,7 @@
     "showCourse": true,
     "showLogo": true,
     "edition": "Décembre 2026",
-    "footer": "Skanaus ! Le carnet de Rūta",
+    "footer": "Skanaus ! La cuisine lituanienne",
     "endOffer": true,
     "print": true,
     "download": true
@@ -9703,7 +9543,7 @@
   {
    "id": "bd1",
    "name": "Gardien du grenier",
-   "desc": "Tu connais le seigle, la forêt, la cave et le jardin de Rūta.",
+   "desc": "Tu connais le seigle, la forêt, la cave et le jardin lituaniens.",
    "img": "",
    "cond": "module_done",
    "value": 0,
@@ -9766,7 +9606,7 @@
   {
    "id": "bd9",
    "name": "Les trente-six pages",
-   "desc": "Tu as tourné la dernière page du carnet de Rūta.",
+   "desc": "Tu as tourné la dernière page du carnet.",
    "img": "",
    "cond": "module_done",
    "value": 0,
@@ -9775,7 +9615,7 @@
   {
    "id": "bd4",
    "name": "Porteur de couronne",
-   "desc": "Tu as posé une couronne sur le lac et reçu le carnet de Rūta.",
+   "desc": "Tu as posé une couronne sur le lac et reçu le carnet de recettes.",
    "img": "",
    "cond": "manual",
    "value": 0,
@@ -9791,26 +9631,7 @@
    "target": ""
   }
  ],
- "characters": [
-  {
-   "id": "ch1",
-   "name": "Močiutė Rūta",
-   "role": "grand-mère et gardienne du carnet",
-   "desc": "Elle vit près de Varėna, en Dzūkija, dans une maison de bois entre les pins et le seigle. Močiutė veut dire grand-mère, Rūta est le nom de la rue, l'herbe des chansons lituaniennes.",
-   "aliases": "Rūta, Močiutė",
-   "color": "primary",
-   "img": ""
-  },
-  {
-   "id": "ch2",
-   "name": "Oncle Jonas",
-   "role": "apiculteur et voisin",
-   "desc": "Il élève ses abeilles au bout du champ et leur parle chaque matin. Son miel finit dans la tisane de Rūta et sur les concombres de l'été.",
-   "aliases": "Jonas",
-   "color": "",
-   "img": ""
-  }
- ],
+ "characters": [],
  "glossary": [
   {
    "id": "g1",
@@ -10412,16 +10233,6 @@
  "reviews": [
   {
    "id": "r01",
-   "bid": "m0l1b02",
-   "lid": "m0l1",
-   "blk": "Image (scène)",
-   "who": "Claude",
-   "at": 1765132800000,
-   "txt": "VÉRIFIER : licence et crédit de la photo Wikimedia Commons « Juoda duona.JPG » (auteur relevé : Šarūnas Šimkus (domaine public)). L'atelier n'avait pas accès à Commons en direct : contrôler aussi l'affichage dans le cours en ligne.",
-   "done": false
-  },
-  {
-   "id": "r02",
    "bid": "m1l1b01",
    "lid": "m1l1",
    "blk": "Espaceur",
@@ -10431,7 +10242,7 @@
    "done": false
   },
   {
-   "id": "r03",
+   "id": "r02",
    "bid": "m1l1b07",
    "lid": "m1l1",
    "blk": "Texte + image",
@@ -10441,7 +10252,7 @@
    "done": false
   },
   {
-   "id": "r04",
+   "id": "r03",
    "bid": "m1l2b01",
    "lid": "m1l2",
    "blk": "Espaceur",
@@ -10451,7 +10262,7 @@
    "done": false
   },
   {
-   "id": "r05",
+   "id": "r04",
    "bid": "m1l2b05",
    "lid": "m1l2",
    "blk": "Texte + image",
@@ -10461,7 +10272,7 @@
    "done": false
   },
   {
-   "id": "r06",
+   "id": "r05",
    "bid": "m1l1b05",
    "lid": "m1l1",
    "blk": "Dézoom révélateur",
@@ -10471,7 +10282,7 @@
    "done": false
   },
   {
-   "id": "r07",
+   "id": "r06",
    "bid": "m1l1b09",
    "lid": "m1l1",
    "blk": "Cartes flash",
@@ -10481,7 +10292,7 @@
    "done": false
   },
   {
-   "id": "r08",
+   "id": "r07",
    "bid": "m1l2b04",
    "lid": "m1l2",
    "blk": "Onglets",
@@ -10491,7 +10302,7 @@
    "done": false
   },
   {
-   "id": "r09",
+   "id": "r08",
    "bid": "m2l1b01",
    "lid": "m2l1",
    "blk": "Espaceur",
@@ -10501,7 +10312,7 @@
    "done": false
   },
   {
-   "id": "r10",
+   "id": "r09",
    "bid": "m2l1b07",
    "lid": "m2l1",
    "blk": "Texte + image",
@@ -10511,7 +10322,7 @@
    "done": false
   },
   {
-   "id": "r11",
+   "id": "r10",
    "bid": "m2l2b01",
    "lid": "m2l2",
    "blk": "Espaceur",
@@ -10521,7 +10332,7 @@
    "done": false
   },
   {
-   "id": "r12",
+   "id": "r11",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -10531,7 +10342,7 @@
    "done": false
   },
   {
-   "id": "r13",
+   "id": "r12",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -10541,7 +10352,7 @@
    "done": false
   },
   {
-   "id": "r14",
+   "id": "r13",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -10551,7 +10362,7 @@
    "done": false
   },
   {
-   "id": "r15",
+   "id": "r14",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -10561,7 +10372,7 @@
    "done": false
   },
   {
-   "id": "r16",
+   "id": "r15",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -10571,7 +10382,7 @@
    "done": false
   },
   {
-   "id": "r17",
+   "id": "r16",
    "bid": "m3l1b01",
    "lid": "m3l1",
    "blk": "Espaceur",
@@ -10581,7 +10392,7 @@
    "done": false
   },
   {
-   "id": "r18",
+   "id": "r17",
    "bid": "m3l1b05",
    "lid": "m3l1",
    "blk": "Texte + image",
@@ -10591,7 +10402,7 @@
    "done": false
   },
   {
-   "id": "r19",
+   "id": "r18",
    "bid": "m3l2b01",
    "lid": "m3l2",
    "blk": "Espaceur",
@@ -10601,7 +10412,7 @@
    "done": false
   },
   {
-   "id": "r20",
+   "id": "r19",
    "bid": "m3l3b01",
    "lid": "m3l3",
    "blk": "Espaceur",
@@ -10611,7 +10422,7 @@
    "done": false
   },
   {
-   "id": "r21",
+   "id": "r20",
    "bid": "m3l4b01",
    "lid": "m3l4",
    "blk": "Espaceur",
@@ -10621,7 +10432,7 @@
    "done": false
   },
   {
-   "id": "r22",
+   "id": "r21",
    "bid": "m3l5b01",
    "lid": "m3l5",
    "blk": "Espaceur",
@@ -10631,7 +10442,7 @@
    "done": false
   },
   {
-   "id": "r23",
+   "id": "r22",
    "bid": "m3l6b01",
    "lid": "m3l6",
    "blk": "Espaceur",
@@ -10641,7 +10452,7 @@
    "done": false
   },
   {
-   "id": "r24",
+   "id": "r23",
    "bid": "m3l7b01",
    "lid": "m3l7",
    "blk": "Espaceur",
@@ -10651,7 +10462,7 @@
    "done": false
   },
   {
-   "id": "r25",
+   "id": "r24",
    "bid": "m3l8b01",
    "lid": "m3l8",
    "blk": "Espaceur",
@@ -10661,7 +10472,7 @@
    "done": false
   },
   {
-   "id": "r26",
+   "id": "r25",
    "bid": "m4l1b01",
    "lid": "m4l1",
    "blk": "Espaceur",
@@ -10671,7 +10482,7 @@
    "done": false
   },
   {
-   "id": "r27",
+   "id": "r26",
    "bid": "m4l1b05",
    "lid": "m4l1",
    "blk": "Texte + image",
@@ -10681,7 +10492,7 @@
    "done": false
   },
   {
-   "id": "r28",
+   "id": "r27",
    "bid": "m4l2b01",
    "lid": "m4l2",
    "blk": "Espaceur",
@@ -10691,7 +10502,7 @@
    "done": false
   },
   {
-   "id": "r29",
+   "id": "r28",
    "bid": "m4l3b01",
    "lid": "m4l3",
    "blk": "Espaceur",
@@ -10701,7 +10512,7 @@
    "done": false
   },
   {
-   "id": "r30",
+   "id": "r29",
    "bid": "m4l4b01",
    "lid": "m4l4",
    "blk": "Espaceur",
@@ -10711,7 +10522,7 @@
    "done": false
   },
   {
-   "id": "r31",
+   "id": "r30",
    "bid": "m5l1b01",
    "lid": "m5l1",
    "blk": "Espaceur",
@@ -10721,7 +10532,7 @@
    "done": false
   },
   {
-   "id": "r32",
+   "id": "r31",
    "bid": "m5l2b01",
    "lid": "m5l2",
    "blk": "Espaceur",
@@ -10731,7 +10542,7 @@
    "done": false
   },
   {
-   "id": "r33",
+   "id": "r32",
    "bid": "m5l2b05",
    "lid": "m5l2",
    "blk": "Texte + image",
@@ -10741,7 +10552,7 @@
    "done": false
   },
   {
-   "id": "r34",
+   "id": "r33",
    "bid": "m5l3b01",
    "lid": "m5l3",
    "blk": "Espaceur",
@@ -10751,7 +10562,7 @@
    "done": false
   },
   {
-   "id": "r35",
+   "id": "r34",
    "bid": "m5l3b05",
    "lid": "m5l3",
    "blk": "Texte + image",
@@ -10761,7 +10572,7 @@
    "done": false
   },
   {
-   "id": "r36",
+   "id": "r35",
    "bid": "m5l4b01",
    "lid": "m5l4",
    "blk": "Espaceur",
@@ -10771,7 +10582,7 @@
    "done": false
   },
   {
-   "id": "r37",
+   "id": "r36",
    "bid": "m5l5b01",
    "lid": "m5l5",
    "blk": "Espaceur",
@@ -10781,7 +10592,7 @@
    "done": false
   },
   {
-   "id": "r38",
+   "id": "r37",
    "bid": "m6l1b01",
    "lid": "m6l1",
    "blk": "Espaceur",
@@ -10791,7 +10602,7 @@
    "done": false
   },
   {
-   "id": "r39",
+   "id": "r38",
    "bid": "m6l1b05",
    "lid": "m6l1",
    "blk": "Texte + image",
@@ -10801,7 +10612,7 @@
    "done": false
   },
   {
-   "id": "r40",
+   "id": "r39",
    "bid": "m6l2b01",
    "lid": "m6l2",
    "blk": "Espaceur",
@@ -10811,7 +10622,7 @@
    "done": false
   },
   {
-   "id": "r41",
+   "id": "r40",
    "bid": "m6l3b01",
    "lid": "m6l3",
    "blk": "Espaceur",
@@ -10821,7 +10632,7 @@
    "done": false
   },
   {
-   "id": "r42",
+   "id": "r41",
    "bid": "m6l4b01",
    "lid": "m6l4",
    "blk": "Espaceur",
@@ -10831,7 +10642,7 @@
    "done": false
   },
   {
-   "id": "r43",
+   "id": "r42",
    "bid": "m6l5b01",
    "lid": "m6l5",
    "blk": "Espaceur",
@@ -10841,7 +10652,7 @@
    "done": false
   },
   {
-   "id": "r44",
+   "id": "r43",
    "bid": "m7l1b01",
    "lid": "m7l1",
    "blk": "Espaceur",
@@ -10851,7 +10662,7 @@
    "done": false
   },
   {
-   "id": "r45",
+   "id": "r44",
    "bid": "m7l2b01",
    "lid": "m7l2",
    "blk": "Espaceur",
@@ -10861,7 +10672,7 @@
    "done": false
   },
   {
-   "id": "r46",
+   "id": "r45",
    "bid": "m7l3b01",
    "lid": "m7l3",
    "blk": "Espaceur",
@@ -10871,7 +10682,7 @@
    "done": false
   },
   {
-   "id": "r47",
+   "id": "r46",
    "bid": "m7l4b01",
    "lid": "m7l4",
    "blk": "Espaceur",
@@ -10881,7 +10692,7 @@
    "done": false
   },
   {
-   "id": "r48",
+   "id": "r47",
    "bid": "m7l5b01",
    "lid": "m7l5",
    "blk": "Espaceur",
@@ -10891,7 +10702,7 @@
    "done": false
   },
   {
-   "id": "r49",
+   "id": "r48",
    "bid": "m7l6b01",
    "lid": "m7l6",
    "blk": "Espaceur",
@@ -10901,7 +10712,7 @@
    "done": false
   },
   {
-   "id": "r50",
+   "id": "r49",
    "bid": "m8l1b01",
    "lid": "m8l1",
    "blk": "Espaceur",
@@ -10911,7 +10722,7 @@
    "done": false
   },
   {
-   "id": "r51",
+   "id": "r50",
    "bid": "m8l2b01",
    "lid": "m8l2",
    "blk": "Espaceur",
@@ -10921,7 +10732,7 @@
    "done": false
   },
   {
-   "id": "r52",
+   "id": "r51",
    "bid": "m8l3b01",
    "lid": "m8l3",
    "blk": "Espaceur",
@@ -10931,7 +10742,7 @@
    "done": false
   },
   {
-   "id": "r53",
+   "id": "r52",
    "bid": "m8l4b01",
    "lid": "m8l4",
    "blk": "Espaceur",
@@ -10941,7 +10752,7 @@
    "done": false
   },
   {
-   "id": "r54",
+   "id": "r53",
    "bid": "m8l5b01",
    "lid": "m8l5",
    "blk": "Espaceur",
@@ -10951,7 +10762,7 @@
    "done": false
   },
   {
-   "id": "r55",
+   "id": "r54",
    "bid": "m8l6b01",
    "lid": "m8l6",
    "blk": "Espaceur",
@@ -10961,7 +10772,7 @@
    "done": false
   },
   {
-   "id": "r56",
+   "id": "r55",
    "bid": "m8l7b01",
    "lid": "m8l7",
    "blk": "Espaceur",
@@ -10971,7 +10782,7 @@
    "done": false
   },
   {
-   "id": "r57",
+   "id": "r56",
    "bid": "m8l8b01",
    "lid": "m8l8",
    "blk": "Espaceur",
@@ -10981,7 +10792,7 @@
    "done": false
   },
   {
-   "id": "r58",
+   "id": "r57",
    "bid": "m9l1b01",
    "lid": "m9l1",
    "blk": "Espaceur",
@@ -10991,7 +10802,7 @@
    "done": false
   },
   {
-   "id": "r59",
+   "id": "r58",
    "bid": "homeb01",
    "lid": "",
    "blk": "Espaceur",
@@ -11001,17 +10812,17 @@
    "done": false
   },
   {
-   "id": "r60",
+   "id": "r59",
    "bid": "",
    "lid": "",
    "blk": "Cours",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "DÉCISION : cadrage pris sans validation, à la demande de l'auteur, sur le modèle des cours libanais et thaï. Public adulte curieux de cuisine, environ 4 h 30 (estimation de l'outil, plus le temps de cuisiner), tutoiement, ton poétique, fil rouge Močiutė Rūta et l'oncle Jonas (personnages fictifs, comme les voisines Danutė et Aldona). Aucune musique : ni ouverture sonore, ni ambiance, ni musique de scène. Seuls les minuteurs gardent un signal de fin, à retirer si besoin (champ sound à none).",
+   "txt": "DÉCISION : cadrage pris sans validation, à la demande de l'auteur, sur le modèle des cours libanais et thaï. Public adulte curieux de cuisine, environ 4 h 30 (estimation de l'outil, plus le temps de cuisiner), tutoiement, ton classique, élégant et enjoué, adressé directement à l'apprenant. Révision du 8 décembre 2026 à la demande de l'auteur : plus de personnage fil rouge, plus d'animation d'ouverture ni de module de scènes d'ouverture. Aucune musique. Seuls les minuteurs gardent un signal de fin, à retirer si besoin (champ sound à none).",
    "done": false
   },
   {
-   "id": "r61",
+   "id": "r60",
    "bid": "",
    "lid": "",
    "blk": "Cours",
@@ -11021,17 +10832,17 @@
    "done": false
   },
   {
-   "id": "r62",
+   "id": "r61",
    "bid": "m9l1b14",
    "lid": "m9l1",
    "blk": "Certificat",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "DÉCISION : le diplôme est signé par le personnage fictif « Močiutė Rūta, Gardienne du carnet », sans organisme. Remplacer par un vrai signataire si le cours sort d'un usage loisir.",
+   "txt": "DÉCISION : le diplôme est signé « Pensa Studeo, Atelier de cuisine ». Remplacer par un vrai signataire ou un organisme si le cours sort d'un usage loisir.",
    "done": false
   },
   {
-   "id": "r63",
+   "id": "r62",
    "bid": "m9l1b14",
    "lid": "m9l1",
    "blk": "Certificat",
@@ -11041,7 +10852,7 @@
    "done": false
   },
   {
-   "id": "r64",
+   "id": "r63",
    "bid": "",
    "lid": "",
    "blk": "Cours",
@@ -11051,17 +10862,17 @@
    "done": false
   },
   {
-   "id": "r65",
+   "id": "r64",
    "bid": "m3l1b06",
    "lid": "m3l1",
    "blk": "Liste à cocher",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "SOURCE : les trente-six recettes viennent de LaMaistas.lt, le grand site de recettes lituanien (sources s40 à s77, lien dans chaque leçon). Le site affiche un nombre de votes et de commentaires, pas de note moyenne : les recettes retenues sont, pour chaque plat, parmi les plus votées et les mieux commentées relevées le 7 décembre 2026. Quantités reprises telles quelles, gestes reformulés en français. Les ajouts de Rūta (baies du varškės apkepas, réduction du lard au kilo, oignon doré de la veillée, température du kugelis et des crêpes au four) sont signalés dans le texte. Non testées en cuisine par l'atelier.",
+   "txt": "SOURCE : les trente-six recettes viennent de LaMaistas.lt, le grand site de recettes lituanien (sources s40 à s77, lien dans chaque leçon). Le site affiche un nombre de votes et de commentaires, pas de note moyenne : les recettes retenues sont, pour chaque plat, parmi les plus votées et les mieux commentées relevées le 7 décembre 2026. Quantités reprises telles quelles, gestes reformulés en français. Les ajouts de l'atelier (baies du varškės apkepas, réduction du lard au kilo, oignon doré de la veillée, température du kugelis et des crêpes au four) sont signalés dans le texte. Non testées en cuisine par l'atelier.",
    "done": false
   },
   {
-   "id": "r66",
+   "id": "r65",
    "bid": "m3l1b06",
    "lid": "m3l1",
    "blk": "Liste à cocher",
@@ -11071,7 +10882,7 @@
    "done": false
   },
   {
-   "id": "r67",
+   "id": "r66",
    "bid": "m3l1b06",
    "lid": "m3l1",
    "blk": "Liste à cocher",
@@ -11081,27 +10892,27 @@
    "done": false
   },
   {
-   "id": "r68",
+   "id": "r67",
    "bid": "m3l2b07",
    "lid": "m3l2",
    "blk": "Carte à gratter",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "VÉRIFIER : la recette de kugelis de Regina R. ne donne pas la température du four. Les 180 °C sont un repère de Rūta, à valider.",
+   "txt": "VÉRIFIER : la recette de kugelis de Regina R. ne donne pas la température du four. Les 180 °C sont un repère de l'atelier, à valider.",
    "done": false
   },
   {
-   "id": "r69",
+   "id": "r68",
    "bid": "m7l4b07",
    "lid": "m7l4",
    "blk": "Carte à gratter",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "VÉRIFIER : la recette des crêpes au fromage frais de Regina ne donne ni température ni durée de four. Les 180 °C et 15 à 20 minutes sont un repère de Rūta, à valider.",
+   "txt": "VÉRIFIER : la recette des crêpes au fromage frais de Regina ne donne ni température ni durée de four. Les 180 °C et 15 à 20 minutes sont un repère de l'atelier, à valider.",
    "done": false
   },
   {
-   "id": "r70",
+   "id": "r69",
    "bid": "m3l8b05",
    "lid": "m3l8",
    "blk": "Liste à cocher",
@@ -11111,7 +10922,7 @@
    "done": false
   },
   {
-   "id": "r71",
+   "id": "r70",
    "bid": "m5l5b05",
    "lid": "m5l5",
    "blk": "Liste à cocher",
@@ -11121,7 +10932,7 @@
    "done": false
   },
   {
-   "id": "r72",
+   "id": "r71",
    "bid": "m5l3b04",
    "lid": "m5l3",
    "blk": "Encadré",
@@ -11131,7 +10942,7 @@
    "done": false
   },
   {
-   "id": "r73",
+   "id": "r72",
    "bid": "m6l2b05",
    "lid": "m6l2",
    "blk": "Liste à cocher",
@@ -11141,7 +10952,7 @@
    "done": false
   },
   {
-   "id": "r74",
+   "id": "r73",
    "bid": "m4l2b04",
    "lid": "m4l2",
    "blk": "Encadré",
@@ -11151,7 +10962,7 @@
    "done": false
   },
   {
-   "id": "r75",
+   "id": "r74",
    "bid": "m7l2b01",
    "lid": "m7l2",
    "blk": "Espaceur",
@@ -11161,7 +10972,7 @@
    "done": false
   },
   {
-   "id": "r76",
+   "id": "r75",
    "bid": "m7l4b01",
    "lid": "m7l4",
    "blk": "Espaceur",
@@ -11171,7 +10982,7 @@
    "done": false
   },
   {
-   "id": "r77",
+   "id": "r76",
    "bid": "m7l5b01",
    "lid": "m7l5",
    "blk": "Espaceur",
@@ -11181,7 +10992,7 @@
    "done": false
   },
   {
-   "id": "r78",
+   "id": "r77",
    "bid": "m7l6b01",
    "lid": "m7l6",
    "blk": "Espaceur",
@@ -11191,7 +11002,7 @@
    "done": false
   },
   {
-   "id": "r79",
+   "id": "r78",
    "bid": "m7l1b01",
    "lid": "m7l1",
    "blk": "Espaceur",
@@ -11201,13 +11012,23 @@
    "done": false
   },
   {
-   "id": "r80",
+   "id": "r79",
    "bid": "m3l1b08",
    "lid": "m3l1",
    "blk": "HTML / Code",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "APP : « La pâte de Rūta ». L'apprenant choisit ses pommes de terre, règle râpée crue, purée cuite et essorage, décide de remettre la fécule, puis plonge un cepelinas : la pâte tient ou se défait, avec l'explication. Aussi livrée en fichier autonome annexes/lituanie-pate-de-ruta.html.",
+   "txt": "APP : « La pâte à cepelinai ». L'apprenant choisit ses pommes de terre, règle râpée crue, purée cuite et essorage, décide de remettre la fécule, puis plonge un cepelinas : la pâte tient ou se défait, avec l'explication. Aussi livrée en fichier autonome annexes/lituanie-pate-de-ruta.html.",
+   "done": false
+  },
+  {
+   "id": "r80",
+   "bid": "m4l1b06",
+   "lid": "m4l1",
+   "blk": "HTML / Code",
+   "who": "Claude",
+   "at": 1765132800000,
+   "txt": "APP : « La table des douze ». L'apprenant dresse la table de Kūčios parmi 17 plats et décide de laisser une place vide. L'outil vérifie : douze plats, pas de viande, pas de laitage, les kūčiukai, le hareng. Aussi livrée en fichier autonome annexes/lituanie-table-des-douze.html.",
    "done": false
   },
   {
@@ -11217,21 +11038,11 @@
    "blk": "HTML / Code",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "APP : « La table des douze ». L'apprenant dresse la table de Kūčios parmi 17 plats et décide de laisser une place vide. Rūta vérifie : douze plats, pas de viande, pas de laitage, les kūčiukai, le hareng. Aussi livrée en fichier autonome annexes/lituanie-table-des-douze.html.",
-   "done": false
-  },
-  {
-   "id": "r82",
-   "bid": "m4l1b06",
-   "lid": "m4l1",
-   "blk": "HTML / Code",
-   "who": "Claude",
-   "at": 1765132800000,
    "txt": "VÉRIFIER : la liste des plats proposés dans l'application. Les plats cités par Wikipedia et LRT sont sûrs (poisson, hareng, champignons, choucroute sans viande, pommes de terre, kisielius, kūčiukai, pain). Compote de fruits secs, noix et pommes, salade de betteraves et poisson en gelée sont des ajouts d'atelier courants, à valider.",
    "done": false
   },
   {
-   "id": "r83",
+   "id": "r82",
    "bid": "m5l3b05",
    "lid": "m5l3",
    "blk": "Texte + image",
@@ -11241,7 +11052,7 @@
    "done": false
   },
   {
-   "id": "r84",
+   "id": "r83",
    "bid": "m3l5b01",
    "lid": "m3l5",
    "blk": "Espaceur",
@@ -11251,7 +11062,7 @@
    "done": false
   },
   {
-   "id": "r85",
+   "id": "r84",
    "bid": "m6l2b01",
    "lid": "m6l2",
    "blk": "Espaceur",
@@ -11261,7 +11072,7 @@
    "done": false
   },
   {
-   "id": "r86",
+   "id": "r85",
    "bid": "m5l1b01",
    "lid": "m5l1",
    "blk": "Espaceur",
@@ -11271,17 +11082,17 @@
    "done": false
   },
   {
-   "id": "r87",
+   "id": "r86",
    "bid": "m4l3b03",
    "lid": "m4l3",
    "blk": "Texte et titre",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "VÉRIFIER : les pois et les fèves sur la table de Kūčios comme promesse d'abondance sont présentés comme une habitude de la famille de Rūta, sans source écrite précise. Faire confirmer par un ethnologue ou une source lituanienne.",
+   "txt": "VÉRIFIER : les pois et les fèves sur la table de Kūčios comme promesse d'abondance sont présentés comme une croyance répandue (« dit-on »), sans source écrite précise. Faire confirmer par un ethnologue ou une source lituanienne.",
    "done": false
   },
   {
-   "id": "r88",
+   "id": "r87",
    "bid": "m4l4b03",
    "lid": "m4l4",
    "blk": "Texte et titre",
@@ -11291,7 +11102,7 @@
    "done": false
   },
   {
-   "id": "r89",
+   "id": "r88",
    "bid": "m3l6b03",
    "lid": "m3l6",
    "blk": "Texte et titre",
@@ -11301,7 +11112,7 @@
    "done": false
   },
   {
-   "id": "r90",
+   "id": "r89",
    "bid": "m5l5b03",
    "lid": "m5l5",
    "blk": "Texte et titre",
@@ -11311,7 +11122,7 @@
    "done": false
   },
   {
-   "id": "r91",
+   "id": "r90",
    "bid": "m8l8b03",
    "lid": "m8l8",
    "blk": "Texte et titre",
@@ -11321,17 +11132,7 @@
    "done": false
   },
   {
-   "id": "r92",
-   "bid": "m8l5b03",
-   "lid": "m8l5",
-   "blk": "Texte et titre",
-   "who": "Claude",
-   "at": 1765132800000,
-   "txt": "SOURCE : la vendeuse de beignets du marché de Varėna est une scène d'atelier, comme les voisines Danutė et Aldona.",
-   "done": false
-  },
-  {
-   "id": "r93",
+   "id": "r91",
    "bid": "m2l1b04",
    "lid": "m2l1",
    "blk": "Détail en ligne",
@@ -11341,7 +11142,7 @@
    "done": false
   },
   {
-   "id": "r94",
+   "id": "r92",
    "bid": "m2l1b03",
    "lid": "m2l1",
    "blk": "Texte et titre",
@@ -11351,17 +11152,17 @@
    "done": false
   },
   {
-   "id": "r95",
+   "id": "r93",
    "bid": "m1l2b07",
    "lid": "m1l2",
    "blk": "Mot de passe",
    "who": "Claude",
    "at": 1765132800000,
-   "txt": "SOURCE : la fiche de tisane de Rūta (tilleul et miel) est une invention d'atelier pour le jeu.",
+   "txt": "SOURCE : la fiche de tisane (tilleul et miel) est une invention d'atelier pour le jeu.",
    "done": false
   },
   {
-   "id": "r96",
+   "id": "r94",
    "bid": "m1l2b04",
    "lid": "m1l2",
    "blk": "Onglets",
@@ -11371,7 +11172,7 @@
    "done": false
   },
   {
-   "id": "r97",
+   "id": "r95",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
@@ -11381,7 +11182,7 @@
    "done": false
   },
   {
-   "id": "r98",
+   "id": "r96",
    "bid": "m1l1b08",
    "lid": "m1l1",
    "blk": "Encadré",
@@ -11391,7 +11192,7 @@
    "done": false
   },
   {
-   "id": "r99",
+   "id": "r97",
    "bid": "m2l2b04",
    "lid": "m2l2",
    "blk": "Chronologie",
