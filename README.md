@@ -45,7 +45,7 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
 | cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
-| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes publiées et notées sur LaMaistas.lt (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
+| cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
 | cours/cuisine-lituanienne.json | Skanaus ! Le carnet de cuisine lituanienne, projet à importer dans l'outil | mis à jour |
 | cours/cuisine-medievale.html | À la table des manuscrits : lire le Viandier, le Ménagier de Paris et la Forme of Cury, la table et le calendrier du Moyen Âge, et trente recettes d'archives avec texte d'origine, traduction et version d'aujourd'hui (5 h 30) | nouveau |
 | cours/cuisine-medievale.json | À la table des manuscrits, projet à importer dans l'outil | nouveau |
