@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road Bingo · Thumb Out Europe</title>
+<style>body{margin:0;padding:16px;background:#F7F3EC;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="tbg-root" class="tbg" lang="en">
+<style>
+.tbg{--tbg-ink:#1C1B19;--tbg-bg:#FFFFFF;--tbg-soft:#F7F3EC;--tbg-line:#D9D2C5;--tbg-dark:#1E2A32;--tbg-acc:#A8441A;--tbg-sage:#46704F;--tbg-blue:#2F6283;font-family:inherit;color:var(--tbg-ink);background:var(--tbg-bg);border:1px solid var(--tbg-line);border-radius:14px;padding:16px;max-width:680px;margin:0 auto;box-sizing:border-box}
+.tbg *{box-sizing:border-box}
+.tbg-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.tbg-h{margin:0;font-size:1.25rem;color:var(--tbg-dark)}
+.tbg-instr{margin:8px 0 12px;font-size:.95rem;line-height:1.5}
+.tbg-lang{display:flex;gap:4px}
+.tbg-lang button{min-width:44px;min-height:36px;border:1px solid var(--tbg-dark);background:var(--tbg-bg);color:var(--tbg-dark);border-radius:8px;font:inherit;font-size:.85rem;cursor:pointer}
+.tbg-lang button[aria-pressed="true"]{background:var(--tbg-dark);color:#fff}
+.tbg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.tbg-cell{min-height:88px;border:2px solid var(--tbg-line);background:var(--tbg-soft);border-radius:10px;padding:6px;font:inherit;font-size:.8rem;line-height:1.25;color:var(--tbg-ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4px}
+.tbg-cell[aria-pressed="true"]{background:var(--tbg-sage);border-color:var(--tbg-sage);color:#fff}
+.tbg-cell[aria-pressed="true"] .tbg-mark{display:block}
+.tbg-mark{display:none;font-weight:700;font-size:.75rem;letter-spacing:.04em}
+.tbg-cell.tbg-win{outline:3px solid #F2B33D;outline-offset:1px}
+.tbg button:focus-visible{outline:3px solid var(--tbg-blue);outline-offset:2px}
+.tbg-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px}
+.tbg-score{font-weight:700}
+.tbg-sm{min-height:44px;padding:0 14px;border:1px solid var(--tbg-dark);background:var(--tbg-bg);color:var(--tbg-dark);border-radius:8px;font:inherit;cursor:pointer}
+.tbg-msg{margin-top:10px;padding:10px 12px;border-left:4px solid var(--tbg-acc);background:var(--tbg-soft);border-radius:6px;font-size:.95rem;min-height:1.5em}
+@media (max-width:420px){.tbg{padding:10px}.tbg-cell{min-height:76px;font-size:.72rem;padding:4px}}
+</style>
+<div class="tbg-top"><h3 class="tbg-h" id="tbg-title"></h3>
+<div class="tbg-lang" role="group" aria-label="Language / Langue"><button type="button" id="tbg-en" aria-pressed="true">EN</button><button type="button" id="tbg-fr" aria-pressed="false">FR</button></div></div>
+<p class="tbg-instr" id="tbg-instr"></p>
+<div class="tbg-grid" id="tbg-grid" role="group" aria-labelledby="tbg-title"></div>
+<div class="tbg-foot"><span class="tbg-score" id="tbg-score"></span><button type="button" class="tbg-sm" id="tbg-reset"></button></div>
+<p class="tbg-msg" id="tbg-msg" role="status" aria-live="polite"></p>
+<script>
+(function(){
+var root=document.getElementById('tbg-root');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+var K='tbg-euro-bingo-v1';
+var C={en:['A driver who used to hitchhike','A truck with Turkish plates','A ride in a van or campervan','A driver who speaks three languages','A single ride over 200 km','You cross a border inside a car','Someone teaches you a word in their language','A driver offers you food','You sing a song together','A road sign in Cyrillic','A ride in under 5 minutes','You pay in a new currency','A driver who has never picked up a hitchhiker','A detour the driver takes just for you','A driver tells you about their first job','You taste a local speciality'],
+fr:['Un conducteur qui a fait du stop','Un camion immatriculé en Turquie','Un trajet en van ou camping-car','Un conducteur qui parle trois langues','Un seul trajet de plus de 200 km','Vous passez une frontière en voiture','On vous apprend un mot de sa langue','On vous offre à manger','Vous chantez ensemble','Un panneau en cyrillique','Un trajet trouvé en moins de 5 minutes','Vous payez dans une nouvelle monnaie','Un conducteur qui n’avait jamais pris d’autostoppeur','Un détour fait juste pour vous','On vous raconte son premier boulot','Vous goûtez une spécialité locale']};
+var T={en:{title:'Road Bingo',instr:'All trip long, tap a square when it happens on the road. Four in a row, a column or a diagonal makes a bingo. Use it to start conversations: each square is a question you can ask. Keyboard: Tab to a square, Enter or Space to mark it.',done:'done',score:function(n,b){return n+' / 16 squares · '+b+' bingo'+(b>1?'s':'');},reset:'Clear the card',confirm:'Clear the whole card?',msg0:'Nothing marked yet. Your first driver is your first square.',msgB:'Bingo! Tell your partner which square surprised you most.',msgN:function(n){return n+' marked. Keep your eyes and ears open.';}},
+fr:{title:'Bingo de la route',instr:'Tout le voyage, touchez une case quand ça arrive sur la route. Quatre alignées, en ligne, en colonne ou en diagonale : bingo. Chaque case est aussi une question à poser. Au clavier : Tab jusqu’à une case, Entrée ou Espace pour la cocher.',done:'fait',score:function(n,b){return n+' / 16 cases · '+b+' bingo'+(b>1?'s':'');},reset:'Effacer la grille',confirm:'Effacer toute la grille ?',msg0:'Rien de coché pour l’instant. Votre premier conducteur sera votre première case.',msgB:'Bingo ! Dites à votre partenaire quelle case vous a le plus surpris.',msgN:function(n){return n+' cochées. Gardez les yeux et les oreilles ouverts.';}}};
+var st={lang:'en',on:[]};
+try{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&Array.isArray(s.on)){st=s;}}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}
+var L=[];for(var r=0;r<4;r++){L.push([0,1,2,3].map(function(c){return r*4+c;}));L.push([0,1,2,3].map(function(c){return c*4+r;}));}L.push([0,5,10,15]);L.push([3,6,9,12]);
+function wins(){return L.filter(function(l){return l.every(function(i){return st.on.indexOf(i)>-1;});});}
+var grid=document.getElementById('tbg-grid');var cells=[];
+for(var i=0;i<16;i++){(function(i){var b=document.createElement('button');b.type='button';b.className='tbg-cell';b.innerHTML='<span class="tbg-txt"></span><span class="tbg-mark"></span>';b.addEventListener('click',function(){var k=st.on.indexOf(i);var before=wins().length;if(k>-1)st.on.splice(k,1);else st.on.push(i);save();render(wins().length>before);});grid.appendChild(b);cells.push(b);})(i);}
+function render(newBingo){var t=T[st.lang];root.setAttribute('lang',st.lang);
+document.getElementById('tbg-title').textContent=t.title;document.getElementById('tbg-instr').textContent=t.instr;document.getElementById('tbg-reset').textContent=t.reset;
+document.getElementById('tbg-en').setAttribute('aria-pressed',st.lang==='en');document.getElementById('tbg-fr').setAttribute('aria-pressed',st.lang==='fr');
+var w=wins(),winCells={};w.forEach(function(l){l.forEach(function(i){winCells[i]=1;});});
+cells.forEach(function(b,i){var on=st.on.indexOf(i)>-1;b.querySelector('.tbg-txt').textContent=C[st.lang][i];b.querySelector('.tbg-mark').textContent='✓ '+t.done;b.setAttribute('aria-pressed',on);b.classList.toggle('tbg-win',!!winCells[i]);});
+document.getElementById('tbg-score').textContent=t.score(st.on.length,w.length);
+document.getElementById('tbg-msg').textContent=newBingo?t.msgB:(st.on.length?t.msgN(st.on.length):t.msg0);}
+document.getElementById('tbg-reset').addEventListener('click',function(){if(window.confirm(T[st.lang].confirm)){st.on=[];save();render(false);}});
+document.getElementById('tbg-en').addEventListener('click',function(){st.lang='en';save();render(false);});
+document.getElementById('tbg-fr').addEventListener('click',function(){st.lang='fr';save();render(false);});
+render(false);
+})();
+</script>
+</div>
+
+</body>
+</html>

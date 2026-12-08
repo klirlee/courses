@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phrase Pocket · Thumb Out Europe</title>
+<style>body{margin:0;padding:16px;background:#F7F3EC;font-family:"Hanken Grotesk",system-ui,sans-serif}</style>
+</head>
+<body>
+<div id="tpp-root" class="tpp" lang="en">
+<style>
+.tpp{--tpp-ink:#1C1B19;--tpp-bg:#FFFFFF;--tpp-soft:#F7F3EC;--tpp-line:#D9D2C5;--tpp-dark:#1E2A32;--tpp-acc:#A8441A;--tpp-sage:#46704F;--tpp-blue:#2F6283;font-family:inherit;color:var(--tpp-ink);background:var(--tpp-bg);border:1px solid var(--tpp-line);border-radius:14px;padding:16px;max-width:680px;margin:0 auto;box-sizing:border-box}
+.tpp *{box-sizing:border-box}
+.tpp-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.tpp-h{margin:0;font-size:1.25rem;color:var(--tpp-dark)}
+.tpp-instr{margin:8px 0 12px;font-size:.95rem;line-height:1.5}
+.tpp-ui button,.tpp-langs button,.tpp-modes button{min-height:40px;border:1px solid var(--tpp-dark);background:var(--tpp-bg);color:var(--tpp-dark);border-radius:8px;font:inherit;font-size:.85rem;cursor:pointer;padding:0 10px}
+.tpp-ui button[aria-pressed="true"],.tpp-langs button[aria-pressed="true"],.tpp-modes button[aria-pressed="true"]{background:var(--tpp-dark);color:#fff}
+.tpp-langs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.tpp-modes{display:flex;gap:6px;margin-bottom:10px}
+.tpp-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tpp-card{border:2px solid var(--tpp-line);border-radius:12px;padding:10px 12px;background:var(--tpp-soft)}
+.tpp-card.tpp-known{border-color:var(--tpp-sage)}
+.tpp-native{font-size:1.1rem;font-weight:700;color:var(--tpp-dark);margin:0}
+.tpp-alt{font-size:.9rem;color:var(--tpp-blue);margin:2px 0 0}
+.tpp-mean{font-size:.9rem;margin:4px 0 0}
+.tpp-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tpp-row button{min-height:40px;min-width:44px;border:1px solid var(--tpp-dark);background:var(--tpp-bg);color:var(--tpp-dark);border-radius:8px;font:inherit;font-size:.85rem;cursor:pointer;padding:0 10px}
+.tpp-row button[aria-pressed="true"]{background:var(--tpp-sage);border-color:var(--tpp-sage);color:#fff}
+.tpp-hide{display:none}
+.tpp-score{font-weight:700;margin:10px 0 0;font-size:.95rem}
+.tpp button:focus-visible{outline:3px solid var(--tpp-blue);outline-offset:2px}
+@media (max-width:380px){.tpp{padding:12px}.tpp-native{font-size:1rem}}
+</style>
+<div class="tpp-top"><h3 class="tpp-h" id="tpp-title">Phrase Pocket</h3>
+<div class="tpp-ui" role="group" aria-label="Interface language"><button type="button" id="tpp-en" aria-pressed="true">EN</button> <button type="button" id="tpp-fr" aria-pressed="false">FR</button></div></div>
+<p class="tpp-instr" id="tpp-instr"></p>
+<div class="tpp-langs" role="group" id="tpp-langs" aria-label="Language of the road"></div>
+<div class="tpp-modes" role="group" id="tpp-modes"></div>
+<ul class="tpp-list" id="tpp-list"></ul>
+<p class="tpp-score" id="tpp-score" role="status" aria-live="polite"></p>
+<script>
+(function(){
+var K='tpp-phrase-pocket-v1';
+var UI={en:{title:'Phrase Pocket',instr:'Five phrases for every country on the road. Pick a language, listen, then switch to Test me: you see the meaning, you say the phrase out loud, then check. Mark the ones you know. Keyboard: Tab and Enter.',study:'Study',test:'Test me',listen:'Listen',show:'Show the phrase',know:'I know it',langs:'Language of the road',score:function(k,t){return k+' / '+t+' phrases known in this language';},nosound:'No voice for this language on this device. Read it out loud yourself.'},
+fr:{title:'Phrases de poche',instr:'Cinq phrases pour chaque pays de la route. Choisissez une langue, écoutez, puis passez en Teste-moi : vous voyez le sens, vous dites la phrase à voix haute, puis vous vérifiez. Cochez celles que vous savez. Au clavier : Tab et Entrée.',study:'Apprendre',test:'Teste-moi',listen:'Écouter',show:'Voir la phrase',know:'Je la sais',langs:'Langue de la route',score:function(k,t){return k+' / '+t+' phrases sues dans cette langue';},nosound:'Pas de voix pour cette langue sur cet appareil. Lisez-la vous-même à voix haute.'}};
+var M=[['Hello','Bonjour'],['We\'re going to [city]. Are you going that way?','On va vers [ville]. Vous allez dans cette direction ?'],['Where exactly are you going?','Vous allez où exactement ?'],['Thank you very much!','Merci beaucoup !'],['No, thank you.','Non, merci.']];
+var L=[
+{id:'fr',name:'Français',where:'France, Belgium',bcp:'fr-FR',p:[['Bonjour !'],['On va vers Bruxelles. Vous allez dans cette direction ?'],['Vous allez où exactement ?'],['Merci beaucoup !'],['Non, merci.']]},
+{id:'nl',name:'Nederlands',where:'Belgium, Netherlands',bcp:'nl-NL',p:[['Hallo!'],['We gaan naar Amsterdam. Rijdt u die kant op?'],['Waar gaat u precies naartoe?'],['Dank u wel!'],['Nee, dank u.']]},
+{id:'de',name:'Deutsch',where:'Germany, Austria',bcp:'de-DE',p:[['Guten Tag!'],['Wir wollen nach Berlin. Fahren Sie in die Richtung?'],['Wohin fahren Sie genau?'],['Vielen Dank!'],['Nein, danke.']]},
+{id:'cs',name:'Čeština',where:'Czechia',bcp:'cs-CZ',p:[['Dobrý den!'],['Jedeme do Prahy. Jedete tím směrem?'],['Kam přesně jedete?'],['Děkuji moc!'],['Ne, děkuji.']]},
+{id:'hu',name:'Magyar',where:'Hungary',bcp:'hu-HU',p:[['Jó napot!'],['Budapestre megyünk. Arra megy?'],['Pontosan hova megy?'],['Köszönöm szépen!'],['Nem, köszönöm.']]},
+{id:'sr',name:'Srpski',where:'Serbia',bcp:'sr-RS',p:[['Dobar dan!','Добар дан!'],['Idemo za Beograd. Da li idete u tom pravcu?','Идемо за Београд. Да ли идете у том правцу?'],['Gde tačno idete?','Где тачно идете?'],['Hvala puno!','Хвала пуно!'],['Ne, hvala.','Не, хвала.']]},
+{id:'bg',name:'Български',where:'Bulgaria',bcp:'bg-BG',p:[['Здравейте!','Zdraveyte!'],['Отиваме към София. Натам ли отивате?','Otivame kam Sofia. Natam li otivate?'],['Къде точно отивате?','Kade tochno otivate?'],['Много благодаря!','Mnogo blagodarya!'],['Не, благодаря.','Ne, blagodarya.']]},
+{id:'tr',name:'Türkçe',where:'Turkey',bcp:'tr-TR',p:[['Merhaba!'],['İstanbul\'a gidiyoruz. O tarafa mı gidiyorsunuz?'],['Tam olarak nereye gidiyorsunuz?'],['Çok teşekkür ederim!'],['Hayır, teşekkürler.']]}];
+var st={ui:'en',lang:'fr',mode:'study',known:{}};
+try{var s=JSON.parse(localStorage.getItem(K)||'null');if(s&&s.known){st=s;}}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(st));}catch(e){}}
+var root=document.getElementById('tpp-root');
+function $(id){return document.getElementById(id);}
+function speak(txt,bcp,out){
+  try{
+    if(!('speechSynthesis' in window)){out.textContent=UI[st.ui].nosound;return;}
+    var u=new SpeechSynthesisUtterance(txt);u.lang=bcp;u.rate=.85;
+    var v=speechSynthesis.getVoices().filter(function(x){return x.lang&&x.lang.toLowerCase().indexOf(bcp.slice(0,2))===0;});
+    if(v.length)u.voice=v[0];else if(speechSynthesis.getVoices().length)out.textContent=UI[st.ui].nosound;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+  }catch(e){out.textContent=UI[st.ui].nosound;}
+}
+function draw(){
+  var T=UI[st.ui];root.setAttribute('lang',st.ui);
+  $('tpp-title').textContent=T.title;$('tpp-instr').textContent=T.instr;
+  $('tpp-langs').setAttribute('aria-label',T.langs);
+  $('tpp-en').setAttribute('aria-pressed',st.ui==='en');$('tpp-fr').setAttribute('aria-pressed',st.ui==='fr');
+  var lg=$('tpp-langs');lg.innerHTML='';
+  L.forEach(function(l){var b=document.createElement('button');b.type='button';b.textContent=l.name;b.setAttribute('lang',l.id);b.title=l.where;b.setAttribute('aria-pressed',st.lang===l.id);b.onclick=function(){st.lang=l.id;save();draw();lg.querySelector('[aria-pressed="true"]').focus();};lg.appendChild(b);});
+  var md=$('tpp-modes');md.innerHTML='';
+  [['study',T.study],['test',T.test]].forEach(function(m){var b=document.createElement('button');b.type='button';b.textContent=m[1];b.setAttribute('aria-pressed',st.mode===m[0]);b.onclick=function(){st.mode=m[0];save();draw();};md.appendChild(b);});
+  var l=L.filter(function(x){return x.id===st.lang;})[0],ul=$('tpp-list');ul.innerHTML='';var k=0;
+  l.p.forEach(function(ph,i){
+    var key=l.id+i,known=!!st.known[key];if(known)k++;
+    var li=document.createElement('li');li.className='tpp-card'+(known?' tpp-known':'');
+    var nat=document.createElement('p');nat.className='tpp-native';nat.setAttribute('lang',l.id);nat.textContent=ph[0];
+    var alt=null;if(ph[1]){alt=document.createElement('p');alt.className='tpp-alt';alt.textContent=ph[1];}
+    var mean=document.createElement('p');mean.className='tpp-mean';mean.textContent=M[i][st.ui==='en'?0:1];
+    var msg=document.createElement('span');msg.setAttribute('role','status');msg.className='tpp-alt';
+    var hidden=st.mode==='test';
+    if(hidden){nat.classList.add('tpp-hide');if(alt)alt.classList.add('tpp-hide');li.appendChild(mean);}
+    li.appendChild(nat);if(alt)li.appendChild(alt);if(!hidden)li.appendChild(mean);
+    var row=document.createElement('div');row.className='tpp-row';
+    if(hidden){var sh=document.createElement('button');sh.type='button';sh.textContent=T.show;sh.setAttribute('aria-expanded','false');sh.onclick=function(){nat.classList.remove('tpp-hide');if(alt)alt.classList.remove('tpp-hide');sh.setAttribute('aria-expanded','true');sh.remove();ls.focus();};row.appendChild(sh);}
+    var ls=document.createElement('button');ls.type='button';ls.textContent='🔊 '+T.listen;ls.setAttribute('aria-label',T.listen+': '+ph[0]);ls.onclick=function(){speak(ph[0],l.bcp,msg);};row.appendChild(ls);
+    var kn=document.createElement('button');kn.type='button';kn.textContent='✓ '+T.know;kn.setAttribute('aria-pressed',known);kn.onclick=function(){st.known[key]=!st.known[key];save();draw();};row.appendChild(kn);
+    li.appendChild(row);li.appendChild(msg);ul.appendChild(li);
+  });
+  $('tpp-score').textContent=T.score(k,l.p.length);
+}
+$('tpp-en').onclick=function(){st.ui='en';save();draw();};
+$('tpp-fr').onclick=function(){st.ui='fr';save();draw();};
+draw();
+})();
+</script>
+</div>
+
+</body>
+</html>
