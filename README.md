@@ -41,8 +41,8 @@ Tous les cours créés avec Pensa Studeo, rangés par thème. Les pages sont en 
 | cours/ma-meteo-interieure.json | Ma météo intérieure, expérience poétique sur la gestion des émotions (20 min), projet à importer dans l'outil | nouveau |
 | cours/lyon-ville-monde.html | Lyon, ville-monde : deux mille ans d'arrivées et un bingo dans les rues de Lyon (2 h 30 + terrain) | nouveau |
 | cours/lyon-ville-monde.json | Lyon, ville-monde, projet à importer dans l'outil | nouveau |
-| cours/cuisine-libanaise.html | Sahtein ! Le carnet de cuisine libanaise de Téta : ingrédients, art de la table, fêtes et six recettes (2 h) | nouveau |
-| cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise de Téta, projet à importer dans l'outil | nouveau |
+| cours/cuisine-libanaise.html | Sahtein ! Le carnet de cuisine libanaise : ingrédients, art de la table, fêtes et vingt recettes, une par leçon, des mezzé aux douceurs | mis à jour |
+| cours/cuisine-libanaise.json | Sahtein ! Le carnet de cuisine libanaise, projet à importer dans l'outil | mis à jour |
 | cours/cuisine-thailandaise.html | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee : herbes, riz, quatre saveurs, art de la table, fêtes et six recettes (2 h 30) | nouveau |
 | cours/cuisine-thailandaise.json | Aroy mak ! Le carnet de cuisine thaïe de Yai Malee, projet à importer dans l'outil | nouveau |
 | cours/cuisine-lituanienne.html | Skanaus ! Le carnet de cuisine lituanienne : seigle, forêt, lait et miel, art de la table, fêtes et trente-six recettes (crêpes et galettes farcies comprises), une par leçon, chacune avec sa photo et sa source (5 h) | mis à jour |
@@ -85,7 +85,7 @@ Des pages affichées à l'intérieur de certains cours. Une copie reste aussi su
 | annexes/authentic-saisons-interieures.html | cours/authentic-habits.json (application « My inner seasons compass », semaine 5) | nouveau |
 | annexes/lyon-dechiffre-les-enseignes.html | cours/lyon-ville-monde.json (application « Déchiffre les enseignes ») | nouveau |
 | annexes/liban-bocal-zaatar.html | cours/cuisine-libanaise.json (application « Le bocal de za'atar ») | nouveau |
-| annexes/liban-table-de-teta.html | cours/cuisine-libanaise.json (application « La table de Téta ») | nouveau |
+| annexes/liban-table-des-mezze.html | cours/cuisine-libanaise.json (application « La table des mezzé ») | mis à jour |
 | annexes/thai-balance-des-saveurs.html | cours/cuisine-thailandaise.json (application « La balance de Yai ») | nouveau |
 | annexes/thai-plateau-de-yai.html | cours/cuisine-thailandaise.json (application « Le plateau de Yai ») | nouveau |
 | annexes/lituanie-pate-de-ruta.html | cours/cuisine-lituanienne.json (application « La pâte à cepelinai ») | nouveau |
